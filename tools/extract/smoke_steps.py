@@ -24,6 +24,7 @@ with sync_playwright() as p:
     pg.on("pageerror", lambda e: errors.append(str(e)))
     pg.goto("http://127.0.0.1:8772/"); pg.wait_for_selector(".card")
     pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
+    pg.click('#slot-tabs button[data-slot="goal"]')
     put(pg, "혼돈의 비", "0,0"); put(pg, "대폭발", "1,0")
     print("mode:", pg.get_attribute('.seg button[aria-pressed="true"][data-mode]', "data-mode"))
     for h in pg.locator("#materials h4").all_inner_texts():

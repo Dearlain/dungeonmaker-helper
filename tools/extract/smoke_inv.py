@@ -31,6 +31,7 @@ with sync_playwright() as p:
     pg.on("pageerror", lambda e: errors.append(str(e)))
     pg.goto("http://127.0.0.1:8769/"); pg.wait_for_selector(".card")
     pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
+    pg.click('#slot-tabs button[data-slot="goal"]')
     pg.fill("#pal-search", "혼돈의 비"); pg.wait_for_timeout(100)
     pg.locator(".pal-item").first.click(); pg.click('[data-cell="1,0"]'); pg.click("#pal-clear")
     print("no inv :", mats(pg))

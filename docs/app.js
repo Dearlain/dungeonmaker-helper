@@ -445,31 +445,34 @@ function renderCellPanel() {
 
 /* 필요 재료 계산. 이미 가진 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
    그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다.
-   가진 시설 = (목표 보드일 때) 현재 던전에 놓인 시설 + 보관 중인 시설(prefs.inv). */
-const USED_CUR = "현재 던전에서 가져다 씀";
-const USED_INV = "보관 중인 시설에서 씀";
+   어느 탭에서 보든 "목표 던전 − (현재 던전 + 보관 중인 시설)"을 계산한다.
+   현재 던전 = 이미 가진 것이라, 현재 던전만 놓고 재료를 묻는 일은 없다. */
+const KEEP_CUR = "현재 던전에서 그대로 유지";
+const USED_CUR = "현재 던전 시설을 재료로 씀";
+const KEEP_INV = "보관 중인 시설을 그대로 놓음";
+const USED_INV = "보관 중인 시설을 재료로 씀";
 function countPlaced(slot) {
   const c = {};
   for (const v of Object.values(boardLayout(slot).p)) c[v] = (c[v] || 0) + 1;
   return c;
 }
 function materialTotals() {
-  const placed = Object.values(layout().p).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
-  const fromCur = sim.slot === "goal" ? countPlaced("cur") : {};
+  const placed = Object.values(boardLayout("goal").p).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
+  const fromCur = countPlaced("cur");
   const curStock = { ...fromCur }, invStock = { ...prefs.inv };
-  const usedCur = {}, usedInv = {};
-  const take = (k) => {
-    if (curStock[k] > 0) { curStock[k]--; usedCur[k] = (usedCur[k] || 0) + 1; return true; }
-    if (invStock[k] > 0) { invStock[k]--; usedInv[k] = (usedInv[k] || 0) + 1; return true; }
+  const keepCur = {}, usedCur = {}, keepInv = {}, usedInv = {};
+  const take = (k, keep) => {
+    if (curStock[k] > 0) { curStock[k]--; const o = keep ? keepCur : usedCur; o[k] = (o[k] || 0) + 1; return true; }
+    if (invStock[k] > 0) { invStock[k]--; const o = keep ? keepInv : usedInv; o[k] = (o[k] || 0) + 1; return true; }
     return false;
   };
   const hasStock = Object.keys(fromCur).length + Object.keys(prefs.inv).length > 0;
   // 1) 목표에도 그대로 있는 시설은 먼저 그 시설로 채운다 (다른 시설의 재료로 뜯기지 않게)
-  const todo = placed.filter((k) => !take(k));
+  const todo = placed.filter((k) => !take(k, true));
   const tail = () => {
     const leftover = {};
     for (const [k, n] of Object.entries(curStock)) if (n > 0) leftover[k] = n;
-    return [[USED_CUR, usedCur], [USED_INV, usedInv], [LEFT_CUR, leftover]];
+    return [[KEEP_CUR, keepCur], [USED_CUR, usedCur], [KEEP_INV, keepInv], [USED_INV, usedInv], [LEFT_CUR, leftover]];
   };
   if (sim.matMode === "base" || sim.matMode === "steps") {
     const t = {}, made = {};
@@ -507,7 +510,7 @@ function stepOf(k) {
   return (stepMemo[k] = F[k].recipe.length ? 1 + Math.max(...F[k].recipe.map(stepOf)) : 1);
 }
 const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
-const INFO_GROUPS = new Set([USED_CUR, USED_INV, LEFT_CUR]);
+const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_INV, USED_INV, LEFT_CUR]);
 
 /* 보유 시설 패널 */
 const invUi = { q: "" };
@@ -539,8 +542,7 @@ function updateInvCtl() {
 }
 function renderMaterials() {
   const { groups } = materialTotals();
-  const L = layout();
-  const placedN = Object.keys(L.p).length;
+  const placedN = Object.keys(boardLayout("goal").p).length;
   let leafH = "", craftH = "", usedH = "";
   for (const [title, obj, opt = {}] of groups) {
     const entries = sortedCounts(obj);
@@ -554,13 +556,15 @@ function renderMaterials() {
     if (isUsed) usedH += html; else if (opt.kind === "craft") craftH += html; else leafH += html;
   }
   let h;
-  if (!placedN) h = `<p class="muted">${sim.slot === "goal" ? "목표 배치를 놓으면 현재 던전과 비교해 더 필요한 재료를 계산해요." : "시설을 놓으면 필요한 재료가 자동으로 합산됩니다."}</p>`;
-  else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
+  if (!placedN) {
+    h = `<p class="muted">목표 던전에 원하는 배치를 놓으면, 현재 던전과 보관 중인 시설에 없는 것만 골라 필요한 재료를 보여줘요.${
+      sim.slot === "cur" ? ' 위의 <button type="button" class="linklike" data-goto-goal>목표 던전</button>으로 가서 놓아 보세요.' : ""}</p>
+      <p class="hint">처음부터 만들 때의 재료가 궁금하면 현재 던전을 비워두고 목표 던전에만 놓으면 돼요.</p>`;
+  } else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
   else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
-  const intro = sim.slot === "goal"
-    ? "목표 배치에 필요한 것에서 현재 던전에 이미 있는 시설을 빼고 계산했어요."
-    : "현재 던전을 처음부터 만들 때 필요한 재료예요. 목표 탭에서 현재와 비교한 재료를 볼 수 있어요.";
-  $("#materials").innerHTML = `<p class="hint">${intro}</p>` + h;
+  const intro = placedN ? `<p class="hint">목표 던전에 필요한 것에서 현재 던전${Object.keys(prefs.inv).length ? "과 보관 중인 시설" : ""}에 이미 있는 것을 빼고 계산했어요.${
+    sim.slot === "cur" ? " (목표 던전 기준)" : ""}</p>` : "";
+  $("#materials").innerHTML = intro + h;
 }
 
 /* palette */
@@ -624,7 +628,7 @@ async function exportImage() {
   const g = geom(96, 24);
   const pad = 32, titleH = 56, footH = 30;
   const listW = withList ? 360 : 0;
-  const { groups } = materialTotals();
+  const { groups } = sim.slot === "goal" ? materialTotals() : { groups: [] }; // 현재 던전 이미지는 배치만
   const keys = new Set(Object.values(L.p));
   if (withList) for (const [, o] of groups) Object.keys(o).forEach((k) => keys.add(k));
   const imgs = {};
@@ -805,7 +809,10 @@ function initSim() {
     const c = e.target.closest(".chipf");
     if (c) { showTab("dex"); showDetail(c.dataset.key); }
   });
-  $("#materials").addEventListener("click", (e) => { const c = e.target.closest(".chipf"); if (c) { showTab("dex"); showDetail(c.dataset.key); } });
+  $("#materials").addEventListener("click", (e) => {
+    if (e.target.closest("[data-goto-goal]")) return setSlot("goal");
+    const c = e.target.closest(".chipf"); if (c) { showTab("dex"); showDetail(c.dataset.key); }
+  });
   document.querySelectorAll(".seg button[data-mode]").forEach((b) => b.addEventListener("click", () => {
     sim.matMode = b.dataset.mode;
     document.querySelectorAll(".seg button[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x === b));
