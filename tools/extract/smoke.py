@@ -44,12 +44,11 @@ with sync_playwright() as p:
     print("materials:", pg.inner_text("#materials")[:300].replace("\n", " | "))
     pg.screenshot(path=os.path.join(out, "3-sim.png"), full_page=True)
 
-    # expand mode on 일반
-    pg.click("#btn-expand")
-    pg.click('[data-cell="3,0"]'); pg.click('[data-cell="3,1"]'); pg.click('[data-cell="3,-1"]')
-    pg.click('[data-cell="4,0"]'); pg.click('[data-cell="4,1"]'); pg.click('[data-cell="4,-1"]')
-    pg.click("#btn-expand")
-    pg.screenshot(path=os.path.join(out, "4-expanded.png"))
+    # 일반 5x5
+    pg.select_option("#map-select", "eNone5")
+    pick("철의 장막"); pg.click('[data-cell="4,2"]'); pg.click('[data-cell="0,-2"]')
+    pg.keyboard.press("Escape")
+    pg.screenshot(path=os.path.join(out, "4-normal5.png"))
 
     pg.check("#img-with-list")
     with pg.expect_download() as dl:

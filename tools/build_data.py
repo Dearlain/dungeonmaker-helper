@@ -117,8 +117,22 @@ for m in maps_raw:
         "enter": [xy(c)[1] for c in m["Enter"].split("/")],
         "buff": [] if m["Buff"] == "-" else [render_effect(e) for e in m["Buff"].split("/")],
         "debuff": [] if m["DeBuff"] == "-" else [render_effect(e) for e in m["DeBuff"].split("/")],
-        "expandable": m["Key"] == "eNone",
     })
+
+# 일반 맵: 게임 데이터는 3x3, 유물 등으로 최대 5x5까지 늘어남 -> 두 가지 프리셋으로 제공
+def full_grid(xs, ys):
+    cells = []
+    for x in xs:
+        for y in ys:
+            road = "".join(d for d, ok in (("T", y + 1 in ys), ("B", y - 1 in ys), ("L", x + 1 in xs), ("R", x - 1 in xs)) if ok)
+            cells.append({"x": x, "y": y, "road": road})
+    return cells
+
+normal = maps[0]
+assert normal["key"] == "eNone"
+normal["name"] = "일반 (3×3)"
+normal5 = dict(normal, key="eNone5", name="일반 (5×5)", cells=full_grid(range(5), range(-2, 3)))
+maps.insert(1, normal5)
 json.dump(maps, open(os.path.join(SITE, "data", "maps.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 sys.stdout.reconfigure(encoding="utf-8")

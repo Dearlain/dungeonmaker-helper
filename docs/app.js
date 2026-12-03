@@ -210,33 +210,29 @@ function initDex() {
 }
 
 /* ================= 배치 시뮬레이터 ================= */
-const sim = { map: "eNone", layouts: {}, matMode: "base", selKey: null, selCell: null, expandMode: false, palQ: "", palType: "전체" };
+const sim = { map: "eNone", layouts: {}, matMode: "base", selKey: null, selCell: null, palQ: "", palType: "전체" };
 
 const ck = (x, y) => `${x},${y}`;
 const parseCk = (s) => s.split(",").map(Number);
 function layout() {
-  return (sim.layouts[sim.map] ||= { p: {}, e: [], t: [] });
+  const L = (sim.layouts[sim.map] ||= { p: {} });
+  // drop placements on cells this map doesn't have (e.g. saved by an older version)
+  const valid = new Set(M[sim.map].cells.map((c) => ck(c.x, c.y)));
+  for (const k of Object.keys(L.p)) if (!valid.has(k) || !F[L.p[k]]) delete L.p[k];
+  return L;
 }
 function mapCells() {
-  const m = M[sim.map];
-  const L = layout();
   const cells = {};
-  for (const c of m.cells) cells[ck(c.x, c.y)] = { x: c.x, y: c.y, road: c.road, base: true };
-  if (m.expandable) for (const k of L.e) { const [x, y] = parseCk(k); if (!cells[k]) cells[k] = { x, y, road: "", base: false }; }
+  for (const c of M[sim.map].cells) cells[ck(c.x, c.y)] = c;
   return cells;
 }
 function isShrine(x, y) { return M[sim.map].shrines.some(([sx, sy]) => sx === x && sy === y); }
-const pairKey = (a, b) => [a, b].sort().join("|");
 function roadOn(cells, a, b) {
   const A = cells[a], B = cells[b];
   if (!A || !B) return false;
-  let def;
-  if (A.base && B.base) {
-    const dx = B.x - A.x, dy = B.y - A.y;
-    const dir = dx === 1 ? "L" : dx === -1 ? "R" : dy === 1 ? "T" : "B";
-    def = A.road.includes(dir);
-  } else def = true;
-  return layout().t.includes(pairKey(a, b)) ? !def : def;
+  const dx = B.x - A.x, dy = B.y - A.y;
+  const dir = dx === 1 ? "L" : dx === -1 ? "R" : dy === 1 ? "T" : "B";
+  return A.road.includes(dir);
 }
 function save() {
   try { localStorage.setItem(STORE_KEY, JSON.stringify({ map: sim.map, layouts: sim.layouts, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
@@ -255,24 +251,19 @@ function geom(C, G) {
   };
 }
 function boardSegments(cells, g) {
-  // returns list of {a,b,on,toggle, rect:{left,top,w,h}}
+  // returns list of {rect:{left,top,w,h}}
   const segs = [];
   const th = Math.max(3, Math.round(g.C * 0.05));
-  const expandable = M[sim.map].expandable;
   for (const k of Object.keys(cells)) {
     const A = cells[k];
     for (const [dx, dy] of [[1, 0], [0, 1]]) { // neighbour toward 마왕 (left on screen) and up
       const kb = ck(A.x + dx, A.y + dy);
-      const B = cells[kb];
-      if (!B) continue;
-      const on = roadOn(cells, k, kb);
-      const toggle = sim.expandMode && expandable && (!A.base || !B.base);
-      if (!on && !toggle) continue;
+      if (!roadOn(cells, k, kb)) continue;
       const pa = g.cellPos(A.x, A.y);
       const rect = dx === 1
         ? { left: pa.left - g.G, top: pa.top + g.C / 2 - th / 2, w: g.G, h: th }
         : { left: pa.left + g.C / 2 - th / 2, top: pa.top - g.G, w: th, h: g.G };
-      segs.push({ pair: pairKey(k, kb), on, toggle, rect });
+      segs.push({ rect });
     }
   }
   // 마왕 link: leftmost active cell on row y=0
@@ -281,7 +272,7 @@ function boardSegments(cells, g) {
     const far = row0.reduce((a, b) => (b.x > a.x ? b : a));
     const p = g.cellPos(far.x, 0);
     const left = g.mawang.left + g.C;
-    segs.push({ on: true, rect: { left, top: p.top + g.C / 2 - th / 2, w: p.left - left, h: th } });
+    segs.push({ rect: { left, top: p.top + g.C / 2 - th / 2, w: p.left - left, h: th } });
   }
   for (const y of M[sim.map].enter) {
     const row = Object.values(cells).filter((c) => c.y === y);
@@ -289,7 +280,7 @@ function boardSegments(cells, g) {
     const near = row.reduce((a, b) => (b.x < a.x ? b : a));
     const p = g.cellPos(near.x, y);
     const left = p.left + g.C;
-    segs.push({ on: true, rect: { left, top: p.top + g.C / 2 - th / 2, w: g.gate(y).left - left, h: th } });
+    segs.push({ rect: { left, top: p.top + g.C / 2 - th / 2, w: g.gate(y).left - left, h: th } });
   }
   return segs;
 }
@@ -313,7 +304,7 @@ function renderBoard() {
   let h = "";
   for (const s of boardSegments(cells, g)) {
     const r = s.rect;
-    h += `<div class="road${s.toggle ? " toggle" : ""}${s.on ? " on" : ""}" ${s.pair ? `data-pair="${s.pair}"` : ""} style="left:${r.left}px;top:${r.top}px;width:${r.w}px;height:${r.h}px"></div>`;
+    h += `<div class="road" style="left:${r.left}px;top:${r.top}px;width:${r.w}px;height:${r.h}px"></div>`;
   }
   for (let y = 2; y >= -2; y--) for (let x = 4; x >= 0; x--) {
     const k = ck(x, y);
@@ -321,12 +312,11 @@ function renderBoard() {
     const c = cells[k];
     const style = `left:${p.left}px;top:${p.top}px`;
     if (!c) {
-      const can = sim.expandMode && m.expandable;
-      h += `<div class="cell locked${can ? " can-expand" : ""}" data-cell="${k}" style="${style}" ${can ? 'title="눌러서 칸 열기"' : ""}></div>`;
+      h += `<div class="cell locked" data-cell="${k}" style="${style}"></div>`;
       continue;
     }
     const key = L.p[k];
-    const cls = ["cell", isShrine(x, y) ? "shrine" : "", c.base ? "" : "expanded", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
+    const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
     const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>` : '<span class="empty">+</span>';
     h += `<div class="${cls}" data-cell="${k}" style="${style}" ${key ? `draggable="true" title="${esc(F[key].name)}"` : ""}>${inner}</div>`;
   }
@@ -342,17 +332,7 @@ function renderMapInfo() {
   let h = m.desc ? `<div class="muted">${esc(m.desc)}</div>` : "";
   if (m.buff.length) h += `<div class="good">유리: ${m.buff.map(esc).join(" · ")}</div>`;
   if (m.debuff.length) h += `<div class="bad">불리: ${m.debuff.map(esc).join(" · ")}</div>`;
-  if (m.expandable) h += `<div class="muted">일반 맵은 유물 등으로 칸이 늘어납니다. "칸 확장 모드"에서 잠긴 칸을 눌러 열고, 통로를 눌러 연결을 켜고 끌 수 있어요.</div>`;
   $("#map-info").innerHTML = h;
-  $("#btn-expand").hidden = !m.expandable;
-  if (!m.expandable) setExpandMode(false);
-}
-function setExpandMode(on) {
-  sim.expandMode = on;
-  $("#btn-expand").setAttribute("aria-pressed", on);
-  $("#sim-hint").textContent = on
-    ? "확장 모드: 잠긴 칸을 누르면 열리고, 연 칸(비어 있을 때)을 다시 누르면 닫힙니다. 흐린 통로를 누르면 연결을 켜고 끕니다."
-    : "시설 목록에서 시설을 고른 뒤 칸을 누르거나, 끌어다 놓으세요. 놓인 시설을 누르면 정보·제거, 끌면 이동합니다.";
 }
 
 function canPlace(key, cellK, ignoreCell) {
@@ -391,16 +371,6 @@ function removeCell(k) {
 function onCellClick(k) {
   const cells = mapCells();
   const L = layout();
-  if (sim.expandMode) {
-    if (!cells[k]) { L.e.push(k); }
-    else if (!cells[k].base) {
-      if (L.p[k]) return toast("시설이 놓인 칸은 닫을 수 없어요. 먼저 시설을 빼 주세요.");
-      L.e = L.e.filter((e) => e !== k);
-      L.t = L.t.filter((t) => !t.split("|").includes(k));
-    }
-    save(); renderBoard();
-    return;
-  }
   if (!cells[k]) return;
   if (sim.selKey) return place(sim.selKey, k);
   sim.selCell = L.p[k] && sim.selCell !== k ? k : null;
@@ -467,7 +437,7 @@ function renderPalette() {
 }
 function selectPalette(key) {
   sim.selKey = sim.selKey === key ? null : key;
-  if (sim.selKey) { sim.selCell = null; if (sim.expandMode) setExpandMode(false); }
+  if (sim.selKey) sim.selCell = null;
   renderPalette();
   renderBoard();
 }
@@ -475,7 +445,7 @@ function selectPalette(key) {
 /* share / restore */
 function encodeState() {
   const L = layout();
-  const data = { m: sim.map, p: L.p, e: L.e, t: L.t };
+  const data = { m: sim.map, p: L.p };
   return btoa(unescape(encodeURIComponent(JSON.stringify(data)))).replace(/=+$/, "");
 }
 function decodeState(s) {
@@ -485,7 +455,7 @@ function decodeState(s) {
     const p = {};
     for (const [k, v] of Object.entries(d.p || {})) if (F[v] && /^-?\d+,-?\d+$/.test(k)) p[k] = v;
     sim.map = d.m;
-    sim.layouts[d.m] = { p, e: (d.e || []).filter((k) => /^-?\d+,-?\d+$/.test(k)), t: (d.t || []).filter((t) => typeof t === "string") };
+    sim.layouts[d.m] = { p };
     return true;
   } catch (_) { return false; }
 }
@@ -543,7 +513,7 @@ async function exportImage() {
 
   const ox = pad, oy = pad + titleH;
   ctx.fillStyle = "#c0392b";
-  for (const s of boardSegments(cells, g)) if (s.on) ctx.fillRect(ox + s.rect.left, oy + s.rect.top, s.rect.w, s.rect.h);
+  for (const s of boardSegments(cells, g)) ctx.fillRect(ox + s.rect.left, oy + s.rect.top, s.rect.w, s.rect.h);
   for (let y = 2; y >= -2; y--) for (let x = 4; x >= 0; x--) {
     const k = ck(x, y), p = g.cellPos(x, y), X = ox + p.left, Y = oy + p.top, C = g.C;
     roundRect(ctx, X, Y, C, C, 10);
@@ -606,7 +576,6 @@ function initSim() {
   sel.innerHTML = MAPS.map((m) => `<option value="${m.key}">${esc(m.name)}</option>`).join("");
   sel.value = sim.map;
   sel.addEventListener("change", () => { sim.map = sel.value; sim.selCell = null; save(); renderMapInfo(); renderBoard(); });
-  $("#btn-expand").addEventListener("click", () => { setExpandMode(!sim.expandMode); if (sim.expandMode && sim.selKey) { sim.selKey = null; renderPalette(); } renderBoard(); });
   $("#btn-clear").addEventListener("click", () => {
     if (!Object.keys(layout().p).length) return;
     if (!confirm("이 맵에 놓인 시설을 모두 지울까요?")) return;
@@ -622,13 +591,6 @@ function initSim() {
 
   const board = $("#board");
   board.addEventListener("click", (e) => {
-    const road = e.target.closest(".road.toggle");
-    if (road) {
-      const L = layout();
-      const pk = road.dataset.pair;
-      L.t = L.t.includes(pk) ? L.t.filter((t) => t !== pk) : [...L.t, pk];
-      save(); renderBoard(); return;
-    }
     const c = e.target.closest(".cell");
     if (c) onCellClick(c.dataset.cell);
   });
