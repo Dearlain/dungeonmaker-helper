@@ -16,6 +16,8 @@ def mats(pg):
 
 
 def add_inv(pg, name, n):
+    if not pg.locator("#inv-details").get_attribute("open") is not None:
+        pg.click("#inv-details summary")
     pg.fill("#inv-search", name); pg.wait_for_timeout(100)
     row = pg.locator(".inv-row", has=pg.locator(f'.chipf:text-is("{name}")')).first
     for _ in range(n):

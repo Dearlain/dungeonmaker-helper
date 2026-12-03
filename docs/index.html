@@ -39,7 +39,12 @@
   <!-- ================= 배치 시뮬레이터 ================= -->
   <section id="tab-sim" class="tab" hidden>
     <div class="sim-toolbar">
+      <div class="seg slot-tabs" id="slot-tabs" role="group" aria-label="던전 선택">
+        <button type="button" data-slot="cur" aria-pressed="true">현재 던전</button>
+        <button type="button" data-slot="goal" aria-pressed="false">목표 던전</button>
+      </div>
       <label>맵 <select id="map-select"></select></label>
+      <button id="btn-copy-cur" type="button" hidden>현재 배치 불러오기</button>
       <button id="btn-clear" type="button">전체 비우기</button>
       <button id="btn-share" type="button">링크 복사</button>
       <label class="inline"><input type="checkbox" id="img-with-list"> 이미지에 재료 목록 포함</label>
@@ -73,15 +78,15 @@
       </section>
     </div>
 
-    <section class="panel inv-panel">
-      <div class="panel-head">
-        <h2>보유 시설 <span class="total" id="inv-total"></span></h2>
+    <details class="panel inv-panel" id="inv-details">
+      <summary><h2>보관 중인 시설 <span class="total" id="inv-total"></span></h2><span class="muted">던전에 놓지 않고 가지고 있는 시설 (선택)</span></summary>
+      <p class="hint">던전 밖에 보관 중인 시설을 입력하면, 현재 던전의 시설 다음으로 필요 재료에서 먼저 씁니다. 모든 맵에 공통으로 적용돼요.</p>
+      <div class="inv-tools">
+        <input id="inv-search" type="search" placeholder="시설 추가: 이름 검색">
         <button type="button" id="inv-reset" hidden>전체 초기화</button>
       </div>
-      <p class="hint">지금 가지고 있는 시설(인벤토리)을 입력하면 필요 재료에서 먼저 씁니다. 중간 단계 시설을 갖고 있으면 그 아래 재료는 빠져요. 모든 맵에 공통으로 적용돼요.</p>
-      <input id="inv-search" type="search" placeholder="보유 시설 추가: 이름 검색">
       <div id="inventory"></div>
-    </section>
+    </details>
   </section>
 </main>
 

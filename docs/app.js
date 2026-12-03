@@ -173,7 +173,7 @@ function renderDex() {
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
       <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
       <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
-      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">보유 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">보관 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
 }
 function updateFavBtn() {
@@ -224,26 +224,30 @@ function initDex() {
 }
 
 /* ================= 배치 시뮬레이터 ================= */
-const sim = { map: "eNone", layouts: {}, matMode: "base", selKey: null, selCell: null, palQ: "", palType: "전체" };
+/* 두 개의 보드: cur = 내 현재 던전, goal = 목표 던전. 각자 맵과 (맵별) 배치를 가진다.
+   목표 보드의 필요 재료는 현재 던전에 이미 있는 시설을 먼저 쓰고 계산한다. */
+const SLOTS = { cur: "현재", goal: "목표" };
+const sim = {
+  slot: "cur",
+  boards: { cur: { map: "eNone", layouts: {} }, goal: { map: "eNone", layouts: {} } },
+  matMode: "base", selKey: null, selCell: null, palQ: "", palType: "전체",
+};
+// sim.map / sim.layouts = the board being viewed
+Object.defineProperty(sim, "map", { get: () => sim.boards[sim.slot].map, set: (v) => { sim.boards[sim.slot].map = v; } });
+Object.defineProperty(sim, "layouts", { get: () => sim.boards[sim.slot].layouts, set: (v) => { sim.boards[sim.slot].layouts = v; } });
 
 const ck = (x, y) => `${x},${y}`;
 const parseCk = (s) => s.split(",").map(Number);
-function layout() {
-  const L = (sim.layouts[sim.map] ||= { p: {} });
+function boardLayout(slot) {
+  const b = sim.boards[slot];
+  const L = (b.layouts[b.map] ||= { p: {} });
   // drop placements on cells this map doesn't have (e.g. saved by an older version)
-  const valid = new Set(M[sim.map].cells.map((c) => ck(c.x, c.y)));
+  const valid = new Set(M[b.map].cells.map((c) => ck(c.x, c.y)));
   for (const k of Object.keys(L.p)) if (!valid.has(k) || !F[L.p[k]]) delete L.p[k];
-  // own: cells whose facility is already built (excluded from material totals)
-  L.own = (L.own || []).filter((k) => L.p[k]);
+  delete L.own; // per-cell "보유" flag from an older version, replaced by the 현재 board
   return L;
 }
-const isOwned = (k) => layout().own.includes(k);
-function toggleOwned(k) {
-  const L = layout();
-  if (!L.p[k]) return;
-  L.own = L.own.includes(k) ? L.own.filter((x) => x !== k) : [...L.own, k];
-  save(); renderBoard();
-}
+const layout = () => boardLayout(sim.slot);
 function mapCells() {
   const cells = {};
   for (const c of M[sim.map].cells) cells[ck(c.x, c.y)] = c;
@@ -258,7 +262,7 @@ function roadOn(cells, a, b) {
   return A.road.includes(dir);
 }
 function save() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ map: sim.map, layouts: sim.layouts, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 2, slot: sim.slot, boards: sim.boards, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
 }
 
 /* geometry: column 0 = 마왕, 1..5 = x 4..0, 6 = 입구 ; row 0..4 = y 2..-2 */
@@ -339,14 +343,9 @@ function renderBoard() {
       continue;
     }
     const key = L.p[k];
-    const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", key && L.own.includes(k) ? "owned" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
-    const own = key && L.own.includes(k);
+    const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
     const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>`
-      + (own ? '<span class="own-badge" title="보유 중 (재료 계산 제외)">✓</span>' : "")
-      + (sim.selCell === k
-        ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>`
-          + `<button type="button" class="cell-own${own ? " on" : ""}" data-own="${k}" aria-pressed="${own}" aria-label="보유 표시">${own ? "✓ 보유" : "보유?"}</button>`
-        : "")
+      + (sim.selCell === k ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>` : "")
       : '<span class="empty">+</span>';
     h += `<div class="${cls}" data-cell="${k}" style="${style}" ${key ? `draggable="true" title="${esc(F[key].name)}"` : ""}>${inner}</div>`;
   }
@@ -357,6 +356,21 @@ function renderBoard() {
   renderMaterials();
 }
 
+function setSlot(slot) {
+  if (!SLOTS[slot] || slot === sim.slot) return;
+  sim.slot = slot;
+  sim.selCell = null;
+  save();
+  renderSlot();
+}
+function renderSlot() {
+  document.querySelectorAll("#slot-tabs button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.slot === sim.slot));
+  $("#map-select").value = sim.map;
+  $("#btn-copy-cur").hidden = sim.slot !== "goal";
+  $("#tab-sim").dataset.slot = sim.slot;
+  renderMapInfo();
+  renderBoard();
+}
 function renderMapInfo() {
   const m = M[sim.map];
   let h = m.desc ? `<div class="muted">${esc(m.desc)}</div>` : "";
@@ -378,9 +392,7 @@ function canPlace(key, cellK, ignoreCell) {
 function place(key, cellK) {
   const err = canPlace(key, cellK);
   if (err) return toast(err);
-  const L = layout();
-  if (L.p[cellK] !== key) L.own = L.own.filter((x) => x !== cellK); // new facility: not built yet
-  L.p[cellK] = key;
+  layout().p[cellK] = key;
   save(); renderBoard();
 }
 function moveCell(from, to) {
@@ -391,18 +403,11 @@ function moveCell(from, to) {
   if (e1) return toast(e1);
   if (b) L.p[from] = b; else delete L.p[from];
   L.p[to] = a;
-  // owned flags travel with their facility
-  const oa = L.own.includes(from), ob = L.own.includes(to);
-  L.own = L.own.filter((x) => x !== from && x !== to);
-  if (oa) L.own.push(to);
-  if (ob && b) L.own.push(from);
   if (sim.selCell === from) sim.selCell = to;
   save(); renderBoard();
 }
 function removeCell(k) {
-  const L = layout();
-  delete L.p[k];
-  L.own = L.own.filter((x) => x !== k);
+  delete layout().p[k];
   if (sim.selCell === k) sim.selCell = null;
   save(); renderBoard();
 }
@@ -422,9 +427,7 @@ function renderCellPanel() {
   const k = sim.selCell;
   if (k && L.p[k]) {
     const f = F[L.p[k]];
-    const own = isOwned(k);
-    el.innerHTML = `<div class="panel-head"><h2>선택한 칸</h2><div><button type="button" id="cell-own" aria-pressed="${own}">${own ? "✓ 보유 중" : "보유 표시"}</button> <button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
-      <p class="hint">${own ? "이미 만든 시설로 표시되어 필요 재료 합산에서 빠져 있어요." : "이미 만든 시설이면 \"보유 표시\"를 눌러 필요 재료 합산에서 빼세요."}</p>
+    el.innerHTML = `<div class="panel-head"><h2>선택한 칸</h2><div><button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
       <div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>
       <div class="desc">${renderDesc(f.desc)}</div>${recipeSections(f.key)}`;
     return;
@@ -433,26 +436,39 @@ function renderCellPanel() {
   for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
   const n = Object.values(counts).reduce((a, b) => a + b, 0);
   const open = Object.keys(mapCells()).length;
-  const owned = L.own.length;
-  el.innerHTML = `<div class="panel-head"><h2>배치된 시설</h2><span class="total">${n} / ${open}칸${owned ? ` · 보유 ${owned}` : ""}</span></div>` +
+  el.innerHTML = `<div class="panel-head"><h2>${SLOTS[sim.slot]} 던전 배치</h2><span class="total">${n} / ${open}칸</span></div>` +
     (n ? `<div class="mat-list">${sortedCounts(counts).map(([kk, c]) => chip(kk, c)).join("")}</div><p class="hint">칸에 놓인 시설을 누르면 레시피와 재료 트리를 볼 수 있어요.</p>`
        : '<p class="muted">아직 놓인 시설이 없습니다.</p>');
 }
 
-/* 필요 재료 계산. 보유 시설(prefs.inv)이 있으면 그 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
-   그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다. */
+/* 필요 재료 계산. 이미 가진 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
+   그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다.
+   가진 시설 = (목표 보드일 때) 현재 던전에 놓인 시설 + 보관 중인 시설(prefs.inv). */
+const USED_CUR = "현재 던전에서 가져다 씀";
+const USED_INV = "보관 중인 시설에서 씀";
+function countPlaced(slot) {
+  const c = {};
+  for (const v of Object.values(boardLayout(slot).p)) c[v] = (c[v] || 0) + 1;
+  return c;
+}
 function materialTotals() {
-  const L = layout();
-  const placed = Object.entries(L.p).filter(([k]) => !L.own.includes(k)).map(([, v]) => v)
-    .sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 보유분을 쓴다
-  const stock = { ...prefs.inv };
-  const used = {};
+  const placed = Object.values(layout().p).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
+  const fromCur = sim.slot === "goal" ? countPlaced("cur") : {};
+  const curStock = { ...fromCur }, invStock = { ...prefs.inv };
+  const usedCur = {}, usedInv = {};
   const take = (k) => {
-    if (stock[k] > 0) { stock[k]--; used[k] = (used[k] || 0) + 1; return true; }
+    if (curStock[k] > 0) { curStock[k]--; usedCur[k] = (usedCur[k] || 0) + 1; return true; }
+    if (invStock[k] > 0) { invStock[k]--; usedInv[k] = (usedInv[k] || 0) + 1; return true; }
     return false;
   };
-  const hasInv = Object.keys(prefs.inv).length > 0;
-  const usedGroup = ["보유분에서 사용", used];
+  const hasStock = Object.keys(fromCur).length + Object.keys(prefs.inv).length > 0;
+  // 1) 목표에도 그대로 있는 시설은 먼저 그 시설로 채운다 (다른 시설의 재료로 뜯기지 않게)
+  const todo = placed.filter((k) => !take(k));
+  const tail = () => {
+    const leftover = {};
+    for (const [k, n] of Object.entries(curStock)) if (n > 0) leftover[k] = n;
+    return [[USED_CUR, usedCur], [USED_INV, usedInv], [LEFT_CUR, leftover]];
+  };
   if (sim.matMode === "base") {
     const t = {};
     const need = (k) => {
@@ -460,17 +476,21 @@ function materialTotals() {
       if (F[k].recipe.length) for (const m of F[k].recipe) need(m);
       else t[k] = (t[k] || 0) + 1;
     };
-    for (const k of placed) need(k);
-    return { groups: [[hasInv ? "더 모아야 할 기본 시설 (보유분 제외)" : "필요한 기본 시설 (끝까지 전개)", t], usedGroup] };
+    for (const k of todo) {
+      if (F[k].recipe.length) for (const m of F[k].recipe) need(m);
+      else t[k] = (t[k] || 0) + 1;
+    }
+    return { groups: [[hasStock ? "더 모아야 할 기본 시설" : "필요한 기본 시설 (끝까지 전개)", t], ...tail()] };
   }
   const direct = {}, plain = {};
-  for (const k of placed) {
-    if (take(k)) continue;
+  for (const k of todo) {
     if (F[k].recipe.length) { for (const m of F[k].recipe) if (!take(m)) direct[m] = (direct[m] || 0) + 1; }
     else plain[k] = (plain[k] || 0) + 1;
   }
-  return { groups: [["특수 개조 재료 (한 단계)", direct], ["레시피 없는 시설 (그대로 필요)", plain], usedGroup] };
+  return { groups: [["특수 개조 재료 (한 단계)", direct], ["레시피 없는 시설 (그대로 필요)", plain], ...tail()] };
 }
+const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
+const INFO_GROUPS = new Set([USED_CUR, USED_INV, LEFT_CUR]);
 
 /* 보유 시설 패널 */
 const invUi = { q: "" };
@@ -498,7 +518,7 @@ function renderInventory() {
 }
 function updateInvCtl() {
   const el = $("#dex-inv");
-  if (el && dex.sel) el.innerHTML = `보유 ${stepper(dex.sel)}`;
+  if (el && dex.sel) el.innerHTML = `보관 ${stepper(dex.sel)}`;
 }
 function renderMaterials() {
   const { groups } = materialTotals();
@@ -509,15 +529,17 @@ function renderMaterials() {
     const entries = sortedCounts(obj);
     if (!entries.length) continue;
     const total = entries.reduce((a, [, n]) => a + n, 0);
-    const html = `<div class="mat-group${title === "보유분에서 사용" ? " used" : ""}"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
-    if (title === "보유분에서 사용") usedH = html; else need += html;
+    const isUsed = INFO_GROUPS.has(title);
+    const html = `<div class="mat-group${isUsed ? " used" : ""}"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
+    if (isUsed) usedH += html; else need += html;
   }
   let h;
-  if (!placedN) h = '<p class="muted">시설을 놓으면 필요한 재료가 자동으로 합산됩니다.</p>';
+  if (!placedN) h = `<p class="muted">${sim.slot === "goal" ? "목표 배치를 놓으면 현재 던전과 비교해 더 필요한 재료를 계산해요." : "시설을 놓으면 필요한 재료가 자동으로 합산됩니다."}</p>`;
   else h = (need || '<p class="good-msg">더 모아야 할 재료가 없어요. 바로 만들 수 있어요!</p>') + usedH;
-  const owned = L.own.length;
-  if (owned) h = `<p class="hint">✓ 보유 표시한 칸 ${owned}개는 계산에서 뺐어요.</p>` + h;
-  $("#materials").innerHTML = h;
+  const intro = sim.slot === "goal"
+    ? "목표 배치에 필요한 것에서 현재 던전에 이미 있는 시설을 빼고 계산했어요."
+    : "현재 던전을 처음부터 만들 때 필요한 재료예요. 목표 탭에서 현재와 비교한 재료를 볼 수 있어요.";
+  $("#materials").innerHTML = `<p class="hint">${intro}</p>` + h;
 }
 
 /* palette */
@@ -525,7 +547,7 @@ function renderPalette() {
   const fav = sim.palType === "★";
   const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
     .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">보유 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">보관 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`
@@ -539,20 +561,30 @@ function selectPalette(key) {
 }
 
 /* share / restore */
+// link carries both boards: { s: viewed slot, c: {m,p}, g: {m,p} }  (old links: {m,p})
 function encodeState() {
-  const L = layout();
-  const data = { m: sim.map, p: L.p, o: L.own };
+  const pack = (slot) => ({ m: sim.boards[slot].map, p: boardLayout(slot).p });
+  const data = { s: sim.slot, c: pack("cur"), g: pack("goal") };
   return btoa(unescape(encodeURIComponent(JSON.stringify(data)))).replace(/=+$/, "");
 }
 function decodeState(s) {
   try {
     const d = JSON.parse(decodeURIComponent(escape(atob(s))));
-    if (!M[d.m]) return false;
-    const p = {};
-    for (const [k, v] of Object.entries(d.p || {})) if (F[v] && /^-?\d+,-?\d+$/.test(k)) p[k] = v;
-    sim.map = d.m;
-    sim.layouts[d.m] = { p, own: Array.isArray(d.o) ? d.o.filter((k) => p[k]) : [] };
-    return true;
+    const load = (slot, b) => {
+      if (!b || !M[b.m]) return false;
+      const p = {};
+      for (const [k, v] of Object.entries(b.p || {})) if (F[v] && /^-?\d+,-?\d+$/.test(k)) p[k] = v;
+      sim.boards[slot].map = b.m;
+      sim.boards[slot].layouts[b.m] = { p };
+      return true;
+    };
+    if (d.c || d.g) {
+      const ok = [load("cur", d.c), load("goal", d.g)].some(Boolean);
+      if (ok) sim.slot = SLOTS[d.s] ? d.s : "cur";
+      return ok;
+    }
+    sim.slot = "cur";
+    return load("cur", d);
   } catch (_) { return false; }
 }
 
@@ -583,7 +615,7 @@ async function exportImage() {
   if (withList) {
     const counts = {};
     for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
-    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개${L.own.length ? ` (✓ 보유 ${L.own.length}개는 재료에서 제외)` : ""}` });
+    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개` });
     for (const [k, n] of sortedCounts(counts)) listLines.push({ k, n });
     for (const [title, o] of groups) {
       const e = sortedCounts(o);
@@ -605,7 +637,7 @@ async function exportImage() {
 
   ctx.fillStyle = "#e7d7b5"; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = "#3a2a1d"; ctx.font = font(24); ctx.textBaseline = "middle";
-  ctx.fillText(`던전 배치 — ${M[sim.map].name}`, pad, pad + 20);
+  ctx.fillText(`${SLOTS[sim.slot]} 던전 — ${M[sim.map].name}`, pad, pad + 20);
 
   const ox = pad, oy = pad + titleH;
   ctx.fillStyle = "#c0392b";
@@ -630,11 +662,6 @@ async function exportImage() {
       while (ctx.measureText(name).width > C - 6 && name.length > 1) name = name.slice(0, -1);
       if (name !== F[key].name) name = name.slice(0, -1) + "…";
       ctx.fillText(name, X + C / 2, Y + C - 11);
-      if (L.own.includes(k)) {
-        ctx.beginPath(); ctx.arc(X + C - 14, Y + 14, 12, 0, Math.PI * 2);
-        ctx.fillStyle = "#2e8b57"; ctx.fill();
-        ctx.fillStyle = "#fff"; ctx.font = font(15); ctx.fillText("✓", X + C - 14, Y + 15);
-      }
       ctx.textAlign = "left";
     } else if (shrine) {
       ctx.fillStyle = "#3f7fc4"; ctx.font = font(26); ctx.textAlign = "center"; ctx.fillText("◇", X + C / 2, Y + C / 2); ctx.textAlign = "left";
@@ -666,7 +693,7 @@ async function exportImage() {
     if (!blob) return toast("이미지를 만들지 못했어요.");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `dungeon-${M[sim.map].name}-${new Date().toISOString().slice(0, 10)}.png`;
+    a.download = `dungeon-${SLOTS[sim.slot]}-${M[sim.map].name}-${new Date().toISOString().slice(0, 10)}.png`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   }, "image/png");
@@ -677,10 +704,23 @@ function initSim() {
   sel.innerHTML = MAPS.map((m) => `<option value="${m.key}">${esc(m.name)}</option>`).join("");
   sel.value = sim.map;
   sel.addEventListener("change", () => { sim.map = sel.value; sim.selCell = null; save(); renderMapInfo(); renderBoard(); });
+  $("#slot-tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-slot]");
+    if (b) setSlot(b.dataset.slot);
+  });
+  $("#btn-copy-cur").addEventListener("click", () => {
+    const cur = sim.boards.cur;
+    const hasGoal = Object.keys(layout().p).length;
+    if (hasGoal && !confirm("목표 배치를 현재 던전 배치로 덮어쓸까요?")) return;
+    sim.boards.goal.map = cur.map;
+    sim.boards.goal.layouts[cur.map] = { p: { ...boardLayout("cur").p } };
+    sim.selCell = null; save(); renderSlot();
+    toast("현재 던전 배치를 불러왔어요. 여기서 고쳐 목표를 만드세요.");
+  });
   $("#btn-clear").addEventListener("click", () => {
     if (!Object.keys(layout().p).length) return;
     if (!confirm("이 맵에 놓인 시설을 모두 지울까요?")) return;
-    const L = layout(); L.p = {}; L.own = []; sim.selCell = null; save(); renderBoard();
+    layout().p = {}; sim.selCell = null; save(); renderBoard();
   });
   $("#btn-share").addEventListener("click", async () => {
     const url = location.href.split("#")[0] + "#s=" + encodeState();
@@ -694,8 +734,6 @@ function initSim() {
   board.addEventListener("click", (e) => {
     const x = e.target.closest("[data-remove]");
     if (x) return removeCell(x.dataset.remove);
-    const o = e.target.closest("[data-own]");
-    if (o) return toggleOwned(o.dataset.own);
     const c = e.target.closest(".cell");
     if (c) onCellClick(c.dataset.cell);
   });
@@ -742,18 +780,17 @@ function initSim() {
 
   $("#cell-panel").addEventListener("click", (e) => {
     if (e.target.id === "cell-remove") return removeCell(sim.selCell);
-    if (e.target.id === "cell-own") return toggleOwned(sim.selCell);
     if (e.target.id === "cell-dex") { const k = layout().p[sim.selCell]; showTab("dex"); return showDetail(k); }
     const c = e.target.closest(".chipf");
     if (c) { showTab("dex"); showDetail(c.dataset.key); }
   });
   $("#materials").addEventListener("click", (e) => { const c = e.target.closest(".chipf"); if (c) { showTab("dex"); showDetail(c.dataset.key); } });
-  document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button[data-mode]").forEach((b) => b.addEventListener("click", () => {
     sim.matMode = b.dataset.mode;
-    document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    document.querySelectorAll(".seg button[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x === b));
     save(); renderMaterials();
   }));
-  document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", x.dataset.mode === sim.matMode));
+  document.querySelectorAll(".seg button[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.mode === sim.matMode));
 
   document.addEventListener("keydown", (e) => {
     if ($("#tab-sim").hidden || e.target.matches("input, select, textarea")) return;
@@ -774,14 +811,15 @@ function initSim() {
     prefs.inv = {}; savePrefs(); renderInventory(); renderMaterials(); renderPalette();
   });
   renderInventory();
+  $("#inv-details").open = Object.keys(prefs.inv).length > 0;
 
   if (matchMedia("(pointer: coarse)").matches) {
     $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르세요. 놓인 시설을 누르면 정보가 나오고, 모서리의 ×로 뺄 수 있어요.";
   } else {
     $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르거나 끌어다 놓으세요. 놓인 시설을 누르면 정보와 ×(빼기)가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.";
   }
-  renderMapInfo();
   renderPalette();
+  renderSlot();
 }
 
 /* ---------------- boot ---------------- */
@@ -795,7 +833,19 @@ function initSim() {
 
   try {
     const st = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
-    if (st && M[st.map]) { sim.map = st.map; sim.layouts = st.layouts || {}; sim.matMode = st.matMode === "direct" ? "direct" : "base"; }
+    if (st) {
+      sim.matMode = st.matMode === "direct" ? "direct" : "base";
+      if (st.v === 2 && st.boards) {
+        for (const s of Object.keys(SLOTS)) {
+          const b = st.boards[s];
+          if (b && M[b.map]) sim.boards[s] = { map: b.map, layouts: b.layouts || {} };
+        }
+        if (SLOTS[st.slot]) sim.slot = st.slot;
+      } else if (M[st.map]) {
+        // v1: a single board -> becomes 현재 던전
+        sim.boards.cur = { map: st.map, layouts: st.layouts || {} };
+      }
+    }
   } catch (_) { /* ignore corrupt storage */ }
 
   try {
