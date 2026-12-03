@@ -1,0 +1,7 @@
+# Game files and extraction workspace: never publish these
+_work/
+*.apk
+*.apk+
+*.xapk
+*.apks
+*.obb

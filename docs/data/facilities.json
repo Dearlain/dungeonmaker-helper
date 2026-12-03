@@ -1,0 +1,4227 @@
+[
+ {
+  "key": "eHeal",
+  "name": "치유",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적의 잃은 생명력의 50%만큼 생명력을 회복시키고 최대 생명력의 50%만큼 〔재생〕을 부여합니다.",
+  "type": "성소",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHeal.png"
+ },
+ {
+  "key": "ePurify",
+  "name": "정화",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적의 잃은 생명력의 50%만큼 생명력을 회복시키고 해로운 상태를 제거합니다.",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePurify.png"
+ },
+ {
+  "key": "eBless",
+  "name": "축복",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적에게 〔가속〕와 〔신속〕를 {BV} 부여합니다.",
+  "type": "성소",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBless.png"
+ },
+ {
+  "key": "ePower",
+  "name": "강화",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적에게 〔증오〕와 〔집중〕을 {BV} 부여합니다.",
+  "type": "성소",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePower.png"
+ },
+ {
+  "key": "eProtect",
+  "name": "보호",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적에게 〔보호막〕와 〔면역〕을 {BV} 부여합니다.",
+  "type": "성소",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eProtect.png"
+ },
+ {
+  "key": "eLuck",
+  "name": "행운",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적에게 〔회피〕와 〔함정 회피〕를 {BV} 부여합니다.",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLuck.png"
+ },
+ {
+  "key": "eLounge",
+  "name": "휴게실",
+  "desc": "던전에 있는 모든 아군에게 〔공격력〕 3.5, 〔방어력〕 3.5을 부여합니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLounge.png"
+ },
+ {
+  "key": "eHatchery",
+  "name": "부화장",
+  "desc": "몬스터 알에서 태어나는 몬스터들의 레벨을 2 증가시킵니다.",
+  "type": "기능",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHatchery.png"
+ },
+ {
+  "key": "eMeditate",
+  "name": "명상",
+  "desc": "적이 입장 할 때 마다, 배치된 아군들에게 〔집중〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMeditate.png"
+ },
+ {
+  "key": "eBattle",
+  "name": "전투",
+  "desc": "배치된 아군의 최대 생명력이 25 증가합니다.",
+  "type": "전투",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBattle.png"
+ },
+ {
+  "key": "eArena",
+  "name": "아레나",
+  "desc": "배치된 아군들의 〔공격력〕이 10 증가합니다.",
+  "type": "전투",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eArena.png"
+ },
+ {
+  "key": "eFury",
+  "name": "격분",
+  "desc": "적이 입장할 때 마다, 배치된 아군들에게 〔가속〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFury.png"
+ },
+ {
+  "key": "eBarrier",
+  "name": "방벽",
+  "desc": "배치된 아군들의 〔방어력〕이 4 증가합니다.",
+  "type": "전투",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBarrier.png"
+ },
+ {
+  "key": "eExcess",
+  "name": "초과",
+  "desc": "적이 입장하면, 방에 있는 적들에게 〔둔화〕를 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eExcess.png"
+ },
+ {
+  "key": "eLazy",
+  "name": "나태",
+  "desc": "방에 입장한 적에게 〔쇠약〕 {BV}, 〔둔화〕 {BV2}를 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLazy.png"
+ },
+ {
+  "key": "eDarkness",
+  "name": "어둠",
+  "desc": "방에 입장한 적에게 〔실명〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDarkness.png"
+ },
+ {
+  "key": "eAmbush",
+  "name": "매복",
+  "desc": "던전에 배치된 함정 1개당 이 방에 배치된 아군의 〔공격력〕이 4 증가합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAmbush.png"
+ },
+ {
+  "key": "eSolitude",
+  "name": "고독",
+  "desc": "던전에 배치된 비전투시설 1개당 이 방에 배치된 아군의 〔공격력〕이 3 증가합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSolitude.png"
+ },
+ {
+  "key": "eSwordShield",
+  "name": "검과 방패",
+  "desc": "배치된 아군의 〔공격력〕과 〔방어력〕가 5만큼 증가합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSwordShield.png"
+ },
+ {
+  "key": "eFrenzy",
+  "name": "광란",
+  "desc": "적이 입장할 때 마다, 방에 배치된 아군에게 〔격노〕를 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFrenzy.png"
+ },
+ {
+  "key": "eAmplify",
+  "name": "증폭",
+  "desc": "방에 입장한 적에게 〔취약〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAmplify.png"
+ },
+ {
+  "key": "eGiant",
+  "name": "거대화",
+  "desc": "이 방에는 전투원을 1명만 배치할 수 있지만, 해당 전투원이 거대해지고 생명력이 2배, 공격력이 2배로 증가합니다.",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eGiant.png"
+ },
+ {
+  "key": "eIronMaiden",
+  "name": "아이언메이든",
+  "desc": "적이 입장할 때 마다, 배치된 아군들에게 〔가시〕를 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIronMaiden.png"
+ },
+ {
+  "key": "eRock",
+  "name": "낙석",
+  "desc": "입장한 적에게 {DMG}의 피해를 입힙니다. 적이 〔둔화〕 상태라면 세배의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRock.png"
+ },
+ {
+  "key": "eHole",
+  "name": "구덩이",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 잠시 움직일 수 없도록 만듭니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHole.png"
+ },
+ {
+  "key": "eArrow",
+  "name": "화살",
+  "desc": "입장한 적에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eArrow.png"
+ },
+ {
+  "key": "eReturn",
+  "name": "역행",
+  "desc": "3번째 입장한 적을 던전입구로 송환시킵니다. 작동에 필요한 입장 횟수는 작동할 때마다 증가합니다.  최대 3회 작동합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eReturn.png"
+ },
+ {
+  "key": "eCurse",
+  "name": "저주",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고 〔쇠약〕 {BV}, 〔취약〕 {BV2}를 부여합니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCurse.png"
+ },
+ {
+  "key": "eGillotin",
+  "name": "길로틴",
+  "desc": "입장한 적에게 {DMG}의 피해를 입힙니다. 적의 생명력이 낮을 수록 더 큰 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eGillotin.png"
+ },
+ {
+  "key": "eIce",
+  "name": "얼음",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIce.png"
+ },
+ {
+  "key": "eVenom",
+  "name": "독",
+  "desc": "입장한 적에게 〔중독〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eVenom.png"
+ },
+ {
+  "key": "eThunder",
+  "name": "천둥",
+  "desc": "적이 입장하면 던전에 있는 무작위 적에게 {DMG}의 피해를 입히고 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eThunder.png"
+ },
+ {
+  "key": "eExplode",
+  "name": "폭발",
+  "desc": "적이 입장하면 현재 방과 인접한 모든 방에 있는 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eExplode.png"
+ },
+ {
+  "key": "eTwisted",
+  "name": "왜곡",
+  "desc": "입장한 적에게 〔혼란〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTwisted.png"
+ },
+ {
+  "key": "eHungry",
+  "name": "공복",
+  "desc": "입장한 적의 〔공격력〕을 {BV}만큼 감소시킵니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHungry.png"
+ },
+ {
+  "key": "eIncinerate",
+  "name": "소각",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고 〔화상〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIncinerate.png"
+ },
+ {
+  "key": "eIgnite",
+  "name": "점화",
+  "desc": "입장한 적에게 {DMG}의 피해를 입힙니다. 적의 〔화상〕 수치만큼 추가 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIgnite.png"
+ },
+ {
+  "key": "eExtract",
+  "name": "추출",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고 정보를 1개 수집합니다. 100개의 정보를 모으면 무작위 몬스터를 승급시킵니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eExtract.png"
+ },
+ {
+  "key": "eBetray",
+  "name": "배신",
+  "desc": "적이 입장할 때 마다, 방에 배치된 아군에게 〔쾌락〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBetray.png"
+ },
+ {
+  "key": "eTempt",
+  "name": "유혹",
+  "desc": "방에 입장한 적에게 〔매혹〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTempt.png"
+ },
+ {
+  "key": "eBlitz",
+  "name": "기습",
+  "desc": "입장한 적에게 {DMG}의 피해를 입힙니다. 〔혼란〕 혹은 〔매혹〕 상태라면 3 배의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBlitz.png"
+ },
+ {
+  "key": "eVamp",
+  "name": "공허",
+  "desc": "다음 던전에 설치 될 신단을 무효화한 뒤 파괴됩니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eVamp.png"
+ },
+ {
+  "key": "eExploit",
+  "name": "착취",
+  "desc": "적이 입장 할 때 마다 마왕에게 〔흡혈〕, 〔격노〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eExploit.png"
+ },
+ {
+  "key": "eSacrifice",
+  "name": "제물",
+  "desc": "방에서 적이 죽으면 마왕의 생명력이 2% 회복됩니다.",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSacrifice.png"
+ },
+ {
+  "key": "eOpertaion",
+  "name": "작전실",
+  "desc": "모든 함정의 공격력이 8 증가합니다. 여러명의 적을 동시에 공격하는 함정에게는 효율이 감소합니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eOpertaion.png"
+ },
+ {
+  "key": "eDoubleGiant",
+  "name": "쌍두거인",
+  "desc": "전투원을 2마리만 배치할 수 있지만, 배치된 전투원이 거대해지고 생명력이 2배, 공격력이 2배로 증가합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eGiant",
+   "eGiant"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDoubleGiant.png"
+ },
+ {
+  "key": "eTripleGiant",
+  "name": "거인 삼총사",
+  "desc": "배치된 전투원이 거대해지고 생명력이 2배, 공격력이 2배로 증가합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eDoubleGiant",
+   "eGiant"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTripleGiant.png"
+ },
+ {
+  "key": "eBallista",
+  "name": "발리스타",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 〔갑옷〕을 {BV}만큼 감소시킵니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eArrow",
+   "eGiant"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBallista.png"
+ },
+ {
+  "key": "eResearch",
+  "name": "연구소",
+  "desc": "적이 입장할 때 마다 정보를 1개 수집합니다. 200개의 정보를 수집하면, 무작위 몬스터의 등급을 한등급 올립니다.",
+  "type": "기능",
+  "grade": 3,
+  "recipe": [
+   "eExtract",
+   "eExtract"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eResearch.png"
+ },
+ {
+  "key": "eCombust",
+  "name": "연소",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 〔화상〕 수치의 두배만큼 추가 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eIncinerate",
+   "eIgnite"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCombust.png"
+ },
+ {
+  "key": "eGunpowder",
+  "name": "화약",
+  "desc": "이 방에서 공격받은 캐릭터가 〔화상〕 상태라면, 〔화상〕을 모두 소모해서 소모한 수치의 200%만큼 주변 적들에게 피해를 입힙니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eBattle",
+   "eCombust",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eGunpowder.png"
+ },
+ {
+  "key": "eMeteor",
+  "name": "운석",
+  "desc": "적이 입장하면 현재 방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 {BV} 부여합니다. 〔둔화〕 상태의 적에게는 두배의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eExplode",
+   "eIncinerate",
+   "eRock"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMeteor.png"
+ },
+ {
+  "key": "eSkewer",
+  "name": "꼬챙이",
+  "desc": "적이 입장하면 현재 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 잠시 이동할 수 없게 만듭니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eHole",
+   "eIronMaiden"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSkewer.png"
+ },
+ {
+  "key": "ePhosgene",
+  "name": "독가스",
+  "desc": "적이 입장하면 인접한 모든 방에 있는 적들에게 〔중독〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eExplode",
+   "eVenom"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePhosgene.png"
+ },
+ {
+  "key": "eMultishot",
+  "name": "다발 사격",
+  "desc": "적이 입장하면 이 방에 있는 3 명의 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eArrow",
+   "eArrow"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMultishot.png"
+ },
+ {
+  "key": "eArrowrain",
+  "name": "화살 비",
+  "desc": "적이 입장하면 이 방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eMultishot",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eArrowrain.png"
+ },
+ {
+  "key": "ePoisonArrow",
+  "name": "독화살",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 〔중독〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eArrow",
+   "eVenom"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePoisonArrow.png"
+ },
+ {
+  "key": "eIceBolt",
+  "name": "얼음화살",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eArrow",
+   "eIce"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceBolt.png"
+ },
+ {
+  "key": "eLightning",
+  "name": "번개",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eArrow",
+   "eThunder"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLightning.png"
+ },
+ {
+  "key": "eStaticField",
+  "name": "전기장",
+  "desc": "적이 입장하면 인접한 방에 있는 모든 적들에게 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eExplode",
+   "eThunder"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eStaticField.png"
+ },
+ {
+  "key": "eChainLightning",
+  "name": "연쇄번개",
+  "desc": "적이 입장하면 입장한 적과 그 주변에 있는 5명의 적들에게 {DMG}의 피해를 입히고 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eLightning",
+   "eThunder",
+   "eOpertaion"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eChainLightning.png"
+ },
+ {
+  "key": "eElectricLeakage",
+  "name": "누전",
+  "desc": "입장한 적의 〔감전〕 수치를 모두 소모해서, 소모한 수치의 200%만큼 인접한 방에 있는 모든 적들에게 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eStaticField",
+   "eThunder",
+   "eOpertaion"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eElectricLeakage.png"
+ },
+ {
+  "key": "eHaste",
+  "name": "가속",
+  "desc": "이 방에 배치된 아군의 기본 행동 속도가 10% 증가합니다. 적이 입장할 때 마다, 배치된 아군에게 〔가속〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eFrenzy",
+   "eFury"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHaste.png"
+ },
+ {
+  "key": "eTailwind",
+  "name": "순풍",
+  "desc": "던전에 있는 모든 아군의 행동 속도가 10% 증가합니다.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eHaste",
+   "eLounge",
+   "eAmplify"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTailwind.png"
+ },
+ {
+  "key": "eWarHorn",
+  "name": "전쟁 뿔피리",
+  "desc": "적이 입장하면 던전에 있는 모든 아군에게 〔격노〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eLounge",
+   "eFrenzy"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarHorn.png"
+ },
+ {
+  "key": "eFear",
+  "name": "공포",
+  "desc": "입장한 적에게 〔공포〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFear.png"
+ },
+ {
+  "key": "eScream",
+  "name": "비명",
+  "desc": "이 방에서 적이 죽으면 던전에 있는 모든 적들에게 〔공포〕를 1 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eFear",
+   "eSolitude"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eScream.png"
+ },
+ {
+  "key": "eDarkVeil",
+  "name": "어둠의 장막",
+  "desc": "입장한 적에게 〔실명〕을 {BV} 부여합니다. 전투 시작 시 인접한 방에 있는 모든 아군들에게 〔방어〕를 3 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eDarkness",
+   "eBarrier"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDarkVeil.png"
+ },
+ {
+  "key": "eChaosbolt",
+  "name": "혼돈의 화살",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고 {BV}의 〔중독〕과 {BV2}의 〔화상〕, {BV3}의 〔감전〕을 부여합니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eCombust",
+   "ePoisonArrow",
+   "eThunder"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eChaosbolt.png"
+ },
+ {
+  "key": "eRainOfChaos",
+  "name": "혼돈의 비",
+  "desc": "적이 입장하면 이 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 {BV}의 〔중독〕과 {BV2}의 〔화상〕, {BV3}의 〔감전〕을 부여합니다.",
+  "type": "함정",
+  "grade": 5,
+  "recipe": [
+   "eChaosbolt",
+   "eMultishot",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRainOfChaos.png"
+ },
+ {
+  "key": "eOverawe",
+  "name": "위압",
+  "desc": "이 방에 있는 적들의 기본 행동 속도가 10% 감소합니다. 입장한 적에게 〔둔화〕를 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eExcess",
+   "eLazy"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eOverawe.png"
+ },
+ {
+  "key": "eFrostwind",
+  "name": "서리바람",
+  "desc": "던전에 있는 적들의 기본 행동 속도가 10% 감소합니다.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eOverawe",
+   "eLounge",
+   "eAmplify"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFrostwind.png"
+ },
+ {
+  "key": "eIceHole",
+  "name": "얼음 구덩이",
+  "desc": "적이 입장하면 이 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 잠시 이동 할 수 없게 만들며 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eHole",
+   "eIce"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceHole.png"
+ },
+ {
+  "key": "eFrostStorm",
+  "name": "서리 폭풍",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eIceHole",
+   "eOpertaion",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFrostStorm.png"
+ },
+ {
+  "key": "eFireStrike",
+  "name": "불기둥",
+  "desc": "적이 입장하면 이 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eIncinerate",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireStrike.png"
+ },
+ {
+  "key": "eFireStorm",
+  "name": "화염 폭풍",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eFireStrike",
+   "eOpertaion",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireStorm.png"
+ },
+ {
+  "key": "eDynamite",
+  "name": "다이너마이트",
+  "desc": "이 방에 있는 적이 사망하면, 해당 적에게 부여되어있는 〔화상〕 수치의 400%만큼 인접한 방에 있는 모든 적들에게 피해를 입힙니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "eCombust",
+   "eGunpowder",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDynamite.png"
+ },
+ {
+  "key": "eHugeMeteor",
+  "name": "유성우",
+  "desc": "적이 입장하면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 {BV} 부여합니다. 〔둔화〕 상태의 적에게는 두배의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 5,
+  "recipe": [
+   "eMeteor",
+   "eMultishot",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHugeMeteor.png"
+ },
+ {
+  "key": "eBloodAltar",
+  "name": "피의 제단",
+  "desc": "적이 입장하면, 배치된 아군들에게 〔흡혈〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltar.png"
+ },
+ {
+  "key": "eBloodlust",
+  "name": "피의 갈증",
+  "desc": "적이 입장하면, 배치된 아군들에게 {BV}의 〔흡혈〕과 {BV2}의 〔격노〕를 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eFrenzy",
+   "eBloodAltar"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodlust.png"
+ },
+ {
+  "key": "eBloodpool",
+  "name": "피 웅덩이",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 아군들에게 {BV}의 〔흡혈〕과 {BV2}의 〔격노〕를 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eBloodlust",
+   "eBloodlust",
+   "eLounge"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodpool.png"
+ },
+ {
+  "key": "eSprout",
+  "name": "새싹",
+  "desc": "적이 입장하면, 배치된 아군들에게 〔재생〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSprout.png"
+ },
+ {
+  "key": "eTreeofLife",
+  "name": "생명의 나무",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 아군들에게 〔재생〕을 {BV} 부여합니다. 전투 시작 시, 인접한 방에 있는 아군들에게 〔흡수〕를 1 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eSprout",
+   "eResearch",
+   "eResearch"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTreeofLife.png"
+ },
+ {
+  "key": "eHealingWind",
+  "name": "치유의 바람",
+  "desc": "적이 입장하면 던전에 있는 모든 아군에게 〔재생〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "eTreeofLife",
+   "eTailwind",
+   "eHatchery"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHealingWind.png"
+ },
+ {
+  "key": "eHugeRoom",
+  "name": "거대한 방",
+  "desc": "배치 가능한 인원이 1 증가합니다. 배치된 아군들의 생명력이 50% 증가합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eBattle",
+   "eGiant"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHugeRoom.png"
+ },
+ {
+  "key": "eSmashBattle",
+  "name": "대난투",
+  "desc": "배치 가능한 인원이 2 증가합니다. 배치된 아군들의 공격력과 생명력이 50% 증가합니다. 적이 입장하면, 배치된 아군들에게 〔광분〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eHugeRoom",
+   "eGiant",
+   "eResearch"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSmashBattle.png"
+ },
+ {
+  "key": "eDisease",
+  "name": "질병",
+  "desc": "입장한 적에게 {BV}의 〔중독〕과 {BV2}의 〔시체폭발〕을 부여합니다.",
+  "type": "함정",
+  "grade": 3,
+  "recipe": [
+   "eVenom",
+   "eCemetery"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDisease.png"
+ },
+ {
+  "key": "eInfect",
+  "name": "감염",
+  "desc": "적이 입장하면, 이 방에 있는 모든 적들에게 {BV}의 〔중독〕과 {BV2}의 〔시체폭발〕을 부여합니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eDisease",
+   "eVenom",
+   "eCemetery"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eInfect.png"
+ },
+ {
+  "key": "ePlague",
+  "name": "역병",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 적들에게 {BV}의 〔중독〕과 {BV2}의 〔시체폭발〕을 부여합니다.",
+  "type": "함정",
+  "grade": 5,
+  "recipe": [
+   "eInfect",
+   "eDisease",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePlague.png"
+ },
+ {
+  "key": "eCemetery",
+  "name": "묘지",
+  "desc": "전투 시작 시, 이 방에 배치된 아군들에게 〔불사〕를 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCemetery.png"
+ },
+ {
+  "key": "eGraveyard",
+  "name": "공동묘지",
+  "desc": "전투 시작 시, 이 방에 배치된 아군들에게 〔불사〕를 {BV} 부여합니다. 배치된 아군이 사망 시, 모든 아군들에게 〔불사〕를 3 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eCemetery",
+   "eCemetery"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eGraveyard.png"
+ },
+ {
+  "key": "eMirror",
+  "name": "거울의 방",
+  "desc": "적이 입장하면, 배치된 아군들에게 {BV2}의 〔거울〕과 {BV}의 〔쾌락〕을 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eBetray",
+   "eTempt"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMirror.png"
+ },
+ {
+  "key": "ePrism",
+  "name": "프리즘",
+  "desc": "적이 입장하면, 배치된 아군들에게 {BV2}의 〔거울〕과 {BV}의 〔쾌락〕을 부여합니다. 이 방에서 적이 죽으면 마왕에게 〔거울〕을 1 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eMirror",
+   "eTwisted",
+   "eBetray"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrism.png"
+ },
+ {
+  "key": "eSteelShield",
+  "name": "강철 방패",
+  "desc": "적이 입장하면, 배치된 아군들에게 〔갑옷〕을 {BV} 부여합니다. 전투 시작 시, 인접한 방에 있는 아군들에게 〔보호막〕을 3 부여합니다.",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [
+   "eBarrier",
+   "eSwordShield"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSteelShield.png"
+ },
+ {
+  "key": "eIronWall",
+  "name": "철벽",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 아군들에게 〔갑옷〕을 {BV} 부여합니다. 전투 시작 시, 인접한 방에 있는 아군들에게 〔보호막〕을 5 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eSteelShield",
+   "eBarrier",
+   "eSprout"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIronWall.png"
+ },
+ {
+  "key": "eIronCurtain",
+  "name": "철의 장막",
+  "desc": "적이 입장하면, 던전에 있는 모든 아군에게 〔갑옷〕을 {BV} 부여합니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "eIronWall",
+   "eSteelShield",
+   "eLounge"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIronCurtain.png"
+ },
+ {
+  "key": "eIronSpike",
+  "name": "강철 쐐기",
+  "desc": "적이 입장하면, 배치된 아군들에게 〔갑옷〕을 {BV}, 〔가시〕를 {BV2} 부여합니다.",
+  "type": "전투",
+  "grade": 4,
+  "recipe": [
+   "eIronWall",
+   "eBarrier",
+   "eIronMaiden"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIronSpike.png"
+ },
+ {
+  "key": "eThornbush",
+  "name": "가시덤불",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 아군들에게 〔갑옷〕을 {BV}, 〔가시〕를 {BV2} 부여합니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "eIronSpike",
+   "eSteelShield",
+   "eIronMaiden"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eThornbush.png"
+ },
+ {
+  "key": "eRevenge",
+  "name": "복수",
+  "desc": "인접한 방에 있는 아군들이 피해를 받으면 공격력의 100%만큼 〔격노〕를 획득합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eWarHorn",
+   "eExploit",
+   "eBlacksmith"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevenge.png"
+ },
+ {
+  "key": "eBloodShield",
+  "name": "피 보호막",
+  "desc": "인접한 방에 있는 아군들이 피해를 받으면 방어력의 500%만큼 〔갑옷〕을 획득합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eIronWall",
+   "eBarrier",
+   "eFoundry"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodShield.png"
+ },
+ {
+  "key": "eAbsolute",
+  "name": "절대자",
+  "desc": "한 명의 전투원만 배치가능합니다. 배치된 아군의 생명력, 공격력, 방어력이 200%, 행동속도가 200% 증가합니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "eSmashBattle",
+   "eHugeRoom",
+   "eSolitude"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAbsolute.png"
+ },
+ {
+  "key": "eFlameBlossom",
+  "name": "화염꽃",
+  "desc": "인접한 함정들의 〔화상〕 부여량이 100% 증가합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eSpecialOperation",
+   "eResearch",
+   "eCombust"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFlameBlossom.png"
+ },
+ {
+  "key": "ePoisonousWeed",
+  "name": "맹독초",
+  "desc": "인접한 함정들이 〔중독〕 부여량이 100% 증가합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eSpecialOperation",
+   "eResearch",
+   "ePhosgene"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePoisonousWeed.png"
+ },
+ {
+  "key": "eThunderBlossom",
+  "name": "번개풀",
+  "desc": "인접한 함정들이 〔감전〕 부여량이 100% 증가합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eSpecialOperation",
+   "eResearch",
+   "eStaticField"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eThunderBlossom.png"
+ },
+ {
+  "key": "eSpecialOperation",
+  "name": "특수 작전실",
+  "desc": "인접한 함정들이 적에게 입히는 피해량이 30% 증가합니다.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eOpertaion",
+   "eOpertaion",
+   "eDarkVeil"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSpecialOperation.png"
+ },
+ {
+  "key": "eBlacksmith",
+  "name": "대장간",
+  "desc": "인접한 방에 배치된 아군들의 공격력이 30% 증가합니다.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eLounge",
+   "eAmbush",
+   "eWarHorn"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBlacksmith.png"
+ },
+ {
+  "key": "eFoundry",
+  "name": "주조소",
+  "desc": "인접한 방에 배치된 아군들의 방어력이 30% 증가합니다.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eLounge",
+   "eSolitude",
+   "eSteelShield"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFoundry.png"
+ },
+ {
+  "key": "ePrison",
+  "name": "낡은 감옥",
+  "desc": "3명의 포로를 수감 할 수 있습니다. 적 침입 시 높은 확률로 포로가 해방됩니다.",
+  "type": "기능",
+  "grade": 0,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrison.png"
+ },
+ {
+  "key": "ePrisonUpg1",
+  "name": "감옥",
+  "desc": "5명의 포로를 수감 할 수 있습니다. 적 침입 시 낮은 확률로 포로가 해방됩니다.",
+  "type": "기능",
+  "grade": 1,
+  "recipe": [
+   "ePrison",
+   "eAmplify",
+   "eCurse"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonUpg1.png"
+ },
+ {
+  "key": "ePrisonUpg2",
+  "name": "철제 감옥",
+  "desc": "8명의 포로를 수감 할 수 있습니다. 적 침입 시 매우 낮은 확률로 포로가 해방됩니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [
+   "ePrisonUpg1",
+   "eLounge",
+   "eGiant"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonUpg2.png"
+ },
+ {
+  "key": "ePrisonUpg3",
+  "name": "마법 감옥",
+  "desc": "12명의 포로를 수감 할 수 있습니다.",
+  "type": "기능",
+  "grade": 3,
+  "recipe": [
+   "ePrisonUpg2",
+   "eExtract",
+   "eTempt"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonUpg3.png"
+ },
+ {
+  "key": "ePrisonWork1",
+  "name": "노역장",
+  "desc": "15명의 포로를 수감 할 수 있습니다. 던전 카드를 선택 할 때 마다, 포로 1명당 25 골드를 획득합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "ePrisonUpg3",
+   "eWarHorn",
+   "eGraveyard"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonWork1.png"
+ },
+ {
+  "key": "ePrisonWork2",
+  "name": "죄수 공장",
+  "desc": "20명의 포로를 수감 할 수 있습니다. 던전 카드를 선택 할 때 마다, 포로 1명당 50 골드를 획득합니다.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "ePrisonWork1",
+   "eOverawe",
+   "eFoundry"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonWork2.png"
+ },
+ {
+  "key": "ePrisonBattle1",
+  "name": "죄수와 간수",
+  "desc": "15명의 포로를 수감 할 수 있습니다. 이 방에 배치된 아군들의 생명력과 공격력이 포로 1명당 25% 증가합니다.",
+  "type": "전투",
+  "grade": 5,
+  "recipe": [
+   "ePrisonUpg3",
+   "eHugeRoom",
+   "eSmashBattle"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonBattle1.png"
+ },
+ {
+  "key": "ePrisonBattle2",
+  "name": "죄수 실험실",
+  "desc": "20명의 포로를 수감 할 수 있습니다. 인접한 방에 배치된 아군들의 생명력과 공격력이 포로 1명당 10% 증가합니다.",
+  "type": "전투",
+  "grade": 7,
+  "recipe": [
+   "ePrisonBattle1",
+   "eBlacksmith",
+   "eResearch"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonBattle2.png"
+ },
+ {
+  "key": "ePrisonFear1",
+  "name": "비명 감옥",
+  "desc": "15명의 포로를 수감 할 수 있습니다. 입장한 적에게 포로 1명당 4의 〔공포〕와 〔타락〕을 부여합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "ePrisonUpg3",
+   "eFear",
+   "eScream"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonFear1.png"
+ },
+ {
+  "key": "ePrisonFear2",
+  "name": "처형장",
+  "desc": "20명의 포로를 수감 할 수 있습니다. 적이 입장하면, 인접한 방에 있는 모든 적들에게 포로 1명당 2의 〔공포〕와 〔타락〕을 부여합니다.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "ePrisonFear1",
+   "eScream",
+   "eDarkVeil"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonFear2.png"
+ },
+ {
+  "key": "eAltar",
+  "name": "제단 1단계",
+  "desc": "인접한 방에서 적이 사망 시 30%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 0,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAltar.png"
+ },
+ {
+  "key": "eAltarUpg1",
+  "name": "제단 2단계",
+  "desc": "인접한 방에서 적이 사망 시 40%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 1,
+  "recipe": [
+   "eAltar",
+   "eExtract",
+   "eSacrifice"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAltarUpg1.png"
+ },
+ {
+  "key": "eAltarUpg2",
+  "name": "제단 3단계",
+  "desc": "인접한 방에서 적이 사망 시 50%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [
+   "eAltarUpg1",
+   "eExtract",
+   "eSacrifice"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAltarUpg2.png"
+ },
+ {
+  "key": "eAltarUpg3",
+  "name": "제단 4단계",
+  "desc": "인접한 방에서 적이 사망 시 50%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 3,
+  "recipe": [
+   "eAltarUpg2",
+   "eResearch",
+   "eSacrifice"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAltarUpg3.png"
+ },
+ {
+  "key": "eCorrupt",
+  "name": "타락",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 〔타락〕을 {BV} 부여합니다.",
+  "type": "성소",
+  "grade": 0,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCorrupt.png"
+ },
+ {
+  "key": "eInfiniteWatch",
+  "name": "무한의 시계",
+  "desc": "인접한 방에 있는 아군들의 행동 속도를 100% 증가하고, 적 입장시 인접한 방의 아군들에게 {BV}의 〔가속〕을 부여합니다.",
+  "type": "전투",
+  "grade": 8,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eInfiniteWatch.png"
+ },
+ {
+  "key": "eSwampMonster",
+  "name": "늪지 괴물",
+  "desc": "입장한 적에게 {DMG}의 피해를 입히고, 대상에게 부여된 〔갑옷〕을 50% 감소시키며 {BV}의 〔둔화〕를 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSwampMonster.png"
+ },
+ {
+  "key": "eWorldTree",
+  "name": "세계수",
+  "desc": "충전이 완료되면 던전에 있는 모든 아군에게 〔갑옷〕 {BV}, 〔격노〕 {BV2}, 〔재생〕 {BV3}을 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWorldTree.png"
+ },
+ {
+  "key": "eWorldSeedling",
+  "name": "세계수의 묘목",
+  "desc": "세계수를 위한 마지막 희망입니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWorldSeedling.png"
+ },
+ {
+  "key": "eMagicGear",
+  "name": "마법 톱니바퀴",
+  "desc": "충전이 완료되면 골드를 5 획득합니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMagicGear.png"
+ },
+ {
+  "key": "eMeatWagon",
+  "name": "시체 수레바퀴",
+  "desc": "충전이 완료되면 인접한 아군들에게 〔불사〕를 {BV} 부여하고 5 골드를 획득합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eMagicGear",
+   "eSpecialOperation",
+   "eGraveyard"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eMeatWagon.png"
+ },
+ {
+  "key": "eCrossbow",
+  "name": "쇠뇌",
+  "desc": "충전이 완료되면 인접한 방에 있는 무작위 적에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 4,
+  "recipe": [
+   "eMagicGear",
+   "eArrow",
+   "eBallista"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCrossbow.png"
+ },
+ {
+  "key": "eExplosiveArrow",
+  "name": "폭발 화살",
+  "desc": "충전이 완료되면 인접한 방에 있는 무작위 적과 그 주변의 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 5,
+  "recipe": [
+   "eMagicGear",
+   "eCrossbow",
+   "eExplode"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eExplosiveArrow.png"
+ },
+ {
+  "key": "eArrowBomb",
+  "name": "화살 폭탄",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 6,
+  "recipe": [
+   "eMagicGear",
+   "eExplosiveArrow",
+   "eMultishot"
+  ],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eArrowBomb.png"
+ },
+ {
+  "key": "eBigBomb",
+  "name": "대폭발",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eArrowBomb",
+   "eHugeMeteor"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBigBomb.png"
+ },
+ {
+  "key": "eSecretLab",
+  "name": "비밀 실험실",
+  "desc": "충전이 완료되면 연구 포인트를 5 획득합니다. 연구 포인트가 300이 되면 보유중인 몬스터 하나를 강화시켜줍니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eMagicGear",
+   "eResearch",
+   "eResearch"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSecretLab.png"
+ },
+ {
+  "key": "eAngerSwirl",
+  "name": "분노의 소용돌이",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 아군들에게 {BV}의 〔격노〕와 {BV2}의 〔비정〕을 부여합니다.",
+  "type": "전투",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eSecretLab",
+   "eWarHorn"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAngerSwirl.png"
+ },
+ {
+  "key": "eCurseWave",
+  "name": "저주의 파동",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 〔쇠약〕, 〔취약〕, 〔저주〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eSecretLab",
+   "eCurse"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCurseWave.png"
+ },
+ {
+  "key": "eBigBang",
+  "name": "빅뱅",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적들에게 {DMG}의 피해를 입히고 {BV}의 〔화상〕과 {BV2}의 〔감전〕을 부여합니다.",
+  "type": "함정",
+  "grade": 9,
+  "recipe": [
+   "eBigBomb",
+   "eCrator",
+   "eElectricalDischarge"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBigBang.png"
+ },
+ {
+  "key": "eWhiteFrost",
+  "name": "백색 서리",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적들에게 {DMG}의 피해를 입히고 {BV}의 〔둔화〕와 {BV2}의 〔동상〕을 부여합니다.",
+  "type": "함정",
+  "grade": 9,
+  "recipe": [
+   "eBigBomb",
+   "eFrozenMist",
+   "eFrostwind"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWhiteFrost.png"
+ },
+ {
+  "key": "eDeathWave",
+  "name": "죽음의 물결",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 적들에게 {BV}의 〔중독〕과 {BV2}의 〔시체폭발〕을 부여합니다.",
+  "type": "함정",
+  "grade": 9,
+  "recipe": [
+   "eBigBomb",
+   "ePlagueSpreador",
+   "ePlague"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDeathWave.png"
+ },
+ {
+  "key": "eLibrary",
+  "name": "도서관",
+  "desc": "적이 입장하면, 인접한 방에 있는 모든 아군들에게 〔집중〕을 {BV} 부여합니다. ",
+  "type": "기능",
+  "grade": 3,
+  "recipe": [
+   "eResearch",
+   "eMeditate",
+   "eMeditate"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLibrary.png"
+ },
+ {
+  "key": "eAncientBell",
+  "name": "고대의 종",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 아군들에게 〔집중〕을 {BV} 부여합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eMagicGear",
+   "eLibrary",
+   "eWarHorn"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAncientBell.png"
+ },
+ {
+  "key": "eTempleofSilence",
+  "name": "고요의 전당",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 아군들에게 〔집중〕을 {BV} 부여합니다. 인접한 방에 있는 아군들이 보유한 〔집중〕 1당 5%의 추가 피해를 입히도록 만듭니다.",
+  "type": "전투",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eAncientBell",
+   "eBlacksmith"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eTempleofSilence.png"
+ },
+ {
+  "key": "eSealofRitual",
+  "name": "결계",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 아군들에게 {BV}의 〔보호막〕와 {BV2}의 〔면역〕을 부여합니다.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eMagicGear",
+   "eIronCurtain",
+   "eFoundry"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSealofRitual.png"
+ },
+ {
+  "key": "eHellWall",
+  "name": "마계 장벽",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 아군들에게 {BV}의 〔보호막〕과 {BV2}의 〔면역〕을 부여합니다. 인접한 방에 배치된 아군들의 생명력과 방어력이 40% 증가합니다.",
+  "type": "전투",
+  "grade": 8,
+  "recipe": [
+   "eMagicGear",
+   "eSealofRitual",
+   "eFoundry"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHellWall.png"
+ },
+ {
+  "key": "eLightningRod",
+  "name": "피뢰침",
+  "desc": "충전이 완료되면 던전에 있는 무작위 적에게 {DMG}의 피해를 입히고 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 6,
+  "recipe": [
+   "eMagicGear",
+   "eCrossbow",
+   "eLightning"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eLightningRod.png"
+ },
+ {
+  "key": "eFlamethrower",
+  "name": "화염방사기",
+  "desc": "충전이 완료되면 인접한 방에 있는 무작위 적과 그 주변의 적들에게 {DMG}의 피해를 입히고 〔화상〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eExplosiveArrow",
+   "eCombust"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFlamethrower.png"
+ },
+ {
+  "key": "eSnowballDisposer",
+  "name": "눈사람",
+  "desc": "충전이 완료되면 인접한 방에 있는 무작위 적과 그 주변의 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eExplosiveArrow",
+   "eIceHole"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSnowballDisposer.png"
+ },
+ {
+  "key": "ePoisonSting",
+  "name": "독침",
+  "desc": "충전이 완료되면 인접한 방에 있는 무작위 적에게 〔중독〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 6,
+  "recipe": [
+   "eMagicGear",
+   "eCrossbow",
+   "ePoisonArrow"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePoisonSting.png"
+ },
+ {
+  "key": "eDeathandDecay",
+  "name": "죽음과 부패",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔시체폭발〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 7,
+  "recipe": [
+   "eMagicGear",
+   "eExplosiveArrow",
+   "eInfect"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDeathandDecay.png"
+ },
+ {
+  "key": "eElectricalDischarge",
+  "name": "전하 방출",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "eMagicGear",
+   "eArrowBomb",
+   "eStaticField"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eElectricalDischarge.png"
+ },
+ {
+  "key": "ePlagueSpreador",
+  "name": "역병 살포기",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {BV}의 〔중독〕과 {BV2}의 〔시체폭발〕을 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "ePoisonSting",
+   "eDeathandDecay",
+   "ePlague"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePlagueSpreador.png"
+ },
+ {
+  "key": "eFrozenMist",
+  "name": "얼음 안개",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "eSnowballDisposer",
+   "eArrowBomb",
+   "eFrostStorm"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFrozenMist.png"
+ },
+ {
+  "key": "eCrator",
+  "name": "분화구",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "eFlamethrower",
+   "eArrowBomb",
+   "eFireStorm"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eCrator.png"
+ },
+ {
+  "key": "eForkedLightning",
+  "name": "갈래 번개",
+  "desc": "충전이 완료되면 던전 내에 있는 4명의 무작위 적들에게 {DMG}의 피해를 입히고 〔감전〕을 {BV} 부여합니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "eMagicGear",
+   "eArrowBomb",
+   "eChainLightning"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eForkedLightning.png"
+ },
+ {
+  "key": "eIronSkin",
+  "name": "철갑 피부",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 아군들에게 {BV}의 〔갑옷〕와 {BV2}의 〔가시〕를 부여합니다.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eMagicGear",
+   "eThornbush",
+   "eFoundry"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIronSkin.png"
+ },
+ {
+  "key": "eBrokenMirror",
+  "name": "부서진 거울",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔혼란〕을 {BV} 부여합니다. 대상이 〔거울〕 상태라면 〔거울〕을 1 소모해서 400%의 추가 피해를 입힙니다.",
+  "type": "함정",
+  "grade": 8,
+  "recipe": [
+   "eMagicGear",
+   "ePrism",
+   "eArrowBomb"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBrokenMirror.png"
+ },
+ {
+  "key": "eBloodyMist",
+  "name": "핏빛 안개",
+  "desc": "충전이 완료되면 던전 내에 있는 모든 아군들에게 {BV}의 〔흡혈〕과 {BV2}의 〔격노〕를 부여합니다. 인접한 방에 배치된 아군들이 피해를 입으면 공격력의 20%만큼 〔흡혈〕을 획득합니다.",
+  "type": "전투",
+  "grade": 8,
+  "recipe": [
+   "eAncientBell",
+   "eBloodpool",
+   "eBloodShield"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodyMist.png"
+ },
+ {
+  "key": "eDeathMist",
+  "name": "죽음의 안개",
+  "desc": "충전이 완료되면 인접한 방에 있는 모든 아군들에게 {BV}의 〔불사〕와 {BV2}의 〔불사의 분노〕를 부여합니다. 인접한 방에 배치된 아군들은 〔불사〕가 발동 할 때 마다 현재 공격력의 100%만큼 〔격노〕를 획득합니다.",
+  "type": "전투",
+  "grade": 8,
+  "recipe": [
+   "eAncientBell",
+   "eGraveyard",
+   "eDeathandDecay"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eDeathMist.png"
+ },
+ {
+  "key": "eRainbowFlower",
+  "name": "무지개 꽃",
+  "desc": "인접한 함정의 〔화상〕, 〔감전〕, 〔중독〕, 〔시체폭발〕 부여량이 25% 증가합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eFlameBlossom",
+   "ePoisonousWeed",
+   "eThunderBlossom"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRainbowFlower.png"
+ },
+ {
+  "key": "ePrisonWork3",
+  "name": "지하 발전소",
+  "desc": "50명의 포로를 수감 할 수 있습니다. 충전이 완료되면, 포로 1명당 5의 골드를 생성하고 인접한 시설들을 충전시킵니다.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "ePrisonWork2",
+   "eFoundry",
+   "eSecretLab"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonWork3.png"
+ },
+ {
+  "key": "ePrisonBattle3",
+  "name": "거대 실험실",
+  "desc": "50명의 포로를 수감 할 수 있습니다. 인접한 방에 배치된 아군들의 생명력과 공격력이 포로 1명당 12.5% 증가합니다.",
+  "type": "전투",
+  "grade": 9,
+  "recipe": [
+   "ePrisonBattle2",
+   "eBlacksmith",
+   "eSecretLab"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonBattle3.png"
+ },
+ {
+  "key": "ePrisonFear3",
+  "name": "피의 울음소리",
+  "desc": "50명의 포로를 수감 할 수 있습니다. 충전이 완료되면, 던전 전체에 있는 모든 적들에게 포로 1명당 2의 〔타락〕과 〔공포〕를 부여합니다.",
+  "type": "함정",
+  "grade": 9,
+  "recipe": [
+   "ePrisonFear2",
+   "eAncientBell",
+   "eSecretLab"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/ePrisonFear3.png"
+ },
+ {
+  "key": "eSTAltar",
+  "name": "제단 1단계",
+  "desc": "던전 전체에서 적이 사망 시 20%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 0,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": true,
+  "showDic": true,
+  "icon": "img/rooms/eSTAltar.png"
+ },
+ {
+  "key": "eSTAltarUpg1",
+  "name": "제단 2단계",
+  "desc": "던전 전체에서 적이 사망 시 30%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 1,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": true,
+  "showDic": true,
+  "icon": "img/rooms/eSTAltarUpg1.png"
+ },
+ {
+  "key": "eSTAltarUpg2",
+  "name": "제단 3단계",
+  "desc": "던전 전체에서 적이 사망 시 40%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 2,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": true,
+  "showDic": true,
+  "icon": "img/rooms/eSTAltarUpg2.png"
+ },
+ {
+  "key": "eSTAltarUpg3",
+  "name": "제단 4단계",
+  "desc": "던전 전체에서 적이 사망 시 50%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
+  "type": "기능",
+  "grade": 3,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": true,
+  "showDic": true,
+  "icon": "img/rooms/eSTAltarUpg3.png"
+ },
+ {
+  "key": "eAltarUpg4",
+  "name": "제단 5단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}.",
+  "type": "기능",
+  "grade": 4,
+  "recipe": [
+   "eAltarUpg3",
+   "eResearch",
+   "eResearch"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eAltarUpg4.png"
+ },
+ {
+  "key": "eFireAltarUpg0",
+  "name": "화염 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 적들에게 〔살아있는 폭탄〕을 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eFireStrike"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireAltarUpg0.png"
+ },
+ {
+  "key": "eFireAltarUpg1",
+  "name": "화염 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔살아있는 폭탄〕을 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eFireAltarUpg0",
+   "eResearch",
+   "eFireStorm"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireAltarUpg1.png"
+ },
+ {
+  "key": "eFireAltarUpg2",
+  "name": "화염 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔살아있는 폭탄〕을 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eFireAltarUpg1",
+   "eResearch",
+   "eFlameBlossom"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireAltarUpg2.png"
+ },
+ {
+  "key": "eFireAltarUpg3",
+  "name": "화염 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔살아있는 폭탄〕을 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eFireAltarUpg2",
+   "eResearch",
+   "eFlamethrower"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireAltarUpg3.png"
+ },
+ {
+  "key": "eFireAltarUpg4",
+  "name": "화염 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔살아있는 폭탄〕을 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eFireAltarUpg3",
+   "eSecretLab",
+   "eCrator"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eFireAltarUpg4.png"
+ },
+ {
+  "key": "eIceAltarUpg0",
+  "name": "빙하 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔동상〕을 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eFrostwind"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceAltarUpg0.png"
+ },
+ {
+  "key": "eIceAltarUpg1",
+  "name": "빙하 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 4번째 영혼 수확 시 모든 적들에게 〔동상〕을 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eIceAltarUpg0",
+   "eResearch",
+   "eIceHole"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceAltarUpg1.png"
+ },
+ {
+  "key": "eIceAltarUpg2",
+  "name": "빙하 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 4번째 영혼 수확 시 모든 적들에게 〔동상〕을 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eIceAltarUpg1",
+   "eResearch",
+   "eFrostStorm"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceAltarUpg2.png"
+ },
+ {
+  "key": "eIceAltarUpg3",
+  "name": "빙하 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 2번째 영혼 수확 시 모든 적들에게 〔동상〕을 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eIceAltarUpg2",
+   "eResearch",
+   "eSnowballDisposer"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceAltarUpg3.png"
+ },
+ {
+  "key": "eIceAltarUpg4",
+  "name": "빙하 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 2번째 영혼 수확 시 모든 적들에게 〔동상〕을 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eIceAltarUpg3",
+   "eSecretLab",
+   "eFrozenMist"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eIceAltarUpg4.png"
+ },
+ {
+  "key": "eSporeAltarUpg0",
+  "name": "병균 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 적들에게 〔포자〕을 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eInfect"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSporeAltarUpg0.png"
+ },
+ {
+  "key": "eSporeAltarUpg1",
+  "name": "병균 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔포자〕을 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eSporeAltarUpg0",
+   "eResearch",
+   "ePlague"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSporeAltarUpg1.png"
+ },
+ {
+  "key": "eSporeAltarUpg2",
+  "name": "병균 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔포자〕을 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eSporeAltarUpg1",
+   "eResearch",
+   "ePoisonousWeed"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSporeAltarUpg2.png"
+ },
+ {
+  "key": "eSporeAltarUpg3",
+  "name": "병균 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔포자〕을 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eSporeAltarUpg2",
+   "eResearch",
+   "ePoisonSting"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSporeAltarUpg3.png"
+ },
+ {
+  "key": "eSporeAltarUpg4",
+  "name": "병균 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔포자〕을 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eSporeAltarUpg3",
+   "eSecretLab",
+   "ePlagueSpreador"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eSporeAltarUpg4.png"
+ },
+ {
+  "key": "eShockAltarUpg0",
+  "name": "전기 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 적들에게 〔누전〕을 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eChainLightning"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eShockAltarUpg0.png"
+ },
+ {
+  "key": "eShockAltarUpg1",
+  "name": "전기 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔누전〕을 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eShockAltarUpg0",
+   "eResearch",
+   "eElectricLeakage"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eShockAltarUpg1.png"
+ },
+ {
+  "key": "eShockAltarUpg2",
+  "name": "전기 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 적들에게 〔누전〕을 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eShockAltarUpg1",
+   "eResearch",
+   "eThunderBlossom"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eShockAltarUpg2.png"
+ },
+ {
+  "key": "eShockAltarUpg3",
+  "name": "전기 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔누전〕을 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eShockAltarUpg2",
+   "eResearch",
+   "eLightningRod"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eShockAltarUpg3.png"
+ },
+ {
+  "key": "eShockAltarUpg4",
+  "name": "전기 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 적들에게 〔누전〕을 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eShockAltarUpg3",
+   "eSecretLab",
+   "eForkedLightning"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eShockAltarUpg4.png"
+ },
+ {
+  "key": "eImmortalAltarUpg0",
+  "name": "죽음 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔불사의 분노〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eGraveyard"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eImmortalAltarUpg0.png"
+ },
+ {
+  "key": "eImmortalAltarUpg1",
+  "name": "죽음 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔불사의 분노〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eImmortalAltarUpg0",
+   "eResearch",
+   "ePlague"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eImmortalAltarUpg1.png"
+ },
+ {
+  "key": "eImmortalAltarUpg2",
+  "name": "죽음 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔불사의 분노〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eImmortalAltarUpg1",
+   "eResearch",
+   "eAncientBell"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eImmortalAltarUpg2.png"
+ },
+ {
+  "key": "eImmortalAltarUpg3",
+  "name": "죽음 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔불사의 분노〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eImmortalAltarUpg2",
+   "eResearch",
+   "eDeathandDecay"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eImmortalAltarUpg3.png"
+ },
+ {
+  "key": "eImmortalAltarUpg4",
+  "name": "죽음 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔불사의 분노〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eImmortalAltarUpg3",
+   "eSecretLab",
+   "eDeathMist"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eImmortalAltarUpg4.png"
+ },
+ {
+  "key": "eWarAltarUpg0",
+  "name": "전쟁 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔비정〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eWarHorn"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarAltarUpg0.png"
+ },
+ {
+  "key": "eWarAltarUpg1",
+  "name": "전쟁 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔비정〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eWarAltarUpg0",
+   "eResearch",
+   "eBlacksmith"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarAltarUpg1.png"
+ },
+ {
+  "key": "eWarAltarUpg2",
+  "name": "전쟁 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔비정〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eWarAltarUpg1",
+   "eResearch",
+   "eRevenge"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarAltarUpg2.png"
+ },
+ {
+  "key": "eWarAltarUpg3",
+  "name": "전쟁 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔비정〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eWarAltarUpg2",
+   "eResearch",
+   "eAncientBell"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarAltarUpg3.png"
+ },
+ {
+  "key": "eWarAltarUpg4",
+  "name": "전쟁 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔비정〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eWarAltarUpg3",
+   "eSecretLab",
+   "eBloodyMist"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eWarAltarUpg4.png"
+ },
+ {
+  "key": "eEcstacyAltarUpg0",
+  "name": "쾌락 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔황홀〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eMirror"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eEcstacyAltarUpg0.png"
+ },
+ {
+  "key": "eEcstacyAltarUpg1",
+  "name": "쾌락 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔황홀〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eEcstacyAltarUpg0",
+   "eResearch",
+   "ePrism"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eEcstacyAltarUpg1.png"
+ },
+ {
+  "key": "eEcstacyAltarUpg2",
+  "name": "쾌락 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔황홀〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eEcstacyAltarUpg1",
+   "eResearch",
+   "eRevenge"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eEcstacyAltarUpg2.png"
+ },
+ {
+  "key": "eEcstacyAltarUpg3",
+  "name": "쾌락 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔황홀〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eEcstacyAltarUpg2",
+   "eResearch",
+   "eAncientBell"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eEcstacyAltarUpg3.png"
+ },
+ {
+  "key": "eEcstacyAltarUpg4",
+  "name": "쾌락 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔황홀〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eEcstacyAltarUpg3",
+   "eSecretLab",
+   "eBrokenMirror"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eEcstacyAltarUpg4.png"
+ },
+ {
+  "key": "eNatureAltarUpg0",
+  "name": "자연 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔자연의 힘〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eTreeofLife"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eNatureAltarUpg0.png"
+ },
+ {
+  "key": "eNatureAltarUpg1",
+  "name": "자연 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔자연의 힘〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eNatureAltarUpg0",
+   "eResearch",
+   "eHealingWind"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eNatureAltarUpg1.png"
+ },
+ {
+  "key": "eNatureAltarUpg2",
+  "name": "자연 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔자연의 힘〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eNatureAltarUpg1",
+   "eResearch",
+   "eBloodShield"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eNatureAltarUpg2.png"
+ },
+ {
+  "key": "eNatureAltarUpg3",
+  "name": "자연 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔자연의 힘〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eNatureAltarUpg2",
+   "eResearch",
+   "eSealofRitual"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eNatureAltarUpg3.png"
+ },
+ {
+  "key": "eNatureAltarUpg4",
+  "name": "자연 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔자연의 힘〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eNatureAltarUpg3",
+   "eSecretLab",
+   "eHellWall"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eNatureAltarUpg4.png"
+ },
+ {
+  "key": "eBloodAltarUpg0",
+  "name": "흡혈 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔피의 욕망〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eBloodlust"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltarUpg0.png"
+ },
+ {
+  "key": "eBloodAltarUpg1",
+  "name": "흡혈 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔피의 욕망〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eBloodAltarUpg0",
+   "eResearch",
+   "eBloodpool"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltarUpg1.png"
+ },
+ {
+  "key": "eBloodAltarUpg2",
+  "name": "흡혈 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔피의 욕망〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eBloodAltarUpg1",
+   "eResearch",
+   "eBloodShield"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltarUpg2.png"
+ },
+ {
+  "key": "eBloodAltarUpg3",
+  "name": "흡혈 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔피의 욕망〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eBloodAltarUpg2",
+   "eResearch",
+   "eAncientBell"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltarUpg3.png"
+ },
+ {
+  "key": "eBloodAltarUpg4",
+  "name": "흡혈 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔피의 욕망〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eBloodAltarUpg3",
+   "eSecretLab",
+   "eBloodyMist"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eBloodAltarUpg4.png"
+ },
+ {
+  "key": "eRevengeAltarUpg0",
+  "name": "원한 제단 1단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 20번째 영혼 수확 시 모든 아군들에게 〔원한〕를 1 부여.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [
+   "eAltarUpg4",
+   "eResearch",
+   "eIronSpike"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevengeAltarUpg0.png"
+ },
+ {
+  "key": "eRevengeAltarUpg1",
+  "name": "원한 제단 2단계",
+  "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔원한〕를 1 부여.",
+  "type": "기능",
+  "grade": 6,
+  "recipe": [
+   "eRevengeAltarUpg0",
+   "eResearch",
+   "eBlacksmith"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevengeAltarUpg1.png"
+ },
+ {
+  "key": "eRevengeAltarUpg2",
+  "name": "원한 제단 3단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 12번째 영혼 수확 시 모든 아군들에게 〔원한〕를 1 부여.",
+  "type": "기능",
+  "grade": 7,
+  "recipe": [
+   "eRevengeAltarUpg1",
+   "eResearch",
+   "eThornbush"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevengeAltarUpg2.png"
+ },
+ {
+  "key": "eRevengeAltarUpg3",
+  "name": "원한 제단 4단계",
+  "desc": "{SOULHARVEST} 2. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔원한〕를 1 부여.",
+  "type": "기능",
+  "grade": 8,
+  "recipe": [
+   "eRevengeAltarUpg2",
+   "eResearch",
+   "eAncientBell"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevengeAltarUpg3.png"
+ },
+ {
+  "key": "eRevengeAltarUpg4",
+  "name": "원한 제단 5단계",
+  "desc": "{SOULHARVEST} 3. {SOUL} 저장량 : {MAX_SOUL}. 8번째 영혼 수확 시 모든 아군들에게 〔원한〕를 1 부여.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eRevengeAltarUpg3",
+   "eSecretLab",
+   "eIronSkin"
+  ],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eRevengeAltarUpg4.png"
+ },
+ {
+  "key": "eRgHeal",
+  "name": "치유",
+  "desc": "",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eHeal.png"
+ },
+ {
+  "key": "eRgBless",
+  "name": "축복",
+  "desc": "",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eBless.png"
+ },
+ {
+  "key": "eRgPower",
+  "name": "강화",
+  "desc": "",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": true,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/ePower.png"
+ },
+ {
+  "key": "eRgProtect",
+  "name": "보호",
+  "desc": "",
+  "type": "성소",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eProtect.png"
+ },
+ {
+  "key": "eRgLounge",
+  "name": "휴게실",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eLounge.png"
+ },
+ {
+  "key": "eRgBattle",
+  "name": "전투",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eBattle.png"
+ },
+ {
+  "key": "eRgArena",
+  "name": "아레나",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eArena.png"
+ },
+ {
+  "key": "eRgFury",
+  "name": "격분",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFury.png"
+ },
+ {
+  "key": "eRgSwordShield",
+  "name": "검과 방패",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eSwordShield.png"
+ },
+ {
+  "key": "eRgFrenzy",
+  "name": "광란",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFrenzy.png"
+ },
+ {
+  "key": "eRgGiant",
+  "name": "거대화",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eGiant.png"
+ },
+ {
+  "key": "eRgRock",
+  "name": "낙석",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eRock.png"
+ },
+ {
+  "key": "eRgIncinerate",
+  "name": "소각",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eIncinerate.png"
+ },
+ {
+  "key": "eRgIgnite",
+  "name": "점화",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eIgnite.png"
+ },
+ {
+  "key": "eRgExtract",
+  "name": "추출",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eExtract.png"
+ },
+ {
+  "key": "eRgExploit",
+  "name": "착취",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eExploit.png"
+ },
+ {
+  "key": "eRgGunpowder",
+  "name": "화약",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eGunpowder.png"
+ },
+ {
+  "key": "eRgMeteor",
+  "name": "운석",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eMeteor.png"
+ },
+ {
+  "key": "eRgTailwind",
+  "name": "순풍",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eTailwind.png"
+ },
+ {
+  "key": "eRgWarHorn",
+  "name": "전쟁 뿔피리",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eWarHorn.png"
+ },
+ {
+  "key": "eRgFireStrike",
+  "name": "불기둥",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFireStrike.png"
+ },
+ {
+  "key": "eRgSprout",
+  "name": "새싹",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eSprout.png"
+ },
+ {
+  "key": "eRgTreeofLife",
+  "name": "생명의 나무",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eTreeofLife.png"
+ },
+ {
+  "key": "eRgHealingWind",
+  "name": "치유의 바람",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eHealingWind.png"
+ },
+ {
+  "key": "eRgIronWall",
+  "name": "철벽",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eIronWall.png"
+ },
+ {
+  "key": "eRgFlameBlossom",
+  "name": "화염꽃",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFlameBlossom.png"
+ },
+ {
+  "key": "eRgBlacksmith",
+  "name": "대장간",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eBlacksmith.png"
+ },
+ {
+  "key": "eRgFoundry",
+  "name": "주조소",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFoundry.png"
+ },
+ {
+  "key": "eRgExplosiveArrow",
+  "name": "폭발 화살",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eExplosiveArrow.png"
+ },
+ {
+  "key": "eRgLibrary",
+  "name": "도서관",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": true,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eLibrary.png"
+ },
+ {
+  "key": "eRgAmbush",
+  "name": "매복",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eAmbush.png"
+ },
+ {
+  "key": "eRgCemetery",
+  "name": "묘지",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eCemetery.png"
+ },
+ {
+  "key": "eRgGillotin",
+  "name": "길로틴",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eGillotin.png"
+ },
+ {
+  "key": "eRgInfect",
+  "name": "감염",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eInfect.png"
+ },
+ {
+  "key": "eRgPlague",
+  "name": "역병",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/ePlague.png"
+ },
+ {
+  "key": "eRgGraveyard",
+  "name": "공동묘지",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eGraveyard.png"
+ },
+ {
+  "key": "eRgMeatWagon",
+  "name": "시체 수레바퀴",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eMeatWagon.png"
+ },
+ {
+  "key": "eRgDeathWave",
+  "name": "죽음의 물결",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eDeathWave.png"
+ },
+ {
+  "key": "eRgCurseWave",
+  "name": "저주의 파동",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eCurseWave.png"
+ },
+ {
+  "key": "eRgDeathandDecay",
+  "name": "죽음과 부패",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eDeathandDecay.png"
+ },
+ {
+  "key": "eRgDeathMist",
+  "name": "죽음의 안개",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eDeathMist.png"
+ },
+ {
+  "key": "eRgIce",
+  "name": "얼음",
+  "desc": "",
+  "type": "전투",
+  "grade": 1,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eIce.png"
+ },
+ {
+  "key": "eRgOpertaion",
+  "name": "작전실",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eOpertaion.png"
+ },
+ {
+  "key": "eRgOverawe",
+  "name": "위압",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eOverawe.png"
+ },
+ {
+  "key": "eRgFrostStorm",
+  "name": "서리 폭풍",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFrostStorm.png"
+ },
+ {
+  "key": "eRgTwisted",
+  "name": "왜곡",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eTwisted.png"
+ },
+ {
+  "key": "eRgFrozenMist",
+  "name": "얼음 안개",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFrozenMist.png"
+ },
+ {
+  "key": "eRgFrostwind",
+  "name": "서리바람",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFrostwind.png"
+ },
+ {
+  "key": "eRgSpecialOperation",
+  "name": "특수 작전실",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eSpecialOperation.png"
+ },
+ {
+  "key": "eRgWhiteFrost",
+  "name": "백색 서리",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eWhiteFrost.png"
+ },
+ {
+  "key": "eRgSnowballDisposer",
+  "name": "눈사람",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eSnowballDisposer.png"
+ },
+ {
+  "key": "eRgThornbush",
+  "name": "가시덤불",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eThornbush.png"
+ },
+ {
+  "key": "eRgWorldTree",
+  "name": "세계수",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eWorldTree.png"
+ },
+ {
+  "key": "eRgRainbowFlower",
+  "name": "무지개 꽃",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eRainbowFlower.png"
+ },
+ {
+  "key": "eRgHugeMeteor",
+  "name": "유성우",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eHugeMeteor.png"
+ },
+ {
+  "key": "eRgFlamethrower",
+  "name": "화염방사기",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eFlamethrower.png"
+ },
+ {
+  "key": "eRgBigBang",
+  "name": "빅뱅",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eBigBang.png"
+ },
+ {
+  "key": "eRgIronSkin",
+  "name": "철갑 피부",
+  "desc": "",
+  "type": "전투",
+  "grade": 2,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eIronSkin.png"
+ },
+ {
+  "key": "eRgAngerSwirl",
+  "name": "분노의 소용돌이",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eAngerSwirl.png"
+ },
+ {
+  "key": "eRgAbsolute",
+  "name": "절대자",
+  "desc": "",
+  "type": "전투",
+  "grade": 3,
+  "recipe": [],
+  "unique": false,
+  "event": false,
+  "story": false,
+  "showDic": false,
+  "icon": "img/rooms/eAbsolute.png"
+ },
+ {
+  "key": "eHazyHellstone",
+  "name": "희미한 마계의 조각",
+  "desc": "마계의 기운을 느끼고 강력한 용사들이 더 많이 침입해옵니다.",
+  "type": "기능",
+  "grade": 1,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHazyHellstone.png"
+ },
+ {
+  "key": "eHellStone",
+  "name": "마계의 결정",
+  "desc": "마계의 기운을 느끼고 강력한 용사들이 더 많이 침입해옵니다. 용사 처치 점수가 증가합니다.",
+  "type": "기능",
+  "grade": 5,
+  "recipe": [],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHellStone.png"
+ },
+ {
+  "key": "eHellGate",
+  "name": "마계 차원문",
+  "desc": "마계의 기운을 느끼고 강력한 용사들이 더 많이 침입해옵니다. 용사 처치 점수가 증가합니다. 마계의 힘 효과가 10% 증가합니다.",
+  "type": "기능",
+  "grade": 9,
+  "recipe": [
+   "eHellWall",
+   "eHellStone",
+   "eSecretLab"
+  ],
+  "unique": true,
+  "event": true,
+  "story": false,
+  "showDic": true,
+  "icon": "img/rooms/eHellGate.png"
+ }
+]
