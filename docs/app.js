@@ -824,7 +824,9 @@ function initSim() {
 
 /* ---------------- boot ---------------- */
 (async function main() {
-  const [fac, maps] = await Promise.all([fetch("data/facilities.json").then((r) => r.json()), fetch("data/maps.json").then((r) => r.json())]);
+  // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
+  const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
+  const [fac, maps] = await Promise.all([getJson("data/facilities.json"), getJson("data/maps.json")]);
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   for (const m of MAPS) M[m.key] = m;

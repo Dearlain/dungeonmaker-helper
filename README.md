@@ -29,6 +29,14 @@ APK 원본과 추출 결과물은 `_work/`에 두며 저장소에 올리지 않�
 6. 사이트 데이터 생성: `python tools/build_data.py` → `docs/data/*.json`, `docs/img/rooms/`
 7. `docs/index.html`의 데이터 버전 표기(`data-version`)를 새 버전으로 바꿉니다.
 
+## 배포 전
+
+`docs/app.js`나 `docs/style.css`를 고쳤다면 커밋 전에 실행합니다. 파일 내용에 맞춰 `index.html`의 `?v=` 버전을 바꿔, 브라우저가 예전 파일을 캐시로 쓰지 않게 합니다(GitHub Pages 캐시 10분).
+
+```
+python tools/stamp_assets.py
+```
+
 ## 로컬 미리보기
 
 ```
