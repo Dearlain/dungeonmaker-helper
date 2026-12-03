@@ -72,6 +72,16 @@
         <div id="materials"></div>
       </section>
     </div>
+
+    <section class="panel inv-panel">
+      <div class="panel-head">
+        <h2>보유 시설 <span class="total" id="inv-total"></span></h2>
+        <button type="button" id="inv-reset" hidden>전체 초기화</button>
+      </div>
+      <p class="hint">지금 가지고 있는 시설(인벤토리)을 입력하면 필요 재료에서 먼저 씁니다. 중간 단계 시설을 갖고 있으면 그 아래 재료는 빠져요. 모든 맵에 공통으로 적용돼요.</p>
+      <input id="inv-search" type="search" placeholder="보유 시설 추가: 이름 검색">
+      <div id="inventory"></div>
+    </section>
   </section>
 </main>
 

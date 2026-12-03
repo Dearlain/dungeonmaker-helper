@@ -7,8 +7,19 @@ const STORE_KEY = "dmh-v1";
 const PREFS_KEY = "dmh-prefs-v1";
 const RECENT_MAX = 12;
 
-/* 즐겨찾기 · 최근 본 시설 (브라우저에 저장) */
-const prefs = { favs: [], recent: [] };
+/* 즐겨찾기 · 최근 본 시설 · 보유 시설 (브라우저에 저장) */
+const prefs = { favs: [], recent: [], inv: {} };
+const invCount = (k) => prefs.inv[k] || 0;
+function setInv(k, n) {
+  n = Math.max(0, Math.min(999, n | 0));
+  if (n) prefs.inv[k] = n; else delete prefs.inv[k];
+  savePrefs();
+  renderInventory();
+  renderMaterials();
+  renderPalette();
+  renderDex();
+  if (dex.sel === k) updateInvCtl();
+}
 function savePrefs() { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (_) { /* blocked */ } }
 const isFav = (k) => prefs.favs.includes(k);
 function toggleFav(k) {
@@ -162,7 +173,7 @@ function renderDex() {
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
       <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
       <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
-      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div></div>`).join("")
+      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">보유 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
 }
 function updateFavBtn() {
@@ -178,11 +189,12 @@ function showDetail(key, scroll) {
   renderQuick();
   const f = F[key];
   $("#dex-detail").innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
-      <button type="button" id="dex-fav-btn" class="fav-btn" style="margin-top:8px"></button></div></div>
+      <div class="dex-ctl"><button type="button" id="dex-fav-btn" class="fav-btn"></button><span id="dex-inv" class="dex-inv"></span></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${recipeSections(key)}
     <p style="margin-top:18px"><button type="button" id="dex-to-sim">배치판에 놓기</button></p>`;
   updateFavBtn();
+  updateInvCtl();
   document.querySelectorAll("#dex-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.key === key));
   history.replaceState(null, "", "#f=" + key);
   if (scroll && window.innerWidth <= 1000) $("#dex-detail").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -202,6 +214,8 @@ function initDex() {
   $("#dex-quick").addEventListener("click", (e) => { const c = e.target.closest(".chipf"); if (c) showDetail(c.dataset.key, true); });
   $("#dex-detail").addEventListener("click", (e) => {
     if (e.target.id === "dex-fav-btn") return toggleFav(dex.sel);
+    const s = e.target.closest("[data-inv]");
+    if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
     const c = e.target.closest(".chipf");
     if (c) return showDetail(c.dataset.key);
     if (e.target.id === "dex-to-sim") { selectPalette(dex.sel); showTab("sim"); }
@@ -425,36 +439,84 @@ function renderCellPanel() {
        : '<p class="muted">아직 놓인 시설이 없습니다.</p>');
 }
 
+/* 필요 재료 계산. 보유 시설(prefs.inv)이 있으면 그 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
+   그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다. */
 function materialTotals() {
   const L = layout();
-  const placed = Object.entries(L.p).filter(([k]) => !L.own.includes(k)).map(([, v]) => v);
+  const placed = Object.entries(L.p).filter(([k]) => !L.own.includes(k)).map(([, v]) => v)
+    .sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 보유분을 쓴다
+  const stock = { ...prefs.inv };
+  const used = {};
+  const take = (k) => {
+    if (stock[k] > 0) { stock[k]--; used[k] = (used[k] || 0) + 1; return true; }
+    return false;
+  };
+  const hasInv = Object.keys(prefs.inv).length > 0;
+  const usedGroup = ["보유분에서 사용", used];
   if (sim.matMode === "base") {
     const t = {};
-    for (const k of placed) addCounts(t, leaves(k));
-    return { groups: [["필요한 기본 시설 (끝까지 전개)", t]] };
+    const need = (k) => {
+      if (take(k)) return;
+      if (F[k].recipe.length) for (const m of F[k].recipe) need(m);
+      else t[k] = (t[k] || 0) + 1;
+    };
+    for (const k of placed) need(k);
+    return { groups: [[hasInv ? "더 모아야 할 기본 시설 (보유분 제외)" : "필요한 기본 시설 (끝까지 전개)", t], usedGroup] };
   }
   const direct = {}, plain = {};
   for (const k of placed) {
-    if (F[k].recipe.length) for (const m of F[k].recipe) direct[m] = (direct[m] || 0) + 1;
+    if (take(k)) continue;
+    if (F[k].recipe.length) { for (const m of F[k].recipe) if (!take(m)) direct[m] = (direct[m] || 0) + 1; }
     else plain[k] = (plain[k] || 0) + 1;
   }
-  return { groups: [["특수 개조 재료 (한 단계)", direct], ["레시피 없는 시설 (그대로 필요)", plain]] };
+  return { groups: [["특수 개조 재료 (한 단계)", direct], ["레시피 없는 시설 (그대로 필요)", plain], usedGroup] };
+}
+
+/* 보유 시설 패널 */
+const invUi = { q: "" };
+function stepper(k) {
+  const n = invCount(k);
+  return `<span class="stepper"><button type="button" data-inv="${k}" data-d="-1" aria-label="${esc(F[k].name)} 하나 빼기" ${n ? "" : "disabled"}>−</button><span class="n">${n}</span><button type="button" data-inv="${k}" data-d="1" aria-label="${esc(F[k].name)} 하나 더하기">+</button></span>`;
+}
+function invRow(k) {
+  const f = F[k];
+  return `<div class="inv-row${invCount(k) ? " has" : ""}"><span class="chipf" data-key="${k}"><img src="${f.icon}" alt="">${esc(f.name)}</span>${stepper(k)}</div>`;
+}
+function renderInventory() {
+  const el = $("#inventory");
+  if (!el) return;
+  const owned = Object.keys(prefs.inv).map((k) => F[k]).sort(byGradeName).map((f) => f.key);
+  const total = owned.reduce((a, k) => a + invCount(k), 0);
+  $("#inv-total").textContent = owned.length ? `${owned.length}종 ${total}개` : "";
+  $("#inv-reset").hidden = !owned.length;
+  let h = owned.length ? `<div class="inv-list">${owned.map(invRow).join("")}</div>` : '<p class="muted">아직 입력한 보유 시설이 없어요. 아래에서 검색해 추가하세요.</p>';
+  if (invUi.q) {
+    const res = FAC.filter((f) => (f.showDic || invCount(f.key)) && matches(f, invUi.q) && !invCount(f.key)).sort(byGradeName).slice(0, 24);
+    h += `<h4 class="inv-sub">검색 결과</h4>` + (res.length ? `<div class="inv-list">${res.map((f) => invRow(f.key)).join("")}</div>` : '<p class="muted">없음</p>');
+  }
+  el.innerHTML = h;
+}
+function updateInvCtl() {
+  const el = $("#dex-inv");
+  if (el && dex.sel) el.innerHTML = `보유 ${stepper(dex.sel)}`;
 }
 function renderMaterials() {
   const { groups } = materialTotals();
-  let h = "";
+  const L = layout();
+  const placedN = Object.keys(L.p).length;
+  let need = "", usedH = "";
   for (const [title, obj] of groups) {
     const entries = sortedCounts(obj);
     if (!entries.length) continue;
     const total = entries.reduce((a, [, n]) => a + n, 0);
-    h += `<div class="mat-group"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
+    const html = `<div class="mat-group${title === "보유분에서 사용" ? " used" : ""}"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
+    if (title === "보유분에서 사용") usedH = html; else need += html;
   }
-  const L = layout();
+  let h;
+  if (!placedN) h = '<p class="muted">시설을 놓으면 필요한 재료가 자동으로 합산됩니다.</p>';
+  else h = (need || '<p class="good-msg">더 모아야 할 재료가 없어요. 바로 만들 수 있어요!</p>') + usedH;
   const owned = L.own.length;
-  if (!h) h = owned && Object.keys(L.p).length === owned
-    ? '<p class="muted">놓인 시설을 모두 보유 중이라 더 모을 재료가 없어요.</p>'
-    : '<p class="muted">시설을 놓으면 필요한 재료가 자동으로 합산됩니다.</p>';
-  if (owned) h = `<p class="hint">✓ 보유 표시한 시설 ${owned}개는 계산에서 뺐어요.</p>` + h;
+  if (owned) h = `<p class="hint">✓ 보유 표시한 칸 ${owned}개는 계산에서 뺐어요.</p>` + h;
   $("#materials").innerHTML = h;
 }
 
@@ -463,7 +525,7 @@ function renderPalette() {
   const fav = sim.palType === "★";
   const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
     .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("")
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">보유 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`
@@ -700,6 +762,19 @@ function initSim() {
   });
   new ResizeObserver(() => renderBoard()).observe($("#board-wrap"));
 
+  $("#inv-search").addEventListener("input", (e) => { invUi.q = e.target.value.trim(); renderInventory(); });
+  $("#inventory").addEventListener("click", (e) => {
+    const s = e.target.closest("[data-inv]");
+    if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
+    const c = e.target.closest(".chipf");
+    if (c) { showTab("dex"); showDetail(c.dataset.key); }
+  });
+  $("#inv-reset").addEventListener("click", () => {
+    if (!confirm("입력한 보유 시설을 모두 지울까요?")) return;
+    prefs.inv = {}; savePrefs(); renderInventory(); renderMaterials(); renderPalette();
+  });
+  renderInventory();
+
   if (matchMedia("(pointer: coarse)").matches) {
     $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르세요. 놓인 시설을 누르면 정보가 나오고, 모서리의 ×로 뺄 수 있어요.";
   } else {
@@ -726,6 +801,7 @@ function initSim() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
     if (p) {
+      for (const [k, n] of Object.entries(p.inv || {})) if (F[k] && n > 0) prefs.inv[k] = Math.min(999, n | 0);
       prefs.favs = (p.favs || []).filter((k) => F[k]);
       prefs.recent = (p.recent || []).filter((k) => F[k]).slice(0, RECENT_MAX);
     }
