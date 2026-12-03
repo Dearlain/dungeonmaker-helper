@@ -131,7 +131,8 @@ def full_grid(xs, ys):
 normal = maps[0]
 assert normal["key"] == "eNone"
 normal["name"] = "일반 (3×3)"
-normal5 = dict(normal, key="eNone5", name="일반 (5×5)", cells=full_grid(range(5), range(-2, 3)))
+# 상단부·하단부까지 넓히면 입구는 맨 위·가운데·맨 아래 줄 (사용자 확인, 2026-12)
+normal5 = dict(normal, key="eNone5", name="일반 (5×5)", cells=full_grid(range(5), range(-2, 3)), enter=[2, 0, -2])
 maps.insert(1, normal5)
 json.dump(maps, open(os.path.join(SITE, "data", "maps.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
