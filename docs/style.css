@@ -191,3 +191,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
   .board-wrap { padding: 10px 6px; }
   .sim-toolbar label.inline { margin-left: 0; }
 }
+
+/* 단계별 전체 */
+.mat-group.craft .craft-row { margin-bottom: 6px; }
+.mat-group.craft h4 { color: var(--accent); }

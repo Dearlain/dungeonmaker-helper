@@ -230,7 +230,7 @@ const SLOTS = { cur: "현재", goal: "목표" };
 const sim = {
   slot: "cur",
   boards: { cur: { map: "eNone", layouts: {} }, goal: { map: "eNone", layouts: {} } },
-  matMode: "base", selKey: null, selCell: null, palQ: "", palType: "전체",
+  matMode: "steps", selKey: null, selCell: null, palQ: "", palType: "전체",
 };
 // sim.map / sim.layouts = the board being viewed
 Object.defineProperty(sim, "map", { get: () => sim.boards[sim.slot].map, set: (v) => { sim.boards[sim.slot].map = v; } });
@@ -262,7 +262,7 @@ function roadOn(cells, a, b) {
   return A.road.includes(dir);
 }
 function save() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 2, slot: sim.slot, boards: sim.boards, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 3, slot: sim.slot, boards: sim.boards, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
 }
 
 /* geometry: column 0 = 마왕, 1..5 = x 4..0, 6 = 입구 ; row 0..4 = y 2..-2 */
@@ -469,25 +469,40 @@ function materialTotals() {
     for (const [k, n] of Object.entries(curStock)) if (n > 0) leftover[k] = n;
     return [[USED_CUR, usedCur], [USED_INV, usedInv], [LEFT_CUR, leftover]];
   };
-  if (sim.matMode === "base") {
-    const t = {};
-    const need = (k) => {
-      if (take(k)) return;
-      if (F[k].recipe.length) for (const m of F[k].recipe) need(m);
+  if (sim.matMode === "base" || sim.matMode === "steps") {
+    const t = {}, made = {};
+    const build = (k) => { // k를 새로 만든다 (보유분 없음)
+      if (F[k].recipe.length) { made[k] = (made[k] || 0) + 1; for (const m of F[k].recipe) need(m); }
       else t[k] = (t[k] || 0) + 1;
     };
-    for (const k of todo) {
-      if (F[k].recipe.length) for (const m of F[k].recipe) need(m);
-      else t[k] = (t[k] || 0) + 1;
-    }
-    return { groups: [[hasStock ? "더 모아야 할 기본 시설" : "필요한 기본 시설 (끝까지 전개)", t], ...tail()] };
+    const need = (k) => { if (!take(k)) build(k); };
+    for (const k of todo) build(k);
+    const leafTitle = hasStock ? "더 모아야 할 기본 시설" : "필요한 기본 시설 (끝까지 전개)";
+    if (sim.matMode === "base") return { groups: [[leafTitle, t, { kind: "leaf" }], ...tail()] };
+    // 단계별: 기본 시설 → 낮은 단계 개조부터 순서대로
+    const byStep = {};
+    for (const [k, n] of Object.entries(made)) (byStep[stepOf(k)] ||= {})[k] = n;
+    const steps = Object.keys(byStep).map(Number).sort((a, b) => a - b);
+    return {
+      groups: [
+        [`1단계 · ${hasStock ? "더 모아야 할 기본 시설" : "모을 기본 시설"}`, t, { kind: "leaf" }],
+        ...steps.map((s) => [`${s}단계 개조`, byStep[s], { kind: "craft" }]),
+        ...tail(),
+      ],
+    };
   }
   const direct = {}, plain = {};
   for (const k of todo) {
     if (F[k].recipe.length) { for (const m of F[k].recipe) if (!take(m)) direct[m] = (direct[m] || 0) + 1; }
     else plain[k] = (plain[k] || 0) + 1;
   }
-  return { groups: [["특수 개조 재료 (한 단계)", direct], ["레시피 없는 시설 (그대로 필요)", plain], ...tail()] };
+  return { groups: [["특수 개조 재료 (한 단계)", direct, { kind: "leaf" }], ["레시피 없는 시설 (그대로 필요)", plain, { kind: "leaf" }], ...tail()] };
+}
+// 단계: 기본 시설 = 1, 개조 시설 = 1 + 재료 중 가장 높은 단계
+const stepMemo = {};
+function stepOf(k) {
+  if (stepMemo[k]) return stepMemo[k];
+  return (stepMemo[k] = F[k].recipe.length ? 1 + Math.max(...F[k].recipe.map(stepOf)) : 1);
 }
 const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
 const INFO_GROUPS = new Set([USED_CUR, USED_INV, LEFT_CUR]);
@@ -524,18 +539,22 @@ function renderMaterials() {
   const { groups } = materialTotals();
   const L = layout();
   const placedN = Object.keys(L.p).length;
-  let need = "", usedH = "";
-  for (const [title, obj] of groups) {
+  let leafH = "", craftH = "", usedH = "";
+  for (const [title, obj, opt = {}] of groups) {
     const entries = sortedCounts(obj);
     if (!entries.length) continue;
     const total = entries.reduce((a, [, n]) => a + n, 0);
     const isUsed = INFO_GROUPS.has(title);
-    const html = `<div class="mat-group${isUsed ? " used" : ""}"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
-    if (isUsed) usedH += html; else need += html;
+    const body = opt.kind === "craft"
+      ? entries.map(([k, n]) => `<div class="recipe craft-row">${chip(k, n)}<span class="op">=</span>${F[k].recipe.map((m) => chip(m)).join('<span class="op">+</span>')}</div>`).join("")
+      : `<div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div>`;
+    const html = `<div class="mat-group${isUsed ? " used" : ""}${opt.kind === "craft" ? " craft" : ""}"><h4>${title} · 총 ${total}개</h4>${body}</div>`;
+    if (isUsed) usedH += html; else if (opt.kind === "craft") craftH += html; else leafH += html;
   }
   let h;
   if (!placedN) h = `<p class="muted">${sim.slot === "goal" ? "목표 배치를 놓으면 현재 던전과 비교해 더 필요한 재료를 계산해요." : "시설을 놓으면 필요한 재료가 자동으로 합산됩니다."}</p>`;
-  else h = (need || '<p class="good-msg">더 모아야 할 재료가 없어요. 바로 만들 수 있어요!</p>') + usedH;
+  else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
+  else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
   const intro = sim.slot === "goal"
     ? "목표 배치에 필요한 것에서 현재 던전에 이미 있는 시설을 빼고 계산했어요."
     : "현재 던전을 처음부터 만들 때 필요한 재료예요. 목표 탭에서 현재와 비교한 재료를 볼 수 있어요.";
@@ -836,8 +855,8 @@ function initSim() {
   try {
     const st = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
     if (st) {
-      sim.matMode = st.matMode === "direct" ? "direct" : "base";
-      if (st.v === 2 && st.boards) {
+      sim.matMode = ["steps", "base", "direct"].includes(st.matMode) && st.v === 3 ? st.matMode : "steps";
+      if (st.v >= 2 && st.boards) {
         for (const s of Object.keys(SLOTS)) {
           const b = st.boards[s];
           if (b && M[b.map]) sim.boards[s] = { map: b.map, layouts: b.layouts || {} };
