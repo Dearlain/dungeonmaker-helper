@@ -4,6 +4,25 @@
 const TYPES = ["전체", "전투", "함정", "기능", "성소"];
 const TOKEN_LABEL = { DMG: "피해량", BV: "수치", BV2: "수치2", BV3: "수치3", SOUL: "영혼", MAX_SOUL: "최대 영혼", SOULHARVEST: "영혼 수확" };
 const STORE_KEY = "dmh-v1";
+const PREFS_KEY = "dmh-prefs-v1";
+const RECENT_MAX = 12;
+
+/* 즐겨찾기 · 최근 본 시설 (브라우저에 저장) */
+const prefs = { favs: [], recent: [] };
+function savePrefs() { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (_) { /* blocked */ } }
+const isFav = (k) => prefs.favs.includes(k);
+function toggleFav(k) {
+  prefs.favs = isFav(k) ? prefs.favs.filter((x) => x !== k) : [...prefs.favs, k];
+  savePrefs();
+  toast(isFav(k) ? `★ ${F[k].name} 즐겨찾기에 추가` : `${F[k].name} 즐겨찾기 해제`);
+  renderDex();
+  updateFavBtn();
+  renderPalette();
+}
+function pushRecent(k) {
+  prefs.recent = [k, ...prefs.recent.filter((x) => x !== k)].slice(0, RECENT_MAX);
+  savePrefs();
+}
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -104,8 +123,8 @@ function toast(msg) {
   clearTimeout(toast._t);
   toast._t = setTimeout(() => t.classList.remove("show"), 2200);
 }
-function typeChips(el, onChange) {
-  el.innerHTML = TYPES.map((t, i) => `<button type="button" data-type="${t}" aria-pressed="${i === 0}">${t}</button>`).join("");
+function typeChips(el, onChange, types = TYPES) {
+  el.innerHTML = types.map((t, i) => `<button type="button" data-type="${t}" aria-pressed="${i === 0}">${t}</button>`).join("");
   el.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -124,22 +143,46 @@ function showTab(name) {
 }
 
 /* ================= 시설 도감 ================= */
-const dex = { q: "", type: "전체", recipeOnly: false, hidden: false, sel: null };
+const dex = { q: "", type: "전체", recipeOnly: false, hidden: false, favOnly: false, sel: null };
 
+function renderQuick() {
+  const row = (title, keys, cls) => keys.length
+    ? `<div class="quick-row ${cls}"><span class="quick-title">${title}</span>${keys.map((k) => chip(k)).join("")}</div>` : "";
+  const favs = prefs.favs.filter((k) => F[k]).map((k) => F[k]).sort(byGradeName).map((f) => f.key);
+  const recent = prefs.recent.filter((k) => F[k]);
+  $("#dex-quick").innerHTML =
+    (favs.length ? row("★ 즐겨찾기", favs, "fav") : '<div class="quick-row fav"><span class="quick-title">★ 즐겨찾기</span><span class="muted">카드의 ☆를 눌러 자주 보는 시설을 등록하세요.</span></div>') +
+    row("최근 본 시설", recent, "recent");
+}
 function renderDex() {
-  const list = FAC.filter((f) => (dex.hidden || f.showDic) && (dex.type === "전체" || f.type === dex.type) && (!dex.recipeOnly || f.recipe.length) && matches(f, dex.q)).sort(byGradeName);
+  renderQuick();
+  const list = FAC.filter((f) => (dex.hidden || f.showDic) && (dex.type === "전체" || f.type === dex.type) && (!dex.recipeOnly || f.recipe.length)
+    && (!dex.favOnly || isFav(f.key)) && matches(f, dex.q)).sort(byGradeName);
   $("#dex-count").textContent = `${list.length}개`;
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
-      <span class="gr">${f.grade}</span>${f.recipe.length ? '<span class="rc">레시피</span>' : ""}
-      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div></div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+      <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
+      <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
+      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div></div>`).join("")
+    || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
+}
+function updateFavBtn() {
+  const b = $("#dex-fav-btn");
+  if (!b) return;
+  const on = isFav(dex.sel);
+  b.textContent = on ? "★ 즐겨찾기됨" : "☆ 즐겨찾기";
+  b.setAttribute("aria-pressed", on);
 }
 function showDetail(key, scroll) {
   dex.sel = key;
+  pushRecent(key);
+  renderQuick();
   const f = F[key];
-  $("#dex-detail").innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}</div></div>
+  $("#dex-detail").innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
+      <button type="button" id="dex-fav-btn" class="fav-btn" style="margin-top:8px"></button></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${recipeSections(key)}
     <p style="margin-top:18px"><button type="button" id="dex-to-sim">배치판에 놓기</button></p>`;
+  updateFavBtn();
   document.querySelectorAll("#dex-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.key === key));
   history.replaceState(null, "", "#f=" + key);
   if (scroll && window.innerWidth <= 1000) $("#dex-detail").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -149,8 +192,16 @@ function initDex() {
   $("#dex-recipe-only").addEventListener("change", (e) => { dex.recipeOnly = e.target.checked; renderDex(); });
   $("#dex-hidden").addEventListener("change", (e) => { dex.hidden = e.target.checked; renderDex(); });
   typeChips($("#dex-types"), (t) => { dex.type = t; renderDex(); });
-  $("#dex-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showDetail(c.dataset.key, true); });
+  $("#dex-fav-only").addEventListener("change", (e) => { dex.favOnly = e.target.checked; renderDex(); });
+  $("#dex-grid").addEventListener("click", (e) => {
+    const s = e.target.closest("[data-star]");
+    if (s) return toggleFav(s.dataset.star);
+    const c = e.target.closest(".card");
+    if (c) showDetail(c.dataset.key, true);
+  });
+  $("#dex-quick").addEventListener("click", (e) => { const c = e.target.closest(".chipf"); if (c) showDetail(c.dataset.key, true); });
   $("#dex-detail").addEventListener("click", (e) => {
+    if (e.target.id === "dex-fav-btn") return toggleFav(dex.sel);
     const c = e.target.closest(".chipf");
     if (c) return showDetail(c.dataset.key);
     if (e.target.id === "dex-to-sim") { selectPalette(dex.sel); showTab("sim"); }
@@ -405,8 +456,11 @@ function renderMaterials() {
 
 /* palette */
 function renderPalette() {
-  const list = FAC.filter((f) => f.showDic && (sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ)).sort(byGradeName);
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("") || '<p class="muted">없음</p>';
+  const fav = sim.palType === "★";
+  const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
+    .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("")
+    || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`
                                    : '<span class="muted">놓을 시설을 고르세요</span>';
@@ -614,7 +668,7 @@ function initSim() {
   document.addEventListener("dragover", (e) => { if (!$("#tab-sim").hidden) e.preventDefault(); });
 
   $("#pal-search").addEventListener("input", (e) => { sim.palQ = e.target.value.trim(); renderPalette(); });
-  typeChips($("#pal-types"), (t) => { sim.palType = t; renderPalette(); });
+  typeChips($("#pal-types"), (t) => { sim.palType = t; renderPalette(); }, [...TYPES, "★"]);
   $("#pal-list").addEventListener("click", (e) => { const it = e.target.closest(".pal-item"); if (it) selectPalette(it.dataset.key); });
   $("#pal-list").addEventListener("dragstart", (e) => { const it = e.target.closest(".pal-item"); if (it) e.dataTransfer.setData("text/plain", "pal:" + it.dataset.key); });
   $("#pal-selected").addEventListener("click", (e) => { if (e.target.id === "pal-clear") selectPalette(sim.selKey); });
@@ -656,6 +710,14 @@ function initSim() {
   try {
     const st = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
     if (st && M[st.map]) { sim.map = st.map; sim.layouts = st.layouts || {}; sim.matMode = st.matMode === "direct" ? "direct" : "base"; }
+  } catch (_) { /* ignore corrupt storage */ }
+
+  try {
+    const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
+    if (p) {
+      prefs.favs = (p.favs || []).filter((k) => F[k]);
+      prefs.recent = (p.recent || []).filter((k) => F[k]).slice(0, RECENT_MAX);
+    }
   } catch (_) { /* ignore corrupt storage */ }
 
   let tab = "dex";

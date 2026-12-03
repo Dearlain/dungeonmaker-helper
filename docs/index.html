@@ -22,12 +22,16 @@
     <div class="filters">
       <input id="dex-search" type="search" placeholder="시설 이름 검색 (예: 발리스타, 화살)">
       <div class="chips" id="dex-types"></div>
+      <label><input type="checkbox" id="dex-fav-only"> ★ 즐겨찾기만</label>
       <label><input type="checkbox" id="dex-recipe-only"> 레시피 있는 시설만</label>
       <label><input type="checkbox" id="dex-hidden"> 도감 비표시 시설 포함</label>
       <span class="count" id="dex-count"></span>
     </div>
     <div class="dex-layout">
-      <div class="grid" id="dex-grid"></div>
+      <div>
+        <div class="quick" id="dex-quick"></div>
+        <div class="grid" id="dex-grid"></div>
+      </div>
       <aside class="detail" id="dex-detail"><p class="muted">시설을 누르면 레시피와 재료 트리가 여기에 나옵니다.</p></aside>
     </div>
   </section>
