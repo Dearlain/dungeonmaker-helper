@@ -317,7 +317,9 @@ function renderBoard() {
     }
     const key = L.p[k];
     const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
-    const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>` : '<span class="empty">+</span>';
+    const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>`
+      + (sim.selCell === k ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>` : "")
+      : '<span class="empty">+</span>';
     h += `<div class="${cls}" data-cell="${k}" style="${style}" ${key ? `draggable="true" title="${esc(F[key].name)}"` : ""}>${inner}</div>`;
   }
   h += `<div class="mawang" style="left:${g.mawang.left}px;top:${g.mawang.top}px;width:${C}px;height:${C}px">마왕</div>`;
@@ -591,6 +593,8 @@ function initSim() {
 
   const board = $("#board");
   board.addEventListener("click", (e) => {
+    const x = e.target.closest("[data-remove]");
+    if (x) return removeCell(x.dataset.remove);
     const c = e.target.closest(".cell");
     if (c) onCellClick(c.dataset.cell);
   });
@@ -656,6 +660,11 @@ function initSim() {
   });
   new ResizeObserver(() => renderBoard()).observe($("#board-wrap"));
 
+  if (matchMedia("(pointer: coarse)").matches) {
+    $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르세요. 놓인 시설을 누르면 정보가 나오고, 모서리의 ×로 뺄 수 있어요.";
+  } else {
+    $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르거나 끌어다 놓으세요. 놓인 시설을 누르면 정보와 ×(빼기)가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.";
+  }
   renderMapInfo();
   renderPalette();
 }

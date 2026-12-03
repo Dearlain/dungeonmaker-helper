@@ -111,7 +111,11 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .cell.locked::after { content: "✕"; color: rgba(231, 215, 181, .35); font-size: calc(var(--cell) * .45); }
 .cell.shrine { background: rgba(63, 127, 196, .22); border-color: var(--shrine); }
 .cell.filled { border-style: solid; background: rgba(255, 255, 255, .55); }
-.cell.sel { outline: 3px solid var(--accent); outline-offset: 2px; }
+.cell.sel { outline: 3px solid var(--accent); outline-offset: 2px; z-index: 3; }
+.cell-x { position: absolute; top: -12px; right: -12px; width: 28px; height: 28px; padding: 0; border-radius: 50%;
+  background: var(--red); border: 2px solid #fff; color: #fff; font-size: 18px; line-height: 1; font-weight: 700; z-index: 2;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.cell-x:hover { border-color: var(--accent); }
 .cell.drop { outline: 3px dashed var(--red); outline-offset: 2px; }
 .cell img { width: 74%; height: 74%; pointer-events: none; }
 .cell .nm { color: var(--ink); font-size: max(10px, calc(var(--cell) * .13)); font-weight: 700; line-height: 1.05; text-align: center; margin-top: 1px;
