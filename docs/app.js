@@ -265,15 +265,18 @@ function save() {
   try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 3, slot: sim.slot, boards: sim.boards, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
 }
 
-/* geometry: column 0 = 마왕, 1..5 = x 4..0, 6 = 입구 ; row 0..4 = y 2..-2 */
-function geom(C, G) {
+/* geometry: column 0 = 마왕, 1..cols = x (cols-1)..0, cols+1 = 입구 ; row 0..4 = y 2..-2
+   cols = 판의 가로 칸 수 (대부분 5, 일반 확장 맵은 6) */
+const gridCols = () => Math.max(5, ...M[sim.map].cells.map((c) => c.x + 1));
+const widthFactor = (cols) => (cols + 1) * 1.25 + 0.6; // board width / C, with G = C/4
+function geom(C, G, cols = gridCols()) {
   const colLeft = (col) => col * (C + G);
   return {
-    C, G,
-    cellPos: (x, y) => ({ left: colLeft(5 - x), top: (2 - y) * (C + G) }),
+    C, G, cols,
+    cellPos: (x, y) => ({ left: colLeft(cols - x), top: (2 - y) * (C + G) }),
     mawang: { left: 0, top: 2 * (C + G) },
-    gate: (y) => ({ left: colLeft(6), top: (2 - y) * (C + G) }),
-    width: colLeft(6) + C * 0.6,
+    gate: (y) => ({ left: colLeft(cols + 1), top: (2 - y) * (C + G) }),
+    width: colLeft(cols + 1) + C * 0.6,
     height: 5 * C + 4 * G,
   };
 }
@@ -317,8 +320,7 @@ function renderBoard() {
   const wrap = $("#board-wrap");
   const cs = getComputedStyle(wrap);
   const avail = wrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  // board width = 6*(C+G) + 0.6C with G = C/4  ->  8.1C
-  const C = Math.max(26, Math.min(96, Math.floor(avail / 8.1)));
+  const C = Math.max(24, Math.min(96, Math.floor(avail / widthFactor(gridCols()))));
   const G = Math.round(C * 0.25);
   const g = geom(C, G);
   const board = $("#board");
@@ -333,7 +335,7 @@ function renderBoard() {
     const r = s.rect;
     h += `<div class="road" style="left:${r.left}px;top:${r.top}px;width:${r.w}px;height:${r.h}px"></div>`;
   }
-  for (let y = 2; y >= -2; y--) for (let x = 4; x >= 0; x--) {
+  for (let y = 2; y >= -2; y--) for (let x = g.cols - 1; x >= 0; x--) {
     const k = ck(x, y);
     const p = g.cellPos(x, y);
     const c = cells[k];
@@ -661,7 +663,7 @@ async function exportImage() {
   const ox = pad, oy = pad + titleH;
   ctx.fillStyle = "#c0392b";
   for (const s of boardSegments(cells, g)) ctx.fillRect(ox + s.rect.left, oy + s.rect.top, s.rect.w, s.rect.h);
-  for (let y = 2; y >= -2; y--) for (let x = 4; x >= 0; x--) {
+  for (let y = 2; y >= -2; y--) for (let x = g.cols - 1; x >= 0; x--) {
     const k = ck(x, y), p = g.cellPos(x, y), X = ox + p.left, Y = oy + p.top, C = g.C;
     roundRect(ctx, X, Y, C, C, 10);
     if (!cells[k]) {

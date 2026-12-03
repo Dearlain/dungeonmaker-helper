@@ -61,7 +61,7 @@
  },
  {
   "key": "eNone5",
-  "name": "일반 (5×5)",
+  "name": "일반 (6×5)",
   "desc": "",
   "cells": [
    {
@@ -167,25 +167,50 @@
    {
     "x": 4,
     "y": -2,
-    "road": "TR"
+    "road": "TLR"
    },
    {
     "x": 4,
     "y": -1,
-    "road": "TBR"
+    "road": "TBLR"
    },
    {
     "x": 4,
     "y": 0,
-    "road": "TBR"
+    "road": "TBLR"
    },
    {
     "x": 4,
     "y": 1,
-    "road": "TBR"
+    "road": "TBLR"
    },
    {
     "x": 4,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 5,
+    "y": -2,
+    "road": "TR"
+   },
+   {
+    "x": 5,
+    "y": -1,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
     "y": 2,
     "road": "BR"
    }
