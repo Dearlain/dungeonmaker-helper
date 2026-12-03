@@ -116,6 +116,15 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
   background: var(--red); border: 2px solid #fff; color: #fff; font-size: 18px; line-height: 1; font-weight: 700; z-index: 2;
   display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
 .cell-x:hover { border-color: var(--accent); }
+.cell-own { position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%); z-index: 2; white-space: nowrap;
+  padding: 2px 8px; font-size: 12px; font-weight: 700; border-radius: 999px; background: #fff; color: #2e8b57; border: 2px solid #2e8b57;
+  box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.cell-own.on { background: #2e8b57; color: #fff; }
+.own-badge { position: absolute; top: 3px; right: 3px; width: 20px; height: 20px; border-radius: 50%; background: #2e8b57; color: #fff;
+  font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.cell.owned { border-color: #2e8b57; }
+.cell.sel .own-badge { display: none; }
+#cell-own[aria-pressed="true"] { background: #2e8b57; border-color: #2e8b57; color: #fff; }
 .cell.drop { outline: 3px dashed var(--red); outline-offset: 2px; }
 .cell img { width: 74%; height: 74%; pointer-events: none; }
 .cell .nm { color: var(--ink); font-size: max(10px, calc(var(--cell) * .13)); font-weight: 700; line-height: 1.05; text-align: center; margin-top: 1px;

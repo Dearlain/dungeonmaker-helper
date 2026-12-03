@@ -219,7 +219,16 @@ function layout() {
   // drop placements on cells this map doesn't have (e.g. saved by an older version)
   const valid = new Set(M[sim.map].cells.map((c) => ck(c.x, c.y)));
   for (const k of Object.keys(L.p)) if (!valid.has(k) || !F[L.p[k]]) delete L.p[k];
+  // own: cells whose facility is already built (excluded from material totals)
+  L.own = (L.own || []).filter((k) => L.p[k]);
   return L;
+}
+const isOwned = (k) => layout().own.includes(k);
+function toggleOwned(k) {
+  const L = layout();
+  if (!L.p[k]) return;
+  L.own = L.own.includes(k) ? L.own.filter((x) => x !== k) : [...L.own, k];
+  save(); renderBoard();
 }
 function mapCells() {
   const cells = {};
@@ -316,9 +325,14 @@ function renderBoard() {
       continue;
     }
     const key = L.p[k];
-    const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
+    const cls = ["cell", isShrine(x, y) ? "shrine" : "", key ? "filled" : "", key && L.own.includes(k) ? "owned" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
+    const own = key && L.own.includes(k);
     const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>`
-      + (sim.selCell === k ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>` : "")
+      + (own ? '<span class="own-badge" title="보유 중 (재료 계산 제외)">✓</span>' : "")
+      + (sim.selCell === k
+        ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>`
+          + `<button type="button" class="cell-own${own ? " on" : ""}" data-own="${k}" aria-pressed="${own}" aria-label="보유 표시">${own ? "✓ 보유" : "보유?"}</button>`
+        : "")
       : '<span class="empty">+</span>';
     h += `<div class="${cls}" data-cell="${k}" style="${style}" ${key ? `draggable="true" title="${esc(F[key].name)}"` : ""}>${inner}</div>`;
   }
@@ -350,7 +364,9 @@ function canPlace(key, cellK, ignoreCell) {
 function place(key, cellK) {
   const err = canPlace(key, cellK);
   if (err) return toast(err);
-  layout().p[cellK] = key;
+  const L = layout();
+  if (L.p[cellK] !== key) L.own = L.own.filter((x) => x !== cellK); // new facility: not built yet
+  L.p[cellK] = key;
   save(); renderBoard();
 }
 function moveCell(from, to) {
@@ -361,11 +377,18 @@ function moveCell(from, to) {
   if (e1) return toast(e1);
   if (b) L.p[from] = b; else delete L.p[from];
   L.p[to] = a;
+  // owned flags travel with their facility
+  const oa = L.own.includes(from), ob = L.own.includes(to);
+  L.own = L.own.filter((x) => x !== from && x !== to);
+  if (oa) L.own.push(to);
+  if (ob && b) L.own.push(from);
   if (sim.selCell === from) sim.selCell = to;
   save(); renderBoard();
 }
 function removeCell(k) {
-  delete layout().p[k];
+  const L = layout();
+  delete L.p[k];
+  L.own = L.own.filter((x) => x !== k);
   if (sim.selCell === k) sim.selCell = null;
   save(); renderBoard();
 }
@@ -385,7 +408,9 @@ function renderCellPanel() {
   const k = sim.selCell;
   if (k && L.p[k]) {
     const f = F[L.p[k]];
-    el.innerHTML = `<div class="panel-head"><h2>선택한 칸</h2><div><button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
+    const own = isOwned(k);
+    el.innerHTML = `<div class="panel-head"><h2>선택한 칸</h2><div><button type="button" id="cell-own" aria-pressed="${own}">${own ? "✓ 보유 중" : "보유 표시"}</button> <button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
+      <p class="hint">${own ? "이미 만든 시설로 표시되어 필요 재료 합산에서 빠져 있어요." : "이미 만든 시설이면 \"보유 표시\"를 눌러 필요 재료 합산에서 빼세요."}</p>
       <div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>
       <div class="desc">${renderDesc(f.desc)}</div>${recipeSections(f.key)}`;
     return;
@@ -394,14 +419,15 @@ function renderCellPanel() {
   for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
   const n = Object.values(counts).reduce((a, b) => a + b, 0);
   const open = Object.keys(mapCells()).length;
-  el.innerHTML = `<div class="panel-head"><h2>배치된 시설</h2><span class="total">${n} / ${open}칸</span></div>` +
+  const owned = L.own.length;
+  el.innerHTML = `<div class="panel-head"><h2>배치된 시설</h2><span class="total">${n} / ${open}칸${owned ? ` · 보유 ${owned}` : ""}</span></div>` +
     (n ? `<div class="mat-list">${sortedCounts(counts).map(([kk, c]) => chip(kk, c)).join("")}</div><p class="hint">칸에 놓인 시설을 누르면 레시피와 재료 트리를 볼 수 있어요.</p>`
        : '<p class="muted">아직 놓인 시설이 없습니다.</p>');
 }
 
 function materialTotals() {
   const L = layout();
-  const placed = Object.values(L.p);
+  const placed = Object.entries(L.p).filter(([k]) => !L.own.includes(k)).map(([, v]) => v);
   if (sim.matMode === "base") {
     const t = {};
     for (const k of placed) addCounts(t, leaves(k));
@@ -423,7 +449,13 @@ function renderMaterials() {
     const total = entries.reduce((a, [, n]) => a + n, 0);
     h += `<div class="mat-group"><h4>${title} · 총 ${total}개</h4><div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div></div>`;
   }
-  $("#materials").innerHTML = h || '<p class="muted">시설을 놓으면 필요한 재료가 자동으로 합산됩니다.</p>';
+  const L = layout();
+  const owned = L.own.length;
+  if (!h) h = owned && Object.keys(L.p).length === owned
+    ? '<p class="muted">놓인 시설을 모두 보유 중이라 더 모을 재료가 없어요.</p>'
+    : '<p class="muted">시설을 놓으면 필요한 재료가 자동으로 합산됩니다.</p>';
+  if (owned) h = `<p class="hint">✓ 보유 표시한 시설 ${owned}개는 계산에서 뺐어요.</p>` + h;
+  $("#materials").innerHTML = h;
 }
 
 /* palette */
@@ -447,7 +479,7 @@ function selectPalette(key) {
 /* share / restore */
 function encodeState() {
   const L = layout();
-  const data = { m: sim.map, p: L.p };
+  const data = { m: sim.map, p: L.p, o: L.own };
   return btoa(unescape(encodeURIComponent(JSON.stringify(data)))).replace(/=+$/, "");
 }
 function decodeState(s) {
@@ -457,7 +489,7 @@ function decodeState(s) {
     const p = {};
     for (const [k, v] of Object.entries(d.p || {})) if (F[v] && /^-?\d+,-?\d+$/.test(k)) p[k] = v;
     sim.map = d.m;
-    sim.layouts[d.m] = { p };
+    sim.layouts[d.m] = { p, own: Array.isArray(d.o) ? d.o.filter((k) => p[k]) : [] };
     return true;
   } catch (_) { return false; }
 }
@@ -489,7 +521,7 @@ async function exportImage() {
   if (withList) {
     const counts = {};
     for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
-    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개` });
+    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개${L.own.length ? ` (✓ 보유 ${L.own.length}개는 재료에서 제외)` : ""}` });
     for (const [k, n] of sortedCounts(counts)) listLines.push({ k, n });
     for (const [title, o] of groups) {
       const e = sortedCounts(o);
@@ -536,6 +568,11 @@ async function exportImage() {
       while (ctx.measureText(name).width > C - 6 && name.length > 1) name = name.slice(0, -1);
       if (name !== F[key].name) name = name.slice(0, -1) + "…";
       ctx.fillText(name, X + C / 2, Y + C - 11);
+      if (L.own.includes(k)) {
+        ctx.beginPath(); ctx.arc(X + C - 14, Y + 14, 12, 0, Math.PI * 2);
+        ctx.fillStyle = "#2e8b57"; ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.font = font(15); ctx.fillText("✓", X + C - 14, Y + 15);
+      }
       ctx.textAlign = "left";
     } else if (shrine) {
       ctx.fillStyle = "#3f7fc4"; ctx.font = font(26); ctx.textAlign = "center"; ctx.fillText("◇", X + C / 2, Y + C / 2); ctx.textAlign = "left";
@@ -581,7 +618,7 @@ function initSim() {
   $("#btn-clear").addEventListener("click", () => {
     if (!Object.keys(layout().p).length) return;
     if (!confirm("이 맵에 놓인 시설을 모두 지울까요?")) return;
-    layout().p = {}; sim.selCell = null; save(); renderBoard();
+    const L = layout(); L.p = {}; L.own = []; sim.selCell = null; save(); renderBoard();
   });
   $("#btn-share").addEventListener("click", async () => {
     const url = location.href.split("#")[0] + "#s=" + encodeState();
@@ -595,6 +632,8 @@ function initSim() {
   board.addEventListener("click", (e) => {
     const x = e.target.closest("[data-remove]");
     if (x) return removeCell(x.dataset.remove);
+    const o = e.target.closest("[data-own]");
+    if (o) return toggleOwned(o.dataset.own);
     const c = e.target.closest(".cell");
     if (c) onCellClick(c.dataset.cell);
   });
@@ -641,6 +680,7 @@ function initSim() {
 
   $("#cell-panel").addEventListener("click", (e) => {
     if (e.target.id === "cell-remove") return removeCell(sim.selCell);
+    if (e.target.id === "cell-own") return toggleOwned(sim.selCell);
     if (e.target.id === "cell-dex") { const k = layout().p[sim.selCell]; showTab("dex"); return showDetail(k); }
     const c = e.target.closest(".chipf");
     if (c) { showTab("dex"); showDetail(c.dataset.key); }
