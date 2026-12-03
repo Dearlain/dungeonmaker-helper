@@ -74,6 +74,15 @@ for f in out:
     for m in f["recipe"]:
         assert m in keys, (f["key"], m)
 
+# 스토리 전용 시설 (eSTAltar* "제단 1~4단계", 레시피 없음)은 일반 제단의 복제라 데이터에서 뺀다 (사용자 결정).
+# 예전에 저장된 배치·보관 목록은 app.js의 ALIAS가 일반 시설 키로 바꿔 준다.
+story = [f for f in out if f["story"]]
+used = {m for f in out for m in f["recipe"]}
+assert not any(f["key"] in used for f in story), "story facility used in a recipe"
+out = [f for f in out if not f["story"]]
+sys.stdout.reconfigure(encoding="utf-8")
+print("dropped story facilities:", [f["key"] for f in story])
+
 os.makedirs(os.path.join(SITE, "data"), exist_ok=True)
 json.dump(out, open(os.path.join(SITE, "data", "facilities.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

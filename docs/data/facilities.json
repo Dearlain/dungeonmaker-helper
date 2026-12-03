@@ -2483,58 +2483,6 @@
   "icon": "img/rooms/ePrisonFear3.png"
  },
  {
-  "key": "eSTAltar",
-  "name": "제단 1단계",
-  "desc": "던전 전체에서 적이 사망 시 20%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
-  "type": "기능",
-  "grade": 0,
-  "recipe": [],
-  "unique": true,
-  "event": false,
-  "story": true,
-  "showDic": true,
-  "icon": "img/rooms/eSTAltar.png"
- },
- {
-  "key": "eSTAltarUpg1",
-  "name": "제단 2단계",
-  "desc": "던전 전체에서 적이 사망 시 30%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
-  "type": "기능",
-  "grade": 1,
-  "recipe": [],
-  "unique": true,
-  "event": false,
-  "story": true,
-  "showDic": true,
-  "icon": "img/rooms/eSTAltarUpg1.png"
- },
- {
-  "key": "eSTAltarUpg2",
-  "name": "제단 3단계",
-  "desc": "던전 전체에서 적이 사망 시 40%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
-  "type": "기능",
-  "grade": 2,
-  "recipe": [],
-  "unique": true,
-  "event": false,
-  "story": true,
-  "showDic": true,
-  "icon": "img/rooms/eSTAltarUpg2.png"
- },
- {
-  "key": "eSTAltarUpg3",
-  "name": "제단 4단계",
-  "desc": "던전 전체에서 적이 사망 시 50%의 확률로 {SOUL}을 1 획득합니다. 최대 {MAX_SOUL}의 {SOUL}을 저장 할 수 있습니다.",
-  "type": "기능",
-  "grade": 3,
-  "recipe": [],
-  "unique": true,
-  "event": false,
-  "story": true,
-  "showDic": true,
-  "icon": "img/rooms/eSTAltarUpg3.png"
- },
- {
   "key": "eAltarUpg4",
   "name": "제단 5단계",
   "desc": "{SOULHARVEST} 1. {SOUL} 저장량 : {MAX_SOUL}.",

@@ -35,6 +35,10 @@ function pushRecent(k) {
   savePrefs();
 }
 
+/* 스토리 전용 복제 시설은 데이터에서 뺐다: 예전에 저장된 키는 일반 제단으로 바꿔 읽는다 */
+const ALIAS = { eSTAltar: "eAltar", eSTAltarUpg1: "eAltarUpg1", eSTAltarUpg2: "eAltarUpg2", eSTAltarUpg3: "eAltarUpg3" };
+const canon = (k) => ALIAS[k] || k;
+
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -243,7 +247,10 @@ function boardLayout(slot) {
   const L = (b.layouts[b.map] ||= { p: {} });
   // drop placements on cells this map doesn't have (e.g. saved by an older version)
   const valid = new Set(M[b.map].cells.map((c) => ck(c.x, c.y)));
-  for (const k of Object.keys(L.p)) if (!valid.has(k) || !F[L.p[k]]) delete L.p[k];
+  for (const k of Object.keys(L.p)) {
+    L.p[k] = canon(L.p[k]);
+    if (!valid.has(k) || !F[L.p[k]]) delete L.p[k];
+  }
   delete L.own; // per-cell "보유" flag from an older version, replaced by the 현재 board
   return L;
 }
@@ -598,7 +605,7 @@ function decodeState(s) {
     const load = (slot, b) => {
       if (!b || !M[b.m]) return false;
       const p = {};
-      for (const [k, v] of Object.entries(b.p || {})) if (F[v] && /^-?\d+,-?\d+$/.test(k)) p[k] = v;
+      for (const [k, v] of Object.entries(b.p || {})) if (F[canon(v)] && /^-?\d+,-?\d+$/.test(k)) p[k] = canon(v);
       sim.boards[slot].map = b.m;
       sim.boards[slot].layouts[b.m] = { p };
       return true;
@@ -881,9 +888,13 @@ function initSim() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
     if (p) {
-      for (const [k, n] of Object.entries(p.inv || {})) if (F[k] && n > 0) prefs.inv[k] = Math.min(999, n | 0);
-      prefs.favs = (p.favs || []).filter((k) => F[k]);
-      prefs.recent = (p.recent || []).filter((k) => F[k]).slice(0, RECENT_MAX);
+      for (const [k0, n] of Object.entries(p.inv || {})) {
+        const k = canon(k0);
+        if (F[k] && n > 0) prefs.inv[k] = Math.min(999, (prefs.inv[k] || 0) + (n | 0));
+      }
+      prefs.favs = [...new Set((p.favs || []).map(canon))].filter((k) => F[k]);
+      prefs.recent = [...new Set((p.recent || []).map(canon))].filter((k) => F[k]).slice(0, RECENT_MAX);
+      savePrefs(); // write back renamed (alias) keys
     }
   } catch (_) { /* ignore corrupt storage */ }
 
@@ -894,6 +905,6 @@ function initSim() {
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
   initDex();
   initSim();
-  if (hash.startsWith("f=") && F[hash.slice(2)]) showDetail(hash.slice(2));
+  if (hash.startsWith("f=") && F[canon(hash.slice(2))]) showDetail(canon(hash.slice(2)));
   showTab(tab);
 })();
