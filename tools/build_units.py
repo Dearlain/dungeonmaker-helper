@@ -363,7 +363,7 @@ def build(WORK, SITE, facility_keys):
         by_start[e["StartEvent"]].append(e)
 
     def path_to(st, target):
-        """시작 노드에서 target 노드까지 고르는 선택지 이름들 (BFS)"""
+        """시작 노드에서 target 노드까지 거치는 (노드 행, 선택지 번호) 목록 (BFS)"""
         rows = {e["Key"]: e for e in by_start[st]}
         prev, queue = {st: None}, [st]
         while queue:
@@ -376,13 +376,23 @@ def build(WORK, SITE, facility_keys):
             for i, sd in (("01", "SubDIst01"), ("02", "SubDist02"), ("03", "SubDist03")):
                 for nxt in e[sd].split("/"):
                     if nxt in rows and nxt not in prev:
-                        prev[nxt] = (k, cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip("."))
+                        prev[nxt] = (k, i)
                         queue.append(nxt)
-        labels, k = [], target
+        steps, k = [], target
         while prev.get(k):
-            k, lab = prev[k]
-            labels.append(lab)
-        return labels[::-1]
+            k, i = prev[k]
+            steps.append((rows[k], i))
+        return steps[::-1]
+
+    def route(e, i, how, extra):
+        """경로의 선택지 이름, 그리고 지나는 모든 선택지의 결과·조건을 모은다 (중간에 바치는 대가도 보이게)"""
+        steps = path_to(e["StartEvent"], e["Key"]) + [(e, i)]
+        r = {"ev": e["StartEvent"], "how": how, **extra, "path": [], "cond": [], "eff": []}
+        for row, j in steps:
+            r["path"].append(cmd_ko.get(row["Dist" + j], row["Dist" + j]).rstrip("."))
+            r["cond"] += [c for c in terms(row["CmdTerms" + j]) if c not in r["cond"]]
+            r["eff"] += effects(row["Cmd" + j])[0]
+        return r
 
     mon_get, room_get = defaultdict(list), defaultdict(list)
     for e in ev_rows:
@@ -402,10 +412,7 @@ def build(WORK, SITE, facility_keys):
                     extra = {"book": book_ko.get(a[0], a[0])}
                 if target is None:
                     continue
-                st = e["StartEvent"]
-                target.append({"ev": st, "how": how, **extra,
-                               "path": path_to(st, e["Key"]) + [cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip(".")],
-                               "cond": terms(e["CmdTerms" + i]), "eff": effects(e["Cmd" + i])[0]})
+                target.append(route(e, i, how, extra))
     # 게임 데이터에 없는 획득 방법 (게임 코드 안의 규칙) — 출처를 밝혀 둔다
     TREE_SRC = "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
     TREE_TIP = " 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다."
@@ -418,6 +425,11 @@ def build(WORK, SITE, facility_keys):
     for k, (note, src) in MANUAL_ROOM.items():
         if k in facility_keys:
             room_get[k].append({"note": note, "src": src})
+    LORD_NOTE = ("합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. "
+                 "정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).")
+    for i in range(163, 168):
+        if i in ids:
+            mon_get[i].append({"note": LORD_NOTE, "src": "나무위키 (게임 데이터에는 없음)"})
     for m in mons:
         if m["id"] in mon_get:
             m["get"] = mon_get[m["id"]]
