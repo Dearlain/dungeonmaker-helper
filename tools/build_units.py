@@ -406,6 +406,14 @@ def build(WORK, SITE, facility_keys):
                 target.append({"ev": st, "how": how, **extra,
                                "path": path_to(st, e["Key"]) + [cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip(".")],
                                "cond": terms(e["CmdTerms" + i]), "eff": effects(e["Cmd" + i])[0]})
+    # 게임 데이터에 없는 획득 방법 (게임 코드 안의 규칙) — 출처를 밝혀 둔다
+    MANUAL_ROOM = {
+        "eWorldTree": "{{room:eWorldSeedling}}을(를) 던전에 둔 채 100일 이상(비전투일 포함) 용사가 묘목 방에 들어오지 않게 하면 세계수로 자랍니다.",
+        "eWorldSeedling": "용사가 들어오지 않게 100일 이상(비전투일 포함) 지키면 {{room:eWorldTree}}(으)로 자랍니다.",
+    }
+    for k, note in MANUAL_ROOM.items():
+        if k in facility_keys:
+            room_get[k].append({"note": note, "src": "커뮤니티 정보 (게임 데이터에는 없음)"})
     for m in mons:
         if m["id"] in mon_get:
             m["get"] = mon_get[m["id"]]

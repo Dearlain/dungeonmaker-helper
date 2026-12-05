@@ -122,7 +122,7 @@ function recipeSections(key) {
       h += `<h3>기본 시설 합계 (${total}개)</h3><div class="mat-list">${sortedCounts(lv).map(([k, n]) => chip(k, n)).join("")}</div>`;
     }
   } else {
-    h += `<h3>레시피</h3><p class="muted">레시피 없음 (기본 시설)</p>`;
+    h += `<h3>레시피</h3><p class="muted">${F[key].event ? "레시피 없음 (이벤트로 획득 — 위 획득 방법 참고)" : "레시피 없음 (기본 시설)"}</p>`;
   }
   const used = USED_IN[key] || [];
   if (used.length) {
@@ -263,6 +263,7 @@ let ROOM_GET = {};
 function howToGet(routes, name) {
   if (!routes || !routes.length) return "";
   const rows = routes.map((r) => {
+    if (r.note) return `<div class="how"><div>${rich(r.note)}</div><div class="muted small">${esc(r.src || "")}</div></div>`;
     const e = EV[r.ev];
     const path = [evChip(r.ev) || esc(r.ev), ...r.path.map((p) => `<span class="step">${esc(p)}</span>`)].join('<span class="op">›</span>');
     let h = `<div class="how"><div class="how-path">${path}</div>`;
