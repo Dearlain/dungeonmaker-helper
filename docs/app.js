@@ -737,6 +737,11 @@ function onCellClick(k) {
 
 function renderCellPanel() {
   const el = $("#cell-panel");
+  // 현재 던전은 이미 만들어 놓은 시설이라 레시피·재료를 다시 볼 일이 없다 → 패널 자체를 숨김
+  const hideCur = sim.slot === "cur";
+  el.hidden = hideCur;
+  el.parentElement.classList.toggle("solo", hideCur);
+  if (hideCur) { el.innerHTML = ""; return; }
   const L = layout();
   const k = sim.selCell;
   if (k && L.p[k]) {
