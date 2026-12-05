@@ -610,8 +610,6 @@ function renderMapInfo() {
 
 function canPlace(key, cellK, ignoreCell) {
   const f = F[key];
-  const [x, y] = parseCk(cellK);
-  if (isShrine(x, y) && (f.type === "전투" || f.type === "함정")) return "신단 칸에는 전투·함정 시설을 놓을 수 없어요.";
   if (f.unique) {
     const L = layout();
     for (const [k, v] of Object.entries(L.p)) if (v === key && k !== cellK && k !== ignoreCell) return `${f.name}은(는) 고유 시설이라 하나만 놓을 수 있어요.`;
