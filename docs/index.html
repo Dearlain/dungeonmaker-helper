@@ -11,8 +11,8 @@
 <header class="top">
   <h1>던전메이커 헬퍼 <small>비공식</small></h1>
   <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="sim" aria-selected="false">배치 시뮬레이터</button>
-    <button role="tab" data-tab="dex" aria-selected="true">시설 도감</button>
+    <button role="tab" data-tab="sim" aria-selected="true">배치 시뮬레이터</button>
+    <button role="tab" data-tab="dex" aria-selected="false">시설 도감</button>
     <button role="tab" data-tab="mon" aria-selected="false">몬스터 도감</button>
     <button role="tab" data-tab="ev" aria-selected="false">이벤트</button>
   </nav>
@@ -20,7 +20,7 @@
 
 <main>
   <!-- ================= 시설 도감 ================= -->
-  <section id="tab-dex" class="tab">
+  <section id="tab-dex" class="tab" hidden>
     <div class="filters">
       <input id="dex-search" type="search" placeholder="시설 이름 검색 (예: 발리스타, 화살)">
       <div class="chips" id="dex-types"></div>
@@ -67,7 +67,7 @@
   </section>
 
   <!-- ================= 배치 시뮬레이터 ================= -->
-  <section id="tab-sim" class="tab" hidden>
+  <section id="tab-sim" class="tab">
     <div class="sim-toolbar">
       <div class="seg slot-tabs" id="slot-tabs" role="group" aria-label="던전 선택">
         <button type="button" data-slot="cur" aria-pressed="true">현재 던전</button>
@@ -127,6 +127,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=cc6c89380e"></script>
+<script src="app.js?v=18381960c5"></script>
 </body>
 </html>

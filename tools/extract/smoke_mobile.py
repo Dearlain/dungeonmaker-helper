@@ -13,7 +13,7 @@ with sync_playwright() as p:
     ctx = b.new_context(**p.devices["iPhone 13"])
     pg = ctx.new_page()
     pg.on("pageerror", lambda e: errors.append(str(e)))
-    pg.goto("http://127.0.0.1:8767/"); pg.wait_for_selector(".card")
+    pg.goto("http://127.0.0.1:8767/"); pg.wait_for_selector(".card", state="attached")
     pg.tap("button[data-tab=sim]"); pg.wait_for_timeout(200)
     pg.fill("#pal-search", "발리스타"); pg.wait_for_timeout(100)
     pg.tap(".pal-item")

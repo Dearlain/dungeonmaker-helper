@@ -22,7 +22,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome")
     pg = b.new_page(viewport={"width": 1400, "height": 1000})
     pg.on("pageerror", lambda e: errors.append(str(e)))
-    pg.goto(URL); pg.wait_for_selector("#dex-grid .card")
+    pg.goto(URL); pg.wait_for_selector("#dex-grid .card", state="attached")
 
     # 몬스터 도감
     pg.click("button[data-tab=mon]")
@@ -74,7 +74,7 @@ with sync_playwright() as p:
     ctx = b.new_context(**p.devices["iPhone 13"])
     m = ctx.new_page()
     m.on("pageerror", lambda e: errors.append(str(e)))
-    m.goto(URL); m.wait_for_selector("#dex-grid .card")
+    m.goto(URL); m.wait_for_selector("#dex-grid .card", state="attached")
     m.screenshot(path=os.path.join(out, "u3-mobile-top.png"))
     m.tap("button[data-tab=ev]")
     m.tap("#ev-list .ev-row >> nth=0"); m.wait_for_timeout(600)

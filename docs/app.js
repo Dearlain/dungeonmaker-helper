@@ -1119,7 +1119,7 @@ function initSim() {
     }
   } catch (_) { /* ignore corrupt storage */ }
 
-  let tab = "dex";
+  let tab = "sim"; // 처음 열면 배치 시뮬레이터 (사용자 요청)
   const hash = location.hash.slice(1);
   if (hash.startsWith("s=") && decodeState(hash.slice(2))) { tab = "sim"; save(); }
 
@@ -1128,7 +1128,7 @@ function initSim() {
   initSim();
   initMon();
   initEv();
-  if (hash.startsWith("f=") && F[canon(hash.slice(2))]) showDetail(canon(hash.slice(2)));
+  if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }
   showTab(tab);

@@ -19,10 +19,10 @@ with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome")
     pg = b.new_page(viewport={"width": 1400, "height": 1300})
     pg.on("pageerror", lambda e: errors.append(str(e)))
-    pg.goto("http://127.0.0.1:8772/"); pg.wait_for_selector(".card")
+    pg.goto("http://127.0.0.1:8772/"); pg.wait_for_selector(".card", state="attached")
     pg.evaluate("([s, p]) => { localStorage.setItem('dmh-v1', s); localStorage.setItem('dmh-prefs-v1', p); }",
                 [json.dumps(state), json.dumps(prefs)])
-    pg.reload(); pg.wait_for_selector(".card")
+    pg.reload(); pg.wait_for_selector(".card", state="attached")
     pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
     mats = pg.inner_text("#materials").replace("\n", " ")
     print("materials:", mats)

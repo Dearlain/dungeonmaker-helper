@@ -28,7 +28,7 @@ with sync_playwright() as p:
     ctx.grant_permissions(["clipboard-read", "clipboard-write"])
     pg = ctx.new_page()
     pg.on("pageerror", lambda e: errors.append(str(e)))
-    pg.goto("http://127.0.0.1:8770/"); pg.wait_for_selector(".card")
+    pg.goto("http://127.0.0.1:8770/"); pg.wait_for_selector(".card", state="attached")
     pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
     # 현재: 혼돈의 화살, 발리스타, 화살
     put(pg, "혼돈의 화살", "0,0"); put(pg, "발리스타", "1,0"); put(pg, "화살", "2,1")
@@ -49,7 +49,7 @@ with sync_playwright() as p:
     pg2.goto(url); pg2.wait_for_selector(".cell")
     print("link slot:", pg2.get_attribute("#tab-sim", "data-slot"), "| link goal:", mats(pg2))
     # reload keeps both
-    pg.goto("http://127.0.0.1:8770/"); pg.wait_for_selector(".card"); pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
+    pg.goto("http://127.0.0.1:8770/"); pg.wait_for_selector(".card", state="attached"); pg.click("button[data-tab=sim]"); pg.wait_for_timeout(200)
     pg.click('#slot-tabs button[data-slot="cur"]')
     print("cur filled after reload:", pg.locator(".cell.filled").count())
     b.close()
