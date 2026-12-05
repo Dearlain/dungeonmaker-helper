@@ -749,13 +749,16 @@ function onCellClick(k) {
 
 /* 현재·목표 던전이 같은 맵이면 같은 칸끼리 짝지어 볼 수 있다 */
 const sameMap = () => sim.boards.cur.map === sim.boards.goal.map;
-function goalCellHtml(gk, curKey) {
+function goalCellHtml(gk, curKey, cellK) {
   const f = F[gk];
+  const st = ownedStock(cellK);
+  const movable = curKey !== gk && (st.cur[gk] > 0 ? "현재 던전의 다른 칸" : st.inv[gk] > 0 ? "보관 중인 시설" : "");
   const cur = curKey && curKey !== gk
     ? `<p class="cell-now">현재 이 칸: ${chip(curKey)}${inTree(gk, curKey) ? ' <span class="good">→ 목표 시설의 재료로 쓸 수 있어요</span>' : ""}</p>` : "";
   const head = `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`;
   if (curKey === gk) return head + '<p class="good-msg">이 칸은 이미 목표 시설이 놓여 있어요.</p>';
-  return head + cur + targetSections(gk)
+  if (movable) return head + cur + `<p class="good-msg">${movable}에 이미 있어요. 만들 필요 없이 옮기기만 하면 돼요.</p>`;
+  return head + cur + targetSections(gk, cellK)
     + `<details class="cell-desc"><summary>시설 설명</summary><div class="desc">${renderDesc(f.desc)}</div></details>`;
 }
 function inTree(top, k) { return F[top].recipe.some((m) => m === k || inTree(m, k)); }
@@ -773,7 +776,7 @@ function renderCellPanel() {
     const curKey = layout().p[k];
     el.innerHTML = `<div class="panel-head"><h2>이 칸의 목표 시설</h2><div>${gk ? dexBtn(gk) : ""}</div></div>` + (
       !sameMap() ? '<p class="muted">목표 던전이 다른 맵이라 칸을 맞춰 볼 수 없어요. 목표 던전의 맵을 현재 던전과 같게 하면 칸별로 볼 수 있어요.</p>'
-      : gk ? goalCellHtml(gk, curKey)
+      : gk ? goalCellHtml(gk, curKey, k)
       : '<p class="muted">목표 던전의 이 칸에는 아무 시설도 없어요.</p>');
     return;
   }
@@ -782,7 +785,7 @@ function renderCellPanel() {
   const L = layout();
   if (k && L.p[k]) {
     const curKey = sameMap() ? boardLayout("cur").p[k] : null;
-    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> ${dexBtn(L.p[k])}</div></div>` + goalCellHtml(L.p[k], curKey);
+    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> ${dexBtn(L.p[k])}</div></div>` + goalCellHtml(L.p[k], curKey, k);
     return;
   }
   const counts = {};
@@ -861,19 +864,38 @@ function stepOf(k) {
   return (stepMemo[k] = F[k].recipe.length ? 1 + Math.max(...F[k].recipe.map(stepOf)) : 1);
 }
 /* 배치도에서 고른 시설 하나: 레시피 → 재료 트리 → 처음부터 만들 때 총 재료 (1단계 / 중간 단계 / 최종 바로 이전) */
-function targetSections(key) {
+/* 이 칸(cellK)의 목표 시설을 만들 때 쓸 수 있는 보유 시설.
+   현재 던전 + 보관 중에서, 목표 던전의 다른 칸에 그대로 놓일 시설은 미리 빼 둔다. */
+function ownedStock(cellK) {
+  const stock = { cur: countPlaced("cur"), inv: { ...prefs.inv } };
+  for (const [k, v] of Object.entries(boardLayout("goal").p)) {
+    if (k === cellK) continue;
+    if (stock.cur[v] > 0) stock.cur[v]--; else if (stock.inv[v] > 0) stock.inv[v]--;
+  }
+  return stock;
+}
+function targetSections(key, cellK) {
   const f = F[key];
   if (!f.recipe.length) {
     return `<h3>레시피</h3><p class="muted">${f.event ? "레시피 없음 (이벤트로 획득 — 도감의 획득 방법 참고)" : "레시피 없음 (기본 시설이라 그대로 모으면 돼요)"}</p>`;
   }
   let h = `<h3>목표 시설 레시피</h3>${recipeLine(key)}`;
   const deep = f.recipe.some((m) => F[m].recipe.length);
-  // 총 필요 재료: 기본 시설(1단계), 중간 개조(단계별), 마지막 합성 직전 재료
-  const made = {};
-  const walk = (k) => { for (const m of F[k].recipe) if (F[m].recipe.length) { made[m] = (made[m] || 0) + 1; walk(m); } };
-  walk(key);
+  // 총 필요 재료: 기본 시설(1단계), 중간 개조(단계별), 마지막 합성 직전 재료.
+  // 가진 시설(현재 던전 + 보관)은 먼저 쓰고, 없는 것만 만든다. 단, 목표 던전의 다른 칸에
+  // 그대로 남길 시설은 재료로 쓰지 않는다 (필요 재료 패널과 같은 규칙).
+  const stock = ownedStock(cellK);
+  const take = (k) => { for (const s of ["cur", "inv"]) if (stock[s][k] > 0) { stock[s][k]--; const o = s === "cur" ? usedCur : usedInv; o[k] = (o[k] || 0) + 1; return true; } return false; };
+  const made = {}, lv = {}, usedCur = {}, usedInv = {};
+  const build = (k) => {
+    if (!F[k].recipe.length) { lv[k] = (lv[k] || 0) + 1; return; }
+    if (k !== key) made[k] = (made[k] || 0) + 1;
+    for (const m of F[k].recipe) if (!take(m)) build(m);
+  };
+  build(key);
   const direct = {};
   for (const m of f.recipe) direct[m] = (direct[m] || 0) + 1;
+  const ownedAny = Object.keys(usedCur).length + Object.keys(usedInv).length > 0;
   const byStep = {};
   for (const [k, n] of Object.entries(made)) (byStep[stepOf(k)] ||= {})[k] = n;
   const group = (title, obj, craft, cls = "") => {
@@ -884,9 +906,11 @@ function targetSections(key) {
       : `<div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div>`;
     return `<div class="mat-group${craft ? " craft" : ""}${cls ? " " + cls : ""}"><h4>${title} · 총 ${total}개</h4>${body}</div>`;
   };
-  h += `<h3>총 필요 재료 <span class="total">처음부터 만들 때</span></h3>`;
-  h += group("1단계 · 모을 기본 시설", leaves(key), false);
+  h += `<h3>총 필요 재료 <span class="total">${ownedAny ? "가진 시설은 빼고" : "처음부터 만들 때"}</span></h3>`;
+  h += Object.keys(lv).length ? group("1단계 · 더 모아야 할 기본 시설", lv, false) : '<p class="good-msg">더 모아야 할 기본 시설은 없어요.</p>';
   for (const s of Object.keys(byStep).map(Number).sort((a, b) => a - b)) h += group(`${s}단계 · 중간 개조`, byStep[s], true);
+  if (Object.keys(usedCur).length) h += group("현재 던전에 있는 걸 재료로 씀", usedCur, false, "used");
+  if (Object.keys(usedInv).length) h += group("보관 중인 걸 재료로 씀", usedInv, false, "used");
   if (deep) h += group(`최종 바로 이전 · 이것들을 합치면 ${esc(f.name)}`, direct, false, "final");
   if (deep) h += `<details class="cell-desc"><summary>재료 트리 펼치기</summary><ul class="tree"><li>${chip(key)}${treeHtml(key)}</li></ul></details>`;
   return h;
