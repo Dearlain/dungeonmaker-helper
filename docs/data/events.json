@@ -1,0 +1,5883 @@
+[
+ {
+  "key": "eAmber",
+  "name": "호박석",
+  "series": "호박석",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAmber": {
+    "text": "위험한 위치에 매달려 있는 호박석을 발견했습니다. 그 안에는 알 수 없는 생명체가 잠들어 있습니다.",
+    "choices": [
+     {
+      "label": "캐낸다",
+      "cond": [],
+      "eff": [
+       "호박석 획득"
+      ],
+      "next": [
+       "eAmberMining"
+      ]
+     },
+     {
+      "label": "깨운다",
+      "cond": [],
+      "eff": [
+       "몬스터 획득"
+      ],
+      "next": [
+       "eAmberAwaken"
+      ]
+     }
+    ]
+   },
+   "eAmberMining": {
+    "text": "당신은 호박석을 캐내고는 던전으로 돌아갔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAmberAwaken": {
+    "text": "호박석 안에 있는 몬스터가 깨어나 아군으로 합류했다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eGremlin",
+  "name": "수수께끼 요괴",
+  "series": "수수께끼 요괴",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGremlin": {
+    "text": "던전 밑 동굴에서 요괴가 기어나오더니 당신에게 수수께끼를 냅니다.",
+    "choices": [
+     {
+      "label": "파괴한다",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 파괴 (선택)"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "변환",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 변환"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "개조",
+      "cond": [
+       "개조하지 않은 시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 개조"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     }
+    ]
+   },
+   "eGremlinLeave": {
+    "text": "요괴는 말없이 사라졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eMonsterGate",
+  "name": "알수없는 차원문",
+  "series": "알수없는 차원문",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eMonsterGate": {
+    "text": "지하를 떠돌던 중 빛을 내뿜는 차원문을 발견했습니다. 그때, 차원문의 요정이 나타나 차원문에 대해 알려줍니다. \"이 안에 방대한 힘이 있소!\"",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 승급"
+      ],
+      "next": [
+       "eMonsterGateUse",
+       "eMonsterGateLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateUse": {
+    "text": "차원문에서 나온 몬스터는 이전과 전혀 다른 기운을 내뿜으며 돌아왔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateLost": {
+    "text": "갑작스레 차원문이 닫히고 요정도 모습을 감추었습니다. 차원문으로 들어간 몬스터는 영영 돌아올 수 없습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eEggDealer",
+  "name": "알 수집가",
+  "series": "알 수집가",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eEggDealer": {
+    "text": "알 수집가가 던전에 찾아왔습니다. \"최고의 몬스터가 잠들어 있는 알이요!\"",
+    "choices": [
+     {
+      "label": "1개 구매",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "희귀 몬스터 획득 (2)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "2개 구매",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000",
+       "희귀 몬스터 획득 (5)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eEggDealerBuy": {
+    "text": "알 수집가는 흡족한 미소를 띄우며 떠나갔다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eBlacksmith",
+  "name": "버려진 제련소",
+  "series": "버려진 제련소",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBlacksmith": {
+    "text": "버려진 제련소를 발견했습니다. 그 중앙엔 신비한 힘이 깃들어있는 모루가 있습니다.",
+    "choices": [
+     {
+      "label": "모루를 사용한다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "모든 몬스터에게 장비",
+       "성소 효과"
+      ],
+      "next": [
+       "eBlacksmithShrine"
+      ]
+     },
+     {
+      "label": "장비를 챙긴다",
+      "cond": [],
+      "eff": [
+       "장비 1개 획득"
+      ],
+      "next": []
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithShrine": {
+    "text": "모루를 건드리자 끝없는 무구들이 쏟아집니다. 그리곤 거대한 신단이 되어 그 힘을 발산합니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithEquip": {
+    "text": "모루를 뒤로하고 장비 하나만 챙겨서 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eMysteryEgg",
+  "name": "신비한 알",
+  "series": "신비한 알",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eMysteryEgg": {
+    "text": "당신은 정체를 알 수 없는 알을 발견했다.",
+    "choices": [
+     {
+      "label": "요리한다",
+      "cond": [],
+      "eff": [
+       "몬스터 생명력 +10%"
+      ],
+      "next": [
+       "eMysteryEggFry"
+      ]
+     },
+     {
+      "label": "가져간다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:고대의 알}} 획득"
+      ],
+      "next": [
+       "eMysteryEggHatch"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggFry": {
+    "text": "거대한 알을 요리해서 나눠 먹자, 모두 건강해진것 같다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggHatch": {
+    "text": "당신은 조심스럽게 알을 마왕의 방으로 옮겼습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eHammer",
+  "name": "신비한 망치",
+  "series": "신비한 망치",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eHammer": {
+    "text": "당신은 힘을 거의 잃어가는 마법의 망치를 발견했습니다. 아무래도 한 번 쓰고나면 부서질 것 같습니다.",
+    "choices": [
+     {
+      "label": "사용한다",
+      "cond": [],
+      "eff": [
+       "시설 1개 승급"
+      ],
+      "next": [
+       "eHammerUse",
+       "eHammerLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerUse": {
+    "text": "망치를 휘두르자 강한 빛이 일어나더니 시설이 더욱 더 강력해졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerLost": {
+    "text": "망치를 휘두르자 강한 빛이 일어나더니 시설이 사라져버렸습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eBladeTrap",
+  "name": "칼날 함정",
+  "series": "칼날 함정",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBladeTrap": {
+    "text": "던전 지하를 수색하던중 당신은 공터에서 날아다니는 회전 칼날을 발견했습니다. 이 회전 칼날은 무수히 벽에 튕겨져 나오지만 절대 멈추지 않습니다.",
+    "choices": [
+     {
+      "label": "칼날을 잡는다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%",
+       "유물 {{name:무한한 회전의 칼날}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquire"
+      ]
+     },
+     {
+      "label": "부하를 보낸다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{name:무한한 회전의 칼날}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquireMon"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquire": {
+    "text": "회전 칼날이 당신을 향해 날아올때 당신은 가까스로 칼날을 부여잡습니다. 상처를 입었지만 칼날이 지키던 보물을 획득합니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquireMon": {
+    "text": "대신 보낸 몬스터는 칼날을 막았지만 이내 숨이 끊어졌습니다. 당신은 보물을 챙겨 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeGetRelicFail": {
+    "text": "날아오는 칼날을 잡은 듯 했지만 회전을 이기지 못하고 놓쳤습니다. 칼날을 잡은 손엔 깊은 상처가 남았습니다.",
+    "choices": [
+     {
+      "label": "재도전",
+      "cond": [],
+      "eff": [
+       "이벤트 {{event:eBladeTrap}} 다시 발생"
+      ],
+      "next": [
+       "eBladeTrap"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eDream",
+  "name": "꿈",
+  "series": "꿈",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eDream": {
+    "text": "당신은 깜빡 잠든사이 꿈을 꿉니다. 안개로 뒤덮힌 꿈의 풍경너머로 무언가가 나타날것이라는 생각이 듭니다. 당신은 앞에 나타날 무언가를 생각합니다.",
+    "choices": [
+     {
+      "label": "시설",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "몬스터",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "포로",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     }
+    ]
+   },
+   "eDreamAfter": {
+    "text": "당신이 생각하던것이 꿈의 저편에서 나타나고 당신은 그 순간 잠에서 깼습니다. 그리고 당신의 눈 앞에 꿈에서 본 것이 놓여져 있습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eBloodPortal",
+  "name": "핏빛 차원문",
+  "series": "핏빛 차원문",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBloodPortal": {
+    "text": "핏빛 차원문이 눈앞에 나타났습니다. 제물을 바치면 그에 상응하는 보상을 받을 수 있습니다.",
+    "choices": [
+     {
+      "label": "희생",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −40%",
+       "몬스터 생명력 +20%"
+      ],
+      "next": [
+       "eBloodPortalPray"
+      ]
+     },
+     {
+      "label": "지켜본다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "마왕 레벨 +10"
+      ],
+      "next": [
+       "eBloodPortalStay"
+      ]
+     }
+    ]
+   },
+   "eBloodPortalPray": {
+    "text": "당신의 피를 바치자 차원문이 일그러지더니 던전 전체에 피의 축복이 퍼집니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloodPortalStay": {
+    "text": "몬스터가 차원문으로 들어가자 강대한 힘이 당신의 몸에 흡수됩니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eGiologist",
+  "name": "지리학자",
+  "series": "지리학자",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGiologist": {
+    "text": "어느 노인이 당신의 던전에 찾아왔습니다. 주변의 지리를 몰라서 헤매고 있다는 이야기와 함께 던전에 대해 설명해달라고 합니다.",
+    "choices": [
+     {
+      "label": "거짓말을 한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:가짜 던전 안내 지도}} 획득"
+      ],
+      "next": [
+       "eGiologistSimple"
+      ]
+     },
+     {
+      "label": "실제 구조를 알려준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:던전 안내 지도}} 획득"
+      ],
+      "next": [
+       "eGiologistDetail"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistSimple": {
+    "text": "당신은 던전의 구조를 알려주지 않고 거짓말로 둘러댔습니다. 노인은 이내 지도를 만들어 당신에게 건네줍니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistDetail": {
+    "text": "당신은 실제 던전의 구조를 그대로 알려줬습니다. 노인은 진짜 지도를 만들어 당신에게 건네줍니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eLostSword",
+  "name": "잃어버린 검",
+  "series": "잃어버린 검",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eLostSword": {
+    "text": "당신은 잃어버린 전설의 검을 발견했습니다. 오랫동안 방치되어있던 힘을 되살리려면 희생이 필요합니다.",
+    "choices": [
+     {
+      "label": "장비한다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −70%",
+       "유물 {{name:피를 마시는 검}} 획득"
+      ],
+      "next": [
+       "eLostSwordGet"
+      ]
+     },
+     {
+      "label": "녹인다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{name:눈물을 마시는 검}} 획득"
+      ],
+      "next": [
+       "eLostSwordSmelt"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordGet": {
+    "text": "당신은 직접 검을 들었습니다. 검을 손에 쥐자 온 몸의 생기가 빠져나갑니다. 당신이 정신을 잃기 직전에 검이 충전되어 가까스로 위기를 모면합니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordSmelt": {
+    "text": "당신은 검을 위해 몬스터 하나를 제물로 바쳤습니다. 검은 이내 힘을 되찾았고 당신은 그 검을 거머쥐었습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrade",
+  "name": "유물 상인",
+  "series": "유물 상인",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eTrade": {
+    "text": "던전 앞에 수상한 행상인이 나타나 거래를 제안합니다. 좋은 물건이 들어있는 자루라며 골드를 요구합니다.",
+    "choices": [
+     {
+      "label": "거래한다",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 유물 구매",
+       "무작위 유물 획득"
+      ],
+      "next": [
+       "eTradeEnd"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTradeEnd": {
+    "text": "행상인은 흡족한 미소를 지으며 떠나갔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSpider",
+  "name": "에메랄드 거미",
+  "series": "에메랄드 거미",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eSpider": {
+    "text": "치명적인 독을 지닌 거미가 진귀한 보물을 지키고 있습니다.",
+    "choices": [
+     {
+      "label": "공격한다",
+      "cond": [],
+      "eff": [
+       "마왕 최대 생명력 −50",
+       "유물 {{name:녹옥석}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "제물을 바친다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{name:녹옥석}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSpiderKill": {
+    "text": "거미를 쓰러뜨리고 보물을 획득했지만 적지 않은 대가를 치렀습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eNatureGift",
+  "name": "자연의 화신",
+  "series": "자연의 화신",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eNatureGift": {
+    "text": "대지가 울리더니 자연의 화신이 모습을 드러냈습니다. 그는 제물을 바치는 대가로 자연의 선물을 줄 것이라고 말했습니다.",
+    "choices": [
+     {
+      "label": "제물을 바친다",
+      "cond": [
+       "유물 1개 이상"
+      ],
+      "eff": [
+       "유물 1개 파괴",
+       "몬스터 방어력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "제물을 바친다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 1마리 잃음",
+       "몬스터 공격력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "제물을 바친다",
+      "cond": [],
+      "eff": [
+       "무작위 시설 1개 파괴",
+       "몬스터 생명력 +30%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     }
+    ]
+   },
+   "eNatureGiftGet": {
+    "text": "자연의 화신이 온화한 미소로 당신에게 축복을 내립니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureGiftLeave": {
+    "text": "",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenShrine",
+  "name": "버려진 신단",
+  "series": "버려진 신단",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eFallenShrine": {
+    "text": "버려진 신단을 발견했습니다. 당신이 가까이 가자 거대한 폭음과 함께 강한 힘을 내뿜고 있습니다. 진정시키지 않으면 위험 할 것 같습니다.",
+    "choices": [
+     {
+      "label": "기도한다",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "성소 효과"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "기도한다",
+      "cond": [],
+      "eff": [
+       "무작위 성소 효과"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "제물을 바친다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eFallenShrineOffer"
+      ]
+     }
+    ]
+   },
+   "eFallenShrineActivate": {
+    "text": "신단을 사용하자 신단이 빛을 내뿜으며 사라집니다. 사라졌던 신단은 던전의 어느 방에서 빛을 내뿜고 있습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenShrineOffer": {
+    "text": "신단에 공물을 바치자 신단이 잠잠해집니다. 당신은 잠든 신단을 뒤로하고 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eRoamingGiant",
+  "name": "거대 괴수",
+  "series": "거대 괴수",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eRoamingGiant": {
+    "text": "밖을 떠돌던 거대 괴수가 던전을 발견하고 던전을 침입하려 합니다. 이 거대 괴수를 막지 않으면 던전에 큰 피해를 입힐 것 입니다.",
+    "choices": [
+     {
+      "label": "처치한다",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "마왕 생명력 −40%",
+       "모든 몬스터 강화"
+      ],
+      "next": [
+       "eRoamingGiantKill"
+      ]
+     },
+     {
+      "label": "지켜본다",
+      "cond": [],
+      "eff": [
+       "시설 3개 봉인"
+      ],
+      "next": [
+       "eRoamingGiantStay"
+      ]
+     }
+    ]
+   },
+   "eRoamingGiantKill": {
+    "text": "당신과 당신의 부하들은 전력을 다해 거대 괴수를 물리쳤습니다. 당신은 상처를 입었지만 이 경험을 통해서 부하들이 더욱 강력해졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRoamingGiantStay": {
+    "text": "거대괴수가 난동을 부리며 던전의 일부를 파괴하고 떠났습니다. 당분간 몇개의 구역은 사용할 수 없게 되었습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSlimeRace",
+  "name": "슬라임 경주",
+  "series": "슬라임 경주",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eSlimeRace": {
+    "text": "던전 앞으로 한 장의 광고지가 날아왔습니다. 광고지에는 \"슬라임 경주!\"라는 이름이 적혀있습니다. 광고지의 안내에 따라 경기장을 찾아가보니 몇 마리의 슬라임을 놓고 우승자를 맞추는 도박이 진행 중입니다.",
+    "choices": [
+     {
+      "label": "참가한다",
+      "cond": [
+       "골드 50 이상"
+      ],
+      "eff": [
+       "참가비 골드 −50"
+      ],
+      "next": [
+       "eSlimeRaceAccept"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSlimeRaceLeave"
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceAccept": {
+    "text": "당신이 참가 의사를 밝히자 경주에 참가할 몇마리의 슬라임을 보여줍니다. 당신은 돈을 걸 슬라임을 선택해야합니다.",
+    "choices": [
+     {
+      "label": "초록 슬라임",
+      "cond": [],
+      "eff": [
+       "우승 시 큰 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "푸른 슬라임",
+      "cond": [],
+      "eff": [
+       "우승 시 작은 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceWin": {
+    "text": "당신의 슬라임이 경주에서 우승했습니다! 당신에게 엄청난 보상이 주어졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLose": {
+    "text": "당신의 슬라임이 경주에서 패배했습니다. 아무것도 얻지 못했습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLeave": {
+    "text": "당신은 경기장을 뒤로하고 던전으로 돌아왔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapMaster",
+  "name": "떠돌이 악마",
+  "series": "떠돌이 악마",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eTrapMaster": {
+    "text": "세상을 정처없이 떠돌던 악마 한 마리가 던전을 찾아왔습니다. 인간들을 수 많은 계략으로 속여본 경험을 이용해 던전의 함정들을 개조해주겠다는 제안을 합니다.",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "모든 함정 강화"
+      ],
+      "next": [
+       "eTrapMasterAccept"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapMasterRefuse"
+      ]
+     }
+    ]
+   },
+   "eTrapMasterAccept": {
+    "text": "보수를 쥐어주자 악마는 바쁘게 던전을 돌아다니며 함정을 개조합니다. 악마의 손길을 거친 함정들은 모두 승급되었습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapMasterRefuse": {
+    "text": "악마는 기분나쁜듯이 인상을 찡그리고는 뒤돌아서 가버렸다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eDeathKnight",
+  "name": "기사의 무덤",
+  "series": "기사의 무덤",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDeathKnight": {
+    "text": "고대 용사의 무덤을 발견했습니다.",
+    "choices": [
+     {
+      "label": "파헤친다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −5%"
+      ],
+      "next": [
+       "eDeathKnightDig"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig": {
+    "text": "무덤을 파헤쳤지만 아직 아무것도 보이지 않습니다. 고대의 무덤에서 빛이 뿜어져 나오며 상처를 입었습니다.",
+    "choices": [
+     {
+      "label": "계속 파헤친다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDeathKnightDig2"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig2": {
+    "text": "무덤을 파헤치다가 용사가 잠들어있는 관을 발견했습니다. 마왕의 피를 이용해서 용사를 부활 시킬 수 있습니다.",
+    "choices": [
+     {
+      "label": "되살린다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%",
+       "몬스터 {{mon:13}} 획득"
+      ],
+      "next": [
+       "eDeathKnightRevive"
+      ]
+     },
+     {
+      "label": "불태운다",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "장비 {{name:죽은 자의 검}} 획득"
+      ],
+      "next": [
+       "eDeathKnightSword"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightRevive": {
+    "text": "용사의 몸에 피를 흘리자 용사가 서서히 몸을 일으킵니다. 이 용사는 아무런 말 없이 당신을 따르는 충복으로 되살아났습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightLeave": {
+    "text": "용사의 무덤을 뒤로하고 던전으로 돌아왔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightSword": {
+    "text": "당신은 용사의 시체를 불태웁니다. 용사가 불타고 남은 자리에는 용사의 검이 놓여져 있습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eRemodelingEntrance",
+  "name": "차원문 소환사",
+  "series": "차원문 소환사",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eRemodelingEntrance": {
+    "text": "차원문 소환사가 찾아와 던전 입구를 개조해 볼 생각은 없는지 물어봅니다.",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{name:거대 차원문}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "수락한다",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{name:소형 차원문}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eRemodelingLeave"
+      ]
+     }
+    ]
+   },
+   "eRemodelingSuccess": {
+    "text": "던전 입구의 개조에 성공하였습니다. 골드를 받은 소환사는 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRemodelingLeave": {
+    "text": "개조를 거부하니 소환사가 씁쓸한 표정으로 떠나갑니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcher",
+  "name": "큐브 연구 ~ 1장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "유물 {{name:조잡한 큐브}} 없음",
+   "유물 {{name:개량된 큐브}} 없음",
+   "유물 {{name:빛나는 큐브}} 없음",
+   "유물 {{name:음산한 큐브}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher": {
+    "text": "함정 연구가가 자신에게 투자해주면 고대 마계 큐브를 이용해 함정을 강화해주겠다고 제안합니다.",
+    "choices": [
+     {
+      "label": "거액 투자",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "소액 투자",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcherSuccess": {
+    "text": "당신이 건넨 골드를 받아든 함정 연구가는 연구를 하러 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherFail": {
+    "text": "당신이 건넨 골드를 받아든 함정 연구가는 연구를 하러 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherLeave": {
+    "text": "투자를 거부하였습니다. 함정 연구가는 아쉬워하며 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcherSub1",
+  "name": "큐브 연구 ~ 1-1장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「소액 투자」 선택 (실패)",
+   "유물 {{name:조잡한 큐브}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcherSub1": {
+    "text": "돌아갔던 함정 연구가가 우울한 표정으로 당신을 찾아옵니다. \n지난번 함정을 강화하기 위한 연구가 실패했다며 조금만 더 투자해 줄 수 없는지 물어봅니다.",
+    "choices": [
+     {
+      "label": "거액 투자",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "소액 투자",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcher2",
+  "name": "큐브 연구 ~ 2장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「거액 투자」 선택 (성공)",
+   "유물 {{name:조잡한 큐브}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher2": {
+    "text": "지난번에 투자했던 함정 연구가를 만났습니다. 당신의 투자금으로 마계큐브가 완성되었다며 큐브를 건넵니다.",
+    "choices": [
+     {
+      "label": "완성된 큐브를 받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:조잡한 큐브}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher2UpgradeCube"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2UpgradeCube": {
+    "text": "묘한 힘이 느껴지는 큐브를 받아든 당신에게 함정연구가는 자금을 조금 더 투자해주면 더 강력한 마계큐브를 만들 수 있다고 말합니다.",
+    "choices": [
+     {
+      "label": "거액 투자",
+      "cond": [
+       "골드 2500 이상"
+      ],
+      "eff": [
+       "골드 −2500"
+      ],
+      "next": [
+       "eTrapResearcher2Invest"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2Leave": {
+    "text": "당신이 완성된 마계큐브를 받지 않겠다고 하자 함정연구가는 알 수 없는 표정을 지으며 떠나버립니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher2Invest": {
+    "text": "함정 연구가는 이번에도 본인만 믿으라며 큰 소리치며 골드를 주섬주섬 챙겨 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcher3",
+  "name": "큐브 연구 ~ 3장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher2}}에서 「거액 투자」 선택",
+   "유물 {{name:조잡한 큐브}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher3": {
+    "text": "함정 연구가가 강한 기운을 내뿜는 마계큐브를 가지고 나타났습니다.",
+    "choices": [
+     {
+      "label": "완성된 큐브를 받는다",
+      "cond": [
+       "유물 {{name:조잡한 큐브}} 보유"
+      ],
+      "eff": [
+       "유물 {{name:조잡한 큐브}} 잃음",
+       "유물 {{name:개량된 큐브}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher3UpgradeCube"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3UpgradeCube": {
+    "text": "마계큐브를 바라보고 있는 당신에게 함정 연구가는 시간과 자금이 조금만 더 있었다면 더 강력한 큐브를 만들 수 있었다고 말하며 조금만 더 투자해달라고 부탁합니다.",
+    "choices": [
+     {
+      "label": "영혼 주입",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eTrapResearcher3Invest"
+      ]
+     },
+     {
+      "label": "연구가를 제물로 바친다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Kill"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3Leave": {
+    "text": "추가 투자를 거절하니 함정 연구가는 씁쓸한 표정을 지으며 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Invest": {
+    "text": "뭔가 음흉한 미소를 지은 함정 연구가는 다음에 보자는 말을 남기고 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Kill": {
+    "text": "순간 큐브가 검은 연기를 내더니 함정 연구가를 흡수하고 불안정한 상태가 되었습니다. 큐브를 본 당신은 기다리기로 결정합니다.",
+    "choices": [
+     {
+      "label": "기다려본다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcher4",
+  "name": "큐브 연구 ~ 4장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「영혼 주입」 선택",
+   "유물 {{name:개량된 큐브}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4": {
+    "text": "빛이 나는 큐브를 쥔 함정 연구가를 만났습니다. 이번 연구 또한 아주 성공적이라는 말을 하며 큐브를 건넵니다.",
+    "choices": [
+     {
+      "label": "완성된 큐브를 받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:개량된 큐브}} 잃음",
+       "유물 {{name:빛나는 큐브}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Success"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Success": {
+    "text": "이제 마계 큐브에 관한 모든 연구가 끝이났다는 말을 남기고 함정 연구가는 웃으며 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Leave": {
+    "text": "함정 연구가는 왠지 모를 아쉬운 미소를 남기고는 큐브를 쥐고 돌아갔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTrapResearcher4Sub1",
+  "name": "큐브 연구 ~ 4-1장",
+  "series": "큐브 연구",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「연구가를 제물로 바친다」 선택",
+   "유물 {{name:개량된 큐브}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4Sub1": {
+    "text": "꿈틀거리며 불안정해져있던 큐브가 갑자기 빛을 내기 시작하더니 검은 장막에 휩싸였습니다.",
+    "choices": [
+     {
+      "label": "큐브를 만진다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1ShowCube"
+      ]
+     },
+     {
+      "label": "버려둔다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:개량된 큐브}} 잃음"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1ShowCube": {
+    "text": "당신이 큐브를 만지는 순간 큰 폭발과 함께 음산한 기운을 뿜어내는 큐브가 나타납니다.",
+    "choices": [
+     {
+      "label": "완성된 큐브를 받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:개량된 큐브}} 잃음",
+       "유물 {{name:음산한 큐브}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1Finish"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1AbandonCube": {
+    "text": "왠지 모를 찜찜한 기분이 든 당신은 큐브를 버리고 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1Finish": {
+    "text": "음산한 느낌의 큐브가 마음에 들지 않지만 이미 함정 연구가가 없는 이상 더 연구를 할 수도 없습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eGeneResearch",
+  "name": "유전자 연구 ~ 1장",
+  "series": "유전자 연구",
+  "flags": [],
+  "terms": [
+   "유물 {{name:미완성 유전자}} 없음"
+  ],
+  "nodes": {
+   "eGeneResearch": {
+    "text": "스산한 기운이 감도는 버려진 유전자 실험실, 그 곳에서 당신은 유령을 만났습니다. 유령이 당신에게 유전자 연구를 도와줄 수 있냐고 묻습니다.",
+    "choices": [
+     {
+      "label": "돕는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:미완성 유전자}} 획득"
+      ],
+      "next": [
+       "eGeneResearchGetTool"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearchLeave"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchGetTool": {
+    "text": "미완성 유전자를 받아든 당신에게 유령은 무언가를 하나 더 건네며 말합니다. \"미완성 유전자를 개량시키려면 이 것을 장착하고 용사의 유전자를 분석해 줘!\"",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "장비 {{name:유전자 분석기}} 획득"
+      ],
+      "next": [
+       "eGeneResearchSeeYouNext"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchLeave": {
+    "text": "단호한 대답에 유령은 아쉬워하며 스르륵 어디론가 사라져버렸습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGeneResearchSeeYouNext": {
+    "text": "유령은 유전자가 완성되면 다시 돌아오겠다는 말을 남기고 사라졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eGeneResearch2",
+  "name": "유전자 연구 ~ 2장",
+  "series": "유전자 연구",
+  "flags": [],
+  "terms": [
+   "유물 {{name:완성된 유전자}} 보유"
+  ],
+  "nodes": {
+   "eGeneResearch2": {
+    "text": "당신이 완성한 유전자를 본 유령은 매우 신이 난 모습으로 당신의 주변을 빙글빙글 돌다가 무언가 생각난 듯 말을 겁니다. \"연구 결과가 아주 마음에 들어! 고마워! 내가 선물로 마지막 고대의 유전자를 줄게!\"",
+    "choices": [
+     {
+      "label": "지배자",
+      "cond": [
+       "유물 {{name:지배자의 유전자}} 없음"
+      ],
+      "eff": [
+       "유물 {{name:완성된 유전자}} 잃음",
+       "유물 {{name:지배자의 유전자}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "수호자",
+      "cond": [
+       "유물 {{name:수호자의 유전자}} 없음"
+      ],
+      "eff": [
+       "유물 {{name:완성된 유전자}} 잃음",
+       "유물 {{name:수호자의 유전자}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     }
+    ]
+   },
+   "eGeneResearch2Thanks": {
+    "text": "흡족한 표정의 유령은 도와줘서 고맙다는 말을 남기고 사라졌습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAncientMonk",
+  "name": "고대의 수도승",
+  "series": "고대의 수도승",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientMonk": {
+    "text": "당신은 지하 깊숙한 곳에서 수련중인 수도승을 발견했습니다. 인기척을 느끼고 돌아본 수도승과 눈이 마주치자 수도승이 당신에게 묻습니다.\n \"혹시 나와 함께 고행의 수련을 해보지 않겠소?\"",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkGetMark"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     },
+     {
+      "label": "공격한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkFight"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkGetMark": {
+    "text": "수행을 하기 위해서는 반드시 낙인을 찍어야 한다며 수도승이 당신에게 다가옵니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:고행의 낙인}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkUserLeave": {
+    "text": "어깨를 으쓱하며 \"어쩔 수 없지\"라고 말하는 수도승을 뒤로 하고 당신은 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkFight": {
+    "text": "그동안 쌓아온 경험으로 당신은 수도승을 공격했습니다. 수도승은 당신의 공격을 가볍게 피했고 쉽지 않은 싸움이 될 것 같습니다.",
+    "choices": [
+     {
+      "label": "싸운다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −75%",
+       "마왕 레벨 +50"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "부하를 보낸다",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음",
+       "몬스터 레벨 +10"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "항복한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:고행의 낙인}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkCarveMark": {
+    "text": "낙인을 새긴 수도승은 유유히 사라져버렸습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkManyDamage": {
+    "text": "기나긴 싸움 끝에 당신은 수도승을 쓰러트렸지만, 생각보다 많은 피해를 입었습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eWatchMaster",
+  "name": "시계 장인 ~ 1장",
+  "series": "시계 장인",
+  "flags": [],
+  "terms": [
+   "유물 {{name:가속 포션}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster": {
+    "text": "온 몸에 시계를 주렁주렁 단 모습의 시계 장인이 당신을 찾아와 말을 겁니다. \n\"혹시 자네 가속 포션을 가지고 있지 않은가? 가속 포션을 내게 주면 그 효과를 증가시켜 주겠네\"",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:가속 포션}} 잃음",
+       "유물 {{name:가속 시계}} 획득"
+      ],
+      "next": [
+       "eWatchMasterGivePotion"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMasterLeave"
+      ]
+     }
+    ]
+   },
+   "eWatchMasterGivePotion": {
+    "text": "가속포션을 건네자마자 장인은 몸에 달려있는 많은 시계 중 작은 시계를 골라 당신이 건넨 가속포션을 그 시계에 붓습니다. 그리고는 다음에 다시 보자며 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMasterLeave": {
+    "text": "싫으면 어쩔 수 없지.라는 말을 남기고 시계장인은 돌아갑니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eWatchMaster2",
+  "name": "시계 장인 ~ 2장",
+  "series": "시계 장인",
+  "flags": [],
+  "terms": [
+   "유물 {{name:가속 시계}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster2": {
+    "text": "가속 시계를 만들어 준 시계 장인이 또 다시 당신을 찾아왔습니다. 지난번에 만들어준 시계를 한번 보자고 합니다.",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:가속 시계}} 잃음"
+      ],
+      "next": [
+       "eWatchMaster2Invest"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Invest": {
+    "text": "흠. 잘 만들어졌군. 조금만 더 개량한다면 매우 강력한 힘을 가지게 될텐데…\n아쉬운 듯 시계를 살펴보던 장인은 모아둔 영혼을 건네줄 것을 요구합니다.",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eWatchMaster2Upgrade"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:가속 시계}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Fail": {
+    "text": "시계 장인은 아쉬운 듯 \"쩝\"하는 소리와 함께 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster2Upgrade": {
+    "text": "알 수 없는 중얼거림과 함께 시계에 영혼을 불어넣은 장인은 어두운 기운을 내뿜고 있는 새로운 시계를 당신에게 건넵니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:저주받은 회중 시계}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Leave": {
+    "text": "내 시계, 소중하게 사용하게. 또 오겠네.\n시계장인은 몸에 달린 시계의 철컹거리는 소리를 뒤로 한 채 던전 깊숙히 사라집니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eWatchMaster3",
+  "name": "시계 장인 ~ 3장",
+  "series": "시계 장인",
+  "flags": [],
+  "terms": [
+   "유물 {{name:저주받은 회중 시계}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster3": {
+    "text": "다시 당신의 앞에 나타난 시계 장인은 용사들을 이용해 시간을 더 연구하고 싶다며 자리를 내어달라고 합니다. 자리만 내어준다면 당신을 위해 일하겠다고 합니다.",
+    "choices": [
+     {
+      "label": "채용한다",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eInfiniteWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster3Hire"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster3Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster3Hire": {
+    "text": "앞으로 잘 해보자는 말과 함께 당신이 내어준 곳에 시계장인이 자리를 잡습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster3Leave": {
+    "text": "자네, 후회할 지도 몰라!라는 말을 끝으로 시계장인은 돌아갔습니다. 다시는 시계 장인이 찾아오지 않을 것 같습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eShadeGoddess",
+  "name": "그림자의 여신 ~ 1장",
+  "series": "그림자의 여신",
+  "flags": [],
+  "terms": [
+   "유물 {{name:취약의 룬}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess": {
+    "text": "당신은 오래되어 보이는 유적지를 발견했습니다. 그 곳에는 푸른 빛의 장치가 있습니다. 가운데 구멍에는 룬을 끼울 수 있을 것만 같습니다.",
+    "choices": [
+     {
+      "label": "룬을 넣는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:취약의 룬}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddessShowGoddess"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLeave"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessShowGoddess": {
+    "text": "룬을 장치에 넣는 순간 주변이 어두워지며 그림자의 여신이 등장했습니다. 이렇게 말합니다. \"나를 깨운 자여, 내게 충성을 바쳐라\"",
+    "choices": [
+     {
+      "label": "충성한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:그림자의 낙인}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLastPropose"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessGetMark": {
+    "text": "여신에게 \"그늘의 종\"이 되어 충성을 맹세한 당신. 여신은 그림자의 위상을 알리라 명령하고 떠났습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLeave": {
+    "text": "정체를 알 수 없는 장치에 불안함을 느낀 당신은 유적을 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLastPropose": {
+    "text": "그림자의 여신이 입가의 미소를 거둡니다. \"마지막으로 기회를 주겠다. 내게 충성을 바치지 않은 자를 살려둘 자비는 없다.\"",
+    "choices": [
+     {
+      "label": "충성한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:그림자의 낙인}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −100000%"
+      ],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eShadeGoddess2",
+  "name": "그림자의 여신 ~ 2장",
+  "series": "그림자의 여신",
+  "flags": [],
+  "terms": [
+   "유물 {{name:빛나는 그림자 낙인}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess2": {
+    "text": "당신이 잠든 사이 그림자의 여신이 나타났습니다. \"그림자 낙인의 힘이 충만해 진 것을 느꼈다. 내게 낙인을 보여라.\"",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:빛나는 그림자 낙인}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddess2Blessing"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Blessing": {
+    "text": "빛나는 그림자의 낙인에 충만한 힘에 만족한 여신이 당신에게 축복을 내려주겠다고 합니다.",
+    "choices": [
+     {
+      "label": "보름달",
+      "cond": [],
+      "eff": [
+       "유물 {{name:보름달의 목걸이}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "반달",
+      "cond": [],
+      "eff": [
+       "유물 {{name:반달의 목걸이}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "초승달",
+      "cond": [],
+      "eff": [
+       "유물 {{name:초승달의 목걸이}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Loyal": {
+    "text": "축복을 내린 여신은 당신에게 영원한 충성을 요구합니다. \n\"당신의 종이 당신에게 충성을 바칩니다.\"\n엎드려 있던 당신이 고개를 드니 여신은 사라져버렸습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSwampMonster",
+  "name": "늪지 괴물 ~ 1장",
+  "series": "늪지 괴물",
+  "flags": [],
+  "terms": [
+   "유물 {{name:그물}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster": {
+    "text": "던전을 순찰하던 당신은 발 밑이 끈적거리는 느낌을 받습니다. (쩌억- 쩌억-) 이상함을 느껴 그 흔적을 따라가보니 온 던전을 기어다니는 작은 늪지 괴물을 발견합니다.",
+    "choices": [
+     {
+      "label": "잡는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:그물}} 잃음"
+      ],
+      "next": [
+       "eSwampMonsterGet"
+      ]
+     },
+     {
+      "label": "지켜본다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonsterNotGet"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterGet": {
+    "text": "가지고 있던 그물의 힘으로 늪지 괴물을 잡습니다. 다소 힘겨루기가 있었지만 생포에 성공하였습니다.",
+    "choices": [
+     {
+      "label": "그물을 거둔다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:끈적이 그물}} 획득",
+       "유물 {{name:작은 늪지 괴물}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterRest"
+      ]
+     },
+     {
+      "label": "그대로 불태운다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:늪지 괴물의 저주}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterFire"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterNotGet": {
+    "text": "당신이 지켜보는 것도 모른 채 기어다니던 늪지 괴물은 한참을 더 돌아다니다 사라졌습니다. 늪지괴물이 던전에 남긴 흔적을 바라보던 당신은 청소를 해야겠다고 생각합니다.",
+    "choices": [
+     {
+      "label": "대청소",
+      "cond": [],
+      "eff": [
+       "모든 시설 레벨 −5"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterRest": {
+    "text": "늪지 괴물과의 힘겨루기에 지친 당신은 그물의 입구를 단단히 묶어두고 잠시 쉬기로 합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterFire": {
+    "text": "생포한 늪지 괴물을 어떻게 처리할까 고민합니다. 당신은 더러워진 던전을 보고 두 번 다시 나타나지 못하게 그물과 함께 통째로 태우기로 결정합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSwampMonster2",
+  "name": "늪지 괴물 ~ 2장",
+  "series": "늪지 괴물",
+  "flags": [],
+  "terms": [
+   "유물 {{name:작은 늪지 괴물}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster2": {
+    "text": "지난번 포획한 늪지 괴물이 점차 덩치가 커져 이제는 더 이상 가두어둘 수 없습니다. 당신은 늪지 괴물을 위한 시설을 만들거나 던전에서 지낼 수 있도록 고쳐야 합니다.",
+    "choices": [
+     {
+      "label": "시설",
+      "cond": [],
+      "eff": [
+       "유물 {{name:작은 늪지 괴물}} 잃음",
+       "시설 {{room:eSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakePlayRoom"
+      ]
+     },
+     {
+      "label": "던전",
+      "cond": [
+       "골드 1500 이상"
+      ],
+      "eff": [
+       "골드 −1500",
+       "유물 {{name:작은 늪지 괴물}} 잃음",
+       "유물 {{name:늪지 괴물 벽}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakeBigDungeon"
+      ]
+     },
+     {
+      "label": "그대로 둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonster2MakeConfine"
+      ]
+     }
+    ]
+   },
+   "eSwampMonster2MakePlayRoom": {
+    "text": "늪지 괴물이 마음껏 뛰어놀 수 있는 시설이 완성되었습니다. 아마도 늪지 괴물을 용사들이 본다면 겁을 먹을 것 같습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeBigDungeon": {
+    "text": "늪지 괴물이 던전의 통로를 지나다닐 수 있도록 구조를 변경하였습니다. 용사들이 쳐들어 올 때 늪지괴물의 끈적거림 때문에 괴로워 할 것 같습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeConfine": {
+    "text": "너무 커져버린 늪지괴물을 던전의 가장 깊은 곳에 가두었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eHolyGrailMaker",
+  "name": "성배 제작자 ~ 1장",
+  "series": "성배 제작자",
+  "flags": [],
+  "terms": [
+   "유물 {{name:영혼의 잔}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker": {
+    "text": "날카롭게 생긴 인상의 성배 제작자가 당신을 찾아왔습니다. 그리고는 당신에게 현재 가지고 있는 영혼의 잔을 이용해 성배를 복원하거나 영혼의 단지를 제작할 수 있다고 본인에게 맡겨보라 제안합니다.",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:영혼의 잔}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMakerMake"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMakerLeave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerMake": {
+    "text": "영혼의 잔을 받은 성배 제작자는 한참을 만지작거리더니 무언가 건네며 말합니다. \"내가 연구해본 결과 이 영혼의 잔은 두가지 형태로 제작이 가능할듯 하네\"",
+    "choices": [
+     {
+      "label": "성배",
+      "cond": [],
+      "eff": [
+       "유물 {{name:부서진 성배}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMakerContinue"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerLeave": {
+    "text": "성배제작자는 눈썹을 까딱거리더니 기분 나쁜 표정으로 돌아갑니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMakerContinue": {
+    "text": "부서진 성배를 건넨 성배 제작자는 당신과 악수를 하고 본인이 복원하기 위한 연구를 계속하겠다며 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eHolyGrailMaker2",
+  "name": "성배 제작자 ~ 2장",
+  "series": "성배 제작자",
+  "flags": [],
+  "terms": [
+   "{{event:eHolyGrailMaker}}에서 「성배」 선택",
+   "포로 5명 이상"
+  ],
+  "nodes": {
+   "eHolyGrailMaker2": {
+    "text": "부서진 성배를 복원하기 위한 연구를 하러 떠난 성배 제작자가 찾아왔습니다. \"크흠- 내가 연구를 해보니 성배를 복원하기 위해서는 제물이 필요하네, 제물을 좀 주게\"",
+    "choices": [
+     {
+      "label": "제물을 바친다",
+      "cond": [
+       "포로 5명 이상"
+      ],
+      "eff": [
+       "포로 5명 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "영혼을 바친다",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Restore": {
+    "text": "제물을 바치자 부서졌던 성배가 말끔한 모습으로 성배 제작자의 손에 나타났습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:부서진 성배}} 잃음",
+       "유물 {{name:복원된 성배}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker2Continue"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Leave": {
+    "text": "부서진 성배로는 부족할텐데-라는 말을 남기고 성배 제작자는 돌아갔습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker2Continue": {
+    "text": "옅은 미소를 띠던 성배 제작자는 이만 최종 의식을 준비하겠다며 왔던 길로 돌아갔습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eHolyGrailMaker3",
+  "name": "성배 제작자 ~ 3장",
+  "series": "성배 제작자",
+  "flags": [],
+  "terms": [
+   "유물 {{name:복원된 성배}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker3": {
+    "text": "지난번 성배 제작자가 최종 의식 준비가 완료되었다며 따라오라 합니다. 따라가니 가녀린 소녀가 제단에 앉아있습니다. 제작자는 소녀를 가리키며 오로지 성배를 위해 태어난 자신의 딸이라고 소개합니다.",
+    "choices": [
+     {
+      "label": "소녀를 제물로 바친다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:복원된 성배}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3C"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3B": {
+    "text": "성배의 검은 액체가 소녀를 뒤덮고 이내 녹아내려 성배를 흡수합니다. 그리고는 구체로 다시 휩싸이더니 완성된 성배가 당신 앞에 모습을 드러냈습니다.",
+    "choices": [
+     {
+      "label": "가진다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:검은 성배}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3J"
+      ]
+     },
+     {
+      "label": "파괴한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3D"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3C": {
+    "text": "다급해 보이는 성배 제작자는 망설이는 듯한 당신을 향해 눈을 번뜩이며 말합니다. \"아, 딸은 신경쓸 필요없소, 오늘만을 위해 키워온 장치에 불과하니까!\" 제작자는 소녀의 목을 졸랐고 소녀는 반항도 하지 못한 채 기절해버립니다.",
+    "choices": [
+     {
+      "label": "소녀를 제물로 바친다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:복원된 성배}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "제작자를 제물로 바친다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:복원된 성배}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3E"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:복원된 성배}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3F"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3D": {
+    "text": "당신은 불안정한 상태의 성배를 파괴하려 합니다. 그러자 굉음과 함께 폭발이 일어나고 제작자는 폭발에 휩쓸려 사망하였습니다. 성배는 부서지지는 않았지만 그 힘을 잃어버립니다.",
+    "choices": [
+     {
+      "label": "소녀를 깨운다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3E": {
+    "text": "성배의 액체가 제작자를 뒤덮자 강렬한 거부반응과 함께 녹아내렸습니다. 결국 성배는 완성되지 못한 채 힘을 잃어버립니다.",
+    "choices": [
+     {
+      "label": "소녀를 깨운다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3F": {
+    "text": "당신이 등을 돌린 사이 성배 제작자가 다가와 성배를 빼앗으려 하다 성배의 액체가 제작자에게 쏟아져 녹아내려버리고 맙니다. 결국 성배는 완성되지 못한 채 힘을 잃어버립니다.",
+    "choices": [
+     {
+      "label": "소녀를 깨운다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3G": {
+    "text": "소녀에게 당신의 손이 닿자 소녀의 몸에서 빛이 나고 공중으로 붕- 떠올랐습니다. 이후 소녀는 사라지고 강렬한 빛과 함께 새로운 성배(단지)로 변해 당신의 앞에 놓여집니다.",
+    "choices": [
+     {
+      "label": "가진다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:영혼 단지}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3H"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3H": {
+    "text": "당신은 이런 성배의 힘을 누구도 사용할 수 없도록 던전 깊숙한 곳에 성배를 봉인합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker3J": {
+    "text": "완성된 성배에서 알수 없는 강한 힘이 느껴집니다. 그리고 고개를 들어 성배 제작자를 바라보니 제작자는 더 이상 미련이 없는 듯한 모습으로 걸어가고 있습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAncientFallenAngel",
+  "name": "타천사 ~ 1장",
+  "series": "타천사",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientFallenAngel": {
+    "text": "당신은 곧 생명이 다할 것 같은 고대 타천사를 만났습니다. 무시하고 지나가려는 당신에게 고대 타천사는 흥미로운 제안을 합니다. \n\"쿨럭- 큼- 거기!! 그래 자네! 자네가 나에게 천사를 산 채로 데려와주면 내 귀한 보물을 하나 주지!\"",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelB"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelC"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngelB": {
+    "text": "고대 타천사는 \"그럼 기다리겠네-\"라는 말을 남기고 사라졌습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngelC": {
+    "text": "연신 기침을 하던 고대 타천사는 힘들어 보이는 몸을 이끌고 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAncientFallenAngel2",
+  "name": "타천사 ~ 2장",
+  "series": "타천사",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel}}에서 「수락한다」 선택",
+   "포로 {{name:천사}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel2": {
+    "text": "천사를 생포한 당신을 누군가 찾아왔습니다. 지난번 아파보이던 고대 타천사입니다. 생포한 천사를 보자 얼굴에 생기가 도는 것 같은 고대 타천사는 당신에게 천사를 달라고 합니다.",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "포로 {{name:천사}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel2B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel2C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2B": {
+    "text": "고대 타천사에게 포로를 건네자 타천사는 잠시 어디론가 사라집니다. 잠시 후 몸 곳곳에 피가 묻어 있는 모습으로 나타난 고대타천사는 힘이 조금 돌아온 것 같다며 약속대로 보물을 건네줍니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:검은 마스크}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel2D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2C": {
+    "text": "얼굴의 핏기가 사라진 고대 타천사는 눈 앞의 천사를 몇번이나 돌아보다가 아쉬워하며 떠납니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel2D": {
+    "text": "유물을 건넨 고대 타천사는 다음에는 더 강한 천사로 부탁한다며 곧바로 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAncientFallenAngel3",
+  "name": "타천사 ~ 3장",
+  "series": "타천사",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel2}}에서 「받는다」 선택",
+   "포로 {{name:정예 천사}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel3": {
+    "text": "혈색이 훨씬 좋아진 고대 타천사가 또 다시 당신을 찾아왔습니다. \n\"자네가 정예 천사를 생포했다는 소문을 들었네, 그 천사를 나에게 줄 수 있는가?\"",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "포로 {{name:정예 천사}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel3B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel3C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3B": {
+    "text": "이번에도 당신이 건넨 포로를 어디론가 데려가더니 몸 곳곳에 피가 묻은 채로 나타난 고대 타천사는 고맙다며 당신에게 보물을 건넵니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:타락제어기}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel3D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3C": {
+    "text": "쩝-하는 말과 함께 고대 타천사는 아쉬운 발걸음으로 돌아갔습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel3D": {
+    "text": "고대 타천사는 \"다음에는 오늘보다 더 강한 천사로 데려다 줄거지?\"라 말하며 미소와 함께 사라졌습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAncientFallenAngel4",
+  "name": "타천사 ~ 4장",
+  "series": "타천사",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel3}}에서 「받는다」 선택",
+   "포로 {{name:대천사}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel4": {
+    "text": "대천사를 생포했다는 소문이 났는지 고대 타천사가 당신을 찾아왔습니다. 그리고 손을 내밀며 말합니다. \"오오- 이번엔 대천사인가?\"",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "포로 {{name:대천사}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel4B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel4C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4B": {
+    "text": "또 다시 포로를 어디론가 데려간 고대 타천사는 피 묻은 날개를 닦으며 돌아와 당신에게 마지막이라며 보물을 건넵니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:타락한 영혼 구슬}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel4D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4C": {
+    "text": "다 나을 수 있었는데, 쳇하며 고대 타천사는 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel4D": {
+    "text": "역시 자네를 내가 잘 알아봤지! 그동안 고마웠네!라 말한 고대 타천사는 미련없는 모습으로 당신을 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAnotherDream",
+  "name": "또다른 꿈",
+  "series": "또다른 꿈",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "제단 보유",
+   "이벤트 {{event:eDream}} 진행"
+  ],
+  "nodes": {
+   "eAnotherDream": {
+    "text": "(웅얼웅얼) 깜빡 잠이 든 당신은 어디선가 들리는 목소리에 귀를 기울입니다. \"들리시오? 여기는 꿈의 입구, 꿈에 들어가기 위해서는 입장료를 내야합니다.\"",
+    "choices": [
+     {
+      "label": "수락한다",
+      "cond": [
+       "영혼 50 이상"
+      ],
+      "eff": [
+       "영혼 −50"
+      ],
+      "next": [
+       "eAnotherDreamB"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAnotherDreamC"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamB": {
+    "text": "입장료를 꺼내니 갑자기 몸이 가벼워지며 또 다른 풍경이 당신 앞에 펼쳐집니다.",
+    "choices": [
+     {
+      "label": "시설",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "몬스터",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "포로",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamC": {
+    "text": "당신은 꿈을 꾸지 못하고 잠에서 깨어났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAnotherDreamD": {
+    "text": "원하는 것을 선택한 당신은 갑자기 선명해지는 의식에 눈을 떴습니다. 당신 앞에는 꿈에서 본 것이 놓여져 있습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSoullackReaper",
+  "name": "힘 잃은 사신",
+  "series": "힘 잃은 사신",
+  "flags": [],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eSoullackReaper": {
+    "text": "무서워보이는 외모와는 다르게 수척해보이는 사신이 당신을 찾아와 용사에게 당했다며 도움을 요청합니다. \"내게 영혼을 조금 나누어 주시오- 그럼 내가 당신의 던전에 죽음의 축복을 내리겠소.\"",
+    "choices": [
+     {
+      "label": "작은 영혼",
+      "cond": [
+       "영혼 400 이상"
+      ],
+      "eff": [
+       "영혼 −400",
+       "함정 피해 +25%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "많은 영혼",
+      "cond": [
+       "영혼 1000 이상"
+      ],
+      "eff": [
+       "영혼 −1000",
+       "함정 피해 +20%",
+       "함정 부가 효과 +20%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoullackReaperC"
+      ]
+     }
+    ]
+   },
+   "eSoullackReaperB": {
+    "text": "영혼을 받고 던전에 죽음의 축복을 내린 사신은 만족한듯 사라집니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoullackReaperC": {
+    "text": "사신은 분노하였지만 어쩔 수 없다는 것을 알기에 당신을 한참을 노려보다가 사라집니다. 사신이 사라진 자리에는 검은 기운을 풍기는 작은 영혼 조각이 남아있습니다.",
+    "choices": [
+     {
+      "label": "가진다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:사신의 영혼조각}} 획득"
+      ],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenBlood",
+  "name": "타락한 피",
+  "series": "타락한 피",
+  "flags": [],
+  "terms": [
+   "포로 1명 이상"
+  ],
+  "nodes": {
+   "eFallenBlood": {
+    "text": "이전에 본 적 없던 녹슨 철문을 발견한 당신은 수상함에 주위를 둘러보다 희미하게 적힌 '실험실'이라는 글자에 문을 엽니다. 실험실을 조사하던 중 '타락 주사기'라 적힌 약품을 발견합니다. 당신은 이 주사기를 어디에 사용할지 고민합니다.",
+    "choices": [
+     {
+      "label": "알",
+      "cond": [
+       "유물 {{name:고대의 알}} 보유"
+      ],
+      "eff": [
+       "유물 {{name:고대의 알}} 잃음",
+       "유물 {{name:타락한 고대의 알}} 획득"
+      ],
+      "next": [
+       "eFallenBloodB"
+      ]
+     },
+     {
+      "label": "포로",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "포로 1명을 타락용사로"
+      ],
+      "next": [
+       "eFallenBloodC"
+      ]
+     },
+     {
+      "label": "그대로 둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenBloodD"
+      ]
+     }
+    ]
+   },
+   "eFallenBloodB": {
+    "text": "고대의 알에 주사를 놓자 알이 달그락거리더니 잠잠해졌습니다. 깨어나길 기다려봅니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodC": {
+    "text": "포로에게 주사를 놓으니 온 몸이 검은 기운에 휩싸이더니 타락 용사로 변하여 당신에게 충성을 맹세합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodD": {
+    "text": "실험실 문을 열고 다시 나온 당신은 다시는 실험실을 찾을 수 없도록 봉인합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAngerEcho",
+  "name": "분노의 메아리 ~ 1장",
+  "series": "분노의 메아리",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAngerEcho": {
+    "text": "던전 외곽의 거대한 광장, 그리고 중앙에 놓여진 석상 그 주변에는 서로를 공격한 듯한 모습으로 용사와 몬스터의 시체가 널부러져 있습니다. 당신은 일단 중앙 석상 근처로 다가갑니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:봉인된 분노의 조각상}} 획득"
+      ],
+      "next": [
+       "eAngerEchoB"
+      ]
+     },
+     {
+      "label": "파괴한다",
+      "cond": [],
+      "eff": [
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEchoC"
+      ]
+     }
+    ]
+   },
+   "eAngerEchoB": {
+    "text": "당신은 이상한 기운이 새어 나오는 석상을 챙겨 던전으로 향합니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEchoC": {
+    "text": "파괴된 석상 조각에서 강렬한 기운이 느껴집니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAngerEcho2",
+  "name": "분노의 메아리 ~ 2장",
+  "series": "분노의 메아리",
+  "flags": [],
+  "terms": [
+   "유물 {{name:봉인된 분노의 조각상}} 보유",
+   "봉인된 분노 석상 조건 충족"
+  ],
+  "nodes": {
+   "eAngerEcho2": {
+    "text": "당신이 이상한 기운의 석상을 던전으로 가져온 이후 이상하게도 몬스터들이 다투는 일이 많아졌습니다. 아마도 석상에서 흘러나오는 기운 때문인 것 같습니다.",
+    "choices": [
+     {
+      "label": "그대로 둔다",
+      "cond": [
+       "몬스터 2마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 2마리 잃음"
+      ],
+      "next": [
+       "eAngerEcho2B",
+       "eAngerEcho2B"
+      ],
+      "prob": [
+       0.1,
+       0.9
+      ]
+     },
+     {
+      "label": "파괴한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:봉인된 분노의 조각상}} 잃음",
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEcho2C"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho2B": {
+    "text": "석상의 힘이 점차 강해지는 것 같지만 당신은 그대로 두기로 결정했습니다. 몬스터들의 싸움은 계속 빈번히 일어납니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho2C": {
+    "text": "뒤늦게나마 석상을 파괴하자 강렬한 기운이 터져나오더니 이후 잠잠해졌습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eAngerEcho3",
+  "name": "분노의 메아리 ~ 3장",
+  "series": "분노의 메아리",
+  "flags": [],
+  "terms": [
+   "유물 {{name:해방된 분노의 조각상}} 보유"
+  ],
+  "nodes": {
+   "eAngerEcho3": {
+    "text": "더욱 거세져가는 석상의 기운을 달래기 위해 방법을 고민하던 당신은 석상을 용사의 마을에 두고 오거나 모든 포로를 석상의 먹이로 줄까 생각합니다. 그게 아니라면 석상을 파괴하는 수 밖에 없어 보입니다.",
+    "choices": [
+     {
+      "label": "마을 잠입",
+      "cond": [],
+      "eff": [
+       "유물 {{name:해방된 분노의 조각상}} 잃음",
+       "유물 {{name:폐허가 된 마을 사진}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3B"
+      ]
+     },
+     {
+      "label": "포로 수용소",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "유물 {{name:해방된 분노의 조각상}} 잃음",
+       "모든 포로 잃음"
+      ],
+      "next": [
+       "eAngerEcho3C"
+      ]
+     },
+     {
+      "label": "파괴한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:해방된 분노의 조각상}} 잃음",
+       "몬스터 공격력 +15%"
+      ],
+      "next": [
+       "eAngerEcho3D"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3B": {
+    "text": "용사의 마을에 석상을 놔두고 한참 후 다시 가보니 서로 죽이고 죽인 참상의 흔적만 남아있습니다. 석상의 기운은 잠잠해 졌으나 당신은 용사들 사이에 악명을 떨치게 되었습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:절제된 분노의 조각상}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3C": {
+    "text": "광장에 석상과 함께 포로들을 몰아놓고 몇시간이 흐른 뒤 다시 돌아가보니 포로들이 서로 죽인 참상의 흔적만 남아있습니다. 석상의 기운이 잠잠해진 것 같습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:절제된 분노의 조각상}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3D": {
+    "text": "당신은 끝내 석상을 파괴하였습니다. 강렬한 기운이 터져나오고 잠잠해졌습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho3E": {
+    "text": "석상은 더 이상 날뛰지 않습니다. 하지만 언제 다시 기운이 흘러나올지 모르는 불안감에 휩싸입니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eVisitDragonHunter",
+  "name": "용 사냥꾼의 방문",
+  "series": "용 사냥꾼의 방문",
+  "flags": [],
+  "terms": [
+   "유물 {{name:둥지를 지키는 드래곤}} 보유"
+  ],
+  "nodes": {
+   "eVisitDragonHunter": {
+    "text": "드래곤과 함께 던전을 지키며 평화로운 나날을 보내던 당신에게 용 사냥꾼이 찾아왔습니다.\n\"오오- 역시나 소문대로 좋아보이는 드래곤이군, 그 드래곤은 내가 가져가겠소\"",
+    "choices": [
+     {
+      "label": "건네준다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:둥지를 지키는 드래곤}} 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterB"
+      ]
+     },
+     {
+      "label": "공격한다",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterC"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:용 사냥꾼의 낙인}} 획득"
+      ],
+      "next": [
+       "eVisitDragonHunterD"
+      ]
+     }
+    ]
+   },
+   "eVisitDragonHunterB": {
+    "text": "용 사냥꾼에게 건네주기 위해 던전을 돌던 드래곤을 불렀습니다. 그러자 낯선 사람을 본 드래곤이 사냥꾼을 공격하였고, 끝내 전투 중 드래곤이 사망하였습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterC": {
+    "text": "당신은 부하들에게 용 사냥꾼을 공격하도록 명령하였습니다. 부하들과 용 사냥꾼 사이의 전투 중 많은 피해를 입었지만, 결국 당신은 드래곤을 지켰습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterD": {
+    "text": "무시당한 용 사냥꾼은 당신에게 경고의 말을 남기고 떠나갔습니다.\n\"퉷! 내 오늘은 이만 떠나지만 후회하게 해주지\"",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "ePrisonerDealer",
+  "name": "포로 상인",
+  "series": "포로 상인",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "감옥 보유"
+  ],
+  "nodes": {
+   "ePrisonerDealer": {
+    "text": "종종 당신을 찾아오던 포로 상인이 던전을 방문했습니다. \"여어- 오늘도 포로 몇 명을 데리고 왔네! 꽤 괜찮은데, 어때? 데리고 가겠나?\"",
+    "choices": [
+     {
+      "label": "구매한다",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 포로 5명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "구매한다",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500, 포로 10명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePrisonerDealerC"
+      ]
+     }
+    ]
+   },
+   "ePrisonerDealerB": {
+    "text": "포로 상인이 포로 우리에서 몇 명의 포로가 끌고 나와 당신의 감옥에 넣습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePrisonerDealerC": {
+    "text": "고개를 갸웃하며 \"크흠… 물건이 마음에 들지 않는가보군? 그럼 다음에 또 오겠네.\" 라는 말과 함께 포로 상인은 떠났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSoulFountain",
+  "name": "영혼의 샘",
+  "series": "영혼의 샘",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상"
+  ],
+  "nodes": {
+   "eSoulFountain": {
+    "text": "던전의 외곽을 순찰하던 당신은 풍문으로 내려오던 영혼이 흐르는 샘을 발견합니다. 이 샘에 영혼이나 포로를 넣으면 그 안의 어떤 것을 꺼낼 수 있다고 합니다.",
+    "choices": [
+     {
+      "label": "포로",
+      "cond": [
+       "포로 10명 이상"
+      ],
+      "eff": [
+       "포로 10명 잃음",
+       "몬스터 {{mon:38}} 획득"
+      ],
+      "next": [
+       "eSoulFountainB"
+      ]
+     },
+     {
+      "label": "영혼",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "책 {{name:영혼이 깃든 소환서}} 획득"
+      ],
+      "next": [
+       "eSoulFountainC"
+      ]
+     },
+     {
+      "label": "수확",
+      "cond": [],
+      "eff": [
+       "영혼 +100"
+      ],
+      "next": [
+       "eSoulFountainD"
+      ]
+     }
+    ]
+   },
+   "eSoulFountainB": {
+    "text": "당신이 바친 재물로 샘에 잠들어 있던 생명체가 깨어나 당신에게 충성을 맹세합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainC": {
+    "text": "샘에 영혼을 흘려넣자 샘의 중앙에 봉인되어 있던 책 한권이 떠올랐습니다. 당신은 이 책을 챙겼습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainD": {
+    "text": "샘이 말라버렸습니다. 더 이상 영혼의 샘은 제 기능을 할 수 없을 것 같습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eRescueGirl",
+  "name": "구조 신호",
+  "series": "구조 신호",
+  "flags": [],
+  "terms": [
+   "시설 {{room:eOpertaion}} 보유"
+  ],
+  "nodes": {
+   "eRescueGirl": {
+    "text": "당신은 마왕방 내에서 이상한 소리를 듣습니다. 소리가 나는 곳을 찾다보니 거의 부서진 모양새로 희미한 신호를 보내는 신호기를 발견합니다. 얼핏 듣기엔 어떤 신호인지 알 수 없습니다.",
+    "choices": [
+     {
+      "label": "신호 수신",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eOpertaion}} 잃음",
+       "책 {{name:알 수 없는 암호문}} 획득"
+      ],
+      "next": [
+       "eRescueGirlB"
+      ]
+     },
+     {
+      "label": "분해",
+      "cond": [],
+      "eff": [
+       "골드 +500"
+      ],
+      "next": [
+       "eRescueGirlC"
+      ]
+     }
+    ]
+   },
+   "eRescueGirlB": {
+    "text": "귀를 기울여 신호를 수신해보니 그 결과 알 수 없는 암호로 구성되어 있습니다. 하지만 조금 더 보다보면 해독 할 수 있을 것 같습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRescueGirlC": {
+    "text": "신호기를 분해한 당신은 사용 가능한 고철들을 모조리 팔아버렸습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eInviteDeepSea",
+  "name": "심해로의 초대",
+  "series": "심해로의 초대",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eInviteDeepSea": {
+    "text": "던전 깊은 곳에서 동굴을 발견하였습니다. 입구에 들어서자 물에 잠겨 있지만 깊어 보입니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaB"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eInviteDeepSeaC"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaB": {
+    "text": "동굴 속 물을 따라 한참을 들어왔지만 아직 아무것도 보이지 않습니다.",
+    "choices": [
+     {
+      "label": "더 깊이",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%"
+      ],
+      "next": [
+       "eInviteDeepSeaD"
+      ]
+     },
+     {
+      "label": "탈출",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaC": {
+    "text": "들어가면 안될 것 같은 기분에 당신은 동굴을 뒤로 하고 떠납니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaD": {
+    "text": "동굴 속의 물 저 멀리 빛이 보이기 시작합니다.",
+    "choices": [
+     {
+      "label": "더 깊이",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −25%"
+      ],
+      "next": [
+       "eInviteDeepSeaF"
+      ]
+     },
+     {
+      "label": "탈출",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −35%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaE": {
+    "text": "숨이 가빠오는 기분이 들었지만 가까스로 탈출에 성공하였습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaF": {
+    "text": "조금만 더 가면 빛에 가까워질 수 있을 것 같으나 당신은 점차 정신이 희미해짐을 느낍니다.",
+    "choices": [
+     {
+      "label": "더 깊이",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eInviteDeepSeaG"
+      ]
+     },
+     {
+      "label": "탈출",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaG": {
+    "text": "마침내 빛이 있는 곳까지 도달하였습니다. 정신을 차려보니 당신의 눈 앞에는 거대한 용궁이 펼쳐져있고, 누군가 말을 겁니다. \n\"여기까지 오시느라 수고가 많았소, 오랜만에 방문한 손님이니 내 선물을 주겠소, 따라오시오-\"",
+    "choices": [
+     {
+      "label": "용궁의 원조",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:39}} 획득",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaH"
+      ]
+     },
+     {
+      "label": "보물",
+      "cond": [],
+      "eff": [
+       "골드 +1500",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaI"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaH": {
+    "text": "용왕은 앞으로 던전을 지키는데 큰 도움이 될거라며 강해보이는 전사를 소개해줍니다. 당신은 이 전사의 도움을 받아 안전하게 던전을 돌아왔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaI": {
+    "text": "용왕이 챙겨준 많은 금화와 함께 던전으로 돌아왔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eTreeGranches",
+  "name": "세계수의 가지",
+  "series": "세계수의 가지",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:143}} 보유"
+  ],
+  "nodes": {
+   "eTreeGranches": {
+    "text": "당신은 오랫동안 버려진 것 같은 폐허에서 초록빛을 내는 나뭇가지를 발견하였습니다. 미세한 힘이 느껴지는 걸 보니 평범한 나뭇가지 같지는 않습니다.",
+    "choices": [
+     {
+      "label": "던전에 심는다",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eWorldSeedling}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesB"
+      ]
+     },
+     {
+      "label": "사용한다",
+      "cond": [
+       "몬스터 {{mon:143}} 보유"
+      ],
+      "eff": [
+       "몬스터 {{mon:143}} 잃음",
+       "몬스터 {{mon:42}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesC"
+      ]
+     },
+     {
+      "label": "먹는다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 20% 회복"
+      ],
+      "next": [
+       "eTreeGranchesD"
+      ]
+     }
+    ]
+   },
+   "eTreeGranchesB": {
+    "text": "당신은 이 가지가 언젠가 다시 힘을 되찾길 바라며 던전에 심었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesC": {
+    "text": "나뭇가지에 남아있는 미세한 힘을 받을 수 있는 부하에게 나뭇가지를 주었습니다. 그러자 부하는 무언가 깨달은 듯, 강한 모습으로 변했습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesD": {
+    "text": "당신은 묘목을 씹어먹었습니다 .\n\"끔찍한 맛이군.\"\n억지로 삼켜버리고 말았습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eVolcanoHeart",
+  "name": "화산 심장부",
+  "series": "화산 심장부",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eVolcanoHeart": {
+    "text": "열기가 넘치는 동굴을 발견했습니다. 뿜어져 나오는 열기를 헤치고 깊이 들어가자 단단히 잠긴 거대한 문을 발견하였습니다.",
+    "choices": [
+     {
+      "label": "문을 연다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartB"
+      ]
+     },
+     {
+      "label": "돌아간다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartC"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartB": {
+    "text": "거대한 문을 온 힘을 다해 열자 넓은 공간이 있고 중앙엔 어떤 책이 놓여져 있습니다. 그 순간 어떤 장치가 작동한 듯 지진과 함께 마그마가 흘러나옵니다. 당신을 향해 마그마가 흘러내리고 있어 당장이라도 탈출해야 할 듯합니다.",
+    "choices": [
+     {
+      "label": "책을 가지러 간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%",
+       "책 {{name:화산 소환서}} 획득"
+      ],
+      "next": [
+       "eVolcanoHeartD"
+      ]
+     },
+     {
+      "label": "문을 닫는다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eVolcanoHeartE"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartC": {
+    "text": "당신은 뜨거운 열기에 동굴을 뒤로 하고 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartD": {
+    "text": "온 몸이 탈 것 같은 뜨거운 열기를 견디며 책을 가지고 나왔습니다. 당신이 가까스로 문으로 도망쳤을 때 거대한 폭발이 일어났습니다. 던전에 피해가 있을지도 모르겠습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartE": {
+    "text": "뜨거운 열기가 뿜어져 나오는 문을 재빠르게 닫아 큰 피해는 면하였습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSoulGap",
+  "name": "영혼이 새어나오는 틈새",
+  "series": "영혼이 새어나오는 틈새",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상",
+   "포로 {{name:강령술사}} 보유"
+  ],
+  "nodes": {
+   "eSoulGap": {
+    "text": "당신은 던전 벽 사이가 갈라져 있는 것을 발견하였습니다. 벽으로 다가가보니 보라색의 희미한 빛, 영혼이 새어나오고 있습니다.",
+    "choices": [
+     {
+      "label": "흡수한다",
+      "cond": [],
+      "eff": [
+       "영혼 획득 (×1)"
+      ],
+      "next": [
+       "eSoulGapB"
+      ]
+     },
+     {
+      "label": "제물을 바친다",
+      "cond": [
+       "포로 {{name:강령술사}} 보유"
+      ],
+      "eff": [
+       "포로 {{name:강령술사}} 잃음",
+       "몬스터 {{mon:40}} 획득"
+      ],
+      "next": [
+       "eSoulGapC"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoulGapD"
+      ]
+     }
+    ]
+   },
+   "eSoulGapB": {
+    "text": "새어나오는 영혼을 흡수해 제단이 가득찼습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapC": {
+    "text": "제물로 바친 포로가 강렬한 반응을 보이더니 완전히 다른 생명체가 되어 나타났습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapD": {
+    "text": "별 것 아니라 생각한 당신은 갈라진 벽을 뒤로하고 떠납니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eDangerDimensionDoor",
+  "name": "위험천만 차원문",
+  "series": "위험천만 차원문",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDangerDimensionDoor": {
+    "text": "갑자기 요동치는 던전에 놀란 당신은 방을 나섰습니다. 나와보니 불안하게 요동치는 차원문을 발견하였습니다. 가까이 다가가 살펴보니 차원문 너머로 강한 힘이 느껴지는 제단이 보입니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "label": "그대로 둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorD"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorB": {
+    "text": "드넓게 펼쳐진 설원에 도착한 당신. 살아있는 생물은 없어보입니다. 넓은 공간에는 오직 차원문 뿐입니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorF"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorC": {
+    "text": "온 시야가 깜깜한 깊은 해저로 들어왔습니다. 이 곳의 유일한 빛이라고는 거대한 암초 옆 차원문이 유일합니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorG"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorD": {
+    "text": "불안정해 보이는 모습에 영 내키지 않은 당신은 차원문을 지나쳐갔습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDangerDimensionDoorE": {
+    "text": "거대한 폭풍과 천둥이 몰아치는 산 정상에 도착한 당신은 그 곳에 있는 거대한 제단으로 발을 옮깁니다. 가까이 가니 제단 위에는 책 한권이 놓여져 있습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "책 {{name:번개문양 소환서}} 획득"
+      ],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     },
+     {
+      "label": "돌아간다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorF": {
+    "text": "모래 바람이 날리는 사막에 도착했습니다. 이곳에도 역시나 아무것도 없습니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorG": {
+    "text": "더운 열기에 땀이 주륵주륵 흐르는 불타는 대지에 들어왔습니다. 뜨거운 몸을 이끌고 돌아다녀봐도 아무것도 없습니다.",
+    "choices": [
+     {
+      "label": "들어간다",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorE"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorH": {
+    "text": "당신은 몇차례 이상한 세계로 이동했었지만, 다행히 안전하게 던전으로 돌아올 수 있었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFireContract1A",
+  "name": "불의 계약 ~ 1장",
+  "series": "불의 계약",
+  "flags": [],
+  "terms": [
+   "{{event:eWaterContract1A}}에서 「계약한다」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「계약한다」 선택 안 함"
+  ],
+  "nodes": {
+   "eFireContract1A": {
+    "text": "엄청난 불길에 휩싸인 당신. 뜨겁지 않고 따스함마저 느껴지는 불길에 꿈이라고 생각한 순간 멀리서 목소리가 들려옵니다. \n\"불의 힘을 원하는가?\"",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1C"
+      ]
+     }
+    ]
+   },
+   "eFireContract1B": {
+    "text": "당신을 감싸고 있던 불이 요동치더니 당신의 손바닥 위로 내려앉습니다. 작은 몬스터처럼 보입니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:151}} 획득",
+       "몬스터 {{mon:156}} 레시피 획득",
+       "몬스터 {{mon:161}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract1C": {
+    "text": "당신을 감싼 불길은 점점 약해지고 당신의 의식도 점점 흐려집니다. 다시 잠에 빠지는 것 같습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFireContract2A",
+  "name": "불의 계약 ~ 2장",
+  "series": "불의 계약",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:161}} 보유",
+   "시설 {{room:eFireStorm}} 보유"
+  ],
+  "nodes": {
+   "eFireContract2A": {
+    "text": "던전을 감싼 불의 힘이 커져감을 느껴집니다. 강렬한 불의 힘을 느낀 순간 불의 군주를 소환할 수 있게 되었음을 알게 됩니다. 던전 전체를 불의 힘으로 가득 채우는 의식이 필요합니다.",
+    "choices": [
+     {
+      "label": "소환한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:161}} 잃음",
+       "시설 {{room:eFireStorm}} 잃음"
+      ],
+      "next": [
+       "eFireContract2B"
+      ]
+     },
+     {
+      "label": "그만둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract2C"
+      ]
+     }
+    ]
+   },
+   "eFireContract2B": {
+    "text": "불의 폭풍과 \"타락한 불의 대정령\"의 불길이 던전을 뒤덮었습니다. 강력한 불길에 더 이상 참기 어렵다고 생각하던 당신은 앞에 서 있는 거대한 불의 힘을 지닌 존재를 알아차립니다.",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:166}} 획득"
+      ],
+      "next": [
+       "eFireContract2D"
+      ]
+     }
+    ]
+   },
+   "eFireContract2C": {
+    "text": "강력해지던 불의 힘이 약해짐을 느낀 당신은 두번 다시 강력한 불의 존재를 불러올 수 없게 되었음을 알게 됩니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract2D": {
+    "text": "정해진 의식에 따라 나를 소환한 존재여, 영원한 불길이 되어 당신을 지키겠소.\n불의 군주는 당신을 지키는 수호자가 되었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eWaterContract1A",
+  "name": "물의 계약 ~ 1장",
+  "series": "물의 계약",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「계약한다」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「계약한다」 선택 안 함"
+  ],
+  "nodes": {
+   "eWaterContract1A": {
+    "text": "잠깐 잠들었다고 생각한 순간, 물 속에 잠겨있는 자신을 발견합니다. 꿈이라는 것을 알기에 편안한 물의 기운을 느끼고 있는 당신에게 누군가 말을 겁니다.\n\"물의 힘이 필요하신가요?\"",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract1B": {
+    "text": "부드럽게 당신을 감싸고있던 물이 줄어든다는 느낌이 든 순간 당신의 어깨 위에 작은 존재가 느껴집니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:150}} 획득",
+       "몬스터 {{mon:155}} 레시피 획득",
+       "몬스터 {{mon:160}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract1C": {
+    "text": "부드럽게 흐르던 물이 급격한 소용돌이로 바뀌더니 당신을 토해내듯 물밖으로 튕겨냅니다. 잠에서 깬 당신은 기분 나쁜 꿈에 짜증이 납니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eWaterContract2A",
+  "name": "물의 계약 ~ 2장",
+  "series": "물의 계약",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:160}} 보유",
+   "시설 {{room:eFrostStorm}} 보유"
+  ],
+  "nodes": {
+   "eWaterContract2A": {
+    "text": "던전 안을 감싸고 있는 물의 기운이 강해져 갑니다. 그 힘을 느낀 당신은 물의 군주가 불러주기를 기다리고 있음을 깨닫게 됩니다. 던전 전체를 물의 힘으로 가득 채우는 의식이 필요합니다.",
+    "choices": [
+     {
+      "label": "소환한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:160}} 잃음",
+       "시설 {{room:eFrostStorm}} 잃음"
+      ],
+      "next": [
+       "eWaterContract2B"
+      ]
+     },
+     {
+      "label": "그만둔다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract2C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2B": {
+    "text": "던전 가득 물이 넘쳐 흐릅니다. 던전을 휘감던 물이 한 곳으로 모이는 순간, 당신의 눈 앞에 물의 군주가 서 있습니다.",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:165}} 획득"
+      ],
+      "next": [
+       "eWaterContract2D"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2C": {
+    "text": "물의 군주가 점점 멀어지고 있다는 것을 느낍니다. 다시는 만날 수 없게 되었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract2D": {
+    "text": "나를 불러준 위대한 분이시여, 당신을 지키기 위해 나의 모든 것을 바치겠습니다.\n물의 군주는 늘 거기 있었던 것처럼 당신 옆에 서 있습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eNatureContract1A",
+  "name": "자연의 계약 ~ 1장",
+  "series": "자연의 계약",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「계약한다」 선택 안 함",
+   "{{event:eWaterContract1A}}에서 「계약한다」 선택 안 함"
+  ],
+  "nodes": {
+   "eNatureContract1A": {
+    "text": "넓은 초원 한 가운데 우거진 숲속을 거닐고 있는 당신은 오랜만의 따스한 햇살을 느끼며 편안해 합니다. 숲 속 가득 부드러운 목소리가 들려옵니다.\n\"자연의 힘을 원하시나요?\"",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract1B": {
+    "text": "풀과 나무 사이로 따스한 바람이 불어온다는 생각을 하고 있던 당신 앞에 작은 몬스터가 서 있습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:149}} 획득",
+       "몬스터 {{mon:154}} 레시피 획득",
+       "몬스터 {{mon:159}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract1C": {
+    "text": "갑자기 하늘이 흐려지고 엄청난 폭풍우가 몰려옵니다. 나무가 뽑힐 듯한 비바람에 놀란 당신은 눈을 떴고 모든게 꿈이었음을 알게 됩니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eNatureContract2A",
+  "name": "자연의 계약 ~ 2장",
+  "series": "자연의 계약",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:159}} 보유",
+   "시설 {{room:eTreeofLife}} 보유"
+  ],
+  "nodes": {
+   "eNatureContract2A": {
+    "text": "던전 안에 자연의 기운이 넘칩니다. 넘쳐나는 자연의 힘 속에서 자연의 군주를 느끼게 됩니다. 던전을 자연의 힘으로 채우면 자연의 군주를 불러 올 수 있습니다.",
+    "choices": [
+     {
+      "label": "소환한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:159}} 잃음",
+       "시설 {{room:eTreeofLife}} 잃음"
+      ],
+      "next": [
+       "eNatureContract2B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract2C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2B": {
+    "text": "던전 사방에서 뿌리와 덩쿨이 뚫고 나옵니다. 던전이 모두 무너지는게 아닌가 불안해 하는 순간 뿌리의 중심에서 강력한 자연의 힘을 가진 존재를 느낍니다.",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:164}} 획득"
+      ],
+      "next": [
+       "eNatureContract2D"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2C": {
+    "text": "마왕의 던전에 넘치는 자연의 힘이라니, 있을 수 없는 일이라고 당신은 생각합니다. 점점 자연의 군주를 느낄 수 없습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract2D": {
+    "text": "당신의 존재가 나를 존재할 수 있게 합니다. 당신을 지키겠습니다.\n던전 가득히 자연의 힘이 넘치는 것을 느낍니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eLightContract1A",
+  "name": "빛의 계약 ~ 1장",
+  "series": "빛의 계약",
+  "flags": [],
+  "terms": [
+   "{{event:eDarkContract1A}}에서 「계약한다」 선택 안 함"
+  ],
+  "nodes": {
+   "eLightContract1A": {
+    "text": "따뜻하게 당신을 감싸오는 빛, 꿈인 것을 알면서도 깨고 싶지 않습니다. 따뜻한 빛 속에서 들려오는 감미로운 목소리가 기분을 좋게합니다.\n\"빛의 힘을 드리고 싶습니다.\"",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1C"
+      ]
+     }
+    ]
+   },
+   "eLightContract1B": {
+    "text": "따뜻한 눈부심이 사라진다고 느낀 순간, 당신의 손을 간지럽히고 있는 존재를 느낍니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:152}} 획득",
+       "몬스터 {{mon:157}} 레시피 획득",
+       "몬스터 {{mon:162}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract1C": {
+    "text": "빛이 사라진다고 느낀 순간, 눈이 떠집니다. 꿈이었습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eLightContract2A",
+  "name": "빛의 계약 ~ 2장",
+  "series": "빛의 계약",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:162}} 보유",
+   "시설 {{room:ePrism}} 보유"
+  ],
+  "nodes": {
+   "eLightContract2A": {
+    "text": "던전 전체를 밝히는 빛의 힘이 점점 강해집니다. 빛의 힘으로 무엇이든지 할 수 있다는 생각이 듭니다. 던전 가득 빛의 힘을 채워주기만을 빛의 군주가 기다리고 있습니다.",
+    "choices": [
+     {
+      "label": "소환한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:162}} 잃음",
+       "시설 {{room:ePrism}} 잃음"
+      ],
+      "next": [
+       "eLightContract2B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract2C"
+      ]
+     }
+    ]
+   },
+   "eLightContract2B": {
+    "text": "한치앞도 볼 수 없을 정도로 강력한 빛이 던전을 가득 채웁니다. 빛 한가운데에 어떤 존재가 느껴집니다.",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:167}} 획득"
+      ],
+      "next": [
+       "eLightContract2D"
+      ]
+     }
+    ]
+   },
+   "eLightContract2C": {
+    "text": "빛의 힘이 넘치는 던전에 불안함을 느끼는 당신은 빛의 힘을 줄입니다. 빛의 군주의 목소리가 점점 멀어짐을 느낍니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract2D": {
+    "text": "당신의 앞을 밝히는 수호자로서 당신을 지키겠습니다. 빛의 힘의 가호가 늘 당신에게.\n빛의 군주가 당신에게 충성을 맹세합니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eDarkContract1A",
+  "name": "어둠의 계약 ~ 1장",
+  "series": "어둠의 계약",
+  "flags": [],
+  "terms": [
+   "{{event:eLightContract1A}}에서 「계약한다」 선택 안 함"
+  ],
+  "nodes": {
+   "eDarkContract1A": {
+    "text": "눈을 감았다고 생각하고 눈을 떴지만 아무것도 보이지 않는 칠흑의 암흑 속에 당신이 서 있습니다. 너무 어두워 목소리마저 어둡게 들립니다.\n\"어둠의 힘이 당신을 지켜주길 원하는가?\"",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract1B": {
+    "text": "어둠 속에서 당신의 곁에 있는 작은 존재가 느껴집니다. 어둠이 사라지고 작은 어둠의 존재가 당신 옆에 있습니다.",
+    "choices": [
+     {
+      "label": "받는다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:148}} 획득",
+       "몬스터 {{mon:153}} 레시피 획득",
+       "몬스터 {{mon:158}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract1C": {
+    "text": "암흑이 깨어지듯 균열이 생기고 빛이 새어 들어옵니다. 눈이 부신 당신은 잠에서 깨고 맙니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eDarkContract2A",
+  "name": "어둠의 계약 ~ 2장",
+  "series": "어둠의 계약",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:158}} 보유",
+   "시설 {{room:eGraveyard}} 보유"
+  ],
+  "nodes": {
+   "eDarkContract2A": {
+    "text": "던전을 가득 덮은 어둠의 힘을 마음대로 할 수 있게 되었다고 느끼는 순간, 목소리가 들려옵니다. \"나를 불러라.\"\n어둠의 힘을 던전 가득히 채워야만 어둠의 군주가 세상에 나올 수 있습니다.",
+    "choices": [
+     {
+      "label": "소환한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:158}} 잃음",
+       "시설 {{room:eGraveyard}} 잃음"
+      ],
+      "next": [
+       "eDarkContract2B"
+      ]
+     },
+     {
+      "label": "거절한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract2C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2B": {
+    "text": "검은 안개가 던전을 채우기 시작하자 칠흑같은 어둠에 아무것도 볼 수 없습니다. 어둠 속에서 더 어두운 존재가 있음을 느낄 수 있습니다.",
+    "choices": [
+     {
+      "label": "계약한다",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:163}} 획득"
+      ],
+      "next": [
+       "eDarkContract2D"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2C": {
+    "text": "어둠의 힘이 점점 옅어집니다. 던전을 덮은 검은 안개도 사라집니다. 어둠의 군주의 존재가 느껴지지 않습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract2D": {
+    "text": "이 어둠이 사라질 때까지 너를 지켜주겠다. 어둠의 힘이 너의 힘이 될 것이다.\n어둠의 힘이 당신을 지키고 있음을 느낄 수 있습니다.",
+    "choices": [
+     {
+      "label": "이벤트를 마친다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eOldLibrary",
+  "name": "고대 도서관",
+  "series": "고대 도서관",
+  "flags": [],
+  "terms": [
+   "얻을 수 있는 책이 남아 있음"
+  ],
+  "nodes": {
+   "eOldLibrary": {
+    "text": "\"당신은 던전을 살피던 중 처음 보는 신비한 문을 발견합니다. 신비한 문을 열고 들어가자 책으로 뒤덮힌 거대한 공간이 나타납니다.\"",
+    "choices": [
+     {
+      "label": "가져간다",
+      "cond": [],
+      "eff": [
+       "책 선택 획득 (5)"
+      ],
+      "next": [
+       "eOldLibraryA"
+      ]
+     },
+     {
+      "label": "읽는다",
+      "cond": [
+       "읽을 수 있는 책이 있음"
+      ],
+      "eff": [
+       "모든 책 완독"
+      ],
+      "next": [
+       "eOldLibraryB"
+      ]
+     },
+     {
+      "label": "휴식",
+      "cond": [],
+      "eff": [
+       "마왕 휴식 (15%)"
+      ],
+      "next": [
+       "eOldLibraryC"
+      ]
+     }
+    ]
+   },
+   "eOldLibraryA": {
+    "text": "\"당신은 원하는 책들을 가지고 도서관을 떠납니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryB": {
+    "text": "\"당신은 마침 가지고 있던 책들을 꺼내 읽었습니다. 신비하게도 짧은 시간안에 많은 책들이 읽혀졌습니다. 당신은 만족한채로 도서관을 떠납니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryC": {
+    "text": "\"당신은 책더미 위에서 깊은 잠에 빠져듭니다. 얼마나 시간이 지났는지 알 수 없지만 잠에서 깬 당신은 온 몸에 기운이 흘러 넘칩니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eHiddenDark",
+  "name": "어둠 너머로 ~ 1장",
+  "series": "어둠 너머로",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 10000 이상"
+  ],
+  "nodes": {
+   "eHiddenDark": {
+    "text": "\"당신은 던전의 깊은 곳에서 꿈틀거리는 마계의 기운을 느낍니다.\"",
+    "choices": [
+     {
+      "label": "가져간다",
+      "cond": [],
+      "eff": [
+       "영혼 −10000",
+       "시설 {{room:eHazyHellstone}} 획득"
+      ],
+      "next": [
+       "eHiddenDarkA"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHiddenDarkB"
+      ]
+     }
+    ]
+   },
+   "eHiddenDarkA": {
+    "text": "\"마계의 기운이 깃든 마계의 심장을 발견했습니다. 너무 강한 마계의 기운이 더 많은 용사를 불러들입니다...\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHiddenDarkB": {
+    "text": "\"당신은 다음을 기약하며 마계의 기운을 뒤로하고 던전으로 돌아갑니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eBloomDark",
+  "name": "어둠 너머로 ~ 2장",
+  "series": "어둠 너머로",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 25000 이상",
+   "시설 {{room:eHazyHellstone}} 보유"
+  ],
+  "nodes": {
+   "eBloomDark": {
+    "text": "\"마계의 조각이 충분한 힘을 얻고 강력한 기운을 뿜어내고 있습니다. 당신이 원한다면 이 조각 속에 숨어있는 힘을 끌어낼 수 있습니다.\"",
+    "choices": [
+     {
+      "label": "해방",
+      "cond": [],
+      "eff": [
+       "영혼 −25000",
+       "시설 {{room:eHazyHellstone}} 잃음",
+       "시설 {{room:eHellStone}} 획득"
+      ],
+      "next": [
+       "eBloomDarkA"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eBloomDarkB"
+      ]
+     }
+    ]
+   },
+   "eBloomDarkA": {
+    "text": "\"마계의 기운이 깃든 마계의 심장을 발견했습니다. 너무 강한 마계의 기운이 더 많은 용사를 불러들입니다...\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloomDarkB": {
+    "text": "\"당신은 힘을 봉인하기로 합니다. 마계의 조각에서 뿜어져 나오던 기운이 점차 약해지더니 이내 평소와 다름 없는 모습으로 돌아옵니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "ePassDark",
+  "name": "어둠 너머로 ~ 3장",
+  "series": "어둠 너머로",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 50000 이상",
+   "시설 {{room:eHellStone}} 보유"
+  ],
+  "nodes": {
+   "ePassDark": {
+    "text": "\"마계의 결정 안에서 힘의 소용돌이가 일어납니다. 지금 힘을 주입하면 마계의 결정에 새겨진 비밀을 알 수 있습니다.\"",
+    "choices": [
+     {
+      "label": "주입",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "시설 {{room:eHellGate}} 레시피 획득"
+      ],
+      "next": [
+       "ePassDarkA"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePassDarkB"
+      ]
+     }
+    ]
+   },
+   "ePassDarkA": {
+    "text": "\"마계의 결정에서 고대의 지식들이 흘러나옵니다. 당신은 이제 무엇이 필요한 지 알게 되었습니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePassDarkB": {
+    "text": "\"마계의 결정은 이내 빛을 잃고 평범한 결정으로 돌아왔습니다. 어쩌면 영원히 기회를 잃었는지도 모릅니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenGoddess1",
+  "name": "타락한 여신 ~ 1장",
+  "series": "타락한 여신",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "100일 이상 생존"
+  ],
+  "nodes": {
+   "eFallenGoddess1": {
+    "text": "\"당신은 던전 한 구석에서 어둠의 안개로 가려진 한 부분을 발견합니다. 어떤 물체가 빛을 피하려는 듯 검은 안개를 뿜어내고 있습니다.\"",
+    "choices": [
+     {
+      "label": "가져간다",
+      "cond": [],
+      "eff": [
+       "유물 {{name:마계의 심장}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess1A"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess1B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess1A": {
+    "text": "\"마계의 기운이 깃든 마계의 심장을 발견했습니다. 하지만 당신이 마계의 심장을 집어들자 미약한 빛이 스며들어와 심장을 비춥니다. 아무래도 누군가 이 심장을 찾고 있는 걸로 보입니다. \"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess1B": {
+    "text": "\"당신은 너무 강한 기운이 불러들일 불상사를 막기 위해 기운을 뒤로하고 떠납니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenGoddess2",
+  "name": "타락한 여신 ~ 2장",
+  "series": "타락한 여신",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "유물 {{name:마계의 심장}} 보유",
+   "유물 {{name:마계의 심장}} 획득 후 100일 경과"
+  ],
+  "nodes": {
+   "eFallenGoddess2": {
+    "text": "\"당신은 마계의 심장에서 흘러나오는 기운에 홀린듯 다시금 던전 깊은 곳으로 발걸음을 옮깁니다. 잠시 후 어떻게 도착했는지 알 수 없는 공간에서 가까스로 정신을 차립니다. 그곳엔 검 한 자루가 놓여져 있습니다.\"",
+    "choices": [
+     {
+      "label": "가져간다",
+      "cond": [],
+      "eff": [
+       "장비 {{name:몰락한 마계의 검}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess2A"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess2B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess2A": {
+    "text": "\"검을 뽑자 검에서 강한 기운이 흘러나옵니다. 빛을 집어삼키려는 어두운 열망이 느껴집니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess2B": {
+    "text": "\"당신은 아직 운명을 받아들일 준비가 되지 않았다고 생각합니다. 이 검은 언젠가 꼭 필요한 순간을 위해 남겨두기로 합니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenGoddess3",
+  "name": "타락한 여신 ~ 3장",
+  "series": "타락한 여신",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 1 이상인 여신 포로",
+   "타락용사 1명 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess3": {
+    "text": "\"마침내! 여신을 손에 쥔 당신은 이 존재 자체를 타락 시키고 싶은 욕망에 빠져듭니다. 하지만 직접 손을 댈 순 없기에 제물로 바칠 누군가를 떠올립니다.\"",
+    "choices": [
+     {
+      "label": "제물을 바친다",
+      "cond": [],
+      "eff": [
+       "타락용사 1명 잃음"
+      ],
+      "next": [
+       "eFallenGoddess3A"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess3B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess3A": {
+    "text": "\"순백의 몸 위로 타락한 피가 흐릅니다. 한때 인간이였던 무언가의 살점과 함께... 당신은 피와 살점에 뒤덮힌 여신을 뒤로하고 다음을 기야합니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess3B": {
+    "text": "\"당신은 사로잡힌 여신을 뒤로하고 다음을 기약합니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eFallenGoddess4",
+  "name": "타락한 여신 ~ 4장",
+  "series": "타락한 여신",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 0인 여신 포로",
+   "영혼 50000 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess4": {
+    "text": "\"생기를 잃은 눈동자. 더이상 빛나지 않는 날개. 당신은 때가 되었음을 느낍니다.\"",
+    "choices": [
+     {
+      "label": "타락",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "여신 포로를 타락시킴"
+      ],
+      "next": [
+       "eFallenGoddess4A"
+      ]
+     },
+     {
+      "label": "무시한다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess4A": {
+    "text": "\"타락한 기운이 모여듭니다. 단 한치의 어둠조차 허락하지 않았던 존재에게 타락한 기운이 스며듭니다. 잠시 후 빛을 등진 강한 존재가 당신에게 무릎 꿇고 충성을 맹세합니다.\"",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ },
+ {
+  "key": "eSingTheWar",
+  "name": "전쟁 군주의 영혼",
+  "series": "전쟁 군주의 영혼",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "전투 시설 보유"
+  ],
+  "nodes": {
+   "eSingTheWar": {
+    "text": "당신은 어디선가 들려오는 전투 소리에 이끌려 발걸음을 옮깁니다. 수십개의 검으로 찔린 한 영혼이 서있습니다. 그 영혼은 아직 전쟁이 끝나지 않았으니 당신에게 전투가 일어날 곳을 알려달라고 합니다.",
+    "choices": [
+     {
+      "label": "알려준다",
+      "cond": [
+       "전쟁 군주의 영혼 사용 가능"
+      ],
+      "eff": [
+       "전쟁 군주의 영혼 적용"
+      ],
+      "next": [
+       "eSingTheWarA"
+      ]
+     },
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSingTheWarA": {
+    "text": "당신이 말한 곳에 영혼이 깃들더니 잠들었습니다.",
+    "choices": [
+     {
+      "label": "떠난다",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  }
+ }
+]

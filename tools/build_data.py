@@ -146,6 +146,11 @@ normal5 = dict(normal, key="eNone5", name="일반 (6×5)", cells=full_grid(range
 maps.insert(1, normal5)
 json.dump(maps, open(os.path.join(SITE, "data", "maps.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+# ---- monsters & events --------------------------------------------------
+# 몬스터·이벤트는 따로 둔 build_units.py 에서 만든다 (같은 테이블 로더를 쓰지만 시설 데이터와는 독립).
+import build_units  # noqa: E402  (tools/ is on sys.path when run as a script)
+build_units.build(WORK, SITE, {f["key"] for f in out})
+
 sys.stdout.reconfigure(encoding="utf-8")
 print("facilities:", len(out), "with recipe:", sum(1 for f in out if f["recipe"]),
       "with icon:", sum(1 for f in out if f["icon"]))

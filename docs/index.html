@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=3d2552e148">
+<link rel="stylesheet" href="style.css?v=5c37d9ed08">
 </head>
 <body>
 <header class="top">
@@ -13,6 +13,8 @@
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="dex" aria-selected="true">시설 도감</button>
     <button role="tab" data-tab="sim" aria-selected="false">배치 시뮬레이터</button>
+    <button role="tab" data-tab="mon" aria-selected="false">몬스터 도감</button>
+    <button role="tab" data-tab="ev" aria-selected="false">이벤트</button>
   </nav>
 </header>
 
@@ -33,6 +35,34 @@
         <div class="grid" id="dex-grid"></div>
       </div>
       <aside class="detail" id="dex-detail"><p class="muted">시설을 누르면 레시피와 재료 트리가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 몬스터 도감 ================= -->
+  <section id="tab-mon" class="tab" hidden>
+    <div class="filters">
+      <input id="mon-search" type="search" placeholder="몬스터 이름·스킬 검색 (예: 슬라임, 화상)">
+      <div class="chips" id="mon-kinds"></div>
+      <label>키워드 <select id="mon-kw"></select></label>
+      <label><input type="checkbox" id="mon-hidden"> 도감 비표시 포함</label>
+      <span class="count" id="mon-count"></span>
+    </div>
+    <div class="dex-layout">
+      <div class="grid mon-grid" id="mon-grid"></div>
+      <aside class="detail" id="mon-detail"><p class="muted">몬스터를 누르면 능력치·스킬·키워드와 관련 이벤트가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 이벤트 ================= -->
+  <section id="tab-ev" class="tab" hidden>
+    <div class="filters">
+      <input id="ev-search" type="search" placeholder="이벤트·보상 검색 (예: 계약, 테티스, 유물)">
+      <div class="chips" id="ev-flags"></div>
+      <span class="count" id="ev-count"></span>
+    </div>
+    <div class="dex-layout ev-layout">
+      <div class="ev-list" id="ev-list"></div>
+      <aside class="detail" id="ev-detail"><p class="muted">이벤트를 누르면 등장 조건과 선택지별 결과가 여기에 나옵니다.</p></aside>
     </div>
   </section>
 
@@ -97,6 +127,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=fb3db52cc5"></script>
+<script src="app.js?v=cc6c89380e"></script>
 </body>
 </html>

@@ -1,0 +1,8496 @@
+{
+ "monsters": [
+  {
+   "id": 1,
+   "name": "미노타우르스 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "압도",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔쇠약〕을 3 부여합니다.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_001.png"
+  },
+  {
+   "id": 2,
+   "name": "오크 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "분쇄",
+     "desc": "적에게 {DMG}의 피해를 입힙니다. 〔갑옷〕에는 400%의 피해를 입힙니다.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_002.png"
+  },
+  {
+   "id": 3,
+   "name": "고블린 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    120.0,
+    70.0
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "속임수",
+     "desc": "〔혼란〕 혹은 〔기절〕 상태의 적에게 두배의 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_003.png"
+  },
+  {
+   "id": 4,
+   "name": "엔트 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    14.0,
+    5.5
+   ],
+   "skills": [
+    {
+     "name": "올가미 덩굴",
+     "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔속박〕을 1 부여합니다.",
+     "dmg": [
+      18.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_004.png"
+  },
+  {
+   "id": 5,
+   "name": "님프 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "피어나는 생명",
+     "desc": "아군에게 {HEAL}의 생명력을 회복시키고, 〔재생〕을 12 (레벨당 +2) 부여합니다.",
+     "dmg": [
+      0.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_005.png"
+  },
+  {
+   "id": 6,
+   "name": "임프 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    112.5,
+    68.125
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    15.125,
+    5.78125
+   ],
+   "skills": [
+    {
+     "name": "대혼란",
+     "desc": "방에 있는 모든 적들에게 〔혼란〕을 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_006.png"
+  },
+  {
+   "id": 7,
+   "name": "헬하운드 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    127.5,
+    71.875
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "지옥불 손톱",
+     "desc": "적에게 {DMG}의 피해를 입힙니다. 대상이 〔화상〕 상태라면, 4번 반복합니다.",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_007.png"
+  },
+  {
+   "id": 8,
+   "name": "샐러맨더 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    142.5,
+    75.625
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.125,
+    5.03125
+   ],
+   "skills": [
+    {
+     "name": "불타는 검",
+     "desc": "적에게 {DMG}의 피해를 입히고, 대상의 〔화상〕 수치만큼 추가 피해를 입힙니다.",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_008.png"
+  },
+  {
+   "id": 9,
+   "name": "나이트메어 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    14.75,
+    5.6875
+   ],
+   "skills": [
+    {
+     "name": "악몽의 창",
+     "desc": "적에게 {DMG}의 피해를 입히고, 대상이 〔공포〕 상태라면 〔기절〕을 1 부여합니다.",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_009.png"
+  },
+  {
+   "id": 10,
+   "name": "슬라임 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "치유의 파동",
+     "desc": "공격 받을 때, 방에 있는 모든 아군들에게 〔재생〕을 2 (레벨당 +0.25) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_010.png"
+  },
+  {
+   "id": 11,
+   "name": "리자드맨 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    22.75,
+    10.6875
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "정화의 물결",
+     "desc": "아군의 해로운 상태를 모두 제거합니다."
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_011.png"
+  },
+  {
+   "id": 12,
+   "name": "서큐버스 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    180.0,
+    85.0
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "사랑의 채찍질",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔매혹〕을 1 부여합니다.",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_012.png"
+  },
+  {
+   "id": 13,
+   "name": "흑기사 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "망자들린 검",
+     "desc": "공격 할 때 대상의 해로운 상태 하나 당, 15%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_013.png"
+  },
+  {
+   "id": 14,
+   "name": "피닉스 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    285.0,
+    111.25
+   ],
+   "atk": [
+    39.0,
+    14.75
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "되살아나는 불길",
+     "desc": "사망 시, 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 생명력이 가득 찬 상태로 부활합니다. 이 효과는 전투 당 1번만 발휘됩니다.",
+     "dmg": [
+      999.0,
+      99.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_014.png"
+  },
+  {
+   "id": 15,
+   "name": "메두사 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    255.0,
+    103.75
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "석화의 저주",
+     "desc": "방에 있는 모든 적들에게 〔기절〕 1, 〔취약〕 3을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_015.png"
+  },
+  {
+   "id": 16,
+   "name": "이프리트 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    42.75,
+    15.6875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "불의 화신",
+     "desc": "공격자에게 {DMG}의 피해를 입히고, 〔화상〕을 6 (레벨당 +0.35) 부여합니다.",
+     "dmg": [
+      7.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_016.png"
+  },
+  {
+   "id": 17,
+   "name": "나가 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    18.5,
+    6.625
+   ],
+   "skills": [
+    {
+     "name": "칼춤",
+     "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다. 4번 반복합니다.",
+     "dmg": [
+      9.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_017.png"
+  },
+  {
+   "id": 18,
+   "name": "리퍼 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    225.0,
+    96.25
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "영혼의 절규",
+     "desc": "방에 있는 모든 적들에게 〔취약〕 3, 〔쇠약〕 3, 〔공포〕 3을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_018.png"
+  },
+  {
+   "id": 19,
+   "name": "구울 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "맹독 손톱",
+     "desc": "대상에게 피해를 입힐 때 마다, 〔중독〕 15 (레벨당 +0.75)을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_019.png"
+  },
+  {
+   "id": 20,
+   "name": "가고일 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "대마법 지대",
+     "desc": "방에 있는 모든 아군들에게 〔보호막〕 2, 〔면역〕 2을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_020.png"
+  },
+  {
+   "id": 21,
+   "name": "가고일 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "대마법 지대",
+     "desc": "방에 있는 모든 아군들에게 〔보호막〕 2, 〔면역〕 2을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": false,
+   "icon": "img/monsters/Mon_021.png"
+  },
+  {
+   "id": 22,
+   "name": "리치 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    21.5,
+    7.375
+   ],
+   "skills": [
+    {
+     "name": "시체 폭발",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔시체폭발〕을 10 (레벨당 +1) 부여합니다.",
+     "dmg": [
+      20.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_022.png"
+  },
+  {
+   "id": 23,
+   "name": "뱀파이어 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    17.75,
+    6.4375
+   ],
+   "skills": [
+    {
+     "name": "흡혈 오오라",
+     "desc": "적 공격 시, 방에 있는 모든 아군들에게 〔흡혈〕을 6 (레벨당 +0.3) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eBlood",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_023.png"
+  },
+  {
+   "id": 24,
+   "name": "테티스",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    540.0,
+    175.0
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "심해의 저주",
+     "desc": "던전에 입장하는 용사에게 〔멍해짐〕을 3 부여합니다. 또한, 〔둔화〕 혹은 〔멍해짐〕 상태의 적으로 부터 받는 피해가 50% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    11,
+    123
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_024.png"
+  },
+  {
+   "id": 25,
+   "name": "아라크네",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    56.5,
+    19.125
+   ],
+   "def": [
+    41.0,
+    12.25
+   ],
+   "skills": [
+    {
+     "name": "거미줄",
+     "desc": "방에 입장하는 용사에게 〔취약〕과 〔둔화〕를 15 부여합니다. 또한, 〔둔화〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    131,
+    18
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_025.png"
+  },
+  {
+   "id": 26,
+   "name": "클레오파트라",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    510.0,
+    167.5
+   ],
+   "atk": [
+    44.0,
+    16.0
+   ],
+   "def": [
+    53.0,
+    15.25
+   ],
+   "skills": [
+    {
+     "name": "팜므파탈",
+     "desc": "던전에 입장하는 용사에게 〔매혹〕을 2 부여합니다. 또한, 〔매혹〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    15,
+    17,
+    109
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_026.png"
+  },
+  {
+   "id": 27,
+   "name": "수파르나",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    450.0,
+    152.5
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    35.0,
+    10.75
+   ],
+   "skills": [
+    {
+     "name": "화염폭풍",
+     "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 36 (레벨당 +2) 부여합니다. 또한, 〔화상〕 상태의 적으로부터 받는 피해가 30% 감소합니다.",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    14,
+    112
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_027.png"
+  },
+  {
+   "id": 28,
+   "name": "페어리",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    47.0,
+    13.75
+   ],
+   "skills": [
+    {
+     "name": "치유의 바람",
+     "desc": "던전에 있는 모든 아군에게 12 (레벨당 +1)의 〔재생〕와 2의 〔보호막〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    104,
+    4
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_028.png"
+  },
+  {
+   "id": 29,
+   "name": "화이트팽",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    495.0,
+    163.75
+   ],
+   "atk": [
+    57.75,
+    19.4375
+   ],
+   "def": [
+    38.0,
+    11.5
+   ],
+   "skills": [
+    {
+     "name": "눈사태",
+     "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 3 부여합니다. 〔둔화〕 상태의 적에겐 〔기절〕을 추가로 1 부여합니다.",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    2,
+    119,
+    121
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_029.png"
+  },
+  {
+   "id": 30,
+   "name": "시바",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    525.0,
+    171.25
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "사무치는 한기",
+     "desc": "방에 입장하는 용사에게 〔기절〕을 2 부여합니다. 또한, 자신을 공격한 적에게 〔기절〕을 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    10,
+    121
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_030.png"
+  },
+  {
+   "id": 31,
+   "name": "세피로트",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    600.0,
+    190.0
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    48.5,
+    14.125
+   ],
+   "skills": [
+    {
+     "name": "깊은 뿌리",
+     "desc": "전투중인 모든 적에게 {DMG}의 피해를 입히고 〔속박〕을 1 부여합니다. 또한, 자신을 공격한 적에게 〔속박〕을 1 부여합니다.",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    4,
+    131
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_031.png"
+  },
+  {
+   "id": 32,
+   "name": "바포매트",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    465.0,
+    156.25
+   ],
+   "atk": [
+    55.25,
+    18.8125
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "검은 장막",
+     "desc": "던전에 입장하는 용사에게 〔혼란〕을 5 부여합니다. 또한, 〔혼란〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    18,
+    130,
+    129
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_032.png"
+  },
+  {
+   "id": 33,
+   "name": "데스나이트",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    555.0,
+    178.75
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    39.5,
+    11.875
+   ],
+   "skills": [
+    {
+     "name": "죽음의 칼날",
+     "desc": "대상에게 {DMG}의 피해를 입히고 자신에게 부여된 〔불사〕 1당 15%의 추가 피해를 입힙니다. 이 공격으로 적을 처치하면 모든 몬스터에게 〔불사〕를 3 부여합니다.",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    13,
+    124
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_033.png"
+  },
+  {
+   "id": 34,
+   "name": "레드와이번",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    435.0,
+    148.75
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    36.5,
+    11.125
+   ],
+   "skills": [
+    {
+     "name": "화염 강습",
+     "desc": "던전에 입장하는 용사에게 〔화상〕을 20 (레벨당 +1) 부여합니다. 또한, 〔화상〕 상태의 적을 공격하면, 〔가속〕을 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    8,
+    110
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_034.png"
+  },
+  {
+   "id": 35,
+   "name": "드라이니드",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    585.0,
+    186.25
+   ],
+   "atk": [
+    46.5,
+    16.625
+   ],
+   "def": [
+    42.5,
+    12.625
+   ],
+   "skills": [
+    {
+     "name": "치유의 비",
+     "desc": "방에 있는 모든 몬스터의 생명력을 최대로 회복시키고 〔흡수〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    5,
+    9
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_035.png"
+  },
+  {
+   "id": 36,
+   "name": "본드래곤",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    570.0,
+    182.5
+   ],
+   "atk": [
+    45.25,
+    16.3125
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "부패의 숨결",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔쇠약〕와 〔취약〕을 5 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    130,
+    22
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_036.png"
+  },
+  {
+   "id": 37,
+   "name": "이그니스",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    915.0,
+    268.75
+   ],
+   "atk": [
+    217.75,
+    59.4375
+   ],
+   "def": [
+    134.0,
+    35.5
+   ],
+   "skills": [
+    {
+     "name": "화산의 분노",
+     "desc": "던전에 있는 모든 아군들에게 〔집중〕, 〔가속〕, 〔증오〕를 2 씩 부여합니다. 또한, 공격자에게 〔기절〕 2와 〔화상〕 {VATK}를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_037.png"
+  },
+  {
+   "id": 38,
+   "name": "크로우",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    870.0,
+    257.5
+   ],
+   "atk": [
+    236.5,
+    64.125
+   ],
+   "def": [
+    116.0,
+    31.0
+   ],
+   "skills": [
+    {
+     "name": "분노한 영혼",
+     "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 몬스터들에게 〔증오〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_038.png"
+  },
+  {
+   "id": 39,
+   "name": "용궁 무녀",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    765.0,
+    231.25
+   ],
+   "atk": [
+    244.0,
+    66.0
+   ],
+   "def": [
+    117.5,
+    31.375
+   ],
+   "skills": [
+    {
+     "name": "심해의 초대",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕 3, 〔멍해짐〕 2, 〔과중〕 1을 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_039.png"
+  },
+  {
+   "id": 40,
+   "name": "영혼 수확자",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1290.0,
+    362.5
+   ],
+   "atk": [
+    205.25,
+    56.3125
+   ],
+   "def": [
+    111.5,
+    29.875
+   ],
+   "skills": [
+    {
+     "name": "영혼 부여",
+     "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 함정들에게 〔증오〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_040.png"
+  },
+  {
+   "id": 41,
+   "name": "창공의 전령",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1050.0,
+    302.5
+   ],
+   "atk": [
+    214.0,
+    58.5
+   ],
+   "def": [
+    125.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "천둥",
+     "desc": "던전에 있는 모든 적들에게 24 (레벨당 +2)의 〔감전〕과 2의 〔충전〕을 부여하고, 35% 확률로 〔기절〕을 추가로 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_041.png"
+  },
+  {
+   "id": 42,
+   "name": "고대 드루이드",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    202.75,
+    55.6875
+   ],
+   "def": [
+    123.5,
+    32.875
+   ],
+   "skills": [
+    {
+     "name": "고대의 묘약",
+     "desc": "던전에 있는 모든 몬스터들에게 최대 생명력의 12% + 잃은 생명력의 100%만큼 〔재생〕, 〔갑옷〕, 〔격노〕를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_042.png"
+  },
+  {
+   "id": 43,
+   "name": "차원소녀",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1110.0,
+    317.5
+   ],
+   "atk": [
+    212.75,
+    58.1875
+   ],
+   "def": [
+    120.5,
+    32.125
+   ],
+   "skills": [
+    {
+     "name": "초차원 기동",
+     "desc": "행동 할 때 마다 〔회피〕를 1 획득합니다. 또한, 공격이 빗나가거나 흡수되지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_043.png"
+  },
+  {
+   "id": 44,
+   "name": "각성 테티스",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5600.0,
+    1400.0
+   ],
+   "atk": [
+    336.0,
+    84.0
+   ],
+   "def": [
+    104.0,
+    26.0
+   ],
+   "skills": [
+    {
+     "name": "심해의 낙인",
+     "desc": "〔멍해짐〕이 함정이 아닌 몬스터가 입히는 피해에도 적용됩니다."
+    },
+    {
+     "name": "심해의 저주",
+     "desc": "던전에 입장하는 용사에게 〔멍해짐〕을 3 부여합니다. 또한, 〔둔화〕 혹은 〔멍해짐〕 상태의 적으로 부터 받는 피해가 50% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    24,
+    39,
+    42
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_044.png"
+  },
+  {
+   "id": 45,
+   "name": "각성 아라크네",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5200.0,
+    120.0
+   ],
+   "atk": [
+    442.0,
+    110.5
+   ],
+   "def": [
+    38.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "무한의 거미줄",
+     "desc": "던전 내에 있는 적이 피해를 받을 때 마다 〔거미줄〕을 1 획득합니다."
+    },
+    {
+     "name": "거미줄",
+     "desc": "방에 입장하는 용사에게 〔취약〕과 〔둔화〕를 15 부여합니다. 또한, 〔둔화〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    25,
+    37,
+    38
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_045.png"
+  },
+  {
+   "id": 46,
+   "name": "각성 클레오파트라",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5400.0,
+    125.0
+   ],
+   "atk": [
+    327.0,
+    81.75
+   ],
+   "def": [
+    133.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "치명적인 유혹",
+     "desc": "〔매혹〕 상태의 적에게 피해를 입힌 몬스터가 자기 공격력의 100% 만큼 〔쾌락〕을 획득합니다."
+    },
+    {
+     "name": "팜므파탈",
+     "desc": "던전에 입장하는 용사에게 〔매혹〕을 2 부여합니다. 또한, 〔매혹〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    26,
+    41,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_046.png"
+  },
+  {
+   "id": 47,
+   "name": "각성 수파르나",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5000.0,
+    115.0
+   ],
+   "atk": [
+    401.0,
+    100.25
+   ],
+   "def": [
+    99.0,
+    24.75
+   ],
+   "skills": [
+    {
+     "name": "끝없는 열기",
+     "desc": "던전 내에 있는 적이 행동 할 때 마다 〔화상〕을 {VATK} 획득합니다."
+    },
+    {
+     "name": "화염폭풍",
+     "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 36 (레벨당 +2) 부여합니다. 또한, 〔화상〕 상태의 적으로부터 받는 피해가 30% 감소합니다.",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    27,
+    37,
+    41
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_047.png"
+  },
+  {
+   "id": 48,
+   "name": "각성 페어리",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    120.0
+   ],
+   "atk": [
+    387.0,
+    96.75
+   ],
+   "def": [
+    103.0,
+    25.75
+   ],
+   "skills": [
+    {
+     "name": "치유의 요정",
+     "desc": "모든 몬스터가 행동 할 때 마다 {VATK}의 〔재생〕을 획득합니다. 또한, 〔재생〕의 치유량이 100% 증가합니다."
+    },
+    {
+     "name": "치유의 바람",
+     "desc": "던전에 있는 모든 아군에게 12 (레벨당 +1)의 〔재생〕와 2의 〔보호막〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    28,
+    42,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_048.png"
+  },
+  {
+   "id": 49,
+   "name": "각성 화이트팽",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5300.0,
+    122.5
+   ],
+   "atk": [
+    433.0,
+    108.25
+   ],
+   "def": [
+    37.0,
+    9.25
+   ],
+   "skills": [
+    {
+     "name": "얼음 안개",
+     "desc": "던전 내에 있는 적이 행동 할 때 마다 3의 〔둔화〕와 1의 〔동상〕을 획득합니다."
+    },
+    {
+     "name": "눈사태",
+     "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 3 부여합니다. 〔둔화〕 상태의 적에겐 〔기절〕을 추가로 1 부여합니다.",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    29,
+    38,
+    39
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_049.png"
+  },
+  {
+   "id": 50,
+   "name": "각성 시바",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5500.0,
+    127.5
+   ],
+   "atk": [
+    369.0,
+    92.25
+   ],
+   "def": [
+    81.0,
+    20.25
+   ],
+   "skills": [
+    {
+     "name": "빙결의 저주",
+     "desc": "던전에서 아군을 공격한 용사에게 〔기절〕을 1 부여합니다. 또한 〔기절〕 상태의 적이 200%의 추가 피해를 받습니다. 이 효과는 던전 전체에 적용됩니다."
+    },
+    {
+     "name": "사무치는 한기",
+     "desc": "방에 입장하는 용사에게 〔기절〕을 2 부여합니다. 또한, 자신을 공격한 적에게 〔기절〕을 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    30,
+    37,
+    39
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_050.png"
+  },
+  {
+   "id": 51,
+   "name": "각성 세피로트",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    140.0
+   ],
+   "atk": [
+    299.0,
+    74.75
+   ],
+   "def": [
+    101.0,
+    25.25
+   ],
+   "skills": [
+    {
+     "name": "속박의 저주",
+     "desc": "적에게 부여되는 〔경직〕와 〔기절〕, 〔속박〕 수치가 1 증가합니다. 또한, 행동 불가 상태의 적에게 입히는 피해가 100% 증가합니다."
+    },
+    {
+     "name": "깊은 뿌리",
+     "desc": "전투중인 모든 적에게 {DMG}의 피해를 입히고 〔속박〕을 1 부여합니다. 또한, 자신을 공격한 적에게 〔속박〕을 1 부여합니다.",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    31,
+    40,
+    42
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_051.png"
+  },
+  {
+   "id": 52,
+   "name": "각성 바포매트",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    117.5
+   ],
+   "atk": [
+    411.0,
+    102.75
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "정신 분열",
+     "desc": "〔혼란〕이 〔면역〕을 무시합니다. 또한, 적이 피해를 받을 때 부여된 〔혼란〕 1당 5%의 추가 피해를 받습니다. 이 효과는 던전 전체에 적용됩니다."
+    },
+    {
+     "name": "검은 장막",
+     "desc": "던전에 입장하는 용사에게 〔혼란〕을 5 부여합니다. 또한, 〔혼란〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    32,
+    41,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_052.png"
+  },
+  {
+   "id": 53,
+   "name": "각성 데스나이트",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5700.0,
+    132.5
+   ],
+   "atk": [
+    388.0,
+    97.0
+   ],
+   "def": [
+    42.0,
+    10.5
+   ],
+   "skills": [
+    {
+     "name": "불사의 돌진",
+     "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입힙니다. 이 공격으로 처치한 적 하나당 5의 〔불사〕와 2의 〔불사의 분노〕를 모든 몬스터에게 부여합니다.",
+     "dmg": [
+      500.0,
+      5.0
+     ]
+    },
+    {
+     "name": "죽음의 칼날",
+     "desc": "대상에게 {DMG}의 피해를 입히고 자신에게 부여된 〔불사〕 1당 15%의 추가 피해를 입힙니다. 이 공격으로 적을 처치하면 모든 몬스터에게 〔불사〕를 3 부여합니다.",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    33,
+    37,
+    38
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_053.png"
+  },
+  {
+   "id": 54,
+   "name": "각성 레드와이번",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4900.0,
+    112.5
+   ],
+   "atk": [
+    481.0,
+    120.25
+   ],
+   "def": [
+    29.0,
+    7.25
+   ],
+   "skills": [
+    {
+     "name": "폭발의 낙인",
+     "desc": "던전 내에 있는 적이 피해를 받을 때 〔화상〕 수치의 10%를 소모해서 소모한 수치의 1000%만큼 추가 피해를 받습니다."
+    },
+    {
+     "name": "화염 강습",
+     "desc": "던전에 입장하는 용사에게 〔화상〕을 20 (레벨당 +1) 부여합니다. 또한, 〔화상〕 상태의 적을 공격하면, 〔가속〕을 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    34,
+    37,
+    41
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_054.png"
+  },
+  {
+   "id": 55,
+   "name": "각성 드라이니드",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5900.0,
+    137.5
+   ],
+   "atk": [
+    340.0,
+    85.0
+   ],
+   "def": [
+    70.0,
+    17.5
+   ],
+   "skills": [
+    {
+     "name": "치유의 오오라",
+     "desc": "모든 몬스터가 행동 할 때 마다 잃은 생명력의 20%를 회복합니다. 이때, 생명력이 절반 이하라면 〔흡수〕를 1 획득합니다."
+    },
+    {
+     "name": "치유의 비",
+     "desc": "방에 있는 모든 몬스터의 생명력을 최대로 회복시키고 〔흡수〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    35,
+    40,
+    42
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_055.png"
+  },
+  {
+   "id": 56,
+   "name": "각성 본드래곤",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    135.0
+   ],
+   "atk": [
+    333.0,
+    83.25
+   ],
+   "def": [
+    87.0,
+    21.75
+   ],
+   "skills": [
+    {
+     "name": "부패의 안개",
+     "desc": "〔쇠약〕 상태의 적들의 공격력이 50% 감소합니다. 〔취약〕상태의 적이 부여된 〔취약〕 1당 받는 피해가 3% 증가합니다."
+    },
+    {
+     "name": "부패의 숨결",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔쇠약〕와 〔취약〕을 5 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    36,
+    40,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_056.png"
+  },
+  {
+   "id": 57,
+   "name": "각성 이그니스",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7100.0,
+    192.5
+   ],
+   "atk": [
+    222.0,
+    55.5
+   ],
+   "def": [
+    68.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "끓어오르는 분노",
+     "desc": "모든 몬스터가 자신에게 부여된 〔증오〕 1당 〔격노〕의 효과가 2% 증가합니다."
+    },
+    {
+     "name": "화산의 분노",
+     "desc": "던전에 있는 모든 아군들에게 〔집중〕, 〔가속〕, 〔증오〕를 2 씩 부여합니다. 또한, 공격자에게 〔기절〕 2와 〔화상〕 {VATK}를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eElemental"
+   ],
+   "recipe": [
+    25,
+    37,
+    39
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_057.png"
+  },
+  {
+   "id": 58,
+   "name": "각성 크로우",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    185.0
+   ],
+   "atk": [
+    386.0,
+    96.5
+   ],
+   "def": [
+    34.0,
+    8.5
+   ],
+   "skills": [
+    {
+     "name": "귀신들린 시설",
+     "desc": "제단에 영혼이 채워진 비율만큼 모든 함정의 효과가 증가합니다."
+    },
+    {
+     "name": "분노한 영혼",
+     "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 몬스터들에게 〔증오〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [
+    33,
+    38,
+    40
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_058.png"
+  },
+  {
+   "id": 59,
+   "name": "각성 용궁 무녀",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    167.5
+   ],
+   "atk": [
+    392.0,
+    98.0
+   ],
+   "def": [
+    98.0,
+    24.5
+   ],
+   "skills": [
+    {
+     "name": "심해의 무기",
+     "desc": "던전에 있는 적들이 피해를 입을 때 마다 〔과중〕을 1 획득합니다."
+    },
+    {
+     "name": "심해의 초대",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕 3, 〔멍해짐〕 2, 〔과중〕 1을 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [
+    32,
+    39,
+    40
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_059.png"
+  },
+  {
+   "id": 60,
+   "name": "각성 영혼 수확자",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6600.0,
+    255.0
+   ],
+   "atk": [
+    261.0,
+    65.25
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "영혼의 무기",
+     "desc": "제단에 영혼이 채워진 비율만큼 모든 몬스터의 공격력이 증가합니다."
+    },
+    {
+     "name": "영혼 부여",
+     "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 함정들에게 〔증오〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [
+    36,
+    38,
+    40
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_060.png"
+  },
+  {
+   "id": 61,
+   "name": "각성 창공의 전령",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    215.0
+   ],
+   "atk": [
+    368.0,
+    92.0
+   ],
+   "def": [
+    32.0,
+    8.0
+   ],
+   "skills": [
+    {
+     "name": "살아있는 전기",
+     "desc": "〔충전〕상태의 적에게 부여되는 〔감전〕이 보유한 〔충전〕 1당 2% 증가합니다. 〔누전〕상태의 적이 받는 피해가 보유한 〔누전〕 1당 10% 증가합니다."
+    },
+    {
+     "name": "천둥",
+     "desc": "던전에 있는 모든 적들에게 24 (레벨당 +2)의 〔감전〕과 2의 〔충전〕을 부여하고, 35% 확률로 〔기절〕을 추가로 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [
+    35,
+    41,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_061.png"
+  },
+  {
+   "id": 62,
+   "name": "각성 고대 드루이드",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4600.0,
+    240.0
+   ],
+   "atk": [
+    359.0,
+    89.75
+   ],
+   "def": [
+    181.0,
+    45.25
+   ],
+   "skills": [
+    {
+     "name": "원시의 묘약",
+     "desc": "던전에 있는 모든 몬스터들에게 10의 〔집중〕와 5의 〔자연의 힘〕을 부여합니다."
+    },
+    {
+     "name": "고대의 묘약",
+     "desc": "던전에 있는 모든 몬스터들에게 최대 생명력의 12% + 잃은 생명력의 100%만큼 〔재생〕, 〔갑옷〕, 〔격노〕를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    31,
+    38,
+    42
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_062.png"
+  },
+  {
+   "id": 63,
+   "name": "각성 차원소녀",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7400.0,
+    225.0
+   ],
+   "atk": [
+    167.0,
+    41.75
+   ],
+   "def": [
+    93.0,
+    23.25
+   ],
+   "skills": [
+    {
+     "name": "초정밀 추적기",
+     "desc": "〔은신〕 상태의 적이 피해를 받으면 30% 확률로 〔은신〕이 1 감소합니다. 또한, 〔집중〕 상태의 몬스터가 공격 할 때 대상이 회피 할 수 없게 만듭니다."
+    },
+    {
+     "name": "초차원 기동",
+     "desc": "행동 할 때 마다 〔회피〕를 1 획득합니다. 또한, 공격이 빗나가거나 흡수되지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [
+    24,
+    41,
+    43
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_063.png"
+  },
+  {
+   "id": 64,
+   "name": "위스프 소녀",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    40.0,
+    15.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "초전도 정령",
+     "desc": "피격 시, 던전에 있는 모든 적들에게 6 (레벨당 +0.6)의 〔감전〕과 1의 〔충전〕을 부여합니다. 받는 피해가 60% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_064.png"
+  },
+  {
+   "id": 65,
+   "name": "기린",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1000.0,
+    290.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    100.0,
+    27.0
+   ],
+   "skills": [
+    {
+     "name": "번개의 심판",
+     "desc": "던전에 있는 모든 적들에게 10의 〔누전〕을 부여하고 즉시 〔누전〕을 발동시킵니다."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eSocerer"
+   ],
+   "recipe": [
+    168,
+    169,
+    64
+   ],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_065.png"
+  },
+  {
+   "id": 101,
+   "name": "슬라임",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    10.0,
+    7.5
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "재생",
+     "desc": "공격 받으면 자신에게 〔재생〕을 3 (레벨당 +0.5) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_101.png"
+  },
+  {
+   "id": 102,
+   "name": "다크 슬라임",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "독성 점액",
+     "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔중독〕을 4 (레벨당 +0.3) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_102.png"
+  },
+  {
+   "id": 103,
+   "name": "킹 슬라임",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "초자연적 재생",
+     "desc": "공격 받으면 자신에게 〔재생〕을 8 (레벨당 +0.8) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_103.png"
+  },
+  {
+   "id": 104,
+   "name": "임프",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    3.8,
+    2.95
+   ],
+   "skills": [
+    {
+     "name": "교활한 속삭임",
+     "desc": "적에게 〔혼란〕을 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_104.png"
+  },
+  {
+   "id": 105,
+   "name": "고블린",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    8.8,
+    6.2
+   ],
+   "def": [
+    3.2,
+    1.8
+   ],
+   "skills": [
+    {
+     "name": "전리품 수집",
+     "desc": "적을 처치하면, 50% 확률로 1 골드를 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_105.png"
+  },
+  {
+   "id": 106,
+   "name": "해골",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "해골",
+     "desc": "〔중독〕에 면역이 됩니다. 전투 시작 시 〔불사〕를 3 얻습니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_106.png"
+  },
+  {
+   "id": 107,
+   "name": "해골 기사",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "사망병법",
+     "desc": "3번 공격 할 때 마다, 〔불사〕를 2 얻습니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_107.png"
+  },
+  {
+   "id": 108,
+   "name": "좀비",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "끈질긴 생명력",
+     "desc": "피해를 받을 때 마다, 〔갑옷〕을 3 (레벨당 +0.5) 얻습니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_108.png"
+  },
+  {
+   "id": 109,
+   "name": "머미",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "미라의 저주",
+     "desc": "방에 있는 모든 적에게 〔쇠약〕을 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_109.png"
+  },
+  {
+   "id": 110,
+   "name": "샐러맨더",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "그을린 가죽",
+     "desc": "자신에게 부여되는 〔화상〕을 〔격노〕로 전환합니다. 또한, 〔화상〕 상태의 적으로부터 받는 피해가 50% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_110.png"
+  },
+  {
+   "id": 111,
+   "name": "리자드맨",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    162.5,
+    80.625
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "검과 방패",
+     "desc": "공격 할 때 마다, 〔갑옷〕을 3 (레벨당 +0.75) 얻습니다."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_111.png"
+  },
+  {
+   "id": 112,
+   "name": "하피",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "비행",
+     "desc": "〔회피〕를 3 얻습니다."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_112.png"
+  },
+  {
+   "id": 113,
+   "name": "오크",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    147.5,
+    76.875
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "광폭화",
+     "desc": "전투 시작 시 〔광분〕를 50 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_113.png"
+  },
+  {
+   "id": 114,
+   "name": "하이 오크",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "전투 함성",
+     "desc": "방에 있는 모든 아군에게 〔격노〕를 6 (레벨당 +1) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_114.png"
+  },
+  {
+   "id": 115,
+   "name": "헬하운드",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "지옥불",
+     "desc": "피해를 입히면, 대상에게 〔화상〕을 12 (레벨당 +1) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_115.png"
+  },
+  {
+   "id": 116,
+   "name": "케로베로스",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "세개의 머리",
+     "desc": "모든 공격이 2명의 적을 추가로 공격합니다. 공격력이 33% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eDemon",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_116.png"
+  },
+  {
+   "id": 117,
+   "name": "가고일",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "보호의 룬",
+     "desc": "자신에게 〔보호막〕 3, 〔면역〕 3을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_117.png"
+  },
+  {
+   "id": 118,
+   "name": "다이어 울프",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "포식",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔취약〕을 3 부여합니다.",
+     "dmg": [
+      19.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_118.png"
+  },
+  {
+   "id": 119,
+   "name": "웨어울프",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    230.0,
+    97.5
+   ],
+   "atk": [
+    24.4,
+    11.1
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "피의 사냥",
+     "desc": "인접한 방에 있는 모든 아군에게 〔가속〕 2, 〔집중〕 2을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eHunter",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_119.png"
+  },
+  {
+   "id": 120,
+   "name": "골렘",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "돌 피부",
+     "desc": "〔방어력〕이 5 (레벨당 +0.25) 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eGuardian",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_120.png"
+  },
+  {
+   "id": 121,
+   "name": "아이스 골렘",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    17.0,
+    6.25
+   ],
+   "skills": [
+    {
+     "name": "얼음 갑옷",
+     "desc": "〔방어력〕이 5 (레벨당 +0.25) 증가합니다. 공격자에게 〔둔화〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_121.png"
+  },
+  {
+   "id": 122,
+   "name": "뱃트",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "초음파",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔경직〕을 1 부여합니다.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_122.png"
+  },
+  {
+   "id": 123,
+   "name": "사하긴",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    110.0,
+    67.5
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "심해의 창",
+     "desc": "적에게 {DMG}의 피해를 입힙니다. 대상이 〔쇠약〕 상태라면, 두배의 피해를 입힙니다.",
+     "dmg": [
+      24.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_123.png"
+  },
+  {
+   "id": 124,
+   "name": "나이트메어",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "공포의 존재",
+     "desc": "방에 입장한 적에게 〔공포〕를 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_124.png"
+  },
+  {
+   "id": 125,
+   "name": "미노타우르스",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "강한 힘",
+     "desc": "〔격노〕의 효과를 두배로 적용 받습니다."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_125.png"
+  },
+  {
+   "id": 126,
+   "name": "미노타우르스 킹",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    275.0,
+    108.75
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "압도적인 힘",
+     "desc": "전투 시작 시 〔격노〕를 5 (레벨당 +0.5) 얻습니다. 〔격노〕의 효과를 두배로 적용 받습니다."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_126.png"
+  },
+  {
+   "id": 127,
+   "name": "오우거",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    19.6,
+    9.9
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "마구 휘두르기",
+     "desc": "적에게 {DMG}의 피해를 입힙니다. 3번 반복합니다.",
+     "dmg": [
+      16.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_127.png"
+  },
+  {
+   "id": 128,
+   "name": "싸이클롭스",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    305.0,
+    116.25
+   ],
+   "atk": [
+    26.8,
+    11.7
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "충격파",
+     "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입히고, 〔취약〕을 3 부여합니다.",
+     "dmg": [
+      14.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_128.png"
+  },
+  {
+   "id": 129,
+   "name": "리치",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "시체 수확",
+     "desc": "방에서 아군 혹은 적이 죽을 때 마다 〔불사〕를 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_129.png"
+  },
+  {
+   "id": 130,
+   "name": "리퍼",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    14.6,
+    5.65
+   ],
+   "skills": [
+    {
+     "name": "영혼 거두기",
+     "desc": "적에게 {DMG}의 피해를 입힙니다. 이 공격으로 적이 죽으면, 방에 있는 모든 아군의 생명력을 {VATK} 회복합니다.",
+     "dmg": [
+      32.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_130.png"
+  },
+  {
+   "id": 131,
+   "name": "엔트",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    25.6,
+    11.4
+   ],
+   "def": [
+    15.2,
+    5.8
+   ],
+   "skills": [
+    {
+     "name": "올가미 덩굴",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔속박〕을 1 부여합니다.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_131.png"
+  },
+  {
+   "id": 132,
+   "name": "피닉스",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "불의 숨결",
+     "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 36 (레벨당 +1.5) 부여합니다.",
+     "dmg": [
+      24.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_132.png"
+  },
+  {
+   "id": 134,
+   "name": "듀라한",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "공포의 일격",
+     "desc": "적에게 {DMG}의 피해를 입히고, 〔공포〕를 4 부여합니다. 대상에게 부여된 〔공포〕 1당 5%의 추가 피해를 입힙니다.",
+     "dmg": [
+      16.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_134.png"
+  },
+  {
+   "id": 135,
+   "name": "미믹",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    13.6,
+    8.4
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "상자에 숨기",
+     "desc": "〔방어〕를 5 얻고, 생명력을 {HEAL} 회복합니다.",
+     "dmg": [
+      0.0,
+      10.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_135.png"
+  },
+  {
+   "id": 136,
+   "name": "지옥불 임프",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "지옥불 꼬챙이",
+     "desc": "대상에게 {DMG}의 피해를 입히고 〔화상〕을 36 (레벨당 +1.5) 부여합니다.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_136.png"
+  },
+  {
+   "id": 137,
+   "name": "파이어 울프",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    35.2,
+    13.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "지옥불 숨결",
+     "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 18 (레벨당 +0.75) 부여합니다.",
+     "dmg": [
+      19.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_137.png"
+  },
+  {
+   "id": 138,
+   "name": "라바 골렘",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    350.0,
+    127.5
+   ],
+   "atk": [
+    42.4,
+    15.6
+   ],
+   "def": [
+    23.6,
+    7.9
+   ],
+   "skills": [
+    {
+     "name": "용암 피부",
+     "desc": "받는 피해가 40% 감소합니다. 또한, 공격자에게 〔화상〕을 8 (레벨당 +0.4) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_138.png"
+  },
+  {
+   "id": 139,
+   "name": "스컬 하운드",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "부패의 손톱",
+     "desc": "대상에게 {DMG}의 피해를 입히고 〔공포〕와 〔쇠약〕을 4 부여합니다.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_139.png"
+  },
+  {
+   "id": 140,
+   "name": "쉐도우메어",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "공포 각인",
+     "desc": "방에 있는 모든 적에게 〔공포〕를 10 부여합니다. 또한, 〔공포〕 상태의 적에게 입히는 피해가 50% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_140.png"
+  },
+  {
+   "id": 141,
+   "name": "고대 미이라",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    410.0,
+    142.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    28.4,
+    9.1
+   ],
+   "skills": [
+    {
+     "name": "불사의 존재",
+     "desc": "전투 시작 시, 〔불사〕를 5 획득합니다. 또한, 〔공포〕 상태의 적으로 부터 받는 피해가 75% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_141.png"
+  },
+  {
+   "id": 142,
+   "name": "우상족",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "우상 숭배",
+     "desc": "받는 피해가 33% 감소하고, 받는 치유효과가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_142.png"
+  },
+  {
+   "id": 143,
+   "name": "드루이드",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    290.0,
+    112.5
+   ],
+   "atk": [
+    48.4,
+    17.1
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "자연의 묘약",
+     "desc": "방에 있는 모든 아군들에게 〔재생〕 36 (레벨당 +1.8), 〔보호막〕 2을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_143.png"
+  },
+  {
+   "id": 144,
+   "name": "허니비",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "먹잇감 포착",
+     "desc": "방에 있는 모든 아군에게 〔집중〕을 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_144.png"
+  },
+  {
+   "id": 145,
+   "name": "세이렌",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    21.2,
+    7.3
+   ],
+   "skills": [
+    {
+     "name": "유혹의 노래",
+     "desc": "방에 있는 모든 적에게 〔매혹〕을 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_145.png"
+  },
+  {
+   "id": 146,
+   "name": "워터 골렘",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    320.0,
+    120.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "물의 형태",
+     "desc": "공격자에게 〔둔화〕를 2 부여합니다. 또한, 〔둔화〕 상태의 적으로부터 받는 피해가 60% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_146.png"
+  },
+  {
+   "id": 147,
+   "name": "시 드레이크",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "냉기의 숨결",
+     "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕를 3, 〔기절〕을 1 부여합니다.",
+     "dmg": [
+      16.0,
+      1.2
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_147.png"
+  },
+  {
+   "id": 148,
+   "name": "어둠의 씨앗",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "어둠의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔불사〕와 〔불사의 분노〕를 8 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_148.png"
+  },
+  {
+   "id": 149,
+   "name": "자연의 씨앗",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "자연의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔흡수〕와 〔반동〕을 10 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_149.png"
+  },
+  {
+   "id": 150,
+   "name": "물의 씨앗",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "물의 선물",
+     "desc": "던전에 입장하는 적에게 〔둔화〕와 〔동상〕을 6 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_150.png"
+  },
+  {
+   "id": 151,
+   "name": "불의 씨앗",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "불의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 48 (레벨당 +3)의 〔화상〕과 4의 〔살아있는 폭탄〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_151.png"
+  },
+  {
+   "id": 152,
+   "name": "빛의 씨앗",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "빛의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 36 (레벨당 +1.5)의 〔감전〕과 5의 〔충전〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_152.png"
+  },
+  {
+   "id": 153,
+   "name": "타락한 어둠의 정령",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "어둠의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔불사〕와 〔불사의 분노〕를 8 부여합니다."
+    },
+    {
+     "name": "어둠의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔불사〕와 〔불사의 분노〕를 4 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    148,
+    139,
+    140
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_153.png"
+  },
+  {
+   "id": 154,
+   "name": "타락한 자연의 정령",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "자연의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔흡수〕와 〔반동〕을 10 부여합니다."
+    },
+    {
+     "name": "자연의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔흡수〕와 〔반동〕을 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    149,
+    142,
+    143
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_154.png"
+  },
+  {
+   "id": 155,
+   "name": "타락한 물의 정령",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "물의 선물",
+     "desc": "던전에 입장하는 적에게 〔둔화〕와 〔동상〕을 6 부여합니다."
+    },
+    {
+     "name": "물의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕와 〔동상〕을 3 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    150,
+    145,
+    146
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_155.png"
+  },
+  {
+   "id": 156,
+   "name": "타락한 불의 정령",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "불의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 48 (레벨당 +3)의 〔화상〕과 4의 〔살아있는 폭탄〕을 부여합니다."
+    },
+    {
+     "name": "불의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 24 (레벨당 +2)의 〔화상〕과 2의 〔살아있는 폭탄〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    151,
+    136,
+    137
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_156.png"
+  },
+  {
+   "id": 157,
+   "name": "타락한 빛의 정령",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "빛의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 36 (레벨당 +1.5)의 〔감전〕과 5의 〔충전〕을 부여합니다."
+    },
+    {
+     "name": "빛의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 12 (레벨당 +1.2)의 〔감전〕과 2의 〔누전〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    152,
+    15,
+    23
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_157.png"
+  },
+  {
+   "id": 158,
+   "name": "타락한 어둠의 대정령",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "어둠의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔불사〕와 〔불사의 분노〕를 8 부여합니다."
+    },
+    {
+     "name": "어둠의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔불사〕와 〔불사의 분노〕를 4 부여합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    153,
+    141,
+    36
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_158.png"
+  },
+  {
+   "id": 159,
+   "name": "타락한 자연의 대정령",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "자연의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔흡수〕와 〔반동〕을 10 부여합니다."
+    },
+    {
+     "name": "자연의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔흡수〕와 〔반동〕을 5 부여합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    154,
+    144,
+    28
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_159.png"
+  },
+  {
+   "id": 160,
+   "name": "타락한 물의 대정령",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "물의 선물",
+     "desc": "던전에 입장하는 적에게 〔둔화〕와 〔동상〕을 6 부여합니다."
+    },
+    {
+     "name": "물의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕와 〔동상〕을 3 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    155,
+    147,
+    24
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_160.png"
+  },
+  {
+   "id": 161,
+   "name": "타락한 불의 대정령",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "불의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 48 (레벨당 +3)의 〔화상〕과 4의 〔살아있는 폭탄〕을 부여합니다."
+    },
+    {
+     "name": "불의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 24 (레벨당 +2)의 〔화상〕과 2의 〔살아있는 폭탄〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    156,
+    138,
+    27
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_161.png"
+  },
+  {
+   "id": 162,
+   "name": "타락한 빛의 대정령",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "빛의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 36 (레벨당 +1.5)의 〔감전〕과 5의 〔충전〕을 부여합니다."
+    },
+    {
+     "name": "빛의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 12 (레벨당 +1.2)의 〔감전〕과 2의 〔누전〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    157,
+    26,
+    32
+   ],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_162.png"
+  },
+  {
+   "id": 163,
+   "name": "타락한 어둠의 군주",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "어둠의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔불사〕와 〔불사의 분노〕를 8 부여합니다."
+    },
+    {
+     "name": "어둠의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔불사〕와 〔불사의 분노〕를 4 부여합니다."
+    },
+    {
+     "name": "어둠의 권능",
+     "desc": "모든 몬스터에게 부여되는 〔공포〕가 〔증오〕로 전환됩니다. 또한, 적에게 부여되는 〔시체폭발〕이 두배로 증가합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    },
+    {
+     "name": "불사의 존재",
+     "desc": "어떤 효과로도 절대로 죽지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_163.png"
+  },
+  {
+   "id": 164,
+   "name": "타락한 자연의 군주",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "자연의 선물",
+     "desc": "전투 시작 시 모든 몬스터들에게 〔흡수〕와 〔반동〕을 10 부여합니다."
+    },
+    {
+     "name": "자연의 세례",
+     "desc": "던전에 있는 모든 아군들에게 〔흡수〕와 〔반동〕을 5 부여합니다."
+    },
+    {
+     "name": "자연의 권능",
+     "desc": "모든 몬스터에게 부여되는 〔중독〕이 〔재생〕으로 전환됩니다. 또한, 적에게 부여되는 〔중독〕이 두배로 증가합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    },
+    {
+     "name": "불사의 존재",
+     "desc": "어떤 효과로도 절대로 죽지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_164.png"
+  },
+  {
+   "id": 165,
+   "name": "타락한 물의 군주",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "물의 선물",
+     "desc": "던전에 입장하는 적에게 〔둔화〕와 〔동상〕을 6 부여합니다."
+    },
+    {
+     "name": "물의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕와 〔동상〕을 3 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "물의 권능",
+     "desc": "모든 몬스터에게 부여되는 〔둔화〕가 〔증오〕로 전환됩니다. 또한, 적에게 부여되는 〔둔화〕가 두배로 증가합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    },
+    {
+     "name": "불사의 존재",
+     "desc": "어떤 효과로도 절대로 죽지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_165.png"
+  },
+  {
+   "id": 166,
+   "name": "타락한 불의 군주",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "불의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 48 (레벨당 +3)의 〔화상〕과 4의 〔살아있는 폭탄〕을 부여합니다."
+    },
+    {
+     "name": "불의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 24 (레벨당 +2)의 〔화상〕과 2의 〔살아있는 폭탄〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "불의 권능",
+     "desc": "모든 몬스터에게 부여되는 〔화상〕이 〔격노〕로 전환됩니다. 또한, 적에게 부여되는 〔화상〕이 두배로 증가합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    },
+    {
+     "name": "불사의 존재",
+     "desc": "어떤 효과로도 절대로 죽지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_166.png"
+  },
+  {
+   "id": 167,
+   "name": "타락한 빛의 군주",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "빛의 선물",
+     "desc": "방에 용사가 입장하면, 인접한 방에 있는 모든 용사들에게 36 (레벨당 +1.5)의 〔감전〕과 5의 〔충전〕을 부여합니다."
+    },
+    {
+     "name": "빛의 세례",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 12 (레벨당 +1.2)의 〔감전〕과 2의 〔누전〕을 부여합니다.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "빛의 권능",
+     "desc": "모든 몬스터에게 부여되는 〔감전〕이 〔격노〕로 전환됩니다. 또한, 적에게 부여되는 〔감전〕이 두배로 증가합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    },
+    {
+     "name": "불사의 존재",
+     "desc": "어떤 효과로도 절대로 죽지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_167.png"
+  },
+  {
+   "id": 168,
+   "name": "라이트닝 드레이크",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "섬광",
+     "desc": "던전에 있는 모든 적들에게 60 (레벨당 +1.5)의 〔감전〕과 3의 〔충전〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "ePredator",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_168.png"
+  },
+  {
+   "id": 169,
+   "name": "라이트닝 울프",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    160.0,
+    80.0
+   ],
+   "atk": [
+    56.0,
+    19.0
+   ],
+   "def": [
+    16.0,
+    6.0
+   ],
+   "skills": [
+    {
+     "name": "번개같은 몸놀림",
+     "desc": "〔감전〕 상태의 적에게 피해 입힐 때 마다 〔신속〕를 2 획득합니다. 행동 속도가 200% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_169.png"
+  },
+  {
+   "id": 20001,
+   "name": "타락한 마법사",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 마법사",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔타락〕을 5 부여합니다.",
+     "dmg": [
+      28.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_001.png"
+  },
+  {
+   "id": 20002,
+   "name": "타락한 성직자",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    356.0,
+    178.66667
+   ],
+   "atk": [
+    55.5,
+    24.5
+   ],
+   "def": [
+    37.8,
+    15.6
+   ],
+   "skills": [
+    {
+     "name": "타락한 성직자",
+     "desc": "던전에 있는 모든 몬스터에게 〔불사〕를 1를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_002.png"
+  },
+  {
+   "id": 20003,
+   "name": "타락한 궁수",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    40.0,
+    19.33333
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 궁수",
+     "desc": "방에 있는 모든 적들에게 {DMG}를 입히고, 공격력의 300%만큼 〔중독〕과 〔시체폭발〕을 부여합니다.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_003.png"
+  },
+  {
+   "id": 20004,
+   "name": "타락한 검사",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    376.0,
+    185.33333
+   ],
+   "atk": [
+    53.0,
+    23.66667
+   ],
+   "def": [
+    38.8,
+    15.93333
+   ],
+   "skills": [
+    {
+     "name": "타락한 검사",
+     "desc": "〔화상〕, 〔중독〕에 면역되고, 받는 피해가 50% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_004.png"
+  },
+  {
+   "id": 20005,
+   "name": "타락한 경비병",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    364.0,
+    181.33333
+   ],
+   "atk": [
+    54.5,
+    24.16667
+   ],
+   "def": [
+    38.2,
+    15.73333
+   ],
+   "skills": [
+    {
+     "name": "타락한 경비병",
+     "desc": "던전에 입장한 적에게 〔멍해짐〕를 3 부여합니다. 〔멍해짐〕 상태의 적에게 400%의 추가 피해를 입힌 뒤 〔타락〕를 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_005.png"
+  },
+  {
+   "id": 20006,
+   "name": "타락한 광전사",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "타락한 광전사",
+     "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔증오〕를 3, 〔타락〕을 1 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_006.png"
+  },
+  {
+   "id": 20007,
+   "name": "타락한 암살자",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "타락한 암살자",
+     "desc": "적 공격 시 12 (레벨당 +1)의 〔흡혈〕과 〔격노〕를 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_007.png"
+  },
+  {
+   "id": 20008,
+   "name": "타락한 도둑",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    232.0,
+    137.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "타락한 도둑",
+     "desc": "던전에 있는 적 사망 시, 〔증오〕를 2획득하고 잃은 생명력의 50%를 회복합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_008.png"
+  },
+  {
+   "id": 20009,
+   "name": "타락한 농부",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    336.0,
+    172.0
+   ],
+   "atk": [
+    58.0,
+    25.33333
+   ],
+   "def": [
+    36.8,
+    15.26667
+   ],
+   "skills": [
+    {
+     "name": "타락한 농부",
+     "desc": "〔생명력〕, 〔공격력〕, 〔방어력〕이 30% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_009.png"
+  },
+  {
+   "id": 20010,
+   "name": "타락한 모험가",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 모험가",
+     "desc": "〔흡수〕가 발동 될 때 마다 최대 생명력의 50%만큼 〔갑옷〕을 획득합니다. 전투 시작 시, 〔흡수〕를 10획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_010.png"
+  },
+  {
+   "id": 20011,
+   "name": "타락한 마을주민",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    340.0,
+    173.33333
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 마을주민",
+     "desc": "적 공격 시 적에게 부여된 〔둔화〕 1당 1%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_011.png"
+  },
+  {
+   "id": 20012,
+   "name": "타락한 음유시인",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    320.0,
+    166.66667
+   ],
+   "atk": [
+    60.0,
+    26.0
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 음유시인",
+     "desc": "인접한 방에 있는 모든 적들에게 〔매혹〕을 2, 〔타락〕을 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_012.png"
+  },
+  {
+   "id": 20013,
+   "name": "타락한 수도사",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    37.5,
+    18.5
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 수도사",
+     "desc": "2번째 공격마다 〔집중〕, 〔회피〕, 〔증오〕를 3 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_013.png"
+  },
+  {
+   "id": 20014,
+   "name": "타락한 기사",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    444.0,
+    208.0
+   ],
+   "atk": [
+    44.5,
+    20.83333
+   ],
+   "def": [
+    42.2,
+    17.06667
+   ],
+   "skills": [
+    {
+     "name": "타락한 기사",
+     "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔타락〕을 1, 〔저주〕를 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_014.png"
+  },
+  {
+   "id": 20015,
+   "name": "타락한 근위대",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "타락한 근위대",
+     "desc": "〔타락〕 상태의 적에게 입히는 피해가 120% 증가합니다. 또한, 〔타락〕 상태의 적으로부터 받는 피해가 60% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_015.png"
+  },
+  {
+   "id": 20016,
+   "name": "타락한 성기사",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    348.0,
+    176.0
+   ],
+   "atk": [
+    56.5,
+    24.83333
+   ],
+   "def": [
+    37.4,
+    15.46667
+   ],
+   "skills": [
+    {
+     "name": "타락한 성기사",
+     "desc": "적 공격 시 인접한 방에 있는 모든 적들에게 〔타락〕을 1 부여합니다. 적을 공격 할 때, 〔타락〕의 효과를 두배로 적용합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_016.png"
+  },
+  {
+   "id": 20017,
+   "name": "타락한 천사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 천사",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 대상이 지닌 〔집중〕을 〔쇠약〕으로, 〔방어〕를 〔취약〕으로 전환시킵니다.",
+     "dmg": [
+      36.0,
+      0.75
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_017.png"
+  },
+  {
+   "id": 20018,
+   "name": "타락한 요리사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    29.0,
+    12.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 요리사",
+     "desc": "인접한 방에 있는 모든 아군에게 잃은 생명력만큼 〔재생〕을 부여하고 〔광분〕를 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_018.png"
+  },
+  {
+   "id": 20019,
+   "name": "타락한 연금술사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    460.0,
+    213.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    27.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 연금술사",
+     "desc": "모든 함정의 공격력을 15% 증가시킵니다. 또한, 전투 시작 시 던전에 배치된 함정 개수만큼 〔증오〕를 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_019.png"
+  },
+  {
+   "id": 20020,
+   "name": "타락한 거너",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    512.0,
+    230.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 거너",
+     "desc": "일반 공격 시, 공격 횟수가 1~3회 추가됩니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_020.png"
+  },
+  {
+   "id": 20021,
+   "name": "타락한 강령술사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    410.0,
+    196.66667
+   ],
+   "atk": [
+    89.0,
+    35.66667
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 강령술사",
+     "desc": "던전에 입장하는 용사에게 〔공포〕와 〔타락〕을 5 부여합니다. 또한, 〔공포〕 상태의 적에게 150%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_021.png"
+  },
+  {
+   "id": 20022,
+   "name": "타락한 발키리",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 발키리",
+     "desc": "함정을 밟은 적들에게 〔타락〕을 2 부여합니다. 또한, 적이 전투방에 입장 시 〔증오〕를 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_022.png"
+  },
+  {
+   "id": 20023,
+   "name": "타락한 용 사냥꾼",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    1000.0,
+    393.33334
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 용 사냥꾼",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔타락〕을 10 부여합니다. 이 스킬로 적을 처치하면 던전에 있는 모든 몬스터에게 〔신속〕를 2 부여합니다.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_023.png"
+  },
+  {
+   "id": 20024,
+   "name": "타락한 무투가",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    20.0,
+    9.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 무투가",
+     "desc": "적에게 피해를 입힐 때 35% 확률로 〔경직〕을 1 부여합니다. 4번째 공격 마다 〔집중〕, 〔가속〕, 〔회피〕, 〔거울〕을 1 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_024.png"
+  },
+  {
+   "id": 20025,
+   "name": "타락한 무녀",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    91.0,
+    36.33333
+   ],
+   "def": [
+    16.0,
+    8.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 무녀",
+     "desc": "적에게 피해를 입힐 때 마다 〔저주〕와 〔타락〕을 3 부여합니다. 대상에게 부여된 〔저주〕 1당 3%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_025.png"
+  },
+  {
+   "id": 20026,
+   "name": "타락한 집행자",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 집행자",
+     "desc": "인접한 함정들에게 〔집중〕 5, 〔증오〕 1를 부여합니다. 또한, 자신의 공격이 절대 빗나가지 않습니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_026.png"
+  },
+  {
+   "id": 20027,
+   "name": "타락한 부두술사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "저주받은 영혼",
+     "desc": "일반 공격이 현재 방의 모든 적들을 대상으로 합니다. 〔면역〕 상태의 적에게 피해를 입힐 때 마다 〔면역〕을 3 감소 시키고 같은 수치만큼 〔저주〕와 〔공포〕를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_027.png"
+  },
+  {
+   "id": 20028,
+   "name": "타락한 정원사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "검은 독",
+     "desc": "던전에 있는 모든 적들에게 200 (레벨당 +10)의 〔중독〕과 3의 〔포자〕를 부여합니다. 〔중독〕 상태의 적을 공격하면, 대상이 보유한 〔중독〕수치만큼 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_028.png"
+  },
+  {
+   "id": 20029,
+   "name": "타락한 폭발 전차",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "폭발 주먹",
+     "desc": "적에게 피해를 입힐 때 마다 60 (레벨당 +3)의 〔화상〕과 1의 〔살아있는 폭탄〕을 부여합니다. 자신에게 부여되는 〔화상〕을 〔격노〕로 전환합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_029.png"
+  },
+  {
+   "id": 20030,
+   "name": "타락한 번개 소환사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "연쇄 번개",
+     "desc": "던전에 있는 모든 적들에게 〔감전〕를 150 (레벨당 +5)과 3의 〔누전〕를 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_030.png"
+  },
+  {
+   "id": 20031,
+   "name": "타락한 냉기 소환사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "검은 얼음",
+     "desc": "적에게 피해를 입힐 때 마다 〔과중〕을 3 부여합니다. 대상이 지닌 〔과중〕 1당 5%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_031.png"
+  },
+  {
+   "id": 20032,
+   "name": "타락한 ID:핑키",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "타락의 손아귀",
+     "desc": "항상 〔탄력〕과 〔반동〕 효과를 받습니다. 피해를 입을 때 마다 〔집중〕을 5 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_032.png"
+  },
+  {
+   "id": 20033,
+   "name": "타락한 ID:운동녀",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "피로 물든 검",
+     "desc": "적 공격 시 흡수 무시 피해를 입힙니다. 자신의 〔흡혈〕 효과가 두배로 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_033.png"
+  },
+  {
+   "id": 20034,
+   "name": "타락한 ID:여고생",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "저주 방출",
+     "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔저주〕를 10 부여합니다. 자신에게 부여되는 〔저주〕가 〔집중〕로 전환됩니다.",
+     "dmg": [
+      666.0,
+      1.66
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_034.png"
+  },
+  {
+   "id": 20035,
+   "name": "타락한 ID:별토끼",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "심연의 몸놀림",
+     "desc": "피해를 입을 때 마다 인접한 모든 아군에게 〔회피〕와 〔광분〕을 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_035.png"
+  },
+  {
+   "id": 20036,
+   "name": "타락한 ID:lIlllllIII",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "타락의 가위",
+     "desc": "적 공격 시 자신에게 부여된 해로운 효과의 절반을 제거하고 같은 수치만큼 〔격노〕 혹은 〔집중〕를 획득합니다. 항상 〔환영〕의 효과를 받습니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_036.png"
+  },
+  {
+   "id": 20101,
+   "name": "타락한 정예 마법사",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 마법사",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔불사〕를 3 감소시킵니다. 〔불사〕 상태의 적에게는 200%의 추가 피해를 입힙니다.",
+     "dmg": [
+      48.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_101.png"
+  },
+  {
+   "id": 20102,
+   "name": "타락한 정예 성직자",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 성직자",
+     "desc": "던전에 있는 모든 몬스터에게 8 (레벨당 +0.8)의 〔흡혈〕과 2의 〔피의 욕망〕을 부여합니다. 〔광분〕 상태의 아군에게는 추가로 〔격노〕를 8 (레벨당 +0.8) 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_102.png"
+  },
+  {
+   "id": 20103,
+   "name": "타락한 정예 궁수",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 궁수",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔시체폭발〕을 10 (레벨당 +1) 부여합니다.",
+     "dmg": [
+      60.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_103.png"
+  },
+  {
+   "id": 20104,
+   "name": "타락한 정예 검사",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 검사",
+     "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 12 (레벨당 +1)의 〔화상〕과 〔시체폭발〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_104.png"
+  },
+  {
+   "id": 20105,
+   "name": "타락한 정예 경비병",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 경비병",
+     "desc": "적 공격 시 대상에게 {VATK}의 〔화상〕을 부여하고, 자신은 같은 수치만큼 〔격노〕를 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_105.png"
+  },
+  {
+   "id": 20106,
+   "name": "타락한 정예 광전사",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 광전사",
+     "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔격노〕를 8 (레벨당 +0.4) 획득합니다. 또한, 〔격노〕의 효과가 100% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_106.png"
+  },
+  {
+   "id": 20107,
+   "name": "타락한 정예 암살자",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 암살자",
+     "desc": "전투 시작 시 〔증오〕를 30 획득합니다. 또한, 적 공격 시 자신에게 부여된 〔증오〕 1당 1%의 확률로 두배의 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_107.png"
+  },
+  {
+   "id": 20108,
+   "name": "타락한 정예 도둑",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 도둑",
+     "desc": "적에게 피해를 입히면 대상이 지니고 있던 〔방어〕와 〔집중〕을 5만큼 〔타락〕으로 전환합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_108.png"
+  },
+  {
+   "id": 20109,
+   "name": "타락한 정예 농부",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 농부",
+     "desc": "적에게 피해를 입힐 때 마다 〔취약〕을 3, 〔타락〕을 2 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_109.png"
+  },
+  {
+   "id": 20110,
+   "name": "타락한 정예 모험가",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 모험가",
+     "desc": "던전에 있는 모든 용사들의 〔함정 회피〕를 제거하고, 〔멍해짐〕을 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_110.png"
+  },
+  {
+   "id": 20111,
+   "name": "타락한 정예 마을주민",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 마을주민",
+     "desc": "던전에 입장하는 용사에게 〔쇠약〕을 4 부여합니다. 또한, 적에게 피해를 입힐 때 마다 〔쇠약〕와 〔취약〕을 4 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_111.png"
+  },
+  {
+   "id": 20112,
+   "name": "타락한 정예 음유시인",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 음유시인",
+     "desc": "인접한 방에 있는 모든 아군에게 〔쾌락〕 12 (레벨당 +1), 〔황홀〕 1을 부여합니다. 적 공격 시 보유한 〔쾌락〕 수치만큼 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_112.png"
+  },
+  {
+   "id": 20113,
+   "name": "타락한 정예 수도사",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 수도사",
+     "desc": "자신에게 부여되는 〔실명〕과 〔혼란〕이 〔증오〕로 전환됩니다. 또한 일반 공격이 2명의 적을 추가로 공격합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_113.png"
+  },
+  {
+   "id": 20114,
+   "name": "타락한 정예 기사",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 기사",
+     "desc": "〔불사〕가 발동될때마다 자신의 최대 생명력의 50%만큼 〔갑옷〕을 획득합니다. 일반 공격 시 자신에게 부여된 〔갑옷〕의 25%만큼 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_114.png"
+  },
+  {
+   "id": 20115,
+   "name": "타락한 정예 근위대",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    532.0,
+    237.33333
+   ],
+   "atk": [
+    61.0,
+    26.33333
+   ],
+   "def": [
+    35.6,
+    14.86667
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 근위대",
+     "desc": "2번째 공격마다 〔불사〕를 1 획득합니다. 〔불사〕가 발동 될때마다 〔증오〕를 3 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_115.png"
+  },
+  {
+   "id": 20116,
+   "name": "타락한 정예 성기사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 성기사",
+     "desc": "적을 공격하면 적에게 부여된 〔취약〕을 〔타락〕으로 전환하고 〔취약〕을 5 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_116.png"
+  },
+  {
+   "id": 20117,
+   "name": "타락한 정예 천사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 정예 천사",
+     "desc": "10번째 공격마다 모든 몬스터에게 〔불사〕와 〔불사의 분노〕를 1 부여합니다. 사망 시 모든 용사들에게 〔타락〕을 10 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_117.png"
+  },
+  {
+   "id": 20118,
+   "name": "타락한 주방장",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    810.0,
+    330.0
+   ],
+   "atk": [
+    55.0,
+    24.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 주방장",
+     "desc": "방에 있는 아군들의 무작위 해로운 효과를 1개 제거하고 〔광분〕를 10 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_118.png"
+  },
+  {
+   "id": 20119,
+   "name": "타락한 원소술사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    32.0,
+    13.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 원소술사",
+     "desc": "모든 함정이 적에게 입히는 피해의 10%만큼 〔중독〕을 부여합니다. 함정을 밟은 적에게 2%의 확률로 〔포자〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_119.png"
+  },
+  {
+   "id": 20120,
+   "name": "타락한 헤비거너",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    69.0,
+    29.0
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 헤비거너",
+     "desc": "일반 공격 시, 방에 있는 모든 적을 공격합니다. 〔집중〕 상태일때는 인접한 방에 있는 모든 적을 공격합니다. 공격력이 33% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_120.png"
+  },
+  {
+   "id": 20121,
+   "name": "타락한 네크로맨서",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    510.0,
+    230.0
+   ],
+   "atk": [
+    94.0,
+    37.33333
+   ],
+   "def": [
+    26.0,
+    11.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 네크로맨서",
+     "desc": "적 공격 시, 〔불사〕를 소모해서 500%의 추가 피해를 입힙니다. 던전에서 누군가 죽으면 〔불사〕를 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_121.png"
+  },
+  {
+   "id": 20122,
+   "name": "타락한 세라핌",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    700.0,
+    293.33334
+   ],
+   "atk": [
+    80.0,
+    32.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 세라핌",
+     "desc": "적 처치 시 모든 몬스터에게 〔증오〕 1, 〔불사〕 1를 부여합니다. 자신에게는 두배로 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_122.png"
+  },
+  {
+   "id": 20123,
+   "name": "타락한 아수라",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    25.0,
+    11.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 아수라",
+     "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔경직〕을 3 부여합니다. 방에 입장한 적에게 〔경직〕을 1 부여합니다. 자신의 전투 능력이 25% 증가합니다.",
+     "dmg": [
+      48.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_123.png"
+  },
+  {
+   "id": 20124,
+   "name": "타락한 신탁의 무녀",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    96.0,
+    38.0
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 신탁의 무녀",
+     "desc": "함정이 적을 처치 했을 때 50% 확률로 1의 영혼을 획득합니다. 함정을 밟은 적에게 〔저주〕, 〔쇠약〕, 〔취약〕을 2 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_124.png"
+  },
+  {
+   "id": 20125,
+   "name": "타락한 이단 심판관",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    640.0,
+    273.33334
+   ],
+   "atk": [
+    72.0,
+    30.0
+   ],
+   "def": [
+    39.0,
+    16.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 이단 심판관",
+     "desc": "공격이 절대 빗나가지 않습니다. 자신의 행동 속도가 50% 감소하지만 공격 횟수가 4 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_125.png"
+  },
+  {
+   "id": 20201,
+   "name": "타락한 마도학자",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 마도학자",
+     "desc": "던전에 있는 모든 아군에게 30 (레벨당 +2)의 〔재생〕와 1의 〔불사〕를 부여합니다. 전투 시작 시 〔불사〕를 10 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_201.png"
+  },
+  {
+   "id": 20202,
+   "name": "타락한 수녀원장",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "타락한 수녀원장",
+     "desc": "전투 시작 시 〔면역〕을 5 획득합니다. 6번째 공격마다 모든 몬스터에게 〔면역〕을 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_202.png"
+  },
+  {
+   "id": 20203,
+   "name": "타락한 해적",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "타락한 해적",
+     "desc": "3번째 공격이 700%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_203.png"
+  },
+  {
+   "id": 20204,
+   "name": "타락한 기사대장",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "타락한 기사대장",
+     "desc": "적에게 피해를 입히면 〔취약〕을 5 부여합니다. 또한, 적에게 부여된 〔취약〕 1당 2.5%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_204.png"
+  },
+  {
+   "id": 20205,
+   "name": "타락한 창기사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "타락한 창기사",
+     "desc": "적 공격 시 자신의 현재 생명력의 30%만큼 추가 피해를 입힙니다. 또한, 적을 처치 할 때 마다 〔증오〕를 1 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_205.png"
+  },
+  {
+   "id": 20206,
+   "name": "타락한 야만전사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 야만전사",
+     "desc": "4번째 공격마다 〔격노〕를 36 (레벨당 +3), 〔비정〕을 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_206.png"
+  },
+  {
+   "id": 20207,
+   "name": "타락한 왕 시해자",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "타락한 왕 시해자",
+     "desc": "이번 전투에서 처음 만난 적을 공격하면, 1200%의 추가 피해를 입히고 〔증오〕를 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_207.png"
+  },
+  {
+   "id": 20208,
+   "name": "타락한 방랑무사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    84.0,
+    34.0
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "타락한 방랑무사",
+     "desc": "적 공격 시 20% 확률로 500%의 추가 피해를 입힙니다. 추가 피해는 자신에게 부여된 〔불사〕 1당 5% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_208.png"
+  },
+  {
+   "id": 20209,
+   "name": "타락한 대장장이",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 대장장이",
+     "desc": "적에게 피해를 입힐 때 마다 〔타락〕을 2, 〔저주〕를 2 부여합니다. 또한, 〔갑옷〕 상태의 적에게 입히는 피해가 대상에게 부여된 〔타락〕 1당 2% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_209.png"
+  },
+  {
+   "id": 20210,
+   "name": "타락한 에스키모",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "타락한 에스키모",
+     "desc": "자신에게 부여되는 〔둔화〕를 〔증오〕로 전환합니다. 또한, 〔둔화〕 상태의 적에게 피해를 입힐 때 마다 〔증오〕를 2 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_210.png"
+  },
+  {
+   "id": 20211,
+   "name": "타락한 메이드",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 메이드",
+     "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다. 피해를 입힌 적 하나당 1개의 무작위 해로운 효과를 제거합니다.",
+     "dmg": [
+      36.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_211.png"
+  },
+  {
+   "id": 20212,
+   "name": "타락한 뱀술사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "타락한 뱀술사",
+     "desc": "인접한 방에 있는 모든 적들에게 〔중독〕을 40 (레벨당 +1), 〔응고〕를 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_212.png"
+  },
+  {
+   "id": 20213,
+   "name": "타락한 무희",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "타락한 무희",
+     "desc": "피해를 입을 때 마다, 〔회피〕를 1 획득합니다. 〔회피〕가 발동 될때마다 〔증오〕를 1 획득합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_213.png"
+  },
+  {
+   "id": 20214,
+   "name": "타락한 마검사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "타락한 마검사",
+     "desc": "던전에 입장하는 용사에게 〔저주〕를 3 부여합니다. 적 공격 시 대상에게 부여된 〔저주〕수치만큼 〔증오〕를 획득하고, 대상에게 부여된 〔저주〕 효과를 제거합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_214.png"
+  },
+  {
+   "id": 20216,
+   "name": "타락한 고위 성기사",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 고위 성기사",
+     "desc": "방에 용사가 입장하면 잃은 생명력의 60%만큼 생명력을 회복하고 〔격노〕, 〔재생〕을 획득합니다. 생명력이 200% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_216.png"
+  },
+  {
+   "id": 20217,
+   "name": "타락한 대천사",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 대천사",
+     "desc": "피해를 받으면 공격력의 100%만큼 〔격노〕를 획득합니다. 또한 사망 시, 모든 몬스터에게 〔증오〕를 25 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_217.png"
+  },
+  {
+   "id": 20218,
+   "name": "타락한 요리왕",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    910.0,
+    363.33334
+   ],
+   "atk": [
+    65.0,
+    27.66667
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 요리왕",
+     "desc": "인접한 방에 있는 모든 몬스터들에게 잃은 생명력의 150%만큼 〔재생〕과 〔격노〕를 부여하고 〔광분〕과 〔흡수〕를 추가로 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_218.png"
+  },
+  {
+   "id": 20219,
+   "name": "타락한 보석술사",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    660.0,
+    280.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    42.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 보석술사",
+     "desc": "적 공격 시 6 (레벨당 +0.25)의 〔화상〕, 〔감전〕, 〔중독〕, 〔시체폭발〕을 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_219.png"
+  },
+  {
+   "id": 20220,
+   "name": "타락한 전술병기",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    79.0,
+    32.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 전술병기",
+     "desc": "일반 공격이 현재 방의 모든 적을 대상으로 합니다. 또한, 공격에 의한 피해가 흡수되지 않습니다. 행동 속도가 25% 감소합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_220.png"
+  },
+  {
+   "id": 20221,
+   "name": "타락한 죽음의 마녀",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    104.0,
+    40.66667
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 죽음의 마녀",
+     "desc": "자신에게 〔불사〕가 부여 될 때 〔증오〕와 〔불사의 분노〕를 1 획득합니다. 10번 공격 시, 인접한 방에 있는 모든 몬스터들에게 〔불사〕를 3 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_221.png"
+  },
+  {
+   "id": 20222,
+   "name": "타락한 아테네",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    90.0,
+    36.0
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "타락한 아테네",
+     "desc": "던전에 입장하는 적에게 〔복종〕와 〔타락〕을 3 부여합니다. 〔복종〕 상태의 적을 공격 시, 적에게 부여된 〔복종〕 1당 15%의 추가 피해를 입힙니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_222.png"
+  },
+  {
+   "id": 20223,
+   "name": "타락한 소룡",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    780.0,
+    320.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "타락한 소룡",
+     "desc": "공격자에게 〔경직〕을 1 부여합니다. 또한, 적에게 피해를 입거나 피해를 입힐 때 마다 〔회피〕를 1 획득합니다. 자신의 전투 능력이 50% 증가합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_223.png"
+  },
+  {
+   "id": 20224,
+   "name": "타락한 황녀",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    106.0,
+    41.33333
+   ],
+   "def": [
+    31.0,
+    13.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 황녀",
+     "desc": "전투 시작 시 모든 몬스터에게 〔면역〕과 〔보호막〕을 3 부여합니다. 10번 공격 할 때 마다 모든 몬스터에게 〔면역〕과 〔보호막〕을 1 부여합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_224.png"
+  },
+  {
+   "id": 20225,
+   "name": "타락한 신의 대행자",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    740.0,
+    306.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    49.0,
+    19.33333
+   ],
+   "skills": [
+    {
+     "name": "타락한 신의 대행자",
+     "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입힙니다. 이 공격은 빗나가거나 흡수되지 않습니다. 이 공격으로 적을 처치하면 던전에 있는 모든 몬스터에게 〔증오〕를 3 부여합니다.",
+     "dmg": [
+      350.0,
+      3.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "showDic": true,
+   "icon": "img/monsters/FH_225.png"
+  },
+  {
+   "id": 20301,
+   "name": "타락한 물의 여신",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "희망의 몰락",
+     "desc": "던전에 입장하는 적에게 〔절망〕를 1 부여합니다. 자신이 보유한 〔타락〕 1당 생명력과 공격력이 1% 증가합니다."
+    },
+    {
+     "name": "타락의 정수",
+     "desc": "전투 시작 시 〔타락〕를 100 획득합니다. 행동 할 때 마다 〔타락〕를 25 획득합니다. 적 공격 시 자신이 보유한 〔타락〕을 적에게 부여합니다."
+    },
+    {
+     "name": "심연의 둔화",
+     "desc": "〔타락〕 상태의 적을 공격한 아군이 적이 보유한 〔타락〕 1당 1의 〔둔화〕를 부여합니다."
+    },
+    {
+     "name": "심연의 흡혈",
+     "desc": "〔타락〕 상태의 적을 공격한 아군은 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 〔흡혈〕을 획득합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_301.png"
+  },
+  {
+   "id": 20302,
+   "name": "타락한 불의 여신",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "희망의 몰락",
+     "desc": "던전에 입장하는 적에게 〔절망〕를 1 부여합니다. 자신이 보유한 〔타락〕 1당 생명력과 공격력이 1% 증가합니다."
+    },
+    {
+     "name": "타락의 정수",
+     "desc": "전투 시작 시 〔타락〕를 100 획득합니다. 행동 할 때 마다 〔타락〕를 25 획득합니다. 적 공격 시 자신이 보유한 〔타락〕을 적에게 부여합니다."
+    },
+    {
+     "name": "심연의 분노",
+     "desc": "〔타락〕 상태의 적을 공격한 아군은 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 〔격노〕를 획득합니다."
+    },
+    {
+     "name": "심연의 불꽃",
+     "desc": "〔타락〕 상태의 적을 공격한 아군이 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 적에게 〔화상〕을 부여합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_302.png"
+  },
+  {
+   "id": 20303,
+   "name": "타락한 자연의 여신",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "희망의 몰락",
+     "desc": "던전에 입장하는 적에게 〔절망〕를 1 부여합니다. 자신이 보유한 〔타락〕 1당 생명력과 공격력이 1% 증가합니다."
+    },
+    {
+     "name": "타락의 정수",
+     "desc": "전투 시작 시 〔타락〕를 100 획득합니다. 행동 할 때 마다 〔타락〕를 25 획득합니다. 적 공격 시 자신이 보유한 〔타락〕을 적에게 부여합니다."
+    },
+    {
+     "name": "심연의 재생",
+     "desc": "〔타락〕 상태의 적을 공격한 아군은 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 〔재생〕을 획득합니다."
+    },
+    {
+     "name": "심연의 가시",
+     "desc": "〔타락〕 상태의 적을 공격한 아군은 적이 보유한 〔타락〕 1당 〔방어력〕의 1%만큼 〔가시〕를 획득합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_303.png"
+  },
+  {
+   "id": 20304,
+   "name": "타락한 어둠의 여신",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "희망의 몰락",
+     "desc": "던전에 입장하는 적에게 〔절망〕를 1 부여합니다. 자신이 보유한 〔타락〕 1당 생명력과 공격력이 1% 증가합니다."
+    },
+    {
+     "name": "타락의 정수",
+     "desc": "전투 시작 시 〔타락〕를 100 획득합니다. 행동 할 때 마다 〔타락〕를 25 획득합니다. 적 공격 시 자신이 보유한 〔타락〕을 적에게 부여합니다."
+    },
+    {
+     "name": "심연의 맹독",
+     "desc": "〔타락〕 상태의 적을 공격한 아군이 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 적에게 〔중독〕을 부여합니다."
+    },
+    {
+     "name": "심연의 부패",
+     "desc": "〔타락〕 상태의 적을 공격한 아군이 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 적에게 〔시체폭발〕을 부여합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_304.png"
+  },
+  {
+   "id": 20305,
+   "name": "타락한 빛의 여신",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "희망의 몰락",
+     "desc": "던전에 입장하는 적에게 〔절망〕를 1 부여합니다. 자신이 보유한 〔타락〕 1당 생명력과 공격력이 1% 증가합니다."
+    },
+    {
+     "name": "타락의 정수",
+     "desc": "전투 시작 시 〔타락〕를 100 획득합니다. 행동 할 때 마다 〔타락〕를 25 획득합니다. 적 공격 시 자신이 보유한 〔타락〕을 적에게 부여합니다."
+    },
+    {
+     "name": "심연의 번개",
+     "desc": "〔타락〕 상태의 적을 공격한 아군이 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 적에게 〔감전〕을 부여합니다."
+    },
+    {
+     "name": "심연의 쾌락",
+     "desc": "〔타락〕 상태의 적을 공격한 아군은 적이 보유한 〔타락〕 1당 〔공격력〕의 1%만큼 〔쾌락〕을 획득합니다."
+    },
+    {
+     "name": "고위 존재",
+     "desc": "전투 능력이 두배로 증가하고 대부분의 해로운 효과에 크게 저항합니다."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_305.png"
+  }
+ ],
+ "keywords": {
+  "eAssasin": {
+   "name": "암살자",
+   "desc": "암살자는 기본 공격 시 15% 확률로 치명타 피해를 입힙니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "499%의 치명타 피해"
+    },
+    {
+     "n": 4,
+     "text": "999%의 치명타 피해"
+    },
+    {
+     "n": 7,
+     "text": "1999%의 치명타 피해"
+    },
+    {
+     "n": 10,
+     "text": "3999%의 치명타 피해"
+    }
+   ]
+  },
+  "eBeast": {
+   "name": "야수",
+   "desc": "야수는 기본 공격 속도가 증가하며, 적에게 피해를 입힐 때 마다 15% 확률로 〔가속〕을 획득합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "공격 속도 +100%"
+    },
+    {
+     "n": 5,
+     "text": "공격 속도 +400%"
+    },
+    {
+     "n": 9,
+     "text": "공격 속도 +800%"
+    }
+   ]
+  },
+  "eBerserker": {
+   "name": "광전사",
+   "desc": "광전사는 전투 시작 시 〔광분〕을 얻습니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "광분 +150"
+    },
+    {
+     "n": 5,
+     "text": "광분 +250"
+    },
+    {
+     "n": 7,
+     "text": "광분 +350"
+    },
+    {
+     "n": 10,
+     "text": "광분 +500 · 아군이 받는 광분의 효과 +100%"
+    }
+   ]
+  },
+  "eBless": {
+   "name": "축복",
+   "desc": "축복은 전투 시작 시 모든 아군에게 〔면역〕을 부여합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "면역 +10"
+    },
+    {
+     "n": 4,
+     "text": "면역 +25"
+    },
+    {
+     "n": 6,
+     "text": "면역 +40"
+    }
+   ]
+  },
+  "eBlood": {
+   "name": "피",
+   "desc": "피는 아군의 생명력 회복량을 증가시키고 생명력이 낮을 수록 적에게 더 큰 피해를 입히도록 만듭니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "생명력 회복량 +100% · 잃은 생명력에 따라 입히는 피해 +200%"
+    },
+    {
+     "n": 4,
+     "text": "생명력 회복량 +200% · 잃은 생명력에 따라 입히는 피해 +400%"
+    },
+    {
+     "n": 6,
+     "text": "생명력 회복량 +300% · 잃은 생명력에 따라 입히는 피해 +600%"
+    }
+   ]
+  },
+  "eBrawler": {
+   "name": "싸움꾼",
+   "desc": "싸움꾼은 막대한 생명력을 지닙니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "최대 생명력 +100%"
+    },
+    {
+     "n": 4,
+     "text": "최대 생명력 +300%"
+    },
+    {
+     "n": 6,
+     "text": "최대 생명력 +500%"
+    },
+    {
+     "n": 10,
+     "text": "최대 생명력 +900% · 적 공격 시 탄력 1 획득"
+    }
+   ]
+  },
+  "eChaos": {
+   "name": "혼돈",
+   "desc": "혼돈은 적이 획득하는 〔화상〕, 〔감전〕, 〔시체폭발〕, 〔중독〕을 증가시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "해로운 효과 부여량 증가 +33%"
+    },
+    {
+     "n": 5,
+     "text": "해로운 효과 부여량 증가 +66%"
+    },
+    {
+     "n": 7,
+     "text": "해로운 효과 부여량 증가 +99%"
+    }
+   ]
+  },
+  "eCommander": {
+   "name": "지휘관",
+   "desc": "지휘관은 아군의 공격력을 증가시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "공격력 +25%"
+    },
+    {
+     "n": 5,
+     "text": "공격력 +50%"
+    },
+    {
+     "n": 8,
+     "text": "공격력 +100%"
+    }
+   ]
+  },
+  "eDeepsea": {
+   "name": "심해",
+   "desc": "심해는 전투 시작 시 모든 적에게 〔멍해짐〕을 부여하고 멍해진 적들의 이동속도를 늦춥니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "멍해짐 +10 · 적 이동속도 -10%"
+    },
+    {
+     "n": 4,
+     "text": "멍해짐 +20 · 적 이동속도 -25%"
+    },
+    {
+     "n": 6,
+     "text": "멍해짐 +40 · 적 이동속도 -40%"
+    },
+    {
+     "n": 8,
+     "text": "멍해짐 +100 · 적 이동속도 -60%"
+    }
+   ]
+  },
+  "eDemon": {
+   "name": "악마",
+   "desc": "악마는 적에게 피해를 입혔을 때 66% 확률로 적의 이로운 효과를 감소시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "무작위 이로운 효과의 20% 감소 (최소 2)"
+    },
+    {
+     "n": 4,
+     "text": "무작위 이로운 효과의 40% 감소 (최소 4)"
+    },
+    {
+     "n": 7,
+     "text": "무작위 이로운 효과의 60% 감소 (최소 6)"
+    }
+   ]
+  },
+  "eElemental": {
+   "name": "정령",
+   "desc": "정령은 기본 공격 이외의 스킬 공격에 저항력을 얻습니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "기본 공격 이외의 피해량 40% 감소"
+    },
+    {
+     "n": 6,
+     "text": "기본 공격 이외의 피해량 65% 감소"
+    },
+    {
+     "n": 9,
+     "text": "기본 공격 이외의 피해량 90% 감소"
+    }
+   ]
+  },
+  "eFallen": {
+   "name": "타락",
+   "desc": "타락 캐릭터는 적 공격 시 대상이 받는 〔타락〕 효과를 증가시킵니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "적이 받는 타락의 효과 +40%"
+    },
+    {
+     "n": 4,
+     "text": "적이 받는 타락의 효과 +80%"
+    },
+    {
+     "n": 7,
+     "text": "적이 받는 타락의 효과 +150%"
+    },
+    {
+     "n": 10,
+     "text": "적이 받는 타락의 효과 +250%"
+    }
+   ]
+  },
+  "eFlame": {
+   "name": "화염",
+   "desc": "화염 캐릭터는 적에게 피해를 입힐 때 공격력에 비례해서 〔화상〕을 부여합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "공격력의 100%"
+    },
+    {
+     "n": 4,
+     "text": "공격력의 300%"
+    },
+    {
+     "n": 7,
+     "text": "공격력의 600%"
+    },
+    {
+     "n": 10,
+     "text": "공격력의 900% · 2% 확률로 살아있는 폭탄 부여"
+    }
+   ]
+  },
+  "eFly": {
+   "name": "비행",
+   "desc": "비행은 전투 시작 시 아군에게 〔함정 회피〕와 〔회피〕를 부여합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "함정 회피 +2 · 회피 +20"
+    },
+    {
+     "n": 4,
+     "text": "함정 회피 +4 · 회피 +40"
+    },
+    {
+     "n": 6,
+     "text": "함정 회피 +6 · 회피 +60"
+    }
+   ]
+  },
+  "eGhost": {
+   "name": "유령",
+   "desc": "유령은 전투 시작 시 모든 적에게 〔저주〕를 부여합니다. 던전에 입장한 적에게도 적용됩니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "저주 +10"
+    },
+    {
+     "n": 6,
+     "text": "저주 +20"
+    },
+    {
+     "n": 9,
+     "text": "저주 +40"
+    }
+   ]
+  },
+  "eGolem": {
+   "name": "창조물",
+   "desc": "창조물은 일부 해로운 효과에 면역됩니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "화상, 중독, 시체폭발"
+    },
+    {
+     "n": 4,
+     "text": "화상, 중독, 시체폭발 · 기절, 경직"
+    },
+    {
+     "n": 6,
+     "text": "화상, 중독, 시체폭발 · 기절, 경직, 저주"
+    }
+   ]
+  },
+  "eGuardian": {
+   "name": "수호자",
+   "desc": "수호자는 아군이 받는 모든 피해를 감소시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "받는 피해 15% 감소"
+    },
+    {
+     "n": 6,
+     "text": "받는 피해 30% 감소"
+    },
+    {
+     "n": 8,
+     "text": "받는 피해 45% 감소"
+    },
+    {
+     "n": 10,
+     "text": "받는 피해 60% 감소"
+    }
+   ]
+  },
+  "eHealer": {
+   "name": "치유사",
+   "desc": "치유사는 아군에게 스킬을 사용 할 때 마다 아군에게 걸려있는 해로운 효과 하나를 낮은 확률로 해제합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "확률 30%"
+    },
+    {
+     "n": 6,
+     "text": "확률 60%"
+    },
+    {
+     "n": 9,
+     "text": "확률 100%"
+    }
+   ]
+  },
+  "eHunter": {
+   "name": "사냥꾼",
+   "desc": "사냥꾼은 회피 불가능한 공격을 하지만 공격력이 조정됩니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "공격력 60%"
+    },
+    {
+     "n": 5,
+     "text": "공격력 150%"
+    },
+    {
+     "n": 8,
+     "text": "공격력 300%"
+    }
+   ]
+  },
+  "eIce": {
+   "name": "냉기",
+   "desc": "냉기는 전투 중 피해를 입은 적이 낮은 확률로 〔기절〕에 빠지도록 만듭니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "적을 기절 시킬 확률 +15%"
+    },
+    {
+     "n": 4,
+     "text": "적을 기절 시킬 확률 +30%"
+    },
+    {
+     "n": 6,
+     "text": "적을 기절 시킬 확률 +45%"
+    }
+   ]
+  },
+  "eLightning": {
+   "name": "전기",
+   "desc": "전기는 아군이 적을 공격 할 때 자신의 공격력에 비례해서 〔감전〕를 부여하게 만듭니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "공격력의 100%"
+    },
+    {
+     "n": 4,
+     "text": "공격력의 300%"
+    },
+    {
+     "n": 6,
+     "text": "공격력의 500%"
+    }
+   ]
+  },
+  "eMagician": {
+   "name": "마법사",
+   "desc": "마법사는 발동형 스킬로 입히는 적에게 피해가 크게 증가합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "스킬 피해량 +700%"
+    },
+    {
+     "n": 6,
+     "text": "스킬 피해량 +1500%"
+    },
+    {
+     "n": 9,
+     "text": "스킬 피해량 +3000%"
+    }
+   ]
+  },
+  "eMystery": {
+   "name": "신비",
+   "desc": "신비는 전투 시작 시 모든 아군에게 〔환영〕을 부여합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "환영 +20"
+    },
+    {
+     "n": 4,
+     "text": "환영 +50"
+    },
+    {
+     "n": 6,
+     "text": "환영 +100"
+    }
+   ]
+  },
+  "eNature": {
+   "name": "자연",
+   "desc": "자연은 아군이 낮은 확률로 해로운 효과에 저항하도록 만듭니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "확률 10%"
+    },
+    {
+     "n": 4,
+     "text": "확률 20%"
+    },
+    {
+     "n": 6,
+     "text": "확률 30%"
+    },
+    {
+     "n": 8,
+     "text": "확률 60%"
+    }
+   ]
+  },
+  "ePredator": {
+   "name": "포식자",
+   "desc": "포식자는 적을 처치 할 때 마다 생명력을 최대로 회복하고 공격력이 증가합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "적을 처치 할 때 마다 공격력 +20%"
+    },
+    {
+     "n": 6,
+     "text": "적을 처치 할 때 마다 공격력 +50%"
+    },
+    {
+     "n": 9,
+     "text": "적을 처치 할 때 마다 공격력 +100%"
+    }
+   ]
+  },
+  "eRage": {
+   "name": "분노",
+   "desc": "분노 캐릭터는 적 공격 시 자신의 공격력에 비례해서 〔격노〕를 생성합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "공격력의 200%"
+    },
+    {
+     "n": 5,
+     "text": "공격력의 400%"
+    },
+    {
+     "n": 7,
+     "text": "공격력의 600%"
+    },
+    {
+     "n": 10,
+     "text": "공격력의 900% · 아군이 받는 격노의 효과 +200%"
+    }
+   ]
+  },
+  "eShadow": {
+   "name": "어둠",
+   "desc": "어둠은 적 공격이 빗나갈 확률을 증가시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "적 공격이 빗나갈 확률 +22%"
+    },
+    {
+     "n": 6,
+     "text": "적 공격이 빗나갈 확률 +44%"
+    },
+    {
+     "n": 9,
+     "text": "적 공격이 빗나갈 확률 +66%"
+    }
+   ]
+  },
+  "eSlime": {
+   "name": "수액",
+   "desc": "수액은 잃은 생명력에 비례해서 받는 피해가 감소합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "잃은 생명력에 따라 받는 피해 60% 감소"
+    },
+    {
+     "n": 4,
+     "text": "잃은 생명력에 따라 받는 피해 90% 감소"
+    }
+   ]
+  },
+  "eSocerer": {
+   "name": "요술사",
+   "desc": "요술사는 낮은 확률로 발동형 스킬을 두 번 사용합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "확률 30%"
+    },
+    {
+     "n": 5,
+     "text": "확률 60%"
+    },
+    {
+     "n": 7,
+     "text": "확률 100% · 스킬 쿨타임 -60%"
+    }
+   ]
+  },
+  "eSwordman": {
+   "name": "칼잡이",
+   "desc": "칼잡이는 적 공격 시 40% 확률로 공격 횟수가 증가합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "공격 횟수 +2"
+    },
+    {
+     "n": 4,
+     "text": "공격 횟수 +4"
+    },
+    {
+     "n": 6,
+     "text": "공격 횟수 +6"
+    },
+    {
+     "n": 9,
+     "text": "공격 횟수 +9"
+    }
+   ]
+  },
+  "eTrick": {
+   "name": "계략",
+   "desc": "계략은 함정의 피해량과 해로운 효과를 증가시킵니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "함정의 성능 +40%"
+    },
+    {
+     "n": 5,
+     "text": "함정의 성능 +80%"
+    },
+    {
+     "n": 7,
+     "text": "함정의 성능 +120%"
+    },
+    {
+     "n": 10,
+     "text": "함정의 성능 +200%"
+    }
+   ]
+  },
+  "eUndead": {
+   "name": "불사",
+   "desc": "불사는 피해를 받을 때 마다 낮은 확률로 〔불사〕를 획득합니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "확률 15%"
+    },
+    {
+     "n": 6,
+     "text": "확률 30%"
+    },
+    {
+     "n": 10,
+     "text": "확률 60%"
+    }
+   ]
+  },
+  "eVanguard": {
+   "name": "선봉대",
+   "desc": "선봉대는 전투 시작 시 〔도발〕을 획득하며, 〔도발〕 상태 일 때 받는 피해가 크게 감소합니다.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "도발 +20 · 받는 피해 35% 감소"
+    },
+    {
+     "n": 4,
+     "text": "도발 +40 · 받는 피해 50% 감소"
+    },
+    {
+     "n": 6,
+     "text": "도발 +60 · 받는 피해 75% 감소"
+    },
+    {
+     "n": 9,
+     "text": "도발 +1000 · 받는 피해 95% 감소"
+    }
+   ]
+  },
+  "eVenom": {
+   "name": "맹독",
+   "desc": "맹독 캐릭터는 적 공격 시 대상이 잃은 생명력에 따라 더 큰 피해를 입힙니다.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "잃은 생명력에 따라 입히는 피해 +200%"
+    },
+    {
+     "n": 5,
+     "text": "잃은 생명력에 따라 입히는 피해 +400%"
+    },
+    {
+     "n": 8,
+     "text": "잃은 생명력에 따라 입히는 피해 +700%"
+    }
+   ]
+  }
+ }
+}

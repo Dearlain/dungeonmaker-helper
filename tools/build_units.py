@@ -1,0 +1,367 @@
+"""Build docs/data/monsters.json, docs/data/events.json and docs/img/monsters/ from the parsed tables.
+
+Called from build_data.py. Inputs: _work/tables/{Unit,Skill,Keyword,Event,Relic,Book,RoomKind,Strings}.json,
+_work/sprites/monsters/*.png (export_sprites.py with _work/monster_sprite_names.json).
+
+Event text keeps links as {{kind:value}} markers; app.js turns them into chips:
+  {{room:eKey}} 시설, {{mon:idx}} 몬스터, {{event:eStartKey}} 이벤트, {{name:표시 이름}} 그 밖의 이름(유물·책·장비·포로)
+"""
+import json, os, re, shutil, sys
+from collections import defaultdict
+
+KIND_KO = {"eMonGirl": "몬스터 소녀", "eMonGeneral": "일반 몬스터", "eHeroFallen": "타락용사"}
+FLAG_KO = {"Rogue": "로그라이크", "Repeat": "반복", "ABYSS_POWER": "마계"}
+OUTCOME_KO = {"Success": "성공", "Fail": "실패", "Win": "승리", "Lose": "패배", "Use": "성공", "Lost": "실패"}
+
+
+def fmt(v):
+    v = float(v)
+    return str(int(v)) if v.is_integer() else ("%g" % round(v, 4))
+
+
+def pct(v):
+    return fmt(round(float(v) * 100, 2)) + "%"
+
+
+def clean(text):
+    text = text.replace("\\n", "\n")
+    return re.sub(r"<[^>]+>", "", text).strip()
+
+
+def build(WORK, SITE, facility_keys):
+    T = lambda n: json.load(open(os.path.join(WORK, "tables", n + ".json"), encoding="utf-8"))
+    S = T("Strings")
+    ko = lambda sheet: {x["ID"]: x["Kor"] for x in S[sheet]}
+    unit_ko, skill_ko, skdsc_ko = ko("UNIT"), ko("SKILL"), ko("SKLDSC")
+    buff_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["BUFF"]}
+    buff_by_key = ko("BUFF")
+    kw_ko, kwdsc_ko, kwsub_ko = ko("KEYWORD"), ko("KEYWORDDESC"), ko("KEYWORDSUBDDESC")
+    room_name = {r["Key"]: r["Name"] for r in T("RoomKind")["Sheet1"]}
+    room_ko = {k: ko("ROOM").get(v, k) for k, v in room_name.items()}
+    relic_ko = {r["Key"]: ko("RELIC").get(r["Name"], r["Key"]) for r in T("Relic")["Sheet1"]}
+    book_ko = {b["Key"]: ko("BOOK").get(b["NameKey"], b["Key"]) for b in T("Book")["Sheet1"]}
+    equip_ko = ko("EQUIP")
+    fallen_tpl = ko("UI").get("ui_fallen", "타락한 [V1]")
+
+    units = T("Unit")["Sheet1"]
+    skills = {s["Index"]: s for s in T("Skill")["Data"]}
+
+    def unit_name(idx):
+        idx = int(float(idx))
+        if str(idx) in unit_ko:
+            return unit_ko[str(idx)]
+        if 20000 <= idx < 30000 and str(idx - 10000) in unit_ko:  # 타락용사 = "타락한 " + 원래 용사 이름
+            return fallen_tpl.replace("[V1]", unit_ko[str(idx - 10000)])
+        return "ID %d" % idx
+
+    # ---------------- skills ----------------
+    def lv_note(fac):
+        return "" if not fac or float(fac) == 0 else " (레벨당 +%s)" % fmt(fac)
+
+    def render_skill(key):
+        s = skills.get(key)
+        if not s:
+            return None
+        buffs = [b.split(",") for b in s["BuffID"].split("/") if b and b != "eNone,0" and not b.startswith("eNone")]
+        bfac = s["BLvFac"].split(",")
+        sbuff = s["StartBuffID"].split(",")
+
+        def sub(m):
+            tok = m.group(1)
+            if tok in ("BV", "BV2", "BV3"):
+                i = {"BV": 0, "BV2": 1, "BV3": 2}[tok]
+                if i < len(buffs) and len(buffs[i]) > 1:
+                    return fmt(buffs[i][1]) + lv_note(bfac[i] if i < len(bfac) else 0)
+            if tok == "SBV" and len(sbuff) > 1:
+                return fmt(sbuff[1]) + lv_note(s["SBLvFac"].split(",")[0])
+            if tok == "V1":
+                return fmt(s["Value01"]) + lv_note(s["V1LvFac"])
+            if tok == "V1P":
+                return pct(s["Value01"]) + ("" if not s["V1LvFac"] else " (레벨당 +%s)" % pct(s["V1LvFac"]))
+            if tok == "V2":
+                return fmt(s["Value02"])
+            if tok == "V2P":
+                return pct(s["Value02"])
+            if tok == "CHARGE" and s["Charge"]:
+                return fmt(s["Charge"])
+            if tok == "REPEAT" and s["Repeat"]:
+                return fmt(s["Repeat"])
+            if tok.startswith("B_") and tok[2:] in buff_ko:
+                return "〔" + buff_ko[tok[2:]] + "〕"
+            return "{" + tok + "}"
+
+        desc = re.sub(r"\[([A-Z0-9_]+)\]", sub, clean(skdsc_ko.get(key, "")))
+        out = {"name": skill_ko.get(key, key), "desc": desc}
+        if s["Damage"] or s["AtkFac"]:
+            out["dmg"] = [s["Damage"], s["AtkFac"]]
+        return out
+
+    # ---------------- keywords (시너지) ----------------
+    kw_rows = defaultdict(list)
+    for r in T("Keyword")["Sheet1"]:
+        kw_rows[r["Name"]].append(r)
+
+    def kw_step(r):
+        # Desc = "효과@[토큰]:[값]@..." 를 쉼표로 여러 개. 값: [V1] [V1P] [V2] [V2P], [B1].. = Buff 목록의 n번째
+        vals = {"[V1]": fmt(r["V1"]), "[V1P]": pct(r["V1"]), "[V2]": fmt(r["V2"]), "[V2P]": pct(r["V2"])}
+        for i, b in enumerate(r["Buff"].split(","), 1):
+            vals["[B%d]" % i] = buff_by_key.get(b, b)
+        texts = []
+        for eff in r["Desc"].split(","):
+            parts = eff.split("@")
+            text = kwsub_ko.get(parts[0], parts[0])
+            for p in parts[1:]:
+                tok, _, src = p.partition(":")
+                text = text.replace(tok, vals.get(src, src))
+            texts.append(re.sub(r"\[B_([A-Z]+)\]", lambda m: buff_ko.get(m.group(1), m.group(1)), text))
+        return {"n": r["Stack"], "text": clean(" · ".join(texts))}
+
+    def kw_desc(k):
+        d = re.sub(r"\[B_([A-Z]+)\]", lambda m: "〔" + buff_ko.get(m.group(1), m.group(1)) + "〕", kwdsc_ko.get(k, ""))
+        return clean(d)
+
+    # ---------------- monsters ----------------
+    img_src = os.path.join(WORK, "sprites", "monsters")
+    img_dst = os.path.join(SITE, "img", "monsters")
+    os.makedirs(img_dst, exist_ok=True)
+    mons, used_kw = [], set()
+    for u in units:
+        if u["UnitType"] not in KIND_KO or u["Flag"] == "rogue" or u["Idx"] < 0:
+            continue
+        idx = int(u["Idx"])
+        icon = None
+        png = os.path.join(img_src, u["Sprite"] + "_icon.png")
+        if os.path.exists(png):
+            icon = "img/monsters/%s.png" % u["Sprite"]
+            shutil.copyfile(png, os.path.join(SITE, icon))
+        sk = [render_skill(k) for k in u["StartSkill"].split(",") if k not in ("eNone", "-", "")]
+        kws = [k for k in u["Keyword"].split(",") if k not in ("-", "eNone", "")]
+        used_kw.update(kws)
+        mons.append({
+            "id": idx,
+            "name": unit_name(idx),
+            "kind": KIND_KO[u["UnitType"]],
+            "grade": u["Grade"],
+            "hp": [u["HPBase"], u["HPGrow"]],
+            "atk": [u["AtkBase"], u["AtkGrow"]],
+            "def": [u["DefBase"], u["DefGrow"]],
+            "skills": [s for s in sk if s],
+            "keywords": kws,
+            "recipe": [] if u["Recipe"] in ("-", "", "0") else [int(x) for x in u["Recipe"].split(",")],
+            "event": u["Event"],
+            "showDic": u["ShowDic"],
+            "icon": icon,
+        })
+    ids = {m["id"] for m in mons}
+    for m in mons:
+        m["recipe"] = [r for r in m["recipe"] if r in ids]
+    keywords = {k: {"name": kw_ko.get(k, k), "desc": kw_desc(k), "steps": [kw_step(r) for r in sorted(kw_rows[k], key=lambda r: r["Stack"])]}
+                for k in sorted(used_kw)}
+
+    # ---------------- events ----------------
+    ev_rows = T("Event")["Sheet1"]
+    ev_text, ev_name, cmd_ko = ko("EVENT"), ko("EVENTNAME"), ko("COMMAND")
+    node = {e["Key"]: e for e in ev_rows}
+
+    def L(kind, v):
+        return "{{%s:%s}}" % (kind, v)
+
+    def room(k):
+        return L("room", k) if k in facility_keys else L("name", room_ko.get(k, k))
+
+    def mon(i):
+        i = int(float(i))
+        return L("mon", i) if i in ids else L("name", unit_name(i))
+
+    relic = lambda k: L("name", relic_ko.get(k, k))
+    prisoner = lambda i: L("name", unit_name(i))
+
+    # parent choice that leads to each node: used to describe "이벤트 X의 결과" conditions
+    parent = {}
+    for e in ev_rows:
+        for i, sd in (("01", "SubDIst01"), ("02", "SubDist02"), ("03", "SubDist03")):
+            for nxt in e[sd].split("/"):
+                if nxt not in ("eNone", "-", ""):
+                    parent.setdefault(nxt, (e["Key"], cmd_ko.get(e["Dist" + i], e["Dist" + i])))
+
+    def event_ref(k, done=True):
+        """'이벤트 X 진행' / 'X에서 「선택지」 선택 (성공)' — done=False 면 부정형"""
+        if k not in node:
+            return L("name", k)
+        st = node[k]["StartEvent"]
+        p = parent.get(k)
+        if k == st or not p:
+            return "이벤트 %s %s" % (L("event", st), "진행" if done else "미진행")
+        s = "%s에서 「%s」 %s" % (L("event", st), p[1].rstrip("."), "선택" if done else "선택 안 함")
+        suf = next((v for suf, v in OUTCOME_KO.items() if k.endswith(suf)), None)
+        return s + (" (%s)" % suf if suf else "")
+
+    TERMS = {
+        "eNeedRoomCount": lambda a: "시설 %s개 이상" % a[0],
+        "eNeedNoneUpgradeRoom": lambda a: "개조하지 않은 시설 %s개 이상" % a[0],
+        "eNeedMonsterCount": lambda a: "몬스터 %s마리 이상" % a[0],
+        "eNeedGold": lambda a: "골드 %s 이상" % a[0],
+        "eNeedGoldBuyRelic": lambda a: "골드 %s 이상" % a[0],
+        "eNeedGoldSlimeTicket": lambda a: "골드 %s 이상" % a[0],
+        "eNeedGoldPrisonerBuy5": lambda a: "골드 %s 이상" % a[0],
+        "eNeedGoldPrisonerBuy10": lambda a: "골드 %s 이상" % a[0],
+        "eNeedSoul": lambda a: "영혼 %s 이상" % a[0],
+        "eNeedSoulBuyDream": lambda a: "영혼 %s 이상" % a[0],
+        "eNeedPrison": lambda a: "감옥 보유",
+        "eNeedAlter": lambda a: "제단 보유",
+        "eNeedRelicCount": lambda a: "유물 %s개 이상" % a[0],
+        "eNeedRelic": lambda a: "유물 %s 보유" % relic(a[0]),
+        "eUnNeedRelic": lambda a: "유물 %s 없음" % relic(a[0]),
+        "eNeedEvent": lambda a: event_ref(a[0]),
+        "eUnNeedEvent": lambda a: event_ref(a[0], False),
+        "eNeedRoom": lambda a: "시설 %s 보유" % room(a[0]),
+        "eNeedRoomType": lambda a: "%s 시설 보유" % {"eFight": "전투", "eTrap": "함정", "eFunction": "기능", "eShrine": "성소"}.get(a[0], a[0]),
+        "eNeedMonster": lambda a: "몬스터 %s 보유" % mon(a[0]),
+        "eNeedPrisoner": lambda a: "포로 %s 보유" % prisoner(a[0]),
+        "eNeedPrisonerCount": lambda a: "포로 %s명 이상" % a[0],
+        "eNeedFallenHeroCount": lambda a: "타락용사 %s명 이상" % a[0],
+        "eNeedDifficult": lambda a: "난이도 %s 이상" % a[0],
+        "eNeedDays": lambda a: "%s일 이상 생존" % a[0],
+        "eAfterDay_Get_eHeartofHell": lambda a: "유물 %s 획득 후 %s일 경과" % (relic("eHeartofHell"), a[0]),
+        "eAbleGetBook": lambda a: "얻을 수 있는 책이 남아 있음",
+        "eAbleReadBook": lambda a: "읽을 수 있는 책이 있음",
+        "eGoddessRemainMental": lambda a: "정신력 1 이상인 여신 포로",
+        "eGoddessZeroMentalCount": lambda a: "정신력 0인 여신 포로",
+        "eMinimunLockAngerStatue": lambda a: "봉인된 분노 석상 조건 충족",
+        "ePossibleSingTheWar": lambda a: "전쟁 군주의 영혼 사용 가능",
+    }
+
+    def terms(spec):
+        out = []
+        for t in spec.split("/"):
+            k, *a = t.split(",")
+            if k in ("eNone", "ePreviousPass", "-", ""):
+                continue
+            out.append(TERMS[k](a) if k in TERMS else k)
+        return out
+
+    def n(a, i=0):
+        return fmt(a[i]) if len(a) > i and a[i] not in ("",) else ""
+
+    CMDS = {
+        "eGainGold": lambda a: "골드 +%s" % n(a),
+        "eLoseGold": lambda a: "골드 −%s" % n(a),
+        "eGainSoul": lambda a: "영혼 +%s" % n(a),
+        "eLoseSoul": lambda a: "영혼 −%s" % n(a),
+        "eGainSoulRate": lambda a: "영혼 획득 (×%s)" % n(a),
+        "eBuyDream": lambda a: "영혼 −%s" % n(a),
+        "eSlimeTicket": lambda a: "참가비 골드 −%s" % n(a),
+        "eSlimeHigh": lambda a: "우승 시 큰 배당 (%s)" % n(a),
+        "eSlimeLow": lambda a: "우승 시 작은 배당 (%s)" % n(a),
+        "eBuyRelic": lambda a: "골드 −%s, 유물 구매" % n(a),
+        "eBuyPrisoner5": lambda a: "골드 −%s, 포로 5명" % n(a),
+        "eBuyPrisoner10": lambda a: "골드 −%s, 포로 10명" % n(a),
+        "eGainSpecificRelic": lambda a: "유물 %s 획득" % relic(a[0]),
+        "eRemoveSpecialRelic": lambda a: "유물 %s 잃음" % relic(a[0]),
+        "eGainRelic": lambda a: "무작위 유물 획득",
+        "eDestroyRelic": lambda a: "유물 %s개 파괴" % n(a),
+        "eGainAmber": lambda a: "호박석 획득",
+        "eGainMonster": lambda a: "몬스터 획득",
+        "eGainRareMonster": lambda a: "희귀 몬스터 획득 (%s)" % n(a),
+        "eGainSpecificMonster": lambda a: "몬스터 %s 획득" % mon(a[0]),
+        "eRemoveSpecificMonster": lambda a: "몬스터 %s 잃음" % mon(a[0]),
+        "eGainMonsterRecipe": lambda a: "몬스터 %s 레시피 획득" % mon(a[0]),
+        "eChooseMonster": lambda a: "몬스터 선택 획득 (%s)" % n(a),
+        "ePromoteMonster": lambda a: "몬스터 %s마리 승급" % n(a),
+        "eDestroyMonster": lambda a: "몬스터 %s마리 제물 (선택)" % n(a),
+        "eDestroyRandMonster": lambda a: "무작위 몬스터 %s마리 잃음" % n(a),
+        "eUpgradeMonsterAll": lambda a: "모든 몬스터 강화",
+        "eMonsterLevel": lambda a: "몬스터 레벨 +%s" % n(a),
+        "eMonsterHPRate": lambda a: "몬스터 생명력 +%s" % pct(a[0]),
+        "eMonsterATKRate": lambda a: "몬스터 공격력 +%s" % pct(a[0]),
+        "eMonsterDEFRate": lambda a: "몬스터 방어력 +%s" % pct(a[0]),
+        "eEquipAllMonster": lambda a: "모든 몬스터에게 장비",
+        "eGainEquip": lambda a: "장비 %s개 획득" % n(a),
+        "eGainSpecificEquip": lambda a: "장비 %s 획득" % L("name", equip_ko.get(a[0], a[0])),
+        "eGainSpecificRoom": lambda a: "시설 %s 획득" % room(a[0]),
+        "eRemoveSpecificRoom": lambda a: "시설 %s 잃음" % room(a[0]),
+        "eGainRoomRecipe": lambda a: "시설 %s 레시피 획득" % room(a[0]),
+        "eChooseFacility": lambda a: "시설 선택 획득 (%s)" % n(a),
+        "eDestroyRoom": lambda a: "시설 %s개 파괴 (선택)" % n(a),
+        "eDestroyRandRoom": lambda a: "무작위 시설 %s개 파괴" % n(a),
+        "eChangeRoom": lambda a: "시설 %s개 변환" % n(a),
+        "eUpgradeRoom": lambda a: "시설 %s개 개조" % n(a),
+        "ePromoteRoom": lambda a: "시설 %s개 승급" % n(a),
+        "eSealRoom": lambda a: "시설 %s개 봉인" % n(a),
+        "eAllRoomLevelDown": lambda a: "모든 시설 레벨 −%s" % n(a),
+        "eUpgradeTrapAll": lambda a: "모든 함정 강화",
+        "eTrapDamageRate": lambda a: "함정 피해 +%s" % pct(a[0]),
+        "eAllTrapAdditiveEffectRate": lambda a: "함정 부가 효과 +%s" % pct(a[0]),
+        "eShrine": lambda a: "성소 효과",
+        "eRandomShrine": lambda a: "무작위 성소 효과",
+        "eChoosePrisoner": lambda a: "포로 선택 획득 (%s)" % n(a),
+        "eRemovePrisoner": lambda a: "포로 %s명 잃음" % n(a),
+        "eRemoveSpecificPrisoner": lambda a: "포로 %s 잃음" % prisoner(a[0]),
+        "eRemoveAllPrisoner": lambda a: "모든 포로 잃음",
+        "eSelectPrisonerToFallenHero": lambda a: "포로 %s명을 타락용사로" % n(a),
+        "eRemoveFallenHero": lambda a: "타락용사 %s명 잃음" % n(a),
+        "eGoddessToFallen": lambda a: "여신 포로를 타락시킴",
+        "eGainSpecificBook": lambda a: "책 %s 획득" % L("name", book_ko.get(a[0], a[0])),
+        "eChooseBook": lambda a: "책 선택 획득 (%s)" % n(a),
+        "eAllBookRead": lambda a: "모든 책 완독",
+        "eMWLevelUp": lambda a: "마왕 레벨 +%s" % n(a),
+        "eMWRest": lambda a: "마왕 휴식 (%s)" % pct(a[0]),
+        "eLoseHPRate": lambda a: "마왕 생명력 −%s" % pct(a[0]),
+        "eLoseMaxHP": lambda a: "마왕 최대 생명력 −%s" % n(a),
+        "eHealHPRate": lambda a: "마왕 생명력 %s 회복" % pct(a[0]),
+        "eHealMaxHP": lambda a: "마왕 생명력 모두 회복" if float(a[0]) == 1 else "마왕 생명력 회복 (%s)" % pct(a[0]),
+        "eDooverEvent": lambda a: "이벤트 %s 다시 발생" % L("event", node[a[0]]["StartEvent"]) if a[0] in node else a[0],
+        "eApplySingTheWar": lambda a: "전쟁 군주의 영혼 적용",
+    }
+
+    def effects(spec):
+        out, prob = [], None
+        for c in spec.split("/"):
+            k, *a = c.split(",")
+            if k in ("-", "eNone", "eNext", ""):
+                continue
+            if k == "eRandom":
+                prob = float(a[0])
+                continue
+            out.append(CMDS[k](a) if k in CMDS else k)
+        return out, prob
+
+    unknown = set()
+
+    def node_json(e):
+        choices = []
+        for i, sd in (("01", "SubDIst01"), ("02", "SubDist02"), ("03", "SubDist03")):
+            if e["Dist" + i] in ("-", ""):
+                continue
+            eff, prob = effects(e["Cmd" + i])
+            nxt = [x for x in e[sd].split("/") if x not in ("eNone", "-", "")]
+            ch = {"label": cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip("."), "cond": terms(e["CmdTerms" + i]), "eff": eff, "next": nxt}
+            if len(nxt) > 1:
+                ch["prob"] = [prob, round(1 - prob, 4)] if prob is not None else None
+            choices.append(ch)
+            unknown.update(x for x in eff + ch["cond"] if re.fullmatch(r"e[A-Z]\w+", x))
+        return {"text": clean(ev_text.get(e["Key"], "")), "choices": choices}
+
+    events, seen = [], set()
+    for e in ev_rows:
+        st = e["StartEvent"]
+        if st in seen:
+            continue
+        seen.add(st)
+        head = node[st]
+        flags = [FLAG_KO[f] for f in head["Flag"].split(",") if f in FLAG_KO]
+        if "Defalut" not in head["Flag"] and "Rogue" in head["Flag"]:
+            flags.append("로그라이크 전용")
+        name = ev_name.get(st, st)
+        nodes = {x["Key"]: node_json(x) for x in ev_rows if x["StartEvent"] == st}
+        events.append({"key": st, "name": name, "series": name.split(" ~ ")[0], "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes})
+
+    # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
+    data = os.path.join(SITE, "data")
+    json.dump({"monsters": mons, "keywords": keywords}, open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    sys.stdout.reconfigure(encoding="utf-8")
+    left = sorted({t for m in mons for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
+    print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
+    print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

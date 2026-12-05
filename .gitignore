@@ -5,3 +5,4 @@ _work/
 *.xapk
 *.apks
 *.obb
+__pycache__/

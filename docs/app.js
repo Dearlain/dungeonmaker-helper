@@ -2,7 +2,7 @@
 /* 던전메이커 헬퍼 — 시설 도감 + 배치 시뮬레이터 (정적 페이지, 외부 라이브러리 없음) */
 
 const TYPES = ["전체", "전투", "함정", "기능", "성소"];
-const TOKEN_LABEL = { DMG: "피해량", BV: "수치", BV2: "수치2", BV3: "수치3", SOUL: "영혼", MAX_SOUL: "최대 영혼", SOULHARVEST: "영혼 수확" };
+const TOKEN_LABEL = { DMG: "피해량", HEAL: "회복량", VATK: "공격력 비례", BV: "수치", BV2: "수치2", BV3: "수치3", SOUL: "영혼", MAX_SOUL: "최대 영혼", SOULHARVEST: "영혼 수확" };
 const STORE_KEY = "dmh-v1";
 const PREFS_KEY = "dmh-prefs-v1";
 const RECENT_MAX = 12;
@@ -152,8 +152,7 @@ function byGradeName(a, b) { return a.grade - b.grade || a.name.localeCompare(b.
 /* ---------------- tabs ---------------- */
 function showTab(name) {
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
-  $("#tab-dex").hidden = name !== "dex";
-  $("#tab-sim").hidden = name !== "sim";
+  document.querySelectorAll("main > .tab").forEach((s) => { s.hidden = s.id !== "tab-" + name; });
   if (name === "sim") renderBoard();
 }
 
@@ -196,6 +195,7 @@ function showDetail(key, scroll) {
       <div class="dex-ctl"><button type="button" id="dex-fav-btn" class="fav-btn"></button><span id="dex-inv" class="dex-inv"></span></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${recipeSections(key)}
+    ${relatedEvents("room:" + key, "이 시설이 나오는 이벤트")}
     <p style="margin-top:18px"><button type="button" id="dex-to-sim">배치판에 놓기</button></p>`;
   updateFavBtn();
   updateInvCtl();
@@ -220,11 +220,231 @@ function initDex() {
     if (e.target.id === "dex-fav-btn") return toggleFav(dex.sel);
     const s = e.target.closest("[data-inv]");
     if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
+    if (followRef(e)) return;
     const c = e.target.closest(".chipf");
     if (c) return showDetail(c.dataset.key);
     if (e.target.id === "dex-to-sim") { selectPalette(dex.sel); showTab("sim"); }
   });
   renderDex();
+}
+
+/* ================= 몬스터 · 이벤트 공통 ================= */
+let MONS = [];
+const MO = {};         // id -> monster
+let KW = {};           // keyword key -> {name, desc, steps}
+const MADE_FROM = {};  // id -> [monster ids whose 합성 재료 uses it]
+let EVENTS = [];
+const EV = {};         // start key -> event
+const REFS = {};       // "room:eKey" / "mon:12" -> Set(event keys that mention it)
+
+function monChip(id, n) {
+  const m = MO[id];
+  if (!m) return "";
+  return `<span class="chipf mchip" data-mon="${m.id}" title="${esc(m.name)}"><img src="${m.icon}" alt="">${esc(m.name)}${n != null ? `<span class="n">×${n}</span>` : ""}</span>`;
+}
+function evChip(key) {
+  const e = EV[key];
+  return e ? `<span class="echip" data-ev="${e.key}">${esc(e.name)}</span>` : "";
+}
+/* 이벤트 문장 속 {{kind:value}} 표시를 칩으로 바꾼다 */
+function rich(text) {
+  return esc(text).replace(/\{\{(room|mon|event|name):([^}]+)\}\}/g, (_, kind, v) => {
+    if (kind === "room") return F[v] ? chip(v) : `<b class="ref">${esc(v)}</b>`;
+    if (kind === "mon") return monChip(Number(v)) || `<b class="ref">${esc(v)}</b>`;
+    if (kind === "event") return evChip(v) || esc(v);
+    return `<b class="ref">${v}</b>`;
+  });
+}
+const plain = (text) => text.replace(/\{\{(room|mon|event|name):([^}]+)\}\}/g, (_, kind, v) =>
+  kind === "room" ? (F[v] ? F[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
+function relatedEvents(ref, title) {
+  const keys = [...(REFS[ref] || [])];
+  if (!keys.length) return "";
+  return `<h3>${title} (${keys.length})</h3><div class="mat-list">${keys.map(evChip).join("")}</div>`;
+}
+/* 다른 탭의 몬스터·이벤트·시설로 이동하는 칩 */
+function followRef(e) {
+  const m = e.target.closest("[data-mon]");
+  if (m) { showTab("mon"); showMon(Number(m.dataset.mon), true); return true; }
+  const v = e.target.closest("[data-ev]");
+  if (v) { showTab("ev"); showEvent(v.dataset.ev, true); return true; }
+  return false;
+}
+function followFacility(e) {
+  const c = e.target.closest(".chipf[data-key]");
+  if (c) { showTab("dex"); showDetail(c.dataset.key, true); return true; }
+  return false;
+}
+function scrollDetail(sel, scroll) {
+  if (scroll && window.innerWidth <= 1000) $(sel).scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+/* ================= 몬스터 도감 ================= */
+const MON_KINDS = ["전체", "몬스터 소녀", "일반 몬스터", "타락용사"];
+const mon = { q: "", kind: "전체", kw: "", hidden: false, sel: null };
+
+const statStr = ([base, grow]) => `${+base.toFixed(2)}<span class="grow">+${+grow.toFixed(2)}/Lv</span>`;
+function monMatches(m, q) {
+  if (!q) return true;
+  if (matches(m, q)) return true;
+  const nq = q.replace(/\s+/g, "");
+  return m.skills.some((s) => (s.name + s.desc).replace(/\s+/g, "").includes(nq)) || m.keywords.some((k) => KW[k] && KW[k].name === nq);
+}
+function renderMonList() {
+  const list = MONS.filter((m) => (mon.hidden || m.showDic) && (mon.kind === "전체" || m.kind === mon.kind)
+    && (!mon.kw || m.keywords.includes(mon.kw)) && monMatches(m, mon.q)).sort(byGradeName);
+  $("#mon-count").textContent = `${list.length}마리`;
+  $("#mon-grid").innerHTML = list.map((m) => `<div class="card mcard${m.id === mon.sel ? " active" : ""}" data-mon="${m.id}" title="${esc(m.name)}">
+      <span class="gr">${m.grade}등급</span>
+      <img src="${m.icon}" alt="" loading="lazy"><div class="nm">${esc(m.name)}</div>
+      <div class="kws">${m.keywords.map((k) => esc(KW[k] ? KW[k].name : k)).join(" · ")}</div></div>`).join("")
+    || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showMon(id, scroll) {
+  const m = MO[id];
+  if (!m) return;
+  mon.sel = id;
+  const b = [`<span class="badge">${m.kind}</span>`, `<span class="badge">${m.grade}등급</span>`];
+  if (m.event) b.push('<span class="badge warn">이벤트</span>');
+  if (!m.showDic) b.push('<span class="badge">도감 비표시</span>');
+  let h = `<div class="head"><img class="mon-img" src="${m.icon}" alt=""><div><h2>${esc(m.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    <h3>능력치 <span class="muted small">1레벨 기준, 레벨당 증가량</span></h3>
+    <table class="stats"><tr><th>생명력</th><td>${statStr(m.hp)}</td></tr><tr><th>공격력</th><td>${statStr(m.atk)}</td></tr><tr><th>방어력</th><td>${statStr(m.def)}</td></tr></table>`;
+  if (m.skills.length) {
+    h += `<h3>스킬</h3>` + m.skills.map((s) => `<div class="skill"><b>${esc(s.name)}</b><div class="desc">${renderDesc(s.desc)}</div>
+      ${s.dmg ? `<div class="muted small">피해 수치: 기본 ${+s.dmg[0].toFixed(2)} · 공격력 계수 ×${+s.dmg[1].toFixed(2)}</div>` : ""}</div>`).join("");
+  }
+  if (m.keywords.length) {
+    h += `<h3>키워드 <span class="muted small">던전에 같은 키워드가 모일수록 효과</span></h3>` + m.keywords.map((k) => {
+      const w = KW[k];
+      if (!w) return "";
+      return `<div class="kw"><button type="button" class="kw-btn" data-kw="${k}" title="이 키워드를 가진 몬스터 보기">${esc(w.name)}</button>
+        <div class="desc">${renderDesc(w.desc)}</div>
+        ${w.steps.length ? `<ul class="kw-steps">${w.steps.map((s) => `<li><span class="n">${s.n}</span>${esc(s.text)}</li>`).join("")}</ul>` : ""}</div>`;
+    }).join("");
+  }
+  if (m.recipe.length) h += `<h3>합성 재료</h3><div class="recipe">${m.recipe.map((r) => monChip(r)).join('<span class="op">+</span>')}</div>`;
+  const used = MADE_FROM[id] || [];
+  if (used.length) h += `<h3>이 몬스터로 합성하는 몬스터 (${used.length})</h3><div class="mat-list">${used.map((u) => monChip(u)).join("")}</div>`;
+  h += relatedEvents("mon:" + id, "관련 이벤트");
+  $("#mon-detail").innerHTML = h;
+  document.querySelectorAll("#mon-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.mon) === id));
+  history.replaceState(null, "", "#m=" + id);
+  scrollDetail("#mon-detail", scroll);
+}
+function setMonKw(k) {
+  mon.kw = k;
+  $("#mon-kw").value = k;
+  renderMonList();
+}
+function initMon() {
+  $("#mon-search").addEventListener("input", (e) => { mon.q = e.target.value.trim(); renderMonList(); });
+  $("#mon-hidden").addEventListener("change", (e) => { mon.hidden = e.target.checked; renderMonList(); });
+  typeChips($("#mon-kinds"), (t) => { mon.kind = t; renderMonList(); }, MON_KINDS);
+  const kws = Object.entries(KW).sort((a, b) => a[1].name.localeCompare(b[1].name, "ko"));
+  $("#mon-kw").innerHTML = `<option value="">전체</option>` + kws.map(([k, w]) => `<option value="${k}">${esc(w.name)}</option>`).join("");
+  $("#mon-kw").addEventListener("change", (e) => setMonKw(e.target.value));
+  $("#mon-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showMon(Number(c.dataset.mon), true); });
+  $("#mon-detail").addEventListener("click", (e) => {
+    const k = e.target.closest("[data-kw]");
+    if (k) { setMonKw(k.dataset.kw); toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`); return; }
+    if (followRef(e)) return;
+    followFacility(e);
+  });
+  renderMonList();
+}
+
+/* ================= 이벤트 ================= */
+const EV_FLAGS = ["전체", "연작", "반복", "로그라이크", "마계"];
+const evs = { q: "", flag: "전체", sel: null };
+const evSearch = {}; // key -> 검색용 문자열 (이름 + 조건 + 보상)
+const isSeries = (e) => e.series !== e.name;
+
+function evMatches(e, q) {
+  if (!q) return true;
+  return evSearch[e.key].includes(q.replace(/\s+/g, "").toLowerCase());
+}
+function flagBadges(e) {
+  return e.flags.map((f) => `<span class="badge${f === "마계" ? " warn" : ""}">${f}</span>`).join("");
+}
+function renderEvList() {
+  const list = EVENTS.filter((e) => (evs.flag === "전체" || (evs.flag === "연작" ? isSeries(e) : e.flags.includes(evs.flag))) && evMatches(e, evs.q));
+  $("#ev-count").textContent = `${list.length}개`;
+  // 연작(~ N장)은 한 묶음으로
+  const groups = [];
+  for (const e of list) {
+    const g = groups.find((x) => x.series === e.series && isSeries(e));
+    if (g) g.items.push(e); else groups.push({ series: e.series, items: [e] });
+  }
+  $("#ev-list").innerHTML = groups.map((g) => {
+    const one = g.items.length === 1 && !isSeries(g.items[0]);
+    const rows = g.items.map((e) => `<div class="ev-row${e.key === evs.sel ? " active" : ""}" data-ev="${e.key}">
+        <span class="ev-nm">${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
+        ${e.terms.length ? `<span class="ev-terms">조건: ${esc(e.terms.map(plain).join(", "))}</span>` : ""}</div>`).join("");
+    return one ? rows : `<div class="ev-group"><div class="ev-group-title">${esc(g.series)}</div>${rows}</div>`;
+  }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function nodeHtml(ev, key, seen, depth) {
+  const nd = ev.nodes[key];
+  if (!nd) return "";
+  if (seen.has(key)) return `<p class="muted small">(앞의 장면으로 돌아감)</p>`;
+  seen = new Set(seen).add(key);
+  let h = `<div class="ev-text">${esc(nd.text)}</div>`;
+  const real = nd.choices.filter((c) => c.cond.length || c.eff.length || c.next.length);
+  if (!real.length) return h; // "떠난다"만 있는 끝 장면
+  h += `<ol class="ev-choices">` + nd.choices.map((c) => {
+    let s = `<li><span class="ev-choice">${esc(c.label)}</span>`;
+    if (c.cond.length) s += `<div class="ev-cond">조건: ${c.cond.map(rich).join(", ")}</div>`;
+    if (c.eff.length) s += `<div class="ev-eff">${c.eff.map(rich).join(" · ")}</div>`;
+    if (c.next.length === 1) s += `<div class="ev-next">${nodeHtml(ev, c.next[0], seen, depth + 1)}</div>`;
+    else if (c.next.length > 1) {
+      s += c.next.map((n, i) => {
+        const p = c.prob && c.prob[i] != null ? `${Math.round(c.prob[i] * 100)}%` : "무작위";
+        return `<div class="ev-next"><span class="ev-prob">${p}</span>${nodeHtml(ev, n, seen, depth + 1)}</div>`;
+      }).join("");
+    }
+    return s + "</li>";
+  }).join("") + "</ol>";
+  return h;
+}
+function showEvent(key, scroll) {
+  const ev = EV[key];
+  if (!ev) return;
+  evs.sel = key;
+  const chapters = isSeries(ev) ? EVENTS.filter((e) => e.series === ev.series) : [];
+  let h = `<h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div>`;
+  if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
+  h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
+  h += `<h3>진행</h3>${nodeHtml(ev, key, new Set(), 0)}`;
+  $("#ev-detail").innerHTML = h;
+  document.querySelectorAll("#ev-list .ev-row").forEach((r) => r.classList.toggle("active", r.dataset.ev === key));
+  history.replaceState(null, "", "#e=" + key);
+  scrollDetail("#ev-detail", scroll);
+}
+function initEv() {
+  $("#ev-search").addEventListener("input", (e) => { evs.q = e.target.value.trim(); renderEvList(); });
+  typeChips($("#ev-flags"), (t) => { evs.flag = t; renderEvList(); }, EV_FLAGS);
+  $("#ev-list").addEventListener("click", (e) => { const r = e.target.closest(".ev-row"); if (r) showEvent(r.dataset.ev, true); });
+  $("#ev-detail").addEventListener("click", (e) => {
+    const c = e.target.closest(".ev-chapters [data-ev]");
+    if (c) return showEvent(c.dataset.ev);
+    if (followRef(e)) return;
+    followFacility(e);
+  });
+  renderEvList();
+}
+
+function indexUnits(monData, events) {
+  MONS = monData.monsters; KW = monData.keywords; EVENTS = events;
+  for (const m of MONS) MO[m.id] = m;
+  for (const m of MONS) for (const r of new Set(m.recipe)) (MADE_FROM[r] ||= []).push(m.id);
+  for (const e of EVENTS) EV[e.key] = e;
+  for (const e of EVENTS) {
+    const all = [e.name, ...e.terms];
+    for (const nd of Object.values(e.nodes)) for (const c of nd.choices) all.push(c.label, ...c.cond, ...c.eff);
+    for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
+    evSearch[e.key] = all.map(plain).join("|").replace(/\s+/g, "").toLowerCase();
+  }
 }
 
 /* ================= 배치 시뮬레이터 ================= */
@@ -861,9 +1081,10 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps] = await Promise.all([getJson("data/facilities.json"), getJson("data/maps.json")]);
+  const [fac, maps, monData, events] = await Promise.all(["facilities", "maps", "monsters", "events"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
+  indexUnits(monData, events); // after F: event search text uses facility names
   for (const m of MAPS) M[m.key] = m;
   for (const f of FAC) for (const m of new Set(f.recipe)) (USED_IN[m] ||= []).push(f.key);
   for (const k in USED_IN) USED_IN[k].sort((a, b) => byGradeName(F[a], F[b]));
@@ -905,6 +1126,10 @@ function initSim() {
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
   initDex();
   initSim();
+  initMon();
+  initEv();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) showDetail(canon(hash.slice(2)));
+  if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
+  if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }
   showTab(tab);
 })();
