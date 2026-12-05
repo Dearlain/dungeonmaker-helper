@@ -675,7 +675,7 @@ function renderBoard() {
 function setSlot(slot) {
   if (!SLOTS[slot] || slot === sim.slot) return;
   sim.slot = slot;
-  sim.selCell = null;
+  if (!sameMap()) sim.selCell = null; // 같은 맵이면 고른 칸을 그대로 두고 탭만 바꾼다
   save();
   renderSlot();
 }
@@ -692,7 +692,7 @@ function renderSimHint() {
   const touch = matchMedia("(pointer: coarse)").matches;
   const put = touch ? "시설 목록에서 시설을 고른 뒤 칸을 누르세요." : "시설 목록에서 시설을 고른 뒤 칸을 누르거나 끌어다 놓으세요.";
   const after = sim.slot === "cur"
-    ? (touch ? " 놓인 시설을 누르면 모서리의 ×로 뺄 수 있어요." : " 놓인 시설을 누르면 ×(빼기)가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.")
+    ? " 칸을 누르면 아래에 그 자리에 놓을 목표 시설의 레시피와 필요한 재료가 나와요." + (touch ? " 모서리의 ×로 뺄 수 있어요." : " 끌면 이동, 우클릭하면 빠져요.")
     : (touch ? " 놓인 시설을 누르면 아래에 레시피와 필요한 재료가 나오고, 모서리의 ×로 뺄 수 있어요."
              : " 놓인 시설을 누르면 아래에 레시피와 필요한 재료가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.");
   $("#sim-hint").textContent = put + after;
@@ -741,25 +741,48 @@ function onCellClick(k) {
   const L = layout();
   if (!cells[k]) return;
   if (sim.selKey) return place(sim.selKey, k);
-  sim.selCell = L.p[k] && sim.selCell !== k ? k : null;
+  // 현재 던전에서는 빈 칸이라도 같은 자리에 목표 시설이 있으면 고를 수 있다
+  const pickable = L.p[k] || (sim.slot === "cur" && sameMap() && boardLayout("goal").p[k]);
+  sim.selCell = pickable && sim.selCell !== k ? k : null;
   renderBoard();
 }
 
+/* 현재·목표 던전이 같은 맵이면 같은 칸끼리 짝지어 볼 수 있다 */
+const sameMap = () => sim.boards.cur.map === sim.boards.goal.map;
+function goalCellHtml(gk, curKey) {
+  const f = F[gk];
+  const cur = curKey && curKey !== gk
+    ? `<p class="cell-now">현재 이 칸: ${chip(curKey)}${inTree(gk, curKey) ? ' <span class="good">→ 목표 시설의 재료로 쓸 수 있어요</span>' : ""}</p>` : "";
+  const head = `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`;
+  if (curKey === gk) return head + '<p class="good-msg">이 칸은 이미 목표 시설이 놓여 있어요.</p>';
+  return head + cur + targetSections(gk)
+    + `<details class="cell-desc"><summary>시설 설명</summary><div class="desc">${renderDesc(f.desc)}</div></details>`;
+}
+function inTree(top, k) { return F[top].recipe.some((m) => m === k || inTree(m, k)); }
+
 function renderCellPanel() {
   const el = $("#cell-panel");
-  // 현재 던전은 이미 만들어 놓은 시설이라 레시피·재료를 다시 볼 일이 없다 → 패널 자체를 숨김
-  const hideCur = sim.slot === "cur";
-  el.hidden = hideCur;
-  el.parentElement.classList.toggle("solo", hideCur);
-  if (hideCur) { el.innerHTML = ""; return; }
-  const L = layout();
   const k = sim.selCell;
+  const dexBtn = (key) => `<button type="button" id="cell-dex" data-key="${key}">도감에서 보기</button>`;
+  if (sim.slot === "cur") {
+    // 현재 던전: 누른 칸에 놓일 "목표 시설"의 레시피를 보여준다 (현재 시설의 재료는 볼 필요 없음)
+    const gk = k && sameMap() ? boardLayout("goal").p[k] : null;
+    el.hidden = !k;
+    el.parentElement.classList.toggle("solo", !k);
+    if (!k) { el.innerHTML = ""; return; }
+    const curKey = layout().p[k];
+    el.innerHTML = `<div class="panel-head"><h2>이 칸의 목표 시설</h2><div>${gk ? dexBtn(gk) : ""}</div></div>` + (
+      !sameMap() ? '<p class="muted">목표 던전이 다른 맵이라 칸을 맞춰 볼 수 없어요. 목표 던전의 맵을 현재 던전과 같게 하면 칸별로 볼 수 있어요.</p>'
+      : gk ? goalCellHtml(gk, curKey)
+      : '<p class="muted">목표 던전의 이 칸에는 아무 시설도 없어요.</p>');
+    return;
+  }
+  el.hidden = false;
+  el.parentElement.classList.remove("solo");
+  const L = layout();
   if (k && L.p[k]) {
-    const f = F[L.p[k]];
-    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
-      <div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>
-      ${targetSections(f.key)}
-      <details class="cell-desc"><summary>시설 설명</summary><div class="desc">${renderDesc(f.desc)}</div></details>`;
+    const curKey = sameMap() ? boardLayout("cur").p[k] : null;
+    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> ${dexBtn(L.p[k])}</div></div>` + goalCellHtml(L.p[k], curKey);
     return;
   }
   const counts = {};
@@ -1163,7 +1186,7 @@ function initSim() {
 
   $("#cell-panel").addEventListener("click", (e) => {
     if (e.target.id === "cell-remove") return removeCell(sim.selCell);
-    if (e.target.id === "cell-dex") { const k = layout().p[sim.selCell]; showTab("dex"); return showDetail(k); }
+    if (e.target.id === "cell-dex") { showTab("dex"); return showDetail(e.target.dataset.key); }
     const c = e.target.closest(".chipf");
     if (c) { showTab("dex"); showDetail(c.dataset.key); }
   });

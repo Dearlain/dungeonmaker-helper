@@ -273,5 +273,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .mat-group.final { border-top: 1px dashed var(--line); margin-top: 10px; }
 .mat-group.final h4 { color: #f2c14e; font-weight: 700; }
 .cell-desc { margin-top: 14px; }
+.cell-now { font-size: 13px; color: var(--muted); margin: 8px 0 0; line-height: 2; }
+.cell-now .good { color: #6fcf97; }
 .cell-desc summary { cursor: pointer; color: var(--muted); font-size: 13px; }
 .linklike { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
