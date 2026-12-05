@@ -375,6 +375,72 @@ function initMon() {
   renderMonList();
 }
 
+/* ================= 고문 상성 ================= */
+const TORT_KINDS = ["전체", "일반 용사", "특수 용사", "전설 용사"];
+const tort = { q: "", kind: "전체", tool: "", sel: null };
+let TORT = { tiers: [], tools: [], prisoners: [] };
+const TP = {};   // prisoner id -> prisoner
+const TT = {};   // tool key -> tool
+
+const tierBadge = (t) => t == null ? '<span class="tier tier-x">-</span>' : `<span class="tier tier-${t}">${TORT.tiers[t]}</span>`;
+const tortIcon = (p) => (p.fallen && MO[p.fallen] ? MO[p.fallen].icon : "");
+function toolChip(k) {
+  const t = TT[k];
+  return `<button type="button" class="tool-chip${tort.tool === k ? " on" : ""}" data-tool="${k}" title="${esc(t.desc)}">${esc(t.name)}${t.basic ? '<span class="basic">기본</span>' : ""}</button>`;
+}
+function renderTortList() {
+  const nq = tort.q.replace(/\s+/g, "");
+  const tierOf = (p) => (tort.tool ? p.eff[tort.tool] ?? 9 : 0);
+  const list = TORT.prisoners.filter((p) => (tort.kind === "전체" || p.kind === tort.kind) && (!nq || p.name.replace(/\s+/g, "").includes(nq)))
+    .sort((a, b) => tierOf(a) - tierOf(b) || a.grade - b.grade || a.name.localeCompare(b.name, "ko"));
+  $("#tort-count").textContent = `${list.length}명`;
+  $("#tort-grid").innerHTML = list.map((p) => `<div class="card mcard${p.id === tort.sel ? " active" : ""}" data-pr="${p.id}" title="${esc(p.name)}">
+      <span class="gr">${p.grade}등급</span>
+      <img src="${tortIcon(p)}" alt="" loading="lazy"><div class="nm">${esc(p.name)}</div>
+      <div class="kws">${tort.tool ? tierBadge(p.eff[tort.tool]) : esc(p.kind)}</div></div>`).join("")
+    || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showTort(id, scroll) {
+  const p = TP[id];
+  if (!p) return;
+  tort.sel = id;
+  const b = [`<span class="badge">${p.kind}</span>`, `<span class="badge">${p.grade}등급</span>`, `<span class="badge">정신력 ${+p.mental.toFixed(1)}</span>`];
+  let h = `<div class="head"><img class="mon-img" src="${tortIcon(p)}" alt=""><div><h2>${esc(p.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    <h3>도구별 효과</h3><table class="tort-table">`;
+  TORT.tiers.forEach((label, t) => {
+    const ks = TORT.tools.map((x) => x.key).filter((k) => p.eff[k] === t);
+    h += `<tr><th>${tierBadge(t)}</th><td>${ks.length ? ks.map(toolChip).join("") : '<span class="muted small">없음</span>'}</td></tr>`;
+  });
+  h += `</table><p class="muted small">도구를 누르면 그 도구가 잘 듣는 포로 순으로 목록을 정렬해요. '기본'은 처음부터 쓸 수 있는 도구예요.</p>`;
+  if (p.fallen && MO[p.fallen]) h += `<h3>타락하면</h3><div class="mat-list">${monChip(p.fallen)}</div>`;
+  $("#tort-detail").innerHTML = h;
+  document.querySelectorAll("#tort-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.pr) === id));
+  history.replaceState(null, "", "#t=" + id);
+  scrollDetail("#tort-detail", scroll);
+}
+function setTortTool(k) {
+  tort.tool = k;
+  $("#tort-tool").value = k;
+  renderTortList();
+  if (tort.sel) showTort(tort.sel);
+}
+function initTort(data) {
+  TORT = data;
+  for (const p of TORT.prisoners) TP[p.id] = p;
+  for (const t of TORT.tools) TT[t.key] = t;
+  $("#tort-search").addEventListener("input", (e) => { tort.q = e.target.value.trim(); renderTortList(); });
+  typeChips($("#tort-kinds"), (t) => { tort.kind = t; renderTortList(); }, TORT_KINDS);
+  $("#tort-tool").innerHTML = `<option value="">선택 안 함</option>` + TORT.tools.map((t) => `<option value="${t.key}">${esc(t.name)}${t.basic ? " (기본)" : ""}</option>`).join("");
+  $("#tort-tool").addEventListener("change", (e) => setTortTool(e.target.value));
+  $("#tort-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showTort(Number(c.dataset.pr), true); });
+  $("#tort-detail").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-tool]");
+    if (t) { setTortTool(tort.tool === t.dataset.tool ? "" : t.dataset.tool); return; }
+    followRef(e);
+  });
+  renderTortList();
+}
+
 /* ================= 이벤트 ================= */
 const EV_FLAGS = ["전체", "연작", "반복", "로그라이크", "마계"];
 const evs = { q: "", flag: "전체", sel: null };
@@ -1100,7 +1166,7 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events] = await Promise.all(["facilities", "maps", "monsters", "events"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture] = await Promise.all(["facilities", "maps", "monsters", "events", "torture"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   indexUnits(monData, events); // after F: event search text uses facility names
@@ -1146,9 +1212,11 @@ function initSim() {
   initDex();
   initSim();
   initMon();
+  initTort(torture);
   initEv();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }
+  if (hash.startsWith("t=") && TP[hash.slice(2)]) { tab = "tort"; showTort(Number(hash.slice(2))); }
   showTab(tab);
 })();

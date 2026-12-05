@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=4300dffac6">
+<link rel="stylesheet" href="style.css?v=d69afaf910">
 </head>
 <body>
 <header class="top">
@@ -14,6 +14,7 @@
     <button role="tab" data-tab="sim" aria-selected="true">배치 시뮬레이터</button>
     <button role="tab" data-tab="dex" aria-selected="false">시설 도감</button>
     <button role="tab" data-tab="mon" aria-selected="false">몬스터 도감</button>
+    <button role="tab" data-tab="tort" aria-selected="false">고문 상성</button>
     <button role="tab" data-tab="ev" aria-selected="false">이벤트</button>
   </nav>
 </header>
@@ -50,6 +51,21 @@
     <div class="dex-layout">
       <div class="grid mon-grid" id="mon-grid"></div>
       <aside class="detail" id="mon-detail"><p class="muted">몬스터를 누르면 능력치·스킬·키워드와 관련 이벤트가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 고문 상성 ================= -->
+  <section id="tab-tort" class="tab" hidden>
+    <div class="filters">
+      <input id="tort-search" type="search" placeholder="포로 이름 검색 (예: 마법사, 성기사)">
+      <div class="chips" id="tort-kinds"></div>
+      <label>도구 <select id="tort-tool"></select></label>
+      <span class="count" id="tort-count"></span>
+    </div>
+    <p class="hint">포로를 고문하면 정신력이 줄고, 남은 정신력이 낮을수록 타락용사가 되기 쉬워요. 도구를 고르면 그 도구가 잘 듣는 포로부터 보여 줘요.</p>
+    <div class="dex-layout">
+      <div class="grid mon-grid" id="tort-grid"></div>
+      <aside class="detail" id="tort-detail"><p class="muted">포로를 누르면 고문 도구별 효과가 여기에 나옵니다.</p></aside>
     </div>
   </section>
 
@@ -127,6 +143,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=38bfc2776d"></script>
+<script src="app.js?v=8f3b940022"></script>
 </body>
 </html>

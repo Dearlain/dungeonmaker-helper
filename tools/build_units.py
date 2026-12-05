@@ -434,8 +434,31 @@ def build(WORK, SITE, facility_keys):
         if m["id"] in mon_get:
             m["get"] = mon_get[m["id"]]
 
+    # ---------------- 고문 상성 (TortureEffect: 포로별 도구 6단계) ----------------
+    tt_ko, ttd_ko = ko("TORTURETOOL"), ko("TORTURETOOLDSC")
+    tools = [{"key": t["Key"], "name": tt_ko.get(t["Key"], t["Key"]), "desc": clean(ttd_ko.get(t["Key"], "")), "basic": t["Basic"]}
+             for t in T("TortureTool")["Sheet1"]]
+    unit_by_idx = {int(u["Idx"]): u for u in units}
+    HERO_KO = {"eHeroGeneral": "일반 용사", "eHeroSpecial": "특수 용사", "eHeroLegend": "전설 용사"}
+    TIERS = ("Best", "Nice", "Normal", "Bad", "Fail", "Immune")
+    prisoners = []
+    for r in T("TortureEffect")["Sheet1"]:
+        hid = r["HeroID"]
+        u = unit_by_idx.get(hid)
+        if not u:
+            continue
+        eff = {}
+        for ti, col in enumerate(TIERS):
+            for k in r[col].split(","):
+                if k not in ("eNone", "-", ""):
+                    eff[k] = ti
+        prisoners.append({"id": hid, "name": unit_name(hid), "kind": HERO_KO.get(u["UnitType"], u["UnitType"]), "grade": u["ShowGrade"],
+                          "mental": u["Mental"], "fallen": hid + 10000 if hid + 10000 in ids else None, "eff": eff})
+    torture = {"tiers": ["매우 뛰어남", "뛰어남", "보통", "좋지 않음", "거의 효과 없음", "효과 없음"], "tools": tools, "prisoners": prisoners}
+
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
     data = os.path.join(SITE, "data")
+    json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
