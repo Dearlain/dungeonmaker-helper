@@ -407,13 +407,17 @@ def build(WORK, SITE, facility_keys):
                                "path": path_to(st, e["Key"]) + [cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip(".")],
                                "cond": terms(e["CmdTerms" + i]), "eff": effects(e["Cmd" + i])[0]})
     # 게임 데이터에 없는 획득 방법 (게임 코드 안의 규칙) — 출처를 밝혀 둔다
+    TREE_SRC = "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+    TREE_TIP = " 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다."
     MANUAL_ROOM = {
-        "eWorldTree": "{{room:eWorldSeedling}}을(를) 던전에 둔 채 100일 이상(비전투일 포함) 용사가 묘목 방에 들어오지 않게 하면 세계수로 자랍니다.",
-        "eWorldSeedling": "용사가 들어오지 않게 100일 이상(비전투일 포함) 지키면 {{room:eWorldTree}}(으)로 자랍니다.",
+        "eWorldTree": ("{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. "
+                       "용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정)." + TREE_TIP, TREE_SRC),
+        "eWorldSeedling": ("용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 "
+                           "(일반·정예·보스 전투만 인정)." + TREE_TIP, TREE_SRC),
     }
-    for k, note in MANUAL_ROOM.items():
+    for k, (note, src) in MANUAL_ROOM.items():
         if k in facility_keys:
-            room_get[k].append({"note": note, "src": "커뮤니티 정보 (게임 데이터에는 없음)"})
+            room_get[k].append({"note": note, "src": src})
     for m in mons:
         if m["id"] in mon_get:
             m["get"] = mon_get[m["id"]]
