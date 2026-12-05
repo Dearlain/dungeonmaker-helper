@@ -684,8 +684,18 @@ function renderSlot() {
   $("#map-select").value = sim.map;
   $("#btn-copy-cur").hidden = sim.slot !== "goal";
   $("#tab-sim").dataset.slot = sim.slot;
+  renderSimHint();
   renderMapInfo();
   renderBoard();
+}
+function renderSimHint() {
+  const touch = matchMedia("(pointer: coarse)").matches;
+  const put = touch ? "시설 목록에서 시설을 고른 뒤 칸을 누르세요." : "시설 목록에서 시설을 고른 뒤 칸을 누르거나 끌어다 놓으세요.";
+  const after = sim.slot === "cur"
+    ? (touch ? " 놓인 시설을 누르면 모서리의 ×로 뺄 수 있어요." : " 놓인 시설을 누르면 ×(빼기)가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.")
+    : (touch ? " 놓인 시설을 누르면 아래에 레시피와 필요한 재료가 나오고, 모서리의 ×로 뺄 수 있어요."
+             : " 놓인 시설을 누르면 아래에 레시피와 필요한 재료가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.");
+  $("#sim-hint").textContent = put + after;
 }
 function renderMapInfo() {
   const m = M[sim.map];
@@ -757,7 +767,7 @@ function renderCellPanel() {
   const n = Object.values(counts).reduce((a, b) => a + b, 0);
   const open = Object.keys(mapCells()).length;
   el.innerHTML = `<div class="panel-head"><h2>${SLOTS[sim.slot]} 던전 배치</h2><span class="total">${n} / ${open}칸</span></div>` +
-    (n ? `<div class="mat-list">${sortedCounts(counts).map(([kk, c]) => chip(kk, c)).join("")}</div><p class="hint">칸에 놓인 시설을 누르면 레시피와 재료 트리를 볼 수 있어요.</p>`
+    (n ? `<div class="mat-list">${sortedCounts(counts).map(([kk, c]) => chip(kk, c)).join("")}</div><p class="hint">칸에 놓인 시설을 누르면 그 시설의 레시피와 단계별 필요 재료를 볼 수 있어요.</p>`
        : '<p class="muted">아직 놓인 시설이 없습니다.</p>');
 }
 
@@ -911,8 +921,7 @@ function renderMaterials() {
       <p class="hint">처음부터 만들 때의 재료가 궁금하면 현재 던전을 비워두고 목표 던전에만 놓으면 돼요.</p>`;
   } else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
   else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
-  const intro = placedN ? `<p class="hint">목표 던전에 필요한 것에서 현재 던전${Object.keys(prefs.inv).length ? "과 보관 중인 시설" : ""}에 이미 있는 것을 빼고 계산했어요.${
-    sim.slot === "cur" ? " (목표 던전 기준)" : ""}</p>` : "";
+  const intro = placedN ? `<p class="hint">목표 던전을 완성하려면 더 필요한 재료예요. 현재 던전${Object.keys(prefs.inv).length ? "과 보관 중인 시설" : ""}에 이미 있는 건 뺐어요.</p>` : "";
   $("#materials").innerHTML = intro + h;
 }
 
@@ -1190,11 +1199,9 @@ function initSim() {
   renderInventory();
   $("#inv-details").open = Object.keys(prefs.inv).length > 0;
 
-  if (matchMedia("(pointer: coarse)").matches) {
-    $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르세요. 놓인 시설을 누르면 정보가 나오고, 모서리의 ×로 뺄 수 있어요.";
-  } else {
-    $("#sim-hint").textContent = "시설 목록에서 시설을 고른 뒤 칸을 누르거나 끌어다 놓으세요. 놓인 시설을 누르면 정보와 ×(빼기)가 나오고, 끌면 이동합니다. 우클릭해도 빠져요.";
-  }
+  const matDet = $("#mat-details");
+  try { if (localStorage.getItem(STORE_KEY + ":matClosed") === "1") matDet.open = false; } catch (_) { /* blocked */ }
+  matDet.addEventListener("toggle", () => { try { localStorage.setItem(STORE_KEY + ":matClosed", matDet.open ? "0" : "1"); } catch (_) { /* blocked */ } });
   renderPalette();
   renderSlot();
 }

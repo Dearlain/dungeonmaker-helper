@@ -73,6 +73,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 
 /* 보관 중인 시설 */
 .inv-panel { margin-top: 16px; }
+.sim-bottom .mat-panel { margin-top: 0; }
 .inv-panel summary { cursor: pointer; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; list-style: none; }
 .inv-panel summary::-webkit-details-marker { display: none; }
 .inv-panel summary::before { content: "▸"; color: var(--muted); }
