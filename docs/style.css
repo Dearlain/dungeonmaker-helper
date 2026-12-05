@@ -132,7 +132,6 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .map-info .good { color: #8fc1f0; }
 .map-info .bad { color: #f0928a; }
 .hint { color: var(--muted); font-size: 12.5px; margin: 4px 0 10px; }
-.sim-layout { display: grid; grid-template-columns: 1fr 300px; gap: 16px; align-items: start; }
 .board-wrap { background: var(--parch); border-radius: 12px; padding: 18px; overflow: hidden; box-shadow: inset 0 0 40px rgba(90, 60, 20, .45); }
 .board { position: relative; margin: 0 auto; }
 .cell { position: absolute; width: var(--cell); height: var(--cell); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -158,13 +157,17 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .mawang { background: #8e1d16; color: #f6d6c8; border-radius: 8px; border: 2px solid #5c0f0b; font-size: calc(var(--cell) * .2); }
 .gate { color: var(--red); font-size: calc(var(--cell) * .42); }
 
-.palette { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; position: sticky; top: 12px; display: flex; flex-direction: column; gap: 8px; max-height: calc(100vh - 24px); }
-.palette input[type="search"] { max-width: none; }
-.pal-list { overflow: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 4px; min-height: 120px; }
-.pal-item { text-align: center; padding: 4px 2px; border-radius: 6px; border: 1px solid transparent; cursor: grab; font-size: 11px; line-height: 1.15; word-break: keep-all; }
+/* 시설 목록: 설명과 던전 배치도 사이, 최대 3줄 높이 (넘치면 목록 안에서 스크롤) */
+.palette { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+.pal-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.pal-top input[type="search"] { flex: 1 1 180px; max-width: 280px; }
+.pal-list { --pal-row: 78px; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); grid-auto-rows: var(--pal-row); gap: 4px;
+  max-height: calc(var(--pal-row) * 3 + 8px); overscroll-behavior: contain; }
+.pal-item { position: relative; overflow: hidden; text-align: center; padding: 4px 2px; border-radius: 6px; border: 1px solid transparent; cursor: grab; font-size: 11px; line-height: 1.15; word-break: keep-all; }
+.pal-item .inv-n { position: absolute; top: 1px; right: 2px; font-size: 9.5px; background: #000a; border-radius: 4px; padding: 0 3px; }
 .pal-item:hover { border-color: var(--line); background: var(--panel-2); }
 .pal-item.sel { border-color: var(--accent); background: var(--panel-2); }
-.pal-item img { width: 44px; height: 44px; display: block; margin: 0 auto 2px; pointer-events: none; }
+.pal-item img { width: 40px; height: 40px; display: block; margin: 0 auto 2px; pointer-events: none; }
 .selected-bar { font-size: 13px; min-height: 24px; display: flex; align-items: center; gap: 6px; }
 .selected-bar img { width: 24px; height: 24px; }
 .selected-bar button { padding: 2px 8px; font-size: 12px; margin-left: auto; }
@@ -255,9 +258,8 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 }
 @media (max-width: 1000px) {
   .ev-layout { grid-template-columns: 1fr; }
-  .dex-layout, .sim-layout, .sim-bottom { grid-template-columns: 1fr; }
-  .detail, .palette { position: static; max-height: none; }
-  .pal-list { max-height: 260px; }
+  .dex-layout, .sim-bottom { grid-template-columns: 1fr; }
+  .detail { position: static; max-height: none; }
   main { padding: 12px 10px; }
   .board-wrap { padding: 10px 6px; }
   .sim-toolbar label.inline { margin-left: 0; }
@@ -266,4 +268,8 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 /* 단계별 전체 */
 .mat-group.craft .craft-row { margin-bottom: 6px; }
 .mat-group.craft h4 { color: var(--accent); }
+.mat-group.final { border-top: 1px dashed var(--line); margin-top: 10px; }
+.mat-group.final h4 { color: #f2c14e; font-weight: 700; }
+.cell-desc { margin-top: 14px; }
+.cell-desc summary { cursor: pointer; color: var(--muted); font-size: 13px; }
 .linklike { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }

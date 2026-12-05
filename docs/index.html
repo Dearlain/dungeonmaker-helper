@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=d69afaf910">
+<link rel="stylesheet" href="style.css?v=4a2b604cf4">
 </head>
 <body>
 <header class="top">
@@ -99,16 +99,16 @@
     <div class="map-info" id="map-info"></div>
     <p class="hint" id="sim-hint">시설 목록에서 시설을 고른 뒤 칸을 누르거나, 끌어다 놓으세요. 놓인 시설을 누르면 정보·제거, 끌면 이동합니다.</p>
 
-    <div class="sim-layout">
-      <div class="board-wrap" id="board-wrap"><div class="board" id="board"></div></div>
-
-      <aside class="palette">
+    <aside class="palette">
+      <div class="pal-top">
         <input id="pal-search" type="search" placeholder="시설 검색">
         <div class="chips" id="pal-types"></div>
-        <div class="selected-bar" id="pal-selected"></div>
-        <div class="pal-list" id="pal-list"></div>
-      </aside>
-    </div>
+      </div>
+      <div class="selected-bar" id="pal-selected"></div>
+      <div class="pal-list" id="pal-list"></div>
+    </aside>
+
+    <div class="board-wrap" id="board-wrap"><div class="board" id="board"></div></div>
 
     <div class="sim-bottom">
       <section class="panel" id="cell-panel"></section>
@@ -143,6 +143,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=8f3b940022"></script>
+<script src="app.js?v=06a4c7c33b"></script>
 </body>
 </html>

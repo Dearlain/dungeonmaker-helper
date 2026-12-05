@@ -741,9 +741,10 @@ function renderCellPanel() {
   const k = sim.selCell;
   if (k && L.p[k]) {
     const f = F[L.p[k]];
-    el.innerHTML = `<div class="panel-head"><h2>선택한 칸</h2><div><button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
+    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> <button type="button" id="cell-dex">도감에서 보기</button></div></div>
       <div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>
-      <div class="desc">${renderDesc(f.desc)}</div>${recipeSections(f.key)}`;
+      ${targetSections(f.key)}
+      <details class="cell-desc"><summary>시설 설명</summary><div class="desc">${renderDesc(f.desc)}</div></details>`;
     return;
   }
   const counts = {};
@@ -820,6 +821,37 @@ const stepMemo = {};
 function stepOf(k) {
   if (stepMemo[k]) return stepMemo[k];
   return (stepMemo[k] = F[k].recipe.length ? 1 + Math.max(...F[k].recipe.map(stepOf)) : 1);
+}
+/* 배치도에서 고른 시설 하나: 레시피 → 재료 트리 → 처음부터 만들 때 총 재료 (1단계 / 중간 단계 / 최종 바로 이전) */
+function targetSections(key) {
+  const f = F[key];
+  if (!f.recipe.length) {
+    return `<h3>레시피</h3><p class="muted">${f.event ? "레시피 없음 (이벤트로 획득 — 도감의 획득 방법 참고)" : "레시피 없음 (기본 시설이라 그대로 모으면 돼요)"}</p>`;
+  }
+  let h = `<h3>목표 시설 레시피</h3>${recipeLine(key)}`;
+  const deep = f.recipe.some((m) => F[m].recipe.length);
+  // 총 필요 재료: 기본 시설(1단계), 중간 개조(단계별), 마지막 합성 직전 재료
+  const made = {};
+  const walk = (k) => { for (const m of F[k].recipe) if (F[m].recipe.length) { made[m] = (made[m] || 0) + 1; walk(m); } };
+  walk(key);
+  const direct = {};
+  for (const m of f.recipe) direct[m] = (direct[m] || 0) + 1;
+  const byStep = {};
+  for (const [k, n] of Object.entries(made)) (byStep[stepOf(k)] ||= {})[k] = n;
+  const group = (title, obj, craft, cls = "") => {
+    const entries = sortedCounts(obj);
+    const total = entries.reduce((a, [, n]) => a + n, 0);
+    const body = craft
+      ? entries.map(([k, n]) => `<div class="recipe craft-row">${chip(k, n)}<span class="op">=</span>${F[k].recipe.map((m) => chip(m)).join('<span class="op">+</span>')}</div>`).join("")
+      : `<div class="mat-list">${entries.map(([k, n]) => chip(k, n)).join("")}</div>`;
+    return `<div class="mat-group${craft ? " craft" : ""}${cls ? " " + cls : ""}"><h4>${title} · 총 ${total}개</h4>${body}</div>`;
+  };
+  h += `<h3>총 필요 재료 <span class="total">처음부터 만들 때</span></h3>`;
+  h += group("1단계 · 모을 기본 시설", leaves(key), false);
+  for (const s of Object.keys(byStep).map(Number).sort((a, b) => a - b)) h += group(`${s}단계 · 중간 개조`, byStep[s], true);
+  if (deep) h += group(`최종 바로 이전 · 이것들을 합치면 ${esc(f.name)}`, direct, false, "final");
+  if (deep) h += `<details class="cell-desc"><summary>재료 트리 펼치기</summary><ul class="tree"><li>${chip(key)}${treeHtml(key)}</li></ul></details>`;
+  return h;
 }
 const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
 const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_INV, USED_INV, LEFT_CUR]);
