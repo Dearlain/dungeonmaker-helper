@@ -356,9 +356,63 @@ def build(WORK, SITE, facility_keys):
         nodes = {x["Key"]: node_json(x) for x in ev_rows if x["StartEvent"] == st}
         events.append({"key": st, "name": name, "series": name.split(" ~ ")[0], "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes})
 
+    # ---------------- 획득 방법 (이벤트 → 선택지 → 몬스터·시설 / 레시피 / 소환서) ----------------
+    books = {b["Key"]: b for b in T("Book")["Sheet1"]}
+    by_start = defaultdict(list)
+    for e in ev_rows:
+        by_start[e["StartEvent"]].append(e)
+
+    def path_to(st, target):
+        """시작 노드에서 target 노드까지 고르는 선택지 이름들 (BFS)"""
+        rows = {e["Key"]: e for e in by_start[st]}
+        prev, queue = {st: None}, [st]
+        while queue:
+            k = queue.pop(0)
+            if k == target:
+                break
+            e = rows.get(k)
+            if not e:
+                continue
+            for i, sd in (("01", "SubDIst01"), ("02", "SubDist02"), ("03", "SubDist03")):
+                for nxt in e[sd].split("/"):
+                    if nxt in rows and nxt not in prev:
+                        prev[nxt] = (k, cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip("."))
+                        queue.append(nxt)
+        labels, k = [], target
+        while prev.get(k):
+            k, lab = prev[k]
+            labels.append(lab)
+        return labels[::-1]
+
+    mon_get, room_get = defaultdict(list), defaultdict(list)
+    for e in ev_rows:
+        for i in ("01", "02", "03"):
+            if e["Dist" + i] in ("-", ""):
+                continue
+            for c in e["Cmd" + i].split("/"):
+                k, *a = c.split(",")
+                target, how, extra = None, None, {}
+                if k in ("eGainSpecificMonster", "eGainMonsterRecipe") and int(float(a[0])) in ids:
+                    target, how = mon_get[int(float(a[0]))], "recipe" if k == "eGainMonsterRecipe" else "direct"
+                elif k in ("eGainSpecificRoom", "eGainRoomRecipe") and a[0] in facility_keys:
+                    target, how = room_get[a[0]], "recipe" if k == "eGainRoomRecipe" else "direct"
+                elif k == "eGainSpecificBook" and a[0] in books and books[a[0]]["DescKey"] == "bookdsc_get_monster" \
+                        and int(float(books[a[0]]["V1"])) in ids:
+                    target, how = mon_get[int(float(books[a[0]]["V1"]))], "book"
+                    extra = {"book": book_ko.get(a[0], a[0])}
+                if target is None:
+                    continue
+                st = e["StartEvent"]
+                target.append({"ev": st, "how": how, **extra,
+                               "path": path_to(st, e["Key"]) + [cmd_ko.get(e["Dist" + i], e["Dist" + i]).rstrip(".")],
+                               "cond": terms(e["CmdTerms" + i]), "eff": effects(e["Cmd" + i])[0]})
+    for m in mons:
+        if m["id"] in mon_get:
+            m["get"] = mon_get[m["id"]]
+
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
     data = os.path.join(SITE, "data")
-    json.dump({"monsters": mons, "keywords": keywords}, open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     sys.stdout.reconfigure(encoding="utf-8")

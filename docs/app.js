@@ -194,6 +194,7 @@ function showDetail(key, scroll) {
   $("#dex-detail").innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
       <div class="dex-ctl"><button type="button" id="dex-fav-btn" class="fav-btn"></button><span id="dex-inv" class="dex-inv"></span></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
+    ${howToGet(ROOM_GET[key], f.name)}
     ${recipeSections(key)}
     ${relatedEvents("room:" + key, "이 시설이 나오는 이벤트")}
     <p style="margin-top:18px"><button type="button" id="dex-to-sim">배치판에 놓기</button></p>`;
@@ -257,6 +258,24 @@ function rich(text) {
 }
 const plain = (text) => text.replace(/\{\{(room|mon|event|name):([^}]+)\}\}/g, (_, kind, v) =>
   kind === "room" ? (F[v] ? F[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
+/* 획득 방법: 이벤트 › 선택지 › … (선택 결과, 선택 조건, 이벤트 등장 조건) */
+let ROOM_GET = {};
+function howToGet(routes, name) {
+  if (!routes || !routes.length) return "";
+  const rows = routes.map((r) => {
+    const e = EV[r.ev];
+    const path = [evChip(r.ev) || esc(r.ev), ...r.path.map((p) => `<span class="step">${esc(p)}</span>`)].join('<span class="op">›</span>');
+    let h = `<div class="how"><div class="how-path">${path}</div>`;
+    if (r.eff.length) h += `<div class="small">결과: ${r.eff.map(rich).join(" · ")}</div>`;
+    if (r.how === "book") h += `<div class="small next">→ 책 <b class="ref">${esc(r.book)}</b>을(를) 읽으면 ${esc(name)} 획득</div>`;
+    if (r.how === "recipe") h += `<div class="small next">→ 레시피를 얻은 뒤 합성해서 획득</div>`;
+    if (r.cond.length) h += `<div class="muted small">선택 조건: ${r.cond.map(rich).join(" · ")}</div>`;
+    const appear = e ? [...e.flags.filter((f) => f.includes("전용")), ...e.terms] : [];
+    if (appear.length) h += `<div class="muted small">이벤트 등장 조건: ${appear.map(rich).join(" · ")}</div>`;
+    return h + "</div>";
+  });
+  return `<h3>획득 방법</h3>${rows.join("")}`;
+}
 function relatedEvents(ref, title) {
   const keys = [...(REFS[ref] || [])];
   if (!keys.length) return "";
@@ -308,6 +327,7 @@ function showMon(id, scroll) {
   if (m.event) b.push('<span class="badge warn">이벤트</span>');
   if (!m.showDic) b.push('<span class="badge">도감 비표시</span>');
   let h = `<div class="head"><img class="mon-img" src="${m.icon}" alt=""><div><h2>${esc(m.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    ${howToGet(m.get, m.name)}
     <h3>능력치 <span class="muted small">1레벨 기준, 레벨당 증가량</span></h3>
     <table class="stats"><tr><th>생명력</th><td>${statStr(m.hp)}</td></tr><tr><th>공격력</th><td>${statStr(m.atk)}</td></tr><tr><th>방어력</th><td>${statStr(m.def)}</td></tr></table>`;
   if (m.skills.length) {
@@ -435,7 +455,7 @@ function initEv() {
 }
 
 function indexUnits(monData, events) {
-  MONS = monData.monsters; KW = monData.keywords; EVENTS = events;
+  MONS = monData.monsters; KW = monData.keywords; EVENTS = events; ROOM_GET = monData.roomGet || {};
   for (const m of MONS) MO[m.id] = m;
   for (const m of MONS) for (const r of new Set(m.recipe)) (MADE_FROM[r] ||= []).push(m.id);
   for (const e of EVENTS) EV[e.key] = e;

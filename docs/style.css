@@ -203,6 +203,12 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .ref { color: #f2c14e; font-weight: 600; }
 .echip { display: inline-block; background: #2c2a3d; border: 1px solid #5a5480; color: #cfc8f5; border-radius: 6px; padding: 3px 8px; cursor: pointer; font-size: 13px; }
 .echip:hover { border-color: var(--accent); }
+.how { background: var(--panel-2); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; line-height: 1.6; }
+.how > div + div { margin-top: 3px; }
+.how-path { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.how-path .step { background: rgba(255, 255, 255, .06); border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; font-size: 13px; }
+.how-path .op { color: var(--muted); }
+.how .next { color: var(--accent); font-weight: 600; }
 
 /* ---------- 이벤트 ---------- */
 .ev-layout { grid-template-columns: minmax(0, 1fr) 520px; }

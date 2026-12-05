@@ -446,7 +446,23 @@
    "recipe": [],
    "event": false,
    "showDic": true,
-   "icon": "img/monsters/Mon_013.png"
+   "icon": "img/monsters/Mon_013.png",
+   "get": [
+    {
+     "ev": "eDeathKnight",
+     "how": "direct",
+     "path": [
+      "파헤친다",
+      "계속 파헤친다",
+      "되살린다"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −20%",
+      "몬스터 {{mon:13}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 14,
@@ -1292,7 +1308,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_037.png"
+   "icon": "img/monsters/Mon_037.png",
+   "get": [
+    {
+     "ev": "eVolcanoHeart",
+     "how": "book",
+     "book": "화산 소환서",
+     "path": [
+      "문을 연다",
+      "책을 가지러 간다"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −50%",
+      "책 {{name:화산 소환서}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 38,
@@ -1324,7 +1356,38 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_038.png"
+   "icon": "img/monsters/Mon_038.png",
+   "get": [
+    {
+     "ev": "eSoulFountain",
+     "how": "direct",
+     "path": [
+      "포로"
+     ],
+     "cond": [
+      "포로 10명 이상"
+     ],
+     "eff": [
+      "포로 10명 잃음",
+      "몬스터 {{mon:38}} 획득"
+     ]
+    },
+    {
+     "ev": "eSoulFountain",
+     "how": "book",
+     "book": "영혼이 깃든 소환서",
+     "path": [
+      "영혼"
+     ],
+     "cond": [
+      "영혼 100 이상"
+     ],
+     "eff": [
+      "영혼 −100",
+      "책 {{name:영혼이 깃든 소환서}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 39,
@@ -1360,7 +1423,25 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_039.png"
+   "icon": "img/monsters/Mon_039.png",
+   "get": [
+    {
+     "ev": "eInviteDeepSea",
+     "how": "direct",
+     "path": [
+      "들어간다",
+      "더 깊이",
+      "더 깊이",
+      "더 깊이",
+      "용궁의 원조"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:39}} 획득",
+      "마왕 생명력 모두 회복"
+     ]
+    }
+   ]
   },
   {
    "id": 40,
@@ -1392,7 +1473,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_040.png"
+   "icon": "img/monsters/Mon_040.png",
+   "get": [
+    {
+     "ev": "eSoulGap",
+     "how": "direct",
+     "path": [
+      "제물을 바친다"
+     ],
+     "cond": [
+      "포로 {{name:강령술사}} 보유"
+     ],
+     "eff": [
+      "포로 {{name:강령술사}} 잃음",
+      "몬스터 {{mon:40}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 41,
@@ -1424,7 +1521,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_041.png"
+   "icon": "img/monsters/Mon_041.png",
+   "get": [
+    {
+     "ev": "eDangerDimensionDoor",
+     "how": "book",
+     "book": "번개문양 소환서",
+     "path": [
+      "들어간다",
+      "들어간다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "책 {{name:번개문양 소환서}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 42,
@@ -1456,7 +1569,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_042.png"
+   "icon": "img/monsters/Mon_042.png",
+   "get": [
+    {
+     "ev": "eTreeGranches",
+     "how": "direct",
+     "path": [
+      "사용한다"
+     ],
+     "cond": [
+      "몬스터 {{mon:143}} 보유"
+     ],
+     "eff": [
+      "몬스터 {{mon:143}} 잃음",
+      "몬스터 {{mon:42}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 43,
@@ -1488,7 +1617,22 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_043.png"
+   "icon": "img/monsters/Mon_043.png",
+   "get": [
+    {
+     "ev": "eRescueGirl",
+     "how": "book",
+     "book": "알 수 없는 암호문",
+     "path": [
+      "신호 수신"
+     ],
+     "cond": [],
+     "eff": [
+      "시설 {{room:eOpertaion}} 잃음",
+      "책 {{name:알 수 없는 암호문}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 44,
@@ -3944,7 +4088,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_148.png"
+   "icon": "img/monsters/Mon_148.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "direct",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 149,
@@ -3976,7 +4136,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_149.png"
+   "icon": "img/monsters/Mon_149.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "direct",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 150,
@@ -4008,7 +4184,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_150.png"
+   "icon": "img/monsters/Mon_150.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "direct",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 151,
@@ -4040,7 +4232,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_151.png"
+   "icon": "img/monsters/Mon_151.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "direct",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 152,
@@ -4072,7 +4280,23 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_152.png"
+   "icon": "img/monsters/Mon_152.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "direct",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 153,
@@ -4112,7 +4336,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_153.png"
+   "icon": "img/monsters/Mon_153.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 154,
@@ -4152,7 +4392,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_154.png"
+   "icon": "img/monsters/Mon_154.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 155,
@@ -4196,7 +4452,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_155.png"
+   "icon": "img/monsters/Mon_155.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 156,
@@ -4240,7 +4512,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_156.png"
+   "icon": "img/monsters/Mon_156.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 157,
@@ -4284,7 +4572,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_157.png"
+   "icon": "img/monsters/Mon_157.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 158,
@@ -4328,7 +4632,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_158.png"
+   "icon": "img/monsters/Mon_158.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 159,
@@ -4372,7 +4692,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_159.png"
+   "icon": "img/monsters/Mon_159.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 160,
@@ -4420,7 +4756,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_160.png"
+   "icon": "img/monsters/Mon_160.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 161,
@@ -4468,7 +4820,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_161.png"
+   "icon": "img/monsters/Mon_161.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 162,
@@ -4516,7 +4884,23 @@
    ],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_162.png"
+   "icon": "img/monsters/Mon_162.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "계약한다",
+      "받는다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 163,
@@ -4564,7 +4948,21 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_163.png"
+   "icon": "img/monsters/Mon_163.png",
+   "get": [
+    {
+     "ev": "eDarkContract2A",
+     "how": "direct",
+     "path": [
+      "소환한다",
+      "계약한다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:163}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 164,
@@ -4612,7 +5010,21 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_164.png"
+   "icon": "img/monsters/Mon_164.png",
+   "get": [
+    {
+     "ev": "eNatureContract2A",
+     "how": "direct",
+     "path": [
+      "소환한다",
+      "계약한다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:164}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 165,
@@ -4664,7 +5076,21 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_165.png"
+   "icon": "img/monsters/Mon_165.png",
+   "get": [
+    {
+     "ev": "eWaterContract2A",
+     "how": "direct",
+     "path": [
+      "소환한다",
+      "계약한다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:165}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 166,
@@ -4716,7 +5142,21 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_166.png"
+   "icon": "img/monsters/Mon_166.png",
+   "get": [
+    {
+     "ev": "eFireContract2A",
+     "how": "direct",
+     "path": [
+      "소환한다",
+      "계약한다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:166}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 167,
@@ -4768,7 +5208,21 @@
    "recipe": [],
    "event": true,
    "showDic": true,
-   "icon": "img/monsters/Mon_167.png"
+   "icon": "img/monsters/Mon_167.png",
+   "get": [
+    {
+     "ev": "eLightContract2A",
+     "how": "direct",
+     "path": [
+      "소환한다",
+      "계약한다"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:167}} 획득"
+     ]
+    }
+   ]
   },
   {
    "id": 168,
@@ -8492,5 +8946,90 @@
     }
    ]
   }
+ },
+ "roomGet": {
+  "eInfiniteWatch": [
+   {
+    "ev": "eWatchMaster3",
+    "how": "direct",
+    "path": [
+     "채용한다"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eInfiniteWatch}} 획득"
+    ]
+   }
+  ],
+  "eSwampMonster": [
+   {
+    "ev": "eSwampMonster2",
+    "how": "direct",
+    "path": [
+     "시설"
+    ],
+    "cond": [],
+    "eff": [
+     "유물 {{name:작은 늪지 괴물}} 잃음",
+     "시설 {{room:eSwampMonster}} 획득"
+    ]
+   }
+  ],
+  "eWorldSeedling": [
+   {
+    "ev": "eTreeGranches",
+    "how": "direct",
+    "path": [
+     "던전에 심는다"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eWorldSeedling}} 획득"
+    ]
+   }
+  ],
+  "eHazyHellstone": [
+   {
+    "ev": "eHiddenDark",
+    "how": "direct",
+    "path": [
+     "가져간다"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −10000",
+     "시설 {{room:eHazyHellstone}} 획득"
+    ]
+   }
+  ],
+  "eHellStone": [
+   {
+    "ev": "eBloomDark",
+    "how": "direct",
+    "path": [
+     "해방"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −25000",
+     "시설 {{room:eHazyHellstone}} 잃음",
+     "시설 {{room:eHellStone}} 획득"
+    ]
+   }
+  ],
+  "eHellGate": [
+   {
+    "ev": "ePassDark",
+    "how": "recipe",
+    "path": [
+     "주입"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −50000",
+     "시설 {{room:eHellGate}} 레시피 획득"
+    ]
+   }
+  ]
  }
 }
