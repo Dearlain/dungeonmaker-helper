@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=e320e0dc3c">
+<link rel="stylesheet" href="style.css?v=1421d6c31c">
 </head>
 <body>
 <header class="top">
@@ -27,6 +27,19 @@
     <div class="dex-layout" id="book-main" hidden>
       <div id="book-results"></div>
       <aside class="detail" id="book-detail"><p class="muted">검색 결과를 누르면 자세한 정보가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 마왕 도감 ================= -->
+  <section id="tab-mw" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>마왕</b></div>
+    <div class="filters">
+      <input id="mw-search" type="search" placeholder="마왕 이름·권능·특성 검색 (예: 채찍, 화상)">
+      <span class="count" id="mw-count"></span>
+    </div>
+    <div class="dex-layout">
+      <div class="grid mon-grid" id="mw-grid"></div>
+      <aside class="detail" id="mw-detail"><p class="muted">마왕을 누르면 권능·환생 특성·초월 특성·전용 유물이 여기에 나옵니다.</p></aside>
     </div>
   </section>
 
@@ -189,6 +202,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=63d589fcbc"></script>
+<script src="app.js?v=8dd3b36cb1"></script>
 </body>
 </html>

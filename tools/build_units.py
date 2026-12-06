@@ -162,6 +162,10 @@ def build(WORK, SITE, facility_keys):
     # Grade 0~4 의 이름(일반/고급/희귀…)은 코드에서 확인하지 못해 숫자로만 보여 준다.
     rlcdsc_ko = ko("RLCDSC")
     power_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["POWER"]}
+    pw_names = {x["ID"]: x["Kor"] for x in S["POWER"]}
+    for x in T("Power")["Data"]:  # 토큰 이름이 키와 다른 것도 있다 ([P_THNBOLT] = eThunderbolt)
+        if x["Replace"].startswith("[P_") and x["ID"] in pw_names:
+            power_ko[x["Replace"][3:-1]] = pw_names[x["ID"]]
     mw_name = {m["Idx"]: unit_name(m["MonID"]) for m in T("Mawang")["Sheet1"]}
     r_src = os.path.join(WORK, "sprites", "relics")
     r_dst = os.path.join(SITE, "img", "relics")
@@ -200,6 +204,112 @@ def build(WORK, SITE, facility_keys):
                        "event": r["Event"], "lock": r["Lock"], "showDic": r["ShowDic"],
                        "mawang": mw_name.get(r["Special"]) if r["Special"] != "eNone" else None, "icon": icon})
     relic_keys = {r["key"] for r in relics}
+
+    # ---------------- 마왕 (Mawang + Unit + Power + MWRebirthChar 환생 특성 + BeyondTS 초월 특성) ----------------
+    m_src = os.path.join(WORK, "sprites", "mawang")
+    m_dst = os.path.join(SITE, "img", "mawang")
+    os.makedirs(m_dst, exist_ok=True)
+
+    def m_icon(name):
+        png = os.path.join(m_src, name + ".png")
+        if not os.path.exists(png):
+            return None
+        shutil.copyfile(png, os.path.join(m_dst, name + ".png"))
+        return "img/mawang/%s.png" % name
+
+    def buffs_of(spec):
+        return [b.split(",") for b in spec.split("/") if b and not b.startswith("eNone") and b != "-"]
+
+    def tok_common(tok, v1, v2):
+        if tok == "V1":
+            return fmt(v1)
+        if tok == "V1P":
+            return pct(v1)
+        if tok == "V2":
+            return fmt(v2)
+        if tok == "V2P":
+            return pct(v2)
+        if tok.startswith("B_") and tok[2:] in buff_ko:
+            return "〔" + buff_ko[tok[2:]] + "〕"
+        if tok.startswith("P_") and tok[2:] in power_ko:
+            return "「" + power_ko[tok[2:]] + "」"
+        return None
+
+    pw_ko, pwdsc_ko = ko("POWER"), ko("PWRDSC")
+    powers = {x["ID"]: x for x in T("Power")["Data"]}
+
+    def power_json(k):
+        x = powers[k]
+        bl = buffs_of(x["Buff"])
+
+        def sub(m):
+            tok = m.group(1)
+            if tok == "DMG":
+                return "%s(+공격력×%s)" % (fmt(x["Dmg"]), fmt(x["ATK"])) if x["ATK"] else fmt(x["Dmg"])
+            if tok == "VATK":
+                return fmt(x["VATK"])
+            if tok in ("BV", "BV2", "BV3"):
+                i = {"BV": 0, "BV2": 1, "BV3": 2}[tok]
+                return fmt(bl[i][1]) if i < len(bl) and len(bl[i]) > 1 else "?"
+            if tok in ("BUFF1", "BUFF2", "BUFF3"):
+                i = int(tok[-1]) - 1
+                return "〔" + buff_by_key.get(bl[i][0], bl[i][0]) + "〕" if i < len(bl) else "?"
+            r = tok_common(tok, x["V1"], x["V2"])
+            return r if r is not None else "{" + tok + "}"
+        return {"key": k, "name": pw_ko.get(k, k), "cost": x["Cost"],
+                "desc": re.sub(r"\[([A-Z0-9_]+)\]", sub, clean(pwdsc_ko.get(k, ""))), "icon": m_icon(x["sprite"])}
+
+    mwrc_ko, mwrcdsc_ko = ko("MWRC"), ko("MWRCDSC")
+    mwc_store = {r["StrValue"] for r in T("RebirthStore")["Sheet1"] if r["Category"] == "eUnlockMWC"}
+    traits = defaultdict(list)
+    for r in T("MWRebirthChar")["Sheet1"]:
+        desc = re.sub(r"\[([A-Z0-9_]+)\]", lambda m: tok_common(m.group(1), r["Value"], r["V2"]) or "{" + m.group(1) + "}",
+                      clean(mwrcdsc_ko.get(r["Index"], "")))
+        traits[r["Mawang"]].append({"lv": r["Lv"], "name": mwrc_ko.get(r["Index"], r["Index"]), "desc": desc, "store": r["Index"] in mwc_store})
+    bts = {r["Key"]: r for r in T("BeyondTS")["Sheet1"]}
+    bts_ko, btsdsc_ko = ko("BEYONDTS"), ko("BEYONDTSDSC")
+
+    def beyond_json(k):
+        r = bts[k]
+        names = [buff_by_key.get(b, b) for b in r["Buff"].split(",") if b not in ("-", "eNone", "")]
+        sub = lambda m: "〔" + names[int(m.group(1))] + "〕" if int(m.group(1)) < len(names) else ""
+        val = (pct(r["Value"]) if r["Percent"] else fmt(r["Value"]))
+        return {"name": re.sub(r"\[BUFF_(\d)\]", sub, bts_ko.get(k, k)).replace("〔", "").replace("〕", ""),
+                "desc": re.sub(r"\[BUFF_(\d)\]", sub, clean(btsdsc_ko.get(k, ""))), "per": val, "max": r["Max"]}
+
+    skin_ko = ko("UNITSKIN")
+    unlock_store = {int(r["Value"]) for r in T("RebirthStore")["Sheet1"] if r["Category"] == "eUnlock" and r["Key"].startswith("eMW")}
+    chal_ko = ko("CHALLENGEBATTLE")
+    chal = defaultdict(list)  # 마왕 idx -> [(도전 이름, 보상 종류)]
+    for c in T("ChallengeBattle")["Sheet1"]:
+        for col, what in (("RewardNormal", "마왕"), ("RewardHard", "각성"), ("RewardLegend", "초월")):
+            kind, _, v = c[col].partition(",")
+            if kind in ("eMW", "eMWWake", "eMWBeyond") and v.isdigit():
+                chal[int(v)].append({"name": chal_ko.get(c["Key"], c["Key"]), "what": what,
+                                     "diff": {"마왕": "보통", "각성": "어려움", "초월": "전설"}[what]})
+    unit_by_idx_all = {int(u["Idx"]): u for u in units}
+    RACE_KO = {"eDemon": "악마", "eUndead": "언데드"}
+    mawangs = []
+    for mw in T("Mawang")["Sheet1"]:
+        idx = int(mw["MonID"])
+        u = unit_by_idx_all[idx]
+        if idx in unlock_store:
+            unlock = "환생 상점에서 해금"
+        elif u["Lock"]:
+            unlock = "스토리 진행으로 해금"
+        else:
+            unlock = "처음부터 사용 가능"
+        skins = [skin_ko.get(k, k) for k in (mw["AvbSkin"] + "," + mw["SaleSkin"] + "," + mw["NoneSaleSkin"]).split(",")
+                 if k not in ("eNone", "-", "") and not k.endswith("Def")]
+        mawangs.append({
+            "id": idx, "key": mw["Idx"], "name": unit_name(idx), "race": RACE_KO.get(u["Race"], u["Race"]),
+            "icon": m_icon("Mon_%d_icon" % idx), "unlock": unlock, "challenge": chal.get(idx, []),
+            "hp": [u["HPBase"], u["HPGrow"]], "atk": [u["AtkBase"], u["AtkGrow"]], "def": [u["DefBase"], u["DefGrow"]],
+            "powers": [power_json(k) for k in mw["Power"].split(",") if k in powers],
+            "traits": sorted(traits[mw["Idx"]], key=lambda t: t["lv"]),
+            "beyond": [[beyond_json(k) for k in tier.split(",") if k in bts] for tier in mw["BeyondTS"].split("/")],
+            "skins": skins,
+        })
 
     # ---------------- events ----------------
     ev_rows = T("Event")["Sheet1"]
@@ -568,6 +678,7 @@ def build(WORK, SITE, facility_keys):
     json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(heroes, open(os.path.join(data, "heroes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(relics, open(os.path.join(data, "relics.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(mawangs, open(os.path.join(data, "mawangs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -575,6 +686,8 @@ def build(WORK, SITE, facility_keys):
     left = sorted({t for m in mons + heroes for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
     print("relics:", len(relics), "with icon:", sum(1 for r in relics if r["icon"]),
           "unrendered:", sorted({t for r in relics for t in re.findall(r"\{([A-Z0-9_]+)\}", r["desc"])}))
+    print("mawangs:", len(mawangs), "unrendered:", sorted({t for m in mawangs for x in m["powers"] + m["traits"] + [b for t in m["beyond"] for b in t]
+                                                          for t in re.findall(r"\{([A-Z0-9_]+)\}|\?", x["desc"])}))
     print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
     print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))
