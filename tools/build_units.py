@@ -158,6 +158,49 @@ def build(WORK, SITE, facility_keys):
     keywords = {k: {"name": kw_ko.get(k, k), "desc": kw_desc(k), "steps": [kw_step(r) for r in sorted(kw_rows[k], key=lambda r: r["Stack"])]}
                 for k in sorted(used_kw)}
 
+    # ---------------- 유물 (로그라이크 전용은 빼 둔다: Flag 에 rogue) ----------------
+    # Grade 0~4 의 이름(일반/고급/희귀…)은 코드에서 확인하지 못해 숫자로만 보여 준다.
+    rlcdsc_ko = ko("RLCDSC")
+    power_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["POWER"]}
+    mw_name = {m["Idx"]: unit_name(m["MonID"]) for m in T("Mawang")["Sheet1"]}
+    r_src = os.path.join(WORK, "sprites", "relics")
+    r_dst = os.path.join(SITE, "img", "relics")
+    os.makedirs(r_dst, exist_ok=True)
+
+    def relic_desc(r):
+        def sub(m):
+            tok = m.group(1)
+            if tok == "V1":
+                return fmt(r["Value01"]) + lv_note(r["V1LV"])
+            if tok == "V1P":
+                return pct(r["Value01"]) + ("" if not r["V1LV"] else " (레벨당 +%s)" % pct(r["V1LV"]))
+            if tok == "V2":
+                return fmt(r["Value02"])
+            if tok == "V2P":
+                return pct(r["Value02"])
+            if tok.startswith("B_") and tok[2:] in buff_ko:
+                return "〔" + buff_ko[tok[2:]] + "〕"
+            if tok.startswith("P_") and tok[2:] in power_ko:  # 마왕 능력 이름
+                return "「" + power_ko[tok[2:]] + "」"
+            if tok in ("MANACRYSTAL", "EMPTY_MANACRYSTAL"):  # 게임에서는 마나 결정 아이콘
+                return "마나"
+            return "{" + tok + "}"
+        return re.sub(r"\[([A-Z0-9_]+)\]", sub, clean(rlcdsc_ko.get(r["Desc"], "")))
+
+    relics = []
+    for r in T("Relic")["Sheet1"]:
+        if "rogue" in r["Flag"]:
+            continue
+        icon = None
+        png = os.path.join(r_src, r["Sprite"] + ".png")
+        if os.path.exists(png):
+            icon = "img/relics/%s.png" % r["Sprite"]
+            shutil.copyfile(png, os.path.join(SITE, icon))
+        relics.append({"key": r["Key"], "name": relic_ko[r["Key"]], "desc": relic_desc(r), "grade": r["Grade"],
+                       "event": r["Event"], "lock": r["Lock"], "showDic": r["ShowDic"],
+                       "mawang": mw_name.get(r["Special"]) if r["Special"] != "eNone" else None, "icon": icon})
+    relic_keys = {r["key"] for r in relics}
+
     # ---------------- events ----------------
     ev_rows = T("Event")["Sheet1"]
     ev_text, ev_name, cmd_ko = ko("EVENT"), ko("EVENTNAME"), ko("COMMAND")
@@ -173,7 +216,7 @@ def build(WORK, SITE, facility_keys):
         i = int(float(i))
         return L("mon", i) if i in ids else L("name", unit_name(i))
 
-    relic = lambda k: L("name", relic_ko.get(k, k))
+    relic = lambda k: L("relic", k) if k in relic_keys else L("name", relic_ko.get(k, k))
     prisoner = lambda i: L("name", unit_name(i))
 
     # parent choice that leads to each node: used to describe "이벤트 X의 결과" conditions
@@ -524,11 +567,14 @@ def build(WORK, SITE, facility_keys):
     data = os.path.join(SITE, "data")
     json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(heroes, open(os.path.join(data, "heroes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(relics, open(os.path.join(data, "relics.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     sys.stdout.reconfigure(encoding="utf-8")
     left = sorted({t for m in mons + heroes for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
+    print("relics:", len(relics), "with icon:", sum(1 for r in relics if r["icon"]),
+          "unrendered:", sorted({t for r in relics for t in re.findall(r"\{([A-Z0-9_]+)\}", r["desc"])}))
     print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
     print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

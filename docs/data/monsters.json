@@ -9008,7 +9008,7 @@
     ],
     "cond": [],
     "eff": [
-     "유물 {{name:작은 늪지 괴물}} 잃음",
+     "유물 {{relic:eLittleSwampMonster}} 잃음",
      "시설 {{room:eSwampMonster}} 획득"
     ]
    }

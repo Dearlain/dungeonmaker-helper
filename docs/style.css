@@ -193,7 +193,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .tabs { flex-wrap: wrap; }
 .small { font-size: 12px; font-weight: 400; }
 .mon-grid .card img, .chipf.mchip img, .detail .head img.mon-img { background: #120e0c; image-rendering: pixelated; }
-.mon-grid .card .kws { font-size: 10.5px; color: var(--muted); line-height: 1.2; margin-top: 2px; }
+.card .kws { font-size: 10.5px; color: var(--muted); line-height: 1.2; margin-top: 2px; }
 .stats { border-collapse: collapse; font-size: 14px; }
 .stats th { text-align: left; color: var(--muted); font-weight: 500; padding: 2px 14px 2px 0; }
 .stats td { font-weight: 700; }
@@ -282,7 +282,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .linklike { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
 
 /* ---------- 도감 첫 화면 ---------- */
-.book-cats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 4px 0 14px; }
+.book-cats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 4px 0 14px; }
 .book-cat { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 4px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; color: inherit; cursor: pointer; }
 .book-cat:hover { border-color: var(--accent); }
 .book-cat img { width: 44px; height: 44px; background: var(--parch); border-radius: 6px; padding: 2px; image-rendering: pixelated; }
@@ -294,7 +294,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .crumb { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
 .crumb button { padding: 4px 10px; }
 @media (max-width: 600px) {
-  .book-cats { gap: 5px; }
+  .book-cats { gap: 5px; grid-template-columns: repeat(3, 1fr); }
   .book-cat { padding: 8px 2px 6px; }
   .book-cat img { width: 36px; height: 36px; }
   .book-cat b { font-size: 12px; word-break: keep-all; }

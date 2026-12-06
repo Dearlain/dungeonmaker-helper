@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=99d2d923b3">
+<link rel="stylesheet" href="style.css?v=e320e0dc3c">
 </head>
 <body>
 <header class="top">
@@ -99,6 +99,21 @@
     </div>
   </section>
 
+  <!-- ================= 유물 도감 ================= -->
+  <section id="tab-relic" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>유물</b></div>
+    <div class="filters">
+      <input id="relic-search" type="search" placeholder="유물 이름·효과 검색 (예: 호박석, 골드)">
+      <div class="chips" id="relic-kinds"></div>
+      <label><input type="checkbox" id="relic-hidden"> 도감 비표시 포함</label>
+      <span class="count" id="relic-count"></span>
+    </div>
+    <div class="dex-layout">
+      <div class="grid" id="relic-grid"></div>
+      <aside class="detail" id="relic-detail"><p class="muted">유물을 누르면 효과와 얻는 이벤트가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
   <!-- ================= 이벤트 ================= -->
   <section id="tab-ev" class="tab" hidden>
     <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>이벤트</b></div>
@@ -174,6 +189,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=960163614a"></script>
+<script src="app.js?v=63d589fcbc"></script>
 </body>
 </html>

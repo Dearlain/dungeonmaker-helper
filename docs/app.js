@@ -150,11 +150,25 @@ function typeChips(el, onChange, types = TYPES) {
 function byGradeName(a, b) { return a.grade - b.grade || a.name.localeCompare(b.name, "ko"); }
 
 /* ---------------- tabs ---------------- */
+let curTab = "sim";
+/* 주소의 #해시 = 지금 보고 있는 화면 (새로고침하면 그대로 돌아오게). 도감 첫 화면은 검색어와 선택 항목 */
+function syncHash() {
+  let h = "";
+  if (curTab === "book") h = "b=" + encodeURIComponent(book.q) + (book.sel ? `&${book.sel.kind}=${encodeURIComponent(book.sel.id)}` : "");
+  else if (curTab !== "sim") {
+    const sel = { dex: dex.sel && "f=" + dex.sel, mon: mon.sel && "m=" + mon.sel, hero: hero.sel && "h=" + hero.sel,
+      tort: tort.sel && "t=" + tort.sel, ev: evs.sel && "e=" + evs.sel, relic: rel.sel && "r=" + rel.sel };
+    h = sel[curTab] || "c=" + curTab;
+  }
+  history.replaceState(null, "", location.pathname + location.search + (h ? "#" + h : ""));
+}
 function showTab(name) {
+  curTab = name;
   const top = name === "sim" ? "sim" : "book"; // 시설·몬스터·용사·고문·이벤트는 모두 '도감' 안의 화면
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === top));
   document.querySelectorAll("main > .tab").forEach((s) => { s.hidden = s.id !== "tab-" + name; });
   if (name === "sim") renderBoard();
+  syncHash();
 }
 
 /* ================= 시설 도감 ================= */
@@ -203,7 +217,7 @@ function showDetail(key, scroll, panel) {
   updateFavBtn();
   updateInvCtl();
   document.querySelectorAll("#dex-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.key === key));
-  history.replaceState(null, "", "#f=" + key);
+  syncHash();
   scrollDetail(el, scroll);
 }
 function dexDetailClick(e) {
@@ -245,21 +259,26 @@ function monChip(id, n) {
   if (!m) return "";
   return `<span class="chipf mchip" data-mon="${m.id}" title="${esc(m.name)}"><img src="${m.icon}" alt="">${esc(m.name)}${n != null ? `<span class="n">×${n}</span>` : ""}</span>`;
 }
+function relicChip(key) {
+  const r = RL[key];
+  return r ? `<span class="chipf rchip" data-relic="${r.key}" title="${esc(r.name)}"><img src="${r.icon}" alt="">${esc(r.name)}</span>` : "";
+}
 function evChip(key) {
   const e = EV[key];
   return e ? `<span class="echip" data-ev="${e.key}">${esc(e.name)}</span>` : "";
 }
 /* 이벤트 문장 속 {{kind:value}} 표시를 칩으로 바꾼다 */
 function rich(text) {
-  return esc(text).replace(/\{\{(room|mon|event|name):([^}]+)\}\}/g, (_, kind, v) => {
+  return esc(text).replace(/\{\{(room|mon|event|relic|name):([^}]+)\}\}/g, (_, kind, v) => {
     if (kind === "room") return F[v] ? chip(v) : `<b class="ref">${esc(v)}</b>`;
+    if (kind === "relic") return relicChip(v) || `<b class="ref">${esc(v)}</b>`;
     if (kind === "mon") return monChip(Number(v)) || `<b class="ref">${esc(v)}</b>`;
     if (kind === "event") return evChip(v) || esc(v);
     return `<b class="ref">${v}</b>`;
   });
 }
-const plain = (text) => text.replace(/\{\{(room|mon|event|name):([^}]+)\}\}/g, (_, kind, v) =>
-  kind === "room" ? (F[v] ? F[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
+const plain = (text) => text.replace(/\{\{(room|mon|event|relic|name):([^}]+)\}\}/g, (_, kind, v) =>
+  kind === "room" ? (F[v] ? F[v].name : v) : kind === "relic" ? (RL[v] ? RL[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
 /* 획득 방법: 이벤트 › 선택지 › … (선택 결과, 선택 조건, 이벤트 등장 조건) */
 let ROOM_GET = {};
 function howToGet(routes, name) {
@@ -292,6 +311,8 @@ function followRef(e) {
   if (hr) { openItem("hero", Number(hr.dataset.hero)); return true; }
   const v = e.target.closest("[data-ev]");
   if (v) { openItem("ev", v.dataset.ev); return true; }
+  const rl = e.target.closest("[data-relic]");
+  if (rl) { openItem("relic", rl.dataset.relic); return true; }
   return false;
 }
 function followFacility(e) {
@@ -362,7 +383,7 @@ function showMon(id, scroll, panel) {
   const el = panel || $("#mon-detail");
   el.innerHTML = h;
   document.querySelectorAll("#mon-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.mon) === id));
-  history.replaceState(null, "", "#m=" + id);
+  syncHash();
   scrollDetail(el, scroll);
 }
 function setMonKw(k) {
@@ -469,7 +490,7 @@ function showHero(id, scroll, panel) {
   const el = panel || $("#hero-detail");
   el.innerHTML = html;
   document.querySelectorAll("#hero-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.hero) === id));
-  history.replaceState(null, "", "#h=" + id);
+  syncHash();
   scrollDetail(el, scroll);
 }
 function heroDetailClick(e) {
@@ -533,7 +554,7 @@ function showTort(id, scroll, panel) {
   const el = panel || $("#tort-detail");
   el.innerHTML = h;
   document.querySelectorAll("#tort-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.pr) === id));
-  history.replaceState(null, "", "#t=" + id);
+  syncHash();
   scrollDetail(el, scroll);
 }
 function setTortTool(k) {
@@ -629,7 +650,7 @@ function showEvent(key, scroll, panel) {
   const el = panel || $("#ev-detail");
   el.innerHTML = h;
   document.querySelectorAll("#ev-list .ev-row").forEach((r) => r.classList.toggle("active", r.dataset.ev === key));
-  history.replaceState(null, "", "#e=" + key);
+  syncHash();
   scrollDetail(el, scroll);
 }
 function evDetailClick(e) {
@@ -652,14 +673,65 @@ function indexUnits(monData, events) {
   for (const e of EVENTS) {
     const all = [e.name, ...e.terms];
     for (const nd of Object.values(e.nodes)) for (const c of nd.choices) all.push(c.label, ...c.cond, ...c.eff);
-    for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
+    for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon|relic):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
     evSearch[e.key] = all.map(plain).join("|").replace(/\s+/g, "").toLowerCase();
   }
 }
 
+/* ================= 유물 도감 ================= */
+const RELIC_KINDS = ["전체", "일반", "이벤트", "마왕 전용"];
+const rel = { q: "", kind: "전체", hidden: false, sel: null };
+let RELICS = [];
+const RL = {}; // key -> relic
+const relicKind = (r) => (r.mawang ? "마왕 전용" : r.event ? "이벤트" : "일반");
+function relicSub(r) {
+  return r.mawang ? `${r.mawang} 전용` : r.event ? "이벤트" : r.lock ? "해금 필요" : "";
+}
+function relicMatches(r, q) {
+  if (!q) return true;
+  return matches(r, q) || r.desc.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+}
+function renderRelicList() {
+  const list = RELICS.filter((r) => (rel.hidden || r.showDic) && (rel.kind === "전체" || relicKind(r) === rel.kind) && relicMatches(r, rel.q))
+    .sort((a, b) => !matches(a, rel.q) - !matches(b, rel.q) || byGradeName(a, b));
+  $("#relic-count").textContent = `${list.length}개`;
+  $("#relic-grid").innerHTML = list.map((r) => `<div class="card${r.key === rel.sel ? " active" : ""}" data-relic-card="${r.key}" title="${esc(r.name)}">
+      <span class="gr">${r.grade}등급</span><img src="${r.icon}" alt="" loading="lazy"><div class="nm">${esc(r.name)}</div>
+      ${relicSub(r) ? `<div class="kws">${esc(relicSub(r))}</div>` : ""}</div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showRelic(key, scroll, panel) {
+  const r = RL[key];
+  if (!r) return;
+  rel.sel = key;
+  const b = [`<span class="badge">${r.grade}등급</span>`];
+  if (r.mawang) b.push(`<span class="badge warn">${esc(r.mawang)} 전용</span>`);
+  if (r.event) b.push('<span class="badge warn">이벤트</span>');
+  if (r.lock) b.push('<span class="badge">해금 필요</span>');
+  if (!r.showDic) b.push('<span class="badge">도감 비표시</span>');
+  const el = panel || $("#relic-detail");
+  el.innerHTML = `<div class="head"><img src="${r.icon}" alt=""><div><h2>${esc(r.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    <div class="desc">${renderDesc(r.desc).replace(/「([^」]+)」/g, '<b class="ref">$1</b>')}</div>
+    ${relatedEvents("relic:" + key, "이 유물이 나오는 이벤트")}`;
+  document.querySelectorAll("#relic-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.relicCard === key));
+  syncHash();
+  scrollDetail(el, scroll);
+}
+function relicDetailClick(e) {
+  if (followRef(e)) return;
+  followFacility(e);
+}
+function initRelic() {
+  $("#relic-search").addEventListener("input", (e) => { rel.q = e.target.value.trim(); renderRelicList(); });
+  $("#relic-hidden").addEventListener("change", (e) => { rel.hidden = e.target.checked; renderRelicList(); });
+  typeChips($("#relic-kinds"), (t) => { rel.kind = t; renderRelicList(); }, RELIC_KINDS);
+  $("#relic-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showRelic(c.dataset.relicCard, true); });
+  $("#relic-detail").addEventListener("click", relicDetailClick);
+  renderRelicList();
+}
+
 /* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
-const SHOW = { dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent };
-const CLICK = { dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick };
+const SHOW = { dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic };
+const CLICK = { dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick };
 const book = { q: "", sel: null }; // sel = {kind, id}
 const BOOK_CAP = 24;
 const BOOK_CATS = [
@@ -675,6 +747,9 @@ const BOOK_CATS = [
   { kind: "tort", name: "고문 상성", icon: () => "img/rooms/ePrison.png", n: () => `${TORT.prisoners.length}명`,
     search: (q) => TORT.prisoners.filter((p) => matches(p, q)),
     input: "#tort-search", set: (q) => { tort.q = q; renderTortList(); } },
+  { kind: "relic", name: "유물", icon: () => (RL.eWetPurse || RELICS[0]).icon, n: () => `${RELICS.filter((r) => r.showDic).length}개`,
+    search: (q) => RELICS.filter((r) => relicMatches(r, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || b.showDic - a.showDic || byGradeName(a, b)),
+    input: "#relic-search", set: (q) => { rel.q = q; renderRelicList(); } },
   { kind: "ev", name: "이벤트", icon: () => "img/rooms/eLibrary.png", n: () => `${EVENTS.length}개`,
     search: (q) => EVENTS.filter((e) => evMatches(e, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
     input: "#ev-search", set: (q) => { evs.q = q; renderEvList(); } },
@@ -689,6 +764,7 @@ function bookCard(kind, x) {
   const card = (id, icon, name, gr, sub, cls = "") => `<div class="card${cls}${on}" data-kind="${kind}" data-id="${id}" title="${esc(name)}">
       <span class="gr">${gr}</span><img src="${icon}" alt="" loading="lazy"><div class="nm">${esc(name)}</div>${sub ? `<div class="kws">${esc(sub)}</div>` : ""}</div>`;
   if (kind === "dex") return card(x.key, x.icon, x.name, `${x.grade}등급`, x.type);
+  if (kind === "relic") return card(x.key, x.icon, x.name, `${x.grade}등급`, relicSub(x) || "유물");
   if (kind === "mon") return card(x.id, x.icon, x.name, `${x.grade}등급`, x.kind, " mcard");
   if (kind === "hero") return card(x.id, x.icon, x.name, `${x.grade}등급`, `${x.kind} · ${heroCardSub(x)}`, " mcard");
   return card(x.id, tortIcon(x), x.name, `${tortGrade(x)}등급`, "고문 상성", " mcard");
@@ -711,6 +787,7 @@ function renderBook() {
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
   $("#book-count").textContent = total ? `${total}건` : "";
 }
+const bookId = (kind, id) => (["mon", "hero", "tort"].includes(kind) ? Number(id) : id);
 function bookShow(kind, id) {
   book.sel = { kind, id };
   SHOW[kind](id, true, $("#book-detail"));
@@ -725,12 +802,12 @@ function goCat(kind, q) {
   window.scrollTo(0, 0);
 }
 function initBook() {
-  $("#book-search").addEventListener("input", (e) => { book.q = e.target.value.trim(); renderBook(); });
+  $("#book-search").addEventListener("input", (e) => { book.q = e.target.value.trim(); renderBook(); syncHash(); });
   $("#book-results").addEventListener("click", (e) => {
     const c = e.target.closest("[data-kind]");
     if (!c) return;
     const kind = c.dataset.kind;
-    bookShow(kind, ["mon", "hero", "tort"].includes(kind) ? Number(c.dataset.id) : c.dataset.id);
+    bookShow(kind, bookId(kind, c.dataset.id));
   });
   $("#book-detail").addEventListener("click", (e) => { if (book.sel) CLICK[book.sel.kind](e); });
   // 분류 그리드, "모두 보기", 각 분류 화면의 "‹ 도감"
@@ -1465,10 +1542,12 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events, torture, heroes] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture, heroes, relics] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
-  indexUnits(monData, events); // after F: event search text uses facility names
+  RELICS = relics;
+  for (const r of RELICS) RL[r.key] = r;
+  indexUnits(monData, events); // after F and RL: event search text uses facility names
   for (const m of MAPS) M[m.key] = m;
   for (const f of FAC) for (const m of new Set(f.recipe)) (USED_IN[m] ||= []).push(f.key);
   for (const k in USED_IN) USED_IN[k].sort((a, b) => byGradeName(F[a], F[b]));
@@ -1514,11 +1593,24 @@ function initSim() {
   initHero(heroes);
   initTort(torture);
   initEv();
+  initRelic();
   initBook();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }
   if (hash.startsWith("t=") && TP[hash.slice(2)]) { tab = "tort"; showTort(Number(hash.slice(2))); }
   if (hash.startsWith("h=") && HE[hash.slice(2)]) { tab = "hero"; showHero(Number(hash.slice(2))); }
+  if (hash.startsWith("r=") && RL[hash.slice(2)]) { tab = "relic"; showRelic(hash.slice(2)); }
+  if (hash.startsWith("c=") && BOOK_CAT[hash.slice(2)]) tab = hash.slice(2);
+  let bookSel = null;
+  if (hash.startsWith("b=")) {
+    const [q, sel] = hash.slice(2).split("&");
+    book.q = decodeURIComponent(q || "");
+    $("#book-search").value = book.q;
+    renderBook();
+    tab = "book";
+    if (sel) { const [k, v] = sel.split("="); if (SHOW[k] && v) bookSel = [k, bookId(k, decodeURIComponent(v))]; }
+  }
   showTab(tab);
+  if (bookSel) bookShow(...bookSel);
 })();
