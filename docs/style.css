@@ -280,3 +280,23 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .cell-now .good { color: #6fcf97; }
 .cell-desc summary { cursor: pointer; color: var(--muted); font-size: 13px; }
 .linklike { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
+
+/* ---------- 도감 첫 화면 ---------- */
+.book-cats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 4px 0 14px; }
+.book-cat { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 4px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; color: inherit; cursor: pointer; }
+.book-cat:hover { border-color: var(--accent); }
+.book-cat img { width: 44px; height: 44px; background: var(--parch); border-radius: 6px; padding: 2px; image-rendering: pixelated; }
+.book-cat b { font-size: 13.5px; }
+.book-cat span { font-size: 11px; color: var(--muted); }
+.book-group { margin-bottom: 16px; }
+.book-group h3 { margin: 0 0 8px; }
+.book-more { margin-top: 8px; }
+.crumb { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; }
+.crumb button { padding: 4px 10px; }
+@media (max-width: 600px) {
+  .book-cats { gap: 5px; }
+  .book-cat { padding: 8px 2px 6px; }
+  .book-cat img { width: 36px; height: 36px; }
+  .book-cat b { font-size: 12px; word-break: keep-all; }
+}
+#book-main[hidden] { display: none; }

@@ -151,7 +151,8 @@ function byGradeName(a, b) { return a.grade - b.grade || a.name.localeCompare(b.
 
 /* ---------------- tabs ---------------- */
 function showTab(name) {
-  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
+  const top = name === "sim" ? "sim" : "book"; // 시설·몬스터·용사·고문·이벤트는 모두 '도감' 안의 화면
+  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === top));
   document.querySelectorAll("main > .tab").forEach((s) => { s.hidden = s.id !== "tab-" + name; });
   if (name === "sim") renderBoard();
 }
@@ -180,29 +181,38 @@ function renderDex() {
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
 }
 function updateFavBtn() {
-  const b = $("#dex-fav-btn");
-  if (!b) return;
   const on = isFav(dex.sel);
-  b.textContent = on ? "★ 즐겨찾기됨" : "☆ 즐겨찾기";
-  b.setAttribute("aria-pressed", on);
+  document.querySelectorAll(".dex-fav-btn").forEach((b) => {
+    b.textContent = on ? "★ 즐겨찾기됨" : "☆ 즐겨찾기";
+    b.setAttribute("aria-pressed", on);
+  });
 }
-function showDetail(key, scroll) {
+function showDetail(key, scroll, panel) {
   dex.sel = key;
   pushRecent(key);
   renderQuick();
   const f = F[key];
-  $("#dex-detail").innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
-      <div class="dex-ctl"><button type="button" id="dex-fav-btn" class="fav-btn"></button><span id="dex-inv" class="dex-inv"></span></div></div></div>
+  const el = panel || $("#dex-detail");
+  el.innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
+      <div class="dex-ctl"><button type="button" class="fav-btn dex-fav-btn"></button><span class="dex-inv"></span></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${howToGet(ROOM_GET[key], f.name)}
     ${recipeSections(key)}
     ${relatedEvents("room:" + key, "이 시설이 나오는 이벤트")}
-    <p style="margin-top:18px"><button type="button" id="dex-to-sim">배치판에 놓기</button></p>`;
+    <p style="margin-top:18px"><button type="button" class="dex-to-sim">배치판에 놓기</button></p>`;
   updateFavBtn();
   updateInvCtl();
   document.querySelectorAll("#dex-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.key === key));
   history.replaceState(null, "", "#f=" + key);
-  if (scroll && window.innerWidth <= 1000) $("#dex-detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  scrollDetail(el, scroll);
+}
+function dexDetailClick(e) {
+  if (e.target.closest(".dex-fav-btn")) return toggleFav(dex.sel);
+  const s = e.target.closest("[data-inv]");
+  if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
+  if (e.target.closest(".dex-to-sim")) { selectPalette(dex.sel); showTab("sim"); return; }
+  if (followRef(e)) return;
+  followFacility(e);
 }
 function initDex() {
   $("#dex-search").addEventListener("input", (e) => { dex.q = e.target.value.trim(); renderDex(); });
@@ -217,15 +227,7 @@ function initDex() {
     if (c) showDetail(c.dataset.key, true);
   });
   $("#dex-quick").addEventListener("click", (e) => { const c = e.target.closest(".chipf"); if (c) showDetail(c.dataset.key, true); });
-  $("#dex-detail").addEventListener("click", (e) => {
-    if (e.target.id === "dex-fav-btn") return toggleFav(dex.sel);
-    const s = e.target.closest("[data-inv]");
-    if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
-    if (followRef(e)) return;
-    const c = e.target.closest(".chipf");
-    if (c) return showDetail(c.dataset.key);
-    if (e.target.id === "dex-to-sim") { selectPalette(dex.sel); showTab("sim"); }
-  });
+  $("#dex-detail").addEventListener("click", dexDetailClick);
   renderDex();
 }
 
@@ -285,20 +287,27 @@ function relatedEvents(ref, title) {
 /* 다른 탭의 몬스터·이벤트·시설로 이동하는 칩 */
 function followRef(e) {
   const m = e.target.closest("[data-mon]");
-  if (m) { showTab("mon"); showMon(Number(m.dataset.mon), true); return true; }
+  if (m) { openItem("mon", Number(m.dataset.mon)); return true; }
   const hr = e.target.closest("[data-hero]");
-  if (hr) { showTab("hero"); showHero(Number(hr.dataset.hero), true); return true; }
+  if (hr) { openItem("hero", Number(hr.dataset.hero)); return true; }
   const v = e.target.closest("[data-ev]");
-  if (v) { showTab("ev"); showEvent(v.dataset.ev, true); return true; }
+  if (v) { openItem("ev", v.dataset.ev); return true; }
   return false;
 }
 function followFacility(e) {
   const c = e.target.closest(".chipf[data-key]");
-  if (c) { showTab("dex"); showDetail(c.dataset.key, true); return true; }
+  if (c) { openItem("dex", c.dataset.key); return true; }
   return false;
 }
 function scrollDetail(sel, scroll) {
-  if (scroll && window.innerWidth <= 1000) $(sel).scrollIntoView({ behavior: "smooth", block: "start" });
+  const el = typeof sel === "string" ? $(sel) : sel;
+  if (scroll && window.innerWidth <= 1000) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+const inBook = () => !$("#tab-book").hidden;
+function openItem(kind, id) {
+  if (inBook()) return bookShow(kind, id);
+  showTab(kind);
+  SHOW[kind](id, true);
 }
 
 /* ================= 몬스터 도감 ================= */
@@ -322,7 +331,7 @@ function renderMonList() {
       <div class="kws">${m.keywords.map((k) => esc(KW[k] ? KW[k].name : k)).join(" · ")}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
 }
-function showMon(id, scroll) {
+function showMon(id, scroll, panel) {
   const m = MO[id];
   if (!m) return;
   mon.sel = id;
@@ -350,15 +359,27 @@ function showMon(id, scroll) {
   const used = MADE_FROM[id] || [];
   if (used.length) h += `<h3>이 몬스터로 합성하는 몬스터 (${used.length})</h3><div class="mat-list">${used.map((u) => monChip(u)).join("")}</div>`;
   h += relatedEvents("mon:" + id, "관련 이벤트");
-  $("#mon-detail").innerHTML = h;
+  const el = panel || $("#mon-detail");
+  el.innerHTML = h;
   document.querySelectorAll("#mon-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.mon) === id));
   history.replaceState(null, "", "#m=" + id);
-  scrollDetail("#mon-detail", scroll);
+  scrollDetail(el, scroll);
 }
 function setMonKw(k) {
   mon.kw = k;
   $("#mon-kw").value = k;
   renderMonList();
+}
+function monDetailClick(e) {
+  const k = e.target.closest("[data-kw]");
+  if (k) {
+    if (inBook()) { showTab("mon"); window.scrollTo(0, 0); }
+    setMonKw(k.dataset.kw);
+    toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`);
+    return;
+  }
+  if (followRef(e)) return;
+  followFacility(e);
 }
 function initMon() {
   $("#mon-search").addEventListener("input", (e) => { mon.q = e.target.value.trim(); renderMonList(); });
@@ -368,12 +389,7 @@ function initMon() {
   $("#mon-kw").innerHTML = `<option value="">전체</option>` + kws.map(([k, w]) => `<option value="${k}">${esc(w.name)}</option>`).join("");
   $("#mon-kw").addEventListener("change", (e) => setMonKw(e.target.value));
   $("#mon-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showMon(Number(c.dataset.mon), true); });
-  $("#mon-detail").addEventListener("click", (e) => {
-    const k = e.target.closest("[data-kw]");
-    if (k) { setMonKw(k.dataset.kw); toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`); return; }
-    if (followRef(e)) return;
-    followFacility(e);
-  });
+  $("#mon-detail").addEventListener("click", monDetailClick);
   renderMonList();
 }
 
@@ -417,7 +433,7 @@ function renderHeroList() {
       <div class="kws">${esc(heroCardSub(h))}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
 }
-function showHero(id, scroll) {
+function showHero(id, scroll, panel) {
   const h = HE[id];
   if (!h) return;
   hero.sel = id;
@@ -450,10 +466,16 @@ function showHero(id, scroll) {
   if (h.prisoner || (h.fallen && MO[h.fallen])) {
     html += `<h3>포로로 잡으면</h3><div class="mat-list">${h.prisoner ? `<button type="button" data-tort="${h.id}">고문 상성 보기</button>` : ""}${h.fallen && MO[h.fallen] ? monChip(h.fallen) : ""}</div>`;
   }
-  $("#hero-detail").innerHTML = html;
+  const el = panel || $("#hero-detail");
+  el.innerHTML = html;
   document.querySelectorAll("#hero-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.hero) === id));
   history.replaceState(null, "", "#h=" + id);
-  scrollDetail("#hero-detail", scroll);
+  scrollDetail(el, scroll);
+}
+function heroDetailClick(e) {
+  const t = e.target.closest("[data-tort]");
+  if (t) return openItem("tort", Number(t.dataset.tort));
+  followRef(e);
 }
 function initHero(data) {
   HEROES = data;
@@ -464,11 +486,7 @@ function initHero(data) {
   $("#hero-diff").addEventListener("change", (e) => { hero.diff = Number(e.target.value); renderHeroList(); });
   $("#hero-sort").addEventListener("change", (e) => { hero.sort = e.target.value; renderHeroList(); });
   $("#hero-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showHero(Number(c.dataset.hero), true); });
-  $("#hero-detail").addEventListener("click", (e) => {
-    const t = e.target.closest("[data-tort]");
-    if (t) { showTab("tort"); showTort(Number(t.dataset.tort), true); return; }
-    followRef(e);
-  });
+  $("#hero-detail").addEventListener("click", heroDetailClick);
   renderHeroList();
 }
 
@@ -498,7 +516,7 @@ function renderTortList() {
       <div class="kws">${tort.tool ? tierBadge(p.eff[tort.tool]) : esc(p.kind)}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
 }
-function showTort(id, scroll) {
+function showTort(id, scroll, panel) {
   const p = TP[id];
   if (!p) return;
   tort.sel = id;
@@ -512,16 +530,26 @@ function showTort(id, scroll) {
   h += `</table><p class="muted small">도구를 누르면 그 도구가 잘 듣는 포로 순으로 목록을 정렬해요. '기본'은 처음부터 쓸 수 있는 도구예요.</p>`;
   if (HE[p.id]) h += `<h3>용사 정보</h3><div class="mat-list">${heroChip(p.id)}</div>`;
   if (p.fallen && MO[p.fallen]) h += `<h3>타락하면</h3><div class="mat-list">${monChip(p.fallen)}</div>`;
-  $("#tort-detail").innerHTML = h;
+  const el = panel || $("#tort-detail");
+  el.innerHTML = h;
   document.querySelectorAll("#tort-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.pr) === id));
   history.replaceState(null, "", "#t=" + id);
-  scrollDetail("#tort-detail", scroll);
+  scrollDetail(el, scroll);
 }
 function setTortTool(k) {
   tort.tool = k;
   $("#tort-tool").value = k;
   renderTortList();
   if (tort.sel) showTort(tort.sel);
+}
+function tortDetailClick(e) {
+  const t = e.target.closest("[data-tool]");
+  if (t) {
+    setTortTool(tort.tool === t.dataset.tool ? "" : t.dataset.tool);
+    if (inBook()) showTort(tort.sel, false, $("#book-detail"));
+    return;
+  }
+  followRef(e);
 }
 function initTort(data) {
   TORT = data;
@@ -532,11 +560,7 @@ function initTort(data) {
   $("#tort-tool").innerHTML = `<option value="">선택 안 함</option>` + TORT.tools.map((t) => `<option value="${t.key}">${esc(t.name)}${t.basic ? " (기본)" : ""}</option>`).join("");
   $("#tort-tool").addEventListener("change", (e) => setTortTool(e.target.value));
   $("#tort-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showTort(Number(c.dataset.pr), true); });
-  $("#tort-detail").addEventListener("click", (e) => {
-    const t = e.target.closest("[data-tool]");
-    if (t) { setTortTool(tort.tool === t.dataset.tool ? "" : t.dataset.tool); return; }
-    followRef(e);
-  });
+  $("#tort-detail").addEventListener("click", tortDetailClick);
   renderTortList();
 }
 
@@ -593,7 +617,7 @@ function nodeHtml(ev, key, seen, depth) {
   }).join("") + "</ol>";
   return h;
 }
-function showEvent(key, scroll) {
+function showEvent(key, scroll, panel) {
   const ev = EV[key];
   if (!ev) return;
   evs.sel = key;
@@ -602,21 +626,21 @@ function showEvent(key, scroll) {
   if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
   h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
   h += `<h3>진행</h3>${nodeHtml(ev, key, new Set(), 0)}`;
-  $("#ev-detail").innerHTML = h;
+  const el = panel || $("#ev-detail");
+  el.innerHTML = h;
   document.querySelectorAll("#ev-list .ev-row").forEach((r) => r.classList.toggle("active", r.dataset.ev === key));
   history.replaceState(null, "", "#e=" + key);
-  scrollDetail("#ev-detail", scroll);
+  scrollDetail(el, scroll);
+}
+function evDetailClick(e) {
+  if (followRef(e)) return; // 장(chapter) 버튼도 data-ev
+  followFacility(e);
 }
 function initEv() {
   $("#ev-search").addEventListener("input", (e) => { evs.q = e.target.value.trim(); renderEvList(); });
   typeChips($("#ev-flags"), (t) => { evs.flag = t; renderEvList(); }, EV_FLAGS);
   $("#ev-list").addEventListener("click", (e) => { const r = e.target.closest(".ev-row"); if (r) showEvent(r.dataset.ev, true); });
-  $("#ev-detail").addEventListener("click", (e) => {
-    const c = e.target.closest(".ev-chapters [data-ev]");
-    if (c) return showEvent(c.dataset.ev);
-    if (followRef(e)) return;
-    followFacility(e);
-  });
+  $("#ev-detail").addEventListener("click", evDetailClick);
   renderEvList();
 }
 
@@ -631,6 +655,92 @@ function indexUnits(monData, events) {
     for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
     evSearch[e.key] = all.map(plain).join("|").replace(/\s+/g, "").toLowerCase();
   }
+}
+
+/* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
+const SHOW = { dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent };
+const CLICK = { dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick };
+const book = { q: "", sel: null }; // sel = {kind, id}
+const BOOK_CAP = 24;
+const BOOK_CATS = [
+  { kind: "dex", name: "시설", icon: () => "img/rooms/eBallista.png", n: () => `${FAC.filter((f) => f.showDic).length}개`,
+    search: (q) => FAC.filter((f) => matches(f, q)).sort((a, b) => b.showDic - a.showDic || byGradeName(a, b)),
+    input: "#dex-search", set: (q) => { dex.q = q; renderDex(); } },
+  { kind: "mon", name: "몬스터", icon: () => (MO[1] || MONS[0]).icon, n: () => `${MONS.filter((m) => m.showDic).length}마리`,
+    search: (q) => MONS.filter((m) => monMatches(m, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || b.showDic - a.showDic || byGradeName(a, b)),
+    input: "#mon-search", set: (q) => { mon.q = q; renderMonList(); } },
+  { kind: "hero", name: "용사", icon: () => (HE[10204] || HEROES[0]).icon, n: () => `${HEROES.length}명`,
+    search: (q) => HEROES.filter((h) => monMatches(h, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || a.order - b.order),
+    input: "#hero-search", set: (q) => { hero.q = q; renderHeroList(); } },
+  { kind: "tort", name: "고문 상성", icon: () => "img/rooms/ePrison.png", n: () => `${TORT.prisoners.length}명`,
+    search: (q) => TORT.prisoners.filter((p) => matches(p, q)),
+    input: "#tort-search", set: (q) => { tort.q = q; renderTortList(); } },
+  { kind: "ev", name: "이벤트", icon: () => "img/rooms/eLibrary.png", n: () => `${EVENTS.length}개`,
+    search: (q) => EVENTS.filter((e) => evMatches(e, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
+    input: "#ev-search", set: (q) => { evs.q = q; renderEvList(); } },
+];
+const BOOK_CAT = Object.fromEntries(BOOK_CATS.map((c) => [c.kind, c]));
+
+function bookCard(kind, x) {
+  const on = book.sel && book.sel.kind === kind && String(book.sel.id) === String(x.key ?? x.id) ? " active" : "";
+  if (kind === "ev") {
+    return `<div class="ev-row${on}" data-kind="ev" data-id="${x.key}"><span class="ev-nm">${esc(x.name)}</span><span class="badges">${flagBadges(x)}</span></div>`;
+  }
+  const card = (id, icon, name, gr, sub, cls = "") => `<div class="card${cls}${on}" data-kind="${kind}" data-id="${id}" title="${esc(name)}">
+      <span class="gr">${gr}</span><img src="${icon}" alt="" loading="lazy"><div class="nm">${esc(name)}</div>${sub ? `<div class="kws">${esc(sub)}</div>` : ""}</div>`;
+  if (kind === "dex") return card(x.key, x.icon, x.name, `${x.grade}등급`, x.type);
+  if (kind === "mon") return card(x.id, x.icon, x.name, `${x.grade}등급`, x.kind, " mcard");
+  if (kind === "hero") return card(x.id, x.icon, x.name, `${x.grade}등급`, `${x.kind} · ${heroCardSub(x)}`, " mcard");
+  return card(x.id, tortIcon(x), x.name, `${tortGrade(x)}등급`, "고문 상성", " mcard");
+}
+function renderBook() {
+  $("#book-cats").innerHTML = BOOK_CATS.map((c) => `<button type="button" class="book-cat" data-go="${c.kind}">
+      <img src="${c.icon()}" alt=""><b>${c.name}</b><span>${c.n()}</span></button>`).join("");
+  const q = book.q;
+  $("#book-main").hidden = !q;
+  if (!q) return;
+  let total = 0;
+  $("#book-results").innerHTML = BOOK_CATS.map((c) => {
+    const hits = c.search(q);
+    total += hits.length;
+    if (!hits.length) return "";
+    const grid = c.kind === "ev" ? "ev-list" : c.kind === "dex" ? "grid" : "grid mon-grid";
+    const more = hits.length > BOOK_CAP ? `<button type="button" class="book-more" data-go="${c.kind}" data-q="${esc(q)}">${c.name}에서 ${hits.length}개 모두 보기 ›</button>` : "";
+    return `<div class="book-group"><h3>${c.name} <span class="muted small">${hits.length}</span></h3>
+      <div class="${grid}">${hits.slice(0, BOOK_CAP).map((x) => bookCard(c.kind, x)).join("")}</div>${more}</div>`;
+  }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+  $("#book-count").textContent = total ? `${total}건` : "";
+}
+function bookShow(kind, id) {
+  book.sel = { kind, id };
+  SHOW[kind](id, true, $("#book-detail"));
+  document.querySelectorAll("#book-results [data-kind]").forEach((c) =>
+    c.classList.toggle("active", c.dataset.kind === kind && c.dataset.id === String(id)));
+}
+/* 분류 화면으로: q 가 있으면 그 분류의 검색창에 넣어서 */
+function goCat(kind, q) {
+  const c = BOOK_CAT[kind];
+  if (q != null) { $(c.input).value = q; c.set(q); }
+  showTab(kind);
+  window.scrollTo(0, 0);
+}
+function initBook() {
+  $("#book-search").addEventListener("input", (e) => { book.q = e.target.value.trim(); renderBook(); });
+  $("#book-results").addEventListener("click", (e) => {
+    const c = e.target.closest("[data-kind]");
+    if (!c) return;
+    const kind = c.dataset.kind;
+    bookShow(kind, ["mon", "hero", "tort"].includes(kind) ? Number(c.dataset.id) : c.dataset.id);
+  });
+  $("#book-detail").addEventListener("click", (e) => { if (book.sel) CLICK[book.sel.kind](e); });
+  // 분류 그리드, "모두 보기", 각 분류 화면의 "‹ 도감"
+  document.addEventListener("click", (e) => {
+    const g = e.target.closest("[data-go]");
+    if (!g) return;
+    if (g.dataset.go === "book") { showTab("book"); window.scrollTo(0, 0); return; }
+    goCat(g.dataset.go, g.dataset.q);
+  });
+  renderBook();
 }
 
 /* ================= 배치 시뮬레이터 ================= */
@@ -1042,8 +1152,7 @@ function renderInventory() {
   el.innerHTML = h;
 }
 function updateInvCtl() {
-  const el = $("#dex-inv");
-  if (el && dex.sel) el.innerHTML = `보관 ${stepper(dex.sel)}`;
+  if (dex.sel) document.querySelectorAll(".dex-inv").forEach((el) => { el.innerHTML = `보관 ${stepper(dex.sel)}`; });
 }
 function renderMaterials() {
   const { groups } = materialTotals();
@@ -1405,6 +1514,7 @@ function initSim() {
   initHero(heroes);
   initTort(torture);
   initEv();
+  initBook();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }

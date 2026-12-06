@@ -5,24 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=9a256803ad">
+<link rel="stylesheet" href="style.css?v=99d2d923b3">
 </head>
 <body>
 <header class="top">
   <h1>던전메이커 헬퍼 <small>비공식</small></h1>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="sim" aria-selected="true">배치 시뮬레이터</button>
-    <button role="tab" data-tab="dex" aria-selected="false">시설 도감</button>
-    <button role="tab" data-tab="mon" aria-selected="false">몬스터 도감</button>
-    <button role="tab" data-tab="hero" aria-selected="false">용사 도감</button>
-    <button role="tab" data-tab="tort" aria-selected="false">고문 상성</button>
-    <button role="tab" data-tab="ev" aria-selected="false">이벤트</button>
+    <button role="tab" data-tab="book" aria-selected="false">도감</button>
   </nav>
 </header>
 
 <main>
+  <!-- ================= 도감 첫 화면: 분류 + 통합 검색 ================= -->
+  <section id="tab-book" class="tab" hidden>
+    <div class="filters">
+      <input id="book-search" type="search" placeholder="도감 전체 검색 (예: 창기사, 발리스타, 화상)">
+      <span class="count" id="book-count"></span>
+    </div>
+    <div class="book-cats" id="book-cats"></div>
+    <div class="dex-layout" id="book-main" hidden>
+      <div id="book-results"></div>
+      <aside class="detail" id="book-detail"><p class="muted">검색 결과를 누르면 자세한 정보가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
   <!-- ================= 시설 도감 ================= -->
   <section id="tab-dex" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>시설</b></div>
     <div class="filters">
       <input id="dex-search" type="search" placeholder="시설 이름 검색 (예: 발리스타, 화살)">
       <div class="chips" id="dex-types"></div>
@@ -42,6 +52,7 @@
 
   <!-- ================= 몬스터 도감 ================= -->
   <section id="tab-mon" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>몬스터</b></div>
     <div class="filters">
       <input id="mon-search" type="search" placeholder="몬스터 이름·스킬 검색 (예: 슬라임, 화상)">
       <div class="chips" id="mon-kinds"></div>
@@ -57,6 +68,7 @@
 
   <!-- ================= 용사 도감 ================= -->
   <section id="tab-hero" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>용사</b></div>
     <div class="filters">
       <input id="hero-search" type="search" placeholder="용사 이름·스킬 검색 (예: 성기사, 부활)">
       <div class="chips" id="hero-kinds"></div>
@@ -73,6 +85,7 @@
 
   <!-- ================= 고문 상성 ================= -->
   <section id="tab-tort" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>고문 상성</b></div>
     <div class="filters">
       <input id="tort-search" type="search" placeholder="포로 이름 검색 (예: 마법사, 성기사)">
       <div class="chips" id="tort-kinds"></div>
@@ -88,6 +101,7 @@
 
   <!-- ================= 이벤트 ================= -->
   <section id="tab-ev" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>이벤트</b></div>
     <div class="filters">
       <input id="ev-search" type="search" placeholder="이벤트·보상 검색 (예: 계약, 테티스, 유물)">
       <div class="chips" id="ev-flags"></div>
@@ -160,6 +174,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=8b29a72953"></script>
+<script src="app.js?v=960163614a"></script>
 </body>
 </html>
