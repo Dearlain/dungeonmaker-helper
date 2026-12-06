@@ -314,6 +314,30 @@ def build(WORK, SITE, facility_keys):
             "skins": skins,
         })
 
+    # ---------------- 상태이상·버프 사전 (Buff + BUFDSC) ----------------
+    # 로그라이크 전용 변형(…Rog, 용암 피부)은 로그라이크 모드에서 따로 다룬다.
+    # 쓰는 곳(시설·몬스터·유물·권능…)은 app.js 가 설명문 속 〔이름〕 표시를 찾아서 모은다.
+    b_src = os.path.join(WORK, "sprites", "buffs")
+    b_dst = os.path.join(SITE, "img", "buffs")
+    os.makedirs(b_dst, exist_ok=True)
+    bufdsc_ko = ko("BUFDSC")
+    brows = [r for r in T("Buff")["Sheet1"] if not r["ID"].endswith("Rog") and r["ID"] != "eLavaSkin"]
+    anti_of = {r["AntiBuff"]: r["ID"] for r in brows if r["AntiBuff"] not in ("-", "")}
+    buffs = []
+    for r in brows:
+        icon = None
+        png = os.path.join(b_src, r["Icon"] + ".png")
+        if os.path.exists(png):
+            icon = "img/buffs/%s.png" % r["Icon"]
+            shutil.copyfile(png, os.path.join(SITE, icon))
+        desc = re.sub(r"\[([A-Z0-9_]+)\]", lambda m: tok_common(m.group(1), r["V1"], r["V2"]) or "{" + m.group(1) + "}",
+                      clean(bufdsc_ko.get(r["Desc"], "")))
+        buffs.append({"key": r["ID"], "name": buff_by_key.get(r["ID"], r["ID"]),
+                      "kind": "내성" if r["Anti"] else "이로운 효과" if r["Buff"] else "해로운 효과",
+                      "desc": desc, "icon": icon,
+                      "anti": r["AntiBuff"] if r["AntiBuff"] not in ("-", "") else None,  # 이 효과가 소모될 때 쌓이는 내성
+                      "of": anti_of.get(r["ID"])})  # 내성이면, 그 내성이 막는 효과
+
     # ---------------- events ----------------
     ev_rows = T("Event")["Sheet1"]
     ev_text, ev_name, cmd_ko = ko("EVENT"), ko("EVENTNAME"), ko("COMMAND")
@@ -682,6 +706,7 @@ def build(WORK, SITE, facility_keys):
     json.dump(heroes, open(os.path.join(data, "heroes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(relics, open(os.path.join(data, "relics.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(mawangs, open(os.path.join(data, "mawangs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(buffs, open(os.path.join(data, "buffs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -691,6 +716,9 @@ def build(WORK, SITE, facility_keys):
           "unrendered:", sorted({t for r in relics for t in re.findall(r"\{([A-Z0-9_]+)\}", r["desc"])}))
     print("mawangs:", len(mawangs), "unrendered:", sorted({t for m in mawangs for x in m["powers"] + m["traits"] + [b for t in m["beyond"] for b in t]
                                                           for t in re.findall(r"\{([A-Z0-9_]+)\}|\?", x["desc"])}))
+    print("buffs:", len(buffs), "with icon:", sum(1 for b in buffs if b["icon"]),
+          "unrendered:", sorted({t for b in buffs for t in re.findall(r"\{([A-Z0-9_]+)\}", b["desc"])}),
+          "dup names:", sorted({b["name"] for b in buffs if [x["name"] for x in buffs].count(b["name"]) > 1}))
     print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
     print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

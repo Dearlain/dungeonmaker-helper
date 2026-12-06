@@ -1,0 +1,767 @@
+[
+ {
+  "key": "eAttack",
+  "name": "공격력",
+  "kind": "이로운 효과",
+  "desc": "이 수치만큼 적에게 입히는 피해가 증가합니다.",
+  "icon": "img/buffs/B_ATTACK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDefence",
+  "name": "방어력",
+  "kind": "이로운 효과",
+  "desc": "이 수치만큼 적에게 받는 피해가 감소합니다.",
+  "icon": "img/buffs/B_DEFENCE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHP",
+  "name": "생명력",
+  "kind": "이로운 효과",
+  "desc": "생명력이 증가합니다.",
+  "icon": "img/buffs/B_HP.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eArmor",
+  "name": "갑옷",
+  "kind": "이로운 효과",
+  "desc": "적에게 피해를 입을 때, 이 수치만큼 받는 피해를 감소시킵니다. 피해를 감소 시킨 만큼 수치가 감소하고 같은 수치만큼 〔갑옷 파편〕를 획득합니다.",
+  "icon": "img/buffs/B_ARMOR.png",
+  "anti": "eAntiArmor",
+  "of": null
+ },
+ {
+  "key": "eRage",
+  "name": "격노",
+  "kind": "이로운 효과",
+  "desc": "적에게 피해를 입힐 때, 격노 수치만큼 추가 피해를 입힙니다.  발동 될 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_RAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBurn",
+  "name": "화상",
+  "kind": "해로운 효과",
+  "desc": "다음 생명력의 회복을 수치만큼 무효화합니다. 무효화한만큼 수치가 감소하며, 〔재생〕이 있을 경우 서로 상쇄됩니다.",
+  "icon": "img/buffs/B_BURN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBerserk",
+  "name": "광분",
+  "kind": "이로운 효과",
+  "desc": "〔광분〕 1 당 적에게 입히는 피해가 2%, 자신이 받는 피해가 1% 증가합니다.",
+  "icon": "img/buffs/B_BERSERK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eVamp",
+  "name": "흡혈",
+  "kind": "이로운 효과",
+  "desc": "적을 공격하면 흡혈 수치만큼 추가 피해를 입히고 자신은 같은 수치만큼 생명력을 회복합니다. 공격 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_VAMP.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHaste",
+  "name": "가속",
+  "kind": "이로운 효과",
+  "desc": "행동 속도가 50% 증가하며, 보유한 〔가속〕에 따라 효과가 증가합니다. 행동 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_HASTE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSlow",
+  "name": "둔화",
+  "kind": "해로운 효과",
+  "desc": "행동 속도가 50% 감소하며, 보유한 〔둔화〕에 따라 효과가 증가합니다. 행동 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_SLOW.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFocus",
+  "name": "집중",
+  "kind": "이로운 효과",
+  "desc": "다음 공격이 50%의 추가 피해를 입히며, 보유한 〔집중〕에 따라 효과가 증가합니다. 행동 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_FOCUS.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eConfuse",
+  "name": "혼란",
+  "kind": "해로운 효과",
+  "desc": "다음 행동이 무작위 대상을 향해 실행됩니다. 행동 할 때 마다 수치가 1 감소하고 〔혼란 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_CONFUSE.png",
+  "anti": "eAntiConfuse",
+  "of": null
+ },
+ {
+  "key": "eStun",
+  "name": "기절",
+  "kind": "해로운 효과",
+  "desc": "다음 행동 기회를 상실합니다. 행동 기회를 상실 할 때 마다 수치가 1 감소하고 〔기절 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_STUN.png",
+  "anti": "eAntiStun",
+  "of": null
+ },
+ {
+  "key": "eVulnerable",
+  "name": "취약",
+  "kind": "해로운 효과",
+  "desc": "받는 피해가 50% 증가하며, 보유한 〔취약〕 수치에 따라 효과가 증가합니다. 피해를 입으면 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_VULNERABLE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBlock",
+  "name": "방어",
+  "kind": "이로운 효과",
+  "desc": "받는 피해가 50% 감소하며, 보유한 〔방어〕 수치에 따라 효과가 증가합니다. 피해를 입으면 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_BLOCK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eWeak",
+  "name": "쇠약",
+  "kind": "해로운 효과",
+  "desc": "공격력이 50% 감소하며, 보유한 〔쇠약〕 수치에 따라 효과가 증가합니다. 행동 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_WEAK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFeeble",
+  "name": "허약",
+  "kind": "해로운 효과",
+  "desc": "다음 자신이 받는 공격은 방어력을 무시하고 받은 피해량의 50%만큼 〔재생〕과 〔쾌락〕을 감소시킵니다. 보유한 〔허약〕 수치에 따라 효과가 증가합니다. 피해를 받으면 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_FEEBLE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eShield",
+  "name": "보호막",
+  "kind": "이로운 효과",
+  "desc": "자신이 받는 피해를 무효화합니다. 피해를 무효화 할 때 마다 수치가 1씩 감소하며, 〔방심〕를 1 획득합니다.",
+  "icon": "img/buffs/B_SHIELD.png",
+  "anti": "eAntiShield",
+  "of": null
+ },
+ {
+  "key": "eEvade",
+  "name": "회피",
+  "kind": "이로운 효과",
+  "desc": "다음 1회의 공격을 회피합니다. 공격을 회피 할 때 마다 수치가 1씩 감소하며, 〔회피 내성〕를 1 획득합니다.",
+  "icon": "img/buffs/B_EVADE.png",
+  "anti": "eAntiEvade",
+  "of": null
+ },
+ {
+  "key": "eRegen",
+  "name": "재생",
+  "kind": "이로운 효과",
+  "desc": "행동을 시작할 때, 재생 수치만큼 생명력을 회복합니다. 발동 될 때 마다 수치가 절반으로 감소합니다. 〔화상〕과 상쇄됩니다.",
+  "icon": "img/buffs/B_REGEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eShock",
+  "name": "감전",
+  "kind": "해로운 효과",
+  "desc": "피해를 입을 때, 감전 수치만큼 추가 피해를 입습니다. 발동 될 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_SHOCK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePoison",
+  "name": "중독",
+  "kind": "해로운 효과",
+  "desc": "행동을 시작할 때, 수치만큼 피해를 입고 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_POISON.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eImmune",
+  "name": "면역",
+  "kind": "이로운 효과",
+  "desc": "다음 자신이 받는 해로운 효과를 무효화합니다. 해로운 효과를 무효화 할 때 마다 수치가 1씩 감소하며 〔면역 내성〕을 1 획득합니다. 〔저주〕와 상쇄됩니다.",
+  "icon": "img/buffs/B_IMMUNE.png",
+  "anti": "eAntiImmune",
+  "of": null
+ },
+ {
+  "key": "eFear",
+  "name": "공포",
+  "kind": "해로운 효과",
+  "desc": "스킬을 사용 할 수 없게 됩니다. 행동 할 때 마다 수치가 1씩 감소하며 〔공포 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_FEAR.png",
+  "anti": "eAntiFear",
+  "of": null
+ },
+ {
+  "key": "eEntangle",
+  "name": "속박",
+  "kind": "해로운 효과",
+  "desc": "일반 공격을 할 수 없게 됩니다. 행동 할 때 마다 수치가 1씩 감소하며 〔속박 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_ENTANGLE.png",
+  "anti": "eAntiEntangle",
+  "of": null
+ },
+ {
+  "key": "eCorpsebomb",
+  "name": "시체폭발",
+  "kind": "해로운 효과",
+  "desc": "시체폭발이 부여된 상태로 죽었을 때, 시체 폭발의 수치만큼 주변 동료들에게 피해를 입힙니다.",
+  "icon": "img/buffs/B_CORPSEBOMB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCharm",
+  "name": "매혹",
+  "kind": "해로운 효과",
+  "desc": "다음 행동은 같은 편을 공격하게 됩니다. 행동 할 때 마다 수치가 1씩 감소하며 〔매혹 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_CHARM.png",
+  "anti": "eAntiCharm",
+  "of": null
+ },
+ {
+  "key": "eTrapevade",
+  "name": "함정 회피",
+  "kind": "이로운 효과",
+  "desc": "함정에 빠지지 않습니다.",
+  "icon": "img/buffs/B_TRAPEVADE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eTaunt",
+  "name": "도발",
+  "kind": "이로운 효과",
+  "desc": "적들의 공격 대상으로 지정됩니다.",
+  "icon": "img/buffs/B_TAUNT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBlind",
+  "name": "실명",
+  "kind": "해로운 효과",
+  "desc": "다음 공격은 반드시 빗나갑니다. 행동 할 때 마다 수치가 1씩 감소하며 〔실명 내성〕을 1 획득합니다.",
+  "icon": "img/buffs/B_BLIND.png",
+  "anti": "eAntiBlind",
+  "of": null
+ },
+ {
+  "key": "eThorns",
+  "name": "가시",
+  "kind": "이로운 효과",
+  "desc": "피해를 입힌 적에게 가시 수치만큼 피해를 입힙니다. 발동 될 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_THORNS.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDispel",
+  "name": "정화",
+  "kind": "이로운 효과",
+  "desc": "모든 해로운 상태를 제거합니다.",
+  "icon": "img/buffs/B_DISPEL.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHardSkin",
+  "name": "껍질",
+  "kind": "이로운 효과",
+  "desc": "껍질 수치보다 큰 피해를 입으면, 껍질 수치만큼 피해를 감소시킵니다.",
+  "icon": "img/buffs/B_HARDSKIN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eUndead",
+  "name": "불사",
+  "kind": "이로운 효과",
+  "desc": "죽음에 이르는 피해를 받으면 1의 생명력을 가진채 살아남습니다. 이 효과가 발동 할 때 마다 수치가 1 감소하며, 〔재생된 육체〕를 1 획득합니다.",
+  "icon": "img/buffs/B_UNDEAD.png",
+  "anti": "eAntiUndead",
+  "of": null
+ },
+ {
+  "key": "eAbsorb",
+  "name": "흡수",
+  "kind": "이로운 효과",
+  "desc": "최대 생명력의 10%를 초과하는 피해를 받으면, 최대 생명력의 10%만 생명력이 감소합니다. 효과가 발동 될 때 마다 흡수 수치가 1 감소합니다.",
+  "icon": "img/buffs/B_ABSORB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDaze",
+  "name": "멍해짐",
+  "kind": "해로운 효과",
+  "desc": "함정으로 부터 받는 피해가 100% 증가합니다. 함정으로부터 피해를 받을 때 마다 멍해짐 수치가 1 감소합니다.",
+  "icon": "img/buffs/B_DAZE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSeed",
+  "name": "씨앗",
+  "kind": "이로운 효과",
+  "desc": "자연의 힘이 담긴 씨앗입니다. 권능에 의해 소비됩니다.",
+  "icon": "img/buffs/B_SEED.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHide",
+  "name": "은신",
+  "kind": "이로운 효과",
+  "desc": "용사가 전투방에 진입하지 않고 다음 방으로 이동합니다.",
+  "icon": "img/buffs/B_HIDE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCurse",
+  "name": "저주",
+  "kind": "해로운 효과",
+  "desc": "다음 자신이 받을 이로운 효과를 1회 무효화합니다. 이로운 효과를 무효화 할 때 마다 수치가 1씩 감소하며 〔저주 내성〕을 1 획득합니다. 〔면역〕과 상쇄됩니다.",
+  "icon": "img/buffs/B_CURSE.png",
+  "anti": "eAntiCurse",
+  "of": null
+ },
+ {
+  "key": "eRecharge",
+  "name": "충전",
+  "kind": "해로운 효과",
+  "desc": "피해를 받았을 때 감전 수치가 감소되는 것을 1회 방지합니다.",
+  "icon": "img/buffs/B_RECHARGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eObey",
+  "name": "복종",
+  "kind": "해로운 효과",
+  "desc": "받는 피해가 〔복종〕 1당 15% 증가합니다. 적에게 피해를 받을 때 마다 수치가 1씩 감소하며, 피해를 입힌 적은 자신의 공격력만큼 〔쾌락〕을 획득합니다.",
+  "icon": "img/buffs/B_OBEY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBetray",
+  "name": "배신",
+  "kind": "해로운 효과",
+  "desc": "아군을 향한 다음 공격이 두배의 피해를 입힙니다. 아군에게 피해를 입힐 때 마다 수치가 1씩 감소합니다.",
+  "icon": "img/buffs/B_BETRAY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFrostbite",
+  "name": "동상",
+  "kind": "해로운 효과",
+  "desc": "받는 피해가 보유한 〔둔화〕 1당 5% 증가하며, 보유한 〔멍해짐〕 수치에 따라 효과가 증가합니다. 피해를 받을 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_FROSTBITE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eElastic",
+  "name": "탄력",
+  "kind": "이로운 효과",
+  "desc": "다음 자신이 받는 피해를 최대 생명력의 10%까지 무효화합니다. 피해를 받을 때 마다 수치가 감소합니다. 〔흡수〕보다 먼저 발동됩니다.",
+  "icon": "img/buffs/B_ELASTIC.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eMirror",
+  "name": "거울",
+  "kind": "이로운 효과",
+  "desc": "다음 자신을 공격하려는 적이 스스로를 공격하도록 만듭니다. 효과가 발휘 될 때 마다 수치가 1 감소하고 〔거울 파편〕를 1 획득합니다.",
+  "icon": "img/buffs/B_MIRROR.png",
+  "anti": "eAntiMirror",
+  "of": null
+ },
+ {
+  "key": "eUnforgiving",
+  "name": "비정",
+  "kind": "이로운 효과",
+  "desc": "적을 공격한 뒤 격노 수치가 감소되는 것을 1회 방지합니다.",
+  "icon": "img/buffs/B_UNFORGIVING.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBloodlust",
+  "name": "피의 욕망",
+  "kind": "이로운 효과",
+  "desc": "〔흡혈〕을 보유중이면 행동 속도와 공격력이 10% 증가하며, 보유한 〔피의 욕망〕 수치에 따라 효과가 증가합니다. 행동 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_BLOODLUST.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHate",
+  "name": "증오",
+  "kind": "이로운 효과",
+  "desc": "적에게 입히는 피해가 수치당 1% 증가합니다. 어떠한 효과로도 감소되거나 제거되지 않습니다.",
+  "icon": "img/buffs/B_HATE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCorrupt",
+  "name": "타락",
+  "kind": "해로운 효과",
+  "desc": "받는 피해가 수치당 1% 증가합니다. 어떠한 효과로도 감소되거나 제거되지 않습니다.",
+  "icon": "img/buffs/B_CORRUPT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eLivingBomb",
+  "name": "살아있는 폭탄",
+  "kind": "해로운 효과",
+  "desc": "다음 자신이 피해를 받으면 폭발을 일으켜 현재 〔화상〕 수치만큼 인근 지역의 아군들에게 피해를 입힙니다.",
+  "icon": "img/buffs/B_LIVINGBOMB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eRebound",
+  "name": "반동",
+  "kind": "이로운 효과",
+  "desc": "다음 자신이 피해를 받으면 생명력의 10% 만큼 〔격노〕를 획득하며, 보유한 〔반동〕 수치에 따라 효과가 증가합니다. 피해를 받을 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_REBOUND.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eImmortalRage",
+  "name": "불사의 분노",
+  "kind": "이로운 효과",
+  "desc": "다음 공격은 보유한 〔불사〕 수치 1당 5%의 추가 피해를 입히고 보유한 〔불사의 분노〕 수치에 따라 효과가 증가합니다. 공격 할 때 마다 수치가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_IMMORTALRAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eLeakage",
+  "name": "누전",
+  "kind": "해로운 효과",
+  "desc": "사망 시 〔누전〕 1당 보유한 〔감전〕의 10%만큼 인접한 지역의 적들에게 피해를 입힙니다.",
+  "icon": "img/buffs/B_LEAKAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eStiff",
+  "name": "경직",
+  "kind": "해로운 효과",
+  "desc": "〔경직〕 1당 1초간 아무런 행동도 할 수 없습니다. 〔경직〕가 부여 될 때 마다 〔경직 내성〕을 획득합니다.",
+  "icon": "img/buffs/B_STIFF.png",
+  "anti": "eAntiStiff",
+  "of": null
+ },
+ {
+  "key": "eSwift",
+  "name": "신속",
+  "kind": "이로운 효과",
+  "desc": "행동 속도가 1% 증가합니다.",
+  "icon": "img/buffs/B_SWIFT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eOverweight",
+  "name": "과중",
+  "kind": "해로운 효과",
+  "desc": "행동 지연 시간이 1% 증가합니다.",
+  "icon": "img/buffs/B_OVERWEIGHT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePeace",
+  "name": "평화",
+  "kind": "해로운 효과",
+  "desc": "다음 행동까지 공격력이 1로 고정됩니다.",
+  "icon": "img/buffs/B_PEACE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCoagulate",
+  "name": "응고",
+  "kind": "해로운 효과",
+  "desc": "〔중독〕 수치가 감소되는 것을 1회 방지합니다.",
+  "icon": "img/buffs/B_COAGULATE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSpore",
+  "name": "포자",
+  "kind": "해로운 효과",
+  "desc": "사망 시 〔포자〕 1당 보유한 〔중독〕의 10%만큼 인접한 지역의 적들에게 피해를 입힙니다.",
+  "icon": "img/buffs/B_SPORE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFatigue",
+  "name": "피로도",
+  "kind": "해로운 효과",
+  "desc": "행동 지연 시간이 1% 증가합니다. 어떠한 효과로도 감소되거나 제거되지 않습니다.",
+  "icon": "img/buffs/B_FATIGUE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eIllusion",
+  "name": "환영",
+  "kind": "이로운 효과",
+  "desc": "다음 광역 공격의 타겟이 되지 않습니다.",
+  "icon": "img/buffs/B_ILLUSION.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eWeb",
+  "name": "거미줄",
+  "kind": "해로운 효과",
+  "desc": "〔거미줄〕 1당 10%의 추가 피해를 받습니다. 〔거미줄〕이 10이상 중첩되면, 〔거미줄〕이 모두 제거되고 〔경직〕을 1 획득합니다.",
+  "icon": "img/buffs/B_WEB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eForceofnature",
+  "name": "자연의 힘",
+  "kind": "이로운 효과",
+  "desc": "다음 적에게 피해를 입힐 때, 자신에게 부여된 〔재생〕만큼 추가 피해를 입힙니다.",
+  "icon": "img/buffs/B_FORCEOFNATURE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eEcstacy",
+  "name": "황홀",
+  "kind": "이로운 효과",
+  "desc": "〔쾌락〕 수치가 감소되는 것을 1회 방지합니다.",
+  "icon": "img/buffs/B_ECSTACY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePleasure",
+  "name": "쾌락",
+  "kind": "이로운 효과",
+  "desc": "적 공격 시 〔격노〕로, 피해를 받으면 〔재생〕으로 전환됩니다. 전환 된 후에는 절반의 〔쾌락〕이 남습니다.",
+  "icon": "img/buffs/B_PLEASURE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eGrudge",
+  "name": "원한",
+  "kind": "이로운 효과",
+  "desc": "다음 공격의 피해량이 〔원한〕 1당 15% 증가합니다. 적을 공격 할 때 마다 수치가 1씩 감소하지만 자신의 공격력만큼 〔쾌락〕을 획득합니다.",
+  "icon": "img/buffs/B_GRUDGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eRevenge",
+  "name": "복수",
+  "kind": "이로운 효과",
+  "desc": "자신이 피해를 받을 때, 피해를 1회 무효화하고 자신의 공격력만큼 〔가시〕를 획득합니다.",
+  "icon": "img/buffs/B_REVENGE.png",
+  "anti": "eAntiRevenge",
+  "of": null
+ },
+ {
+  "key": "eBroken",
+  "name": "고장",
+  "kind": "해로운 효과",
+  "desc": "다음 시설의 발동을 1회 무효화합니다.",
+  "icon": "img/buffs/B_BROKEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eAntiArmor",
+  "name": "갑옷 파편",
+  "kind": "내성",
+  "desc": "보유한 〔갑옷 파편〕이 최대 생명력에 비례해서 〔갑옷〕의 소모량을 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIARMOR.png",
+  "anti": null,
+  "of": "eArmor"
+ },
+ {
+  "key": "eAntiFear",
+  "name": "공포 내성",
+  "kind": "내성",
+  "desc": "보유한 〔공포 내성〕 수치에 따라 〔공포〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIFEAR.png",
+  "anti": null,
+  "of": "eFear"
+ },
+ {
+  "key": "eAntiConfuse",
+  "name": "혼란 내성",
+  "kind": "내성",
+  "desc": "보유한 〔혼란 내성〕 수치에 따라 〔혼란〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTICONFUSE.png",
+  "anti": null,
+  "of": "eConfuse"
+ },
+ {
+  "key": "eAntiStun",
+  "name": "기절 내성",
+  "kind": "내성",
+  "desc": "보유한 〔기절 내성〕 수치에 따라 〔기절〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTISTUN.png",
+  "anti": null,
+  "of": "eStun"
+ },
+ {
+  "key": "eAntiShield",
+  "name": "방심",
+  "kind": "내성",
+  "desc": "보유한 〔방심〕 수치에 따라 〔보호막〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTISHIELD.png",
+  "anti": null,
+  "of": "eShield"
+ },
+ {
+  "key": "eAntiEvade",
+  "name": "회피 내성",
+  "kind": "내성",
+  "desc": "보유한 〔회피 내성〕 수치에 따라 〔회피〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIEVADE.png",
+  "anti": null,
+  "of": "eEvade"
+ },
+ {
+  "key": "eAntiEntangle",
+  "name": "속박 내성",
+  "kind": "내성",
+  "desc": "보유한 〔속박 내성〕 수치에 따라 〔속박〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIENTANGLE.png",
+  "anti": null,
+  "of": "eEntangle"
+ },
+ {
+  "key": "eAntiCharm",
+  "name": "매혹 내성",
+  "kind": "내성",
+  "desc": "보유한 〔매혹 내성〕 수치에 따라 〔매혹〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTICHARM.png",
+  "anti": null,
+  "of": "eCharm"
+ },
+ {
+  "key": "eAntiBlind",
+  "name": "실명 내성",
+  "kind": "내성",
+  "desc": "보유한 〔실명 내성〕 수치에 따라 〔실명〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIBLIND.png",
+  "anti": null,
+  "of": "eBlind"
+ },
+ {
+  "key": "eAntiUndead",
+  "name": "재생된 육체",
+  "kind": "내성",
+  "desc": "보유한 〔재생된 육체〕 수치에 따라 〔불사〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIUNDEAD.png",
+  "anti": null,
+  "of": "eUndead"
+ },
+ {
+  "key": "eAntiMirror",
+  "name": "거울 파편",
+  "kind": "내성",
+  "desc": "보유한 〔거울 파편〕 수치에 따라 〔거울〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIMIRROR.png",
+  "anti": null,
+  "of": "eMirror"
+ },
+ {
+  "key": "eAntiStiff",
+  "name": "경직 내성",
+  "kind": "내성",
+  "desc": "보유한 〔경직 내성〕 수치에 따라 〔경직〕의 지속 시간이 점차 감소합니다.",
+  "icon": "img/buffs/B_ANTISTIFF.png",
+  "anti": null,
+  "of": "eStiff"
+ },
+ {
+  "key": "eAntiRegen",
+  "name": "재생된 피부",
+  "kind": "내성",
+  "desc": "생명력을 회복하면, 회복한 생명력만큼 〔재생된 피부〕을 획득합니다. 보유한 〔재생된 피부〕 수치에 따라 회복량이 점차 감소합니다.",
+  "icon": "img/buffs/B_ANTIREGEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eAntiImmune",
+  "name": "면역 내성",
+  "kind": "내성",
+  "desc": "보유한 〔면역 내성〕 수치에 따라 〔면역〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIIMMUNE.png",
+  "anti": null,
+  "of": "eImmune"
+ },
+ {
+  "key": "eAntiCurse",
+  "name": "저주 내성",
+  "kind": "내성",
+  "desc": "보유한 〔저주 내성〕 수치에 따라 〔저주〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTICURSE.png",
+  "anti": null,
+  "of": "eCurse"
+ },
+ {
+  "key": "eAntiRevenge",
+  "name": "침착",
+  "kind": "내성",
+  "desc": "보유한 〔침착〕 수치에 따라 〔복수〕의 소모량을 점차 증가시킵니다.",
+  "icon": "img/buffs/B_ANTIREVENGE.png",
+  "anti": null,
+  "of": "eRevenge"
+ },
+ {
+  "key": "eDispair",
+  "name": "절망",
+  "kind": "해로운 효과",
+  "desc": "최대 생명력과 획득하는 버프가 절반으로 감소합니다.",
+  "icon": "img/buffs/B_DISPAIR.png",
+  "anti": null,
+  "of": null
+ }
+]

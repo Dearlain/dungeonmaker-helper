@@ -282,7 +282,7 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .linklike { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
 
 /* ---------- 도감 첫 화면 ---------- */
-.book-cats { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin: 4px 0 14px; }
+.book-cats { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; margin: 4px 0 14px; }
 .book-cat { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 4px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; color: inherit; cursor: pointer; }
 .book-cat:hover { border-color: var(--accent); }
 .book-cat img { width: 44px; height: 44px; background: var(--parch); border-radius: 6px; padding: 2px; image-rendering: pixelated; }
@@ -310,3 +310,18 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .mw-traits tr:first-child td { border-top: 0; }
 .mw-tier { margin-bottom: 10px; }
 .mw-tier-n { font-size: 12.5px; color: var(--accent); margin-bottom: 4px; }
+
+/* 상태이상 사전 */
+.detail .buff[data-buff] { cursor: pointer; text-decoration: underline dotted rgba(156, 198, 242, .55); text-underline-offset: 3px; }
+.detail .buff[data-buff]:hover { color: #c4dcf7; }
+.card.buff-card img, .detail .head img.buff-img, .chipf.bchip img { background: #120e0c; image-rendering: pixelated; }
+.card.buff-card img { width: 44px; height: 44px; padding: 6px; }
+.badge.b-good { color: #8fd19e; border-color: #4f7d59; }
+.badge.b-bad { color: #f0a08a; border-color: #8a4d3f; }
+.badge.b-anti { color: #c9b6f0; border-color: #6a5a8f; }
+.kw-list { gap: 6px; }
+@media (max-width: 600px) {
+  #buff-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  #buff-grid .card { padding: 8px 2px 6px; }
+  #buff-grid .card img { width: 40px; height: 40px; padding: 5px; }
+}

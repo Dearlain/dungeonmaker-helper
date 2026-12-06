@@ -90,7 +90,7 @@ function chip(key, n) {
 function renderDesc(text) {
   return esc(text)
     .replace(/\{([A-Z0-9_]+)\}/g, (_, t) => `<span class="tok">(${TOKEN_LABEL[t] || t})</span>`)
-    .replace(/〔([^〕]+)〕/g, '<span class="buff">$1</span>');
+    .replace(/〔([^〕]+)〕/g, (_, n) => (BN[n] ? `<span class="buff" data-buff="${BN[n]}">${n}</span>` : `<span class="buff">${n}</span>`));
 }
 function badges(f) {
   const b = [`<span class="badge t-${f.type}">${f.type}</span>`, `<span class="badge">${f.grade}등급</span>`];
@@ -157,7 +157,8 @@ function syncHash() {
   if (curTab === "book") h = "b=" + encodeURIComponent(book.q) + (book.sel ? `&${book.sel.kind}=${encodeURIComponent(book.sel.id)}` : "");
   else if (curTab !== "sim") {
     const sel = { dex: dex.sel && "f=" + dex.sel, mon: mon.sel && "m=" + mon.sel, hero: hero.sel && "h=" + hero.sel,
-      tort: tort.sel && "t=" + tort.sel, ev: evs.sel && "e=" + evs.sel, relic: rel.sel && "r=" + rel.sel, mw: mwv.sel && "w=" + mwv.sel };
+      tort: tort.sel && "t=" + tort.sel, ev: evs.sel && "e=" + evs.sel, relic: rel.sel && "r=" + rel.sel, mw: mwv.sel && "w=" + mwv.sel,
+      buff: bf.sel && "u=" + bf.sel };
     h = sel[curTab] || "c=" + curTab;
   }
   history.replaceState(null, "", location.pathname + location.search + (h ? "#" + h : ""));
@@ -315,6 +316,8 @@ function followRef(e) {
   if (rl) { openItem("relic", rl.dataset.relic); return true; }
   const w = e.target.closest("[data-mw]");
   if (w) { openItem("mw", Number(w.dataset.mw)); return true; }
+  const bu = e.target.closest("[data-buff]");
+  if (bu) { openItem("buff", bu.dataset.buff); return true; }
   return false;
 }
 function followFacility(e) {
@@ -795,9 +798,98 @@ function initRelic() {
   renderRelicList();
 }
 
+/* ================= 상태이상 사전 ================= */
+/* 쓰는 곳은 시설·스킬·유물·권능 설명 속 〔이름〕 표시를 찾아서 모은다 (로그라이크 전용 변형은 빼 둠) */
+const BUFF_KINDS = ["전체", "이로운 효과", "해로운 효과", "내성"];
+const bf = { q: "", kind: "전체", sel: null };
+let BUFFS = [];
+const BF = {}; // key -> 효과
+const BN = {}; // 이름 -> key (설명 속 〔이름〕을 눌러서 열 때)
+function buffChip(key) {
+  const b = BF[key];
+  return b ? `<span class="chipf bchip" data-buff="${b.key}" title="${esc(b.name)}"><img src="${b.icon}" alt="">${esc(b.name)}</span>` : "";
+}
+function buffMatches(b, q) {
+  if (!q) return true;
+  return matches(b, q) || b.desc.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+}
+const usesMemo = {};
+function buffUses(b) {
+  if (usesMemo[b.key]) return usesMemo[b.key];
+  const t = `〔${b.name}〕`;
+  const has = (s) => s && s.includes(t);
+  const u = {
+    dex: FAC.filter((f) => f.showDic && has(f.desc)).sort(byGradeName),
+    mw: MAWANGS.filter((m) => [...m.powers, ...m.traits, ...m.beyond.flat()].some((x) => has(x.desc))),
+    mon: MONS.filter((m) => m.showDic && m.skills.some((s) => has(s.desc))).sort(byGradeName),
+    relic: RELICS.filter((r) => r.showDic && has(r.desc)).sort(byGradeName),
+    kw: Object.keys(KW).filter((k) => has(KW[k].desc)).sort((a, c) => KW[a].name.localeCompare(KW[c].name, "ko")),
+    hero: HEROES.filter((h) => h.skills.some((s) => has(s.desc))).sort((a, c) => a.order - c.order),
+    buff: BUFFS.filter((x) => x !== b && has(x.desc)),
+  };
+  u.n = u.dex.length + u.mw.length + u.mon.length + u.relic.length + u.kw.length + u.hero.length;
+  return (usesMemo[b.key] = u);
+}
+function renderBuffList() {
+  const list = BUFFS.filter((b) => (bf.kind === "전체" || b.kind === bf.kind) && buffMatches(b, bf.q))
+    .sort((a, b) => !matches(a, bf.q) - !matches(b, bf.q));
+  $("#buff-count").textContent = `${list.length}개`;
+  $("#buff-grid").innerHTML = list.map((b) => {
+    const n = buffUses(b).n;
+    return `<div class="card buff-card${b.key === bf.sel ? " active" : ""}" data-buff-card="${b.key}" title="${esc(b.name)}">
+      <img src="${b.icon}" alt="" loading="lazy"><div class="nm">${esc(b.name)}</div><div class="kws">${n ? `쓰는 곳 ${n}` : esc(b.kind)}</div></div>`;
+  }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showBuff(key, scroll, panel) {
+  const b = BF[key];
+  if (!b) return;
+  bf.sel = key;
+  const u = buffUses(b);
+  const sec = (title, items, html, cls = "mat-list") => (items.length ? `<h3>${title} (${items.length})</h3><div class="${cls}">${items.map(html).join("")}</div>` : "");
+  const inDesc = [...new Set([...b.desc.matchAll(/〔([^〕]+)〕/g)].map((m) => BN[m[1]]))].filter((k) => k && k !== key && k !== b.anti);
+  let h = `<div class="head"><img class="buff-img" src="${b.icon}" alt=""><div><h2>${esc(b.name)}</h2>
+      <div class="badges"><span class="badge b-${b.kind === "이로운 효과" ? "good" : b.kind === "해로운 효과" ? "bad" : "anti"}">${b.kind}</span></div></div></div>
+    <div class="desc">${renderDesc(b.desc)}</div>`;
+  if (b.anti) h += `<h3>소모될 때 쌓이는 내성</h3><div class="mat-list">${buffChip(b.anti)}</div>`;
+  if (b.of) h += `<h3>이 내성이 줄이는 효과</h3><div class="mat-list">${buffChip(b.of)}</div>`;
+  if (inDesc.length) h += `<h3>설명에 나오는 효과</h3><div class="mat-list">${inDesc.map(buffChip).join("")}</div>`;
+  h += sec("시설", u.dex, (f) => chip(f.key));
+  h += sec("마왕 (권능·특성)", u.mw, (m) => mwChip(m.id));
+  h += sec("몬스터 스킬", u.mon, (m) => monChip(m.id));
+  h += sec("유물", u.relic, (r) => relicChip(r.key));
+  h += sec("몬스터 키워드", u.kw, (k) => `<button type="button" class="kw-btn" data-kw="${k}" title="이 키워드를 가진 몬스터 보기">${esc(KW[k].name)}</button>`, "mat-list kw-list");
+  h += sec("적 용사 스킬", u.hero, (x) => heroChip(x.id));
+  h += sec("설명에 이 효과가 나오는 다른 효과", u.buff, (x) => buffChip(x.key));
+  if (!u.n) h += `<p class="muted small">일반 모드의 시설·몬스터·유물·권능 설명에는 나오지 않아요.</p>`;
+  const el = panel || $("#buff-detail");
+  el.innerHTML = h;
+  document.querySelectorAll("#buff-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.buffCard === key));
+  syncHash();
+  scrollDetail(el, scroll);
+}
+function buffDetailClick(e) {
+  const k = e.target.closest("[data-kw]");
+  if (k) {
+    showTab("mon");
+    window.scrollTo(0, 0);
+    setMonKw(k.dataset.kw);
+    toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`);
+    return;
+  }
+  if (followRef(e)) return;
+  followFacility(e);
+}
+function initBuff() {
+  $("#buff-search").addEventListener("input", (e) => { bf.q = e.target.value.trim(); renderBuffList(); });
+  typeChips($("#buff-kinds"), (t) => { bf.kind = t; renderBuffList(); }, BUFF_KINDS);
+  $("#buff-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showBuff(c.dataset.buffCard, true); });
+  $("#buff-detail").addEventListener("click", buffDetailClick);
+  renderBuffList();
+}
+
 /* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
-const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic };
-const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick };
+const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic, buff: showBuff };
+const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick, buff: buffDetailClick };
 const book = { q: "", sel: null }; // sel = {kind, id}
 const BOOK_CAP = 24;
 const BOOK_CATS = [
@@ -819,6 +911,9 @@ const BOOK_CATS = [
   { kind: "relic", name: "유물", icon: () => (RL.eWetPurse || RELICS[0]).icon, n: () => `${RELICS.filter((r) => r.showDic).length}개`,
     search: (q) => RELICS.filter((r) => relicMatches(r, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || b.showDic - a.showDic || byGradeName(a, b)),
     input: "#relic-search", set: (q) => { rel.q = q; renderRelicList(); } },
+  { kind: "buff", name: "상태이상", icon: () => (BF.eBurn || BUFFS[0]).icon, n: () => `${BUFFS.length}개`,
+    search: (q) => BUFFS.filter((b) => buffMatches(b, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
+    input: "#buff-search", set: (q) => { bf.q = q; renderBuffList(); } },
   { kind: "ev", name: "이벤트", icon: () => "img/rooms/eLibrary.png", n: () => `${EVENTS.length}개`,
     search: (q) => EVENTS.filter((e) => evMatches(e, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
     input: "#ev-search", set: (q) => { evs.q = q; renderEvList(); } },
@@ -835,6 +930,7 @@ function bookCard(kind, x) {
   if (kind === "dex") return card(x.key, x.icon, x.name, `${x.grade}등급`, x.type);
   if (kind === "mw") return card(x.id, x.icon, x.name, x.race, "마왕", " mcard");
   if (kind === "relic") return card(x.key, x.icon, x.name, `${x.grade}등급`, relicSub(x) || "유물");
+  if (kind === "buff") return card(x.key, x.icon, x.name, "", x.kind, " buff-card");
   if (kind === "mon") return card(x.id, x.icon, x.name, `${x.grade}등급`, x.kind, " mcard");
   if (kind === "hero") return card(x.id, x.icon, x.name, `${x.grade}등급`, `${x.kind} · ${heroCardSub(x)}`, " mcard");
   return card(x.id, tortIcon(x), x.name, `${tortGrade(x)}등급`, "고문 상성", " mcard");
@@ -1612,11 +1708,13 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events, torture, heroes, relics, mawangs] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture, heroes, relics, mawangs, buffs] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs", "buffs"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   RELICS = relics;
   for (const r of RELICS) RL[r.key] = r;
+  BUFFS = buffs;
+  for (const b of BUFFS) { BF[b.key] = b; BN[b.name] = b.key; }
   indexUnits(monData, events); // after F and RL: event search text uses facility names
   for (const m of MAPS) M[m.key] = m;
   for (const f of FAC) for (const m of new Set(f.recipe)) (USED_IN[m] ||= []).push(f.key);
@@ -1665,6 +1763,7 @@ function initSim() {
   initEv();
   initRelic();
   initMw(mawangs);
+  initBuff();
   initBook();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
@@ -1673,6 +1772,7 @@ function initSim() {
   if (hash.startsWith("h=") && HE[hash.slice(2)]) { tab = "hero"; showHero(Number(hash.slice(2))); }
   if (hash.startsWith("r=") && RL[hash.slice(2)]) { tab = "relic"; showRelic(hash.slice(2)); }
   if (hash.startsWith("w=") && MW[hash.slice(2)]) { tab = "mw"; showMw(Number(hash.slice(2))); }
+  if (hash.startsWith("u=") && BF[hash.slice(2)]) { tab = "buff"; showBuff(hash.slice(2)); }
   if (hash.startsWith("c=") && BOOK_CAT[hash.slice(2)]) tab = hash.slice(2);
   let bookSel = null;
   if (hash.startsWith("b=")) {
