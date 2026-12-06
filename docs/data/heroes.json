@@ -1,0 +1,3738 @@
+[
+ {
+  "id": 10001,
+  "name": "마법사",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "마법 화살",
+    "desc": "무작위 적에게 {DMG}의 피해를 입힙니다. 3번 반복합니다.",
+    "dmg": [
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "name": "냉기 화살",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔둔화〕를 2 부여합니다.",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 120,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20001,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_001.png"
+ },
+ {
+  "id": 10002,
+  "name": "성직자",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "눈부신 빛",
+    "desc": "방에 있는 모든 적들에게 〔실명〕을 3 부여합니다."
+   },
+   {
+    "name": "신성한 불꽃",
+    "desc": "대상에게 {DMG}를 입히고 대상에게 부여된 〔불사〕 효과를 제거합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 200,
+  "camps": [
+   {
+    "name": "교회",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20002,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_002.png"
+ },
+ {
+  "id": 10003,
+  "name": "궁수",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 80,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20003,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_003.png"
+ },
+ {
+  "id": 10004,
+  "name": "검사",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "방패 막기",
+    "desc": "〔방어〕를 5 얻습니다."
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 160,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20004,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_004.png"
+ },
+ {
+  "id": 10005,
+  "name": "경비병",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "방어구 파괴",
+    "desc": "적에게 {DMG}의 피해를 입히고, 〔허약〕을 3 부여합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 180,
+  "camps": [
+   {
+    "name": "교회",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20005,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_005.png"
+ },
+ {
+  "id": 10006,
+  "name": "광전사",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "힘겨루기",
+    "desc": "적에게 {DMG}의 피해를 입힙니다. 적의 공격력이 자신의 공격력보다 낮다면 〔쇠약〕을 2 부여합니다.",
+    "dmg": [
+     30.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 240,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20006,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_006.png"
+ },
+ {
+  "id": 10007,
+  "name": "암살자",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "반사신경",
+    "desc": "3번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "은신",
+    "desc": "전투 시작 시 〔은신〕을 1 얻습니다."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 280,
+  "camps": [
+   {
+    "name": "도둑 소굴",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "그림자 경계",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20007,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_007.png"
+ },
+ {
+  "id": 10008,
+  "name": "도둑",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "모래뿌리기",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔실명〕을 1 부여합니다.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "은신",
+    "desc": "전투 시작 시 〔은신〕을 1 얻습니다."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 60,
+  "camps": [
+   {
+    "name": "도둑 소굴",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "그림자 경계",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20008,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_008.png"
+ },
+ {
+  "id": 10009,
+  "name": "농부",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 20,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20009,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_009.png"
+ },
+ {
+  "id": 10010,
+  "name": "모험가",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "위기탈출",
+    "desc": "던전에 입장할 때, 〔함정 회피〕를 2 획득합니다. 함정으로부터 받는 피해가 30% 감소합니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 100,
+  "camps": [
+   {
+    "name": "방랑자",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20010,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_010.png"
+ },
+ {
+  "id": 10011,
+  "name": "마을주민",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [
+   {
+    "name": "모래뿌리기",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔실명〕을 1 부여합니다.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 40,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20011,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_011.png"
+ },
+ {
+  "id": 10012,
+  "name": "음유시인",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "가속",
+    "desc": "아군에게 〔가속〕을 4 부여합니다."
+   },
+   {
+    "name": "치유",
+    "desc": "아군의 생명력을 {HEAL} 회복합니다.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 140,
+  "camps": [
+   {
+    "name": "방랑자",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20012,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_012.png"
+ },
+ {
+  "id": 10013,
+  "name": "수도사",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "맹인",
+    "desc": "〔실명〕과 〔공포〕에 면역이 됩니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 220,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20013,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_013.png"
+ },
+ {
+  "id": 10014,
+  "name": "기사",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "방패의 벽",
+    "desc": "방에 있는 모든 아군들에게 〔방어〕를 3 부여합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 260,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20014,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_014.png"
+ },
+ {
+  "id": 10015,
+  "name": "근위대",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "도발",
+    "desc": "〔도발〕을 10 얻습니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 300,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20015,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_015.png"
+ },
+ {
+  "id": 10016,
+  "name": "성기사",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "성전사",
+    "desc": "전투방 입장 시, 〔증오〕 3, 〔보호막〕 3를 획득합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 320,
+  "camps": [
+   {
+    "name": "교회",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20016,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_016.png"
+ },
+ {
+  "id": 10017,
+  "name": "천사",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 4,
+  "skills": [
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "신의 축복",
+    "desc": "아군에게 〔신속〕 1, 〔가속〕 1, 〔보호막〕 1, 〔집중〕 {BV4}를 부여합니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 340,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20017,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_017.png"
+ },
+ {
+  "id": 10018,
+  "name": "요리사",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 10,
+  "skills": [
+   {
+    "name": "푸짐한 요리",
+    "desc": "인접한 방에 있는 모든 용사들이 잃은 생명력의 15%만큼 생명력을 회복하고 〔흡수〕를 2 획득합니다. 던전 입장 시, 〔흡수〕를 3 획득합니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 10,
+  "special": null,
+  "boss": null,
+  "escort": 680,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20018,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_018.png"
+ },
+ {
+  "id": 10019,
+  "name": "연금술사",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 11,
+  "skills": [
+   {
+    "name": "알수없는 물약",
+    "desc": "적 공격 시, 대상의 잃은 생명력만큼 〔중독〕을 부여합니다. 또한 자신에게 부여되는 〔시체폭발〕과 〔중독〕이 〔재생〕으로 전환됩니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 11,
+  "special": null,
+  "boss": null,
+  "escort": 700,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20019,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_019.png"
+ },
+ {
+  "id": 10020,
+  "name": "거너",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 12,
+  "skills": [
+   {
+    "name": "미니건",
+    "desc": "행동속도가 800% 증가하지만, 공격력이 80% 감소합니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 12,
+  "special": null,
+  "boss": null,
+  "escort": 720,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20020,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_020.png"
+ },
+ {
+  "id": 10021,
+  "name": "강령술사",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 13,
+  "skills": [
+   {
+    "name": "사령술",
+    "desc": "방에 있는 적들에게 {DMG}의 피해를 입히고 대상이 지닌 〔불사〕를 〔취약〕으로 전환합니다.",
+    "dmg": [
+     120.0,
+     1.5
+    ]
+   },
+   {
+    "name": "죽음의 서약",
+    "desc": "전투 시작 시 〔불사〕를 3 획득합니다. 6번 피해를 입을 때 마다 〔불사〕를 1 획득합니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 13,
+  "special": null,
+  "boss": null,
+  "escort": 740,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "그림자 길드",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20021,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_021.png"
+ },
+ {
+  "id": 10022,
+  "name": "발키리",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 14,
+  "skills": [
+   {
+    "name": "빛의 축복",
+    "desc": "던전에 있는 모든 용사들에게 〔집중〕, 〔가속〕, 〔회피〕를 3 부여합니다. 사망 시, 모든 용사들에게 〔증오〕를 10 부여합니다."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 14,
+  "special": null,
+  "boss": null,
+  "escort": 760,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20022,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_022.png"
+ },
+ {
+  "id": 10023,
+  "name": "용 사냥꾼",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 160,
+  "skills": [
+   {
+    "name": "용 사냥 개시",
+    "desc": "던전에 있는 모든 아군에게 5의 〔증오〕와 20 (레벨당 +5)의 〔격노〕를 부여합니다. 또한, 100%의 방어력 관통 효과를 지니고 적에게 피해를 입히면 대상의 〔갑옷〕을 제거합니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": true,
+  "goddess": false,
+  "fallen": 20023,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_023.png"
+ },
+ {
+  "id": 10024,
+  "name": "무투가",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 15,
+  "skills": [
+   {
+    "name": "격투술",
+    "desc": "적에게 피해를 입힐 때 35% 확률로 〔경직〕을 2 부여합니다. 4번째 공격 마다 〔집중〕, 〔가속〕, 〔회피〕, 〔거울〕을 1 획득합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 15,
+  "special": null,
+  "boss": null,
+  "escort": 1200,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20024,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_024.png"
+ },
+ {
+  "id": 10025,
+  "name": "무녀",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 16,
+  "skills": [
+   {
+    "name": "파마의 의식",
+    "desc": "방에 있는 모든 적들의 무작위 이로운 효과를 제거하고 〔저주〕를 5 부여합니다. 또한, 〔혼란〕, 〔매혹〕에 면역됩니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 16,
+  "special": null,
+  "boss": null,
+  "escort": 1220,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20025,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_025.png"
+ },
+ {
+  "id": 10026,
+  "name": "집행자",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 17,
+  "skills": [
+   {
+    "name": "파마의 탄환",
+    "desc": "적에게 피해를 입힐 때 마다 〔저주〕와 〔타락〕을 3 부여합니다. 또한, 생명력이 낮은 적을 매우 낮은 확률로 즉사 시킵니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 17,
+  "special": null,
+  "boss": null,
+  "escort": 1240,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20026,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_026.png"
+ },
+ {
+  "id": 10027,
+  "name": "부두술사",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 38,
+  "skills": [
+   {
+    "name": "빛의 저주",
+    "desc": "던전 입장 시 모든 적들에게 부여된 〔면역〕을 〔저주〕로 전환하고 10의 〔공포〕를 부여합니다. 자신에게 부여되는 〔저주〕나 〔공포〕가 〔신속〕로 전환됩니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "신화",
+  "general": 38,
+  "special": 33,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20027,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_027.png"
+ },
+ {
+  "id": 10028,
+  "name": "정원사",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 39,
+  "skills": [
+   {
+    "name": "독무",
+    "desc": "매 공격 시 던전에 있는 모든 적들에게 60 (레벨당 +3)의 〔중독〕과 1의 〔포자〕를 부여합니다. 〔중독〕 상태의 적을 공격하면, 대상이 보유한 〔중독〕수치만큼 추가 피해를 입힙니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "신화",
+  "general": 39,
+  "special": 34,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20028,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_028.png"
+ },
+ {
+  "id": 10029,
+  "name": "폭발 전차",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 40,
+  "skills": [
+   {
+    "name": "불꽃 주먹",
+    "desc": "일반 공격이 현재 방의 모든 적들을 대상으로 합니다. 적에게 피해를 입힐 때 마다 100 (레벨당 +5)의 〔화상〕과 1의 〔살아있는 폭탄〕을 부여합니다. 자신에게 부여되는 〔화상〕을 〔재생〕으로 전환합니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "신화",
+  "general": 40,
+  "special": 35,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20029,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_029.png"
+ },
+ {
+  "id": 10030,
+  "name": "번개 소환사",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 41,
+  "skills": [
+   {
+    "name": "전기 보호막",
+    "desc": "〔감전〕으로부터 추가 피해를 입지 않습니다. 자신이 피해를 받으면, 자신에게 부여된 〔감전〕의 25%만큼 인접한 모든 적에게 피해를 입힙니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "신화",
+  "general": 41,
+  "special": 36,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20030,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_030.png"
+ },
+ {
+  "id": 10031,
+  "name": "냉기 소환사",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 42,
+  "skills": [
+   {
+    "name": "얼음용 조련사",
+    "desc": "적에게 피해를 입힐 때 마다 대상이 지닌 〔가속〕을 모두 〔둔화〕로 전환하고 〔과중〕을 10 부여합니다. 또한, 자신에게 부여되는 〔둔화〕, 〔동상〕, 〔과중〕이 〔탄력〕으로 전환됩니다."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "신화",
+  "general": 42,
+  "special": 37,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20031,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_031.png"
+ },
+ {
+  "id": 10032,
+  "name": "ID:핑키",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "생명의 손아귀",
+    "desc": "항상 〔탄력〕과 〔반동〕 효과를 받습니다. 피해를 입을 때 마다 〔방어〕를 5 획득합니다."
+   },
+   {
+    "name": "이계의 용사",
+    "desc": "전투 시작 시 〔면역〕과 〔불사〕를 10 획득합니다."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "현실",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20032,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_032.png"
+ },
+ {
+  "id": 10033,
+  "name": "ID:운동녀",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "무형검",
+    "desc": "적 공격 시 흡수 무시 피해를 입히며 방어력을 무시합니다. 적에게 피해를 입힐 때 마다 〔증오〕를 8 획득합니다."
+   },
+   {
+    "name": "이계의 용사",
+    "desc": "전투 시작 시 〔면역〕과 〔불사〕를 10 획득합니다."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "현실",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20033,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_033.png"
+ },
+ {
+  "id": 10034,
+  "name": "ID:여고생",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "저주받은 눈",
+    "desc": "〔저주〕 상태 일 때 적을 공격하면 무작위 이로운 효과를 1개 제거하고 자신은 〔저주〕를 25 획득합니다. 사망 시, 던전에 있는 모든 적에게 자신이 지닌 〔저주〕를 부여합니다."
+   },
+   {
+    "name": "이계의 용사",
+    "desc": "전투 시작 시 〔면역〕과 〔불사〕를 10 획득합니다."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "현실",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20034,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_034.png"
+ },
+ {
+  "id": 10035,
+  "name": "ID:별토끼",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "절대 회피",
+    "desc": "0.5초에 1회의 피해만 입습니다. 피해를 입을 때 마다 〔집중〕과 〔증오〕를 4 획득합니다."
+   },
+   {
+    "name": "이계의 용사",
+    "desc": "전투 시작 시 〔면역〕과 〔불사〕를 10 획득합니다."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "현실",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20035,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_035.png"
+ },
+ {
+  "id": 10036,
+  "name": "ID:lIlllllIII",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "왜곡의 가위",
+    "desc": "적 공격 시 대상이 지닌 모든 이로운 효과를 절반으로 감소시킵니다. 항상 〔환영〕의 효과를 받습니다."
+   },
+   {
+    "name": "이계의 용사",
+    "desc": "전투 시작 시 〔면역〕과 〔불사〕를 10 획득합니다."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "현실",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20036,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_036.png"
+ },
+ {
+  "id": 10101,
+  "name": "정예 마법사",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "마력 폭발",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "화염 화살",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔화상〕을 6 (레벨당 +1.2) 부여합니다.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "대폭발",
+    "desc": "인접한 방에 있는 모든 적들에게 {DMG}를 입힙니다.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 120,
+  "escort": 460,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20101,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_101.png"
+ },
+ {
+  "id": 10102,
+  "name": "정예 성직자",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "신성한 불꽃",
+    "desc": "대상에게 {DMG}를 입히고 대상에게 부여된 〔불사〕 효과를 제거합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 200,
+  "escort": 540,
+  "camps": [
+   {
+    "name": "교회",
+    "need": 0,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20102,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_102.png"
+ },
+ {
+  "id": 10103,
+  "name": "정예 궁수",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "도전의 외침",
+    "desc": "〔도발〕 5, 〔방어〕 5을 얻습니다."
+   },
+   {
+    "name": "강타",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔기절〕을 2 부여합니다.",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 80,
+  "escort": 420,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20103,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_103.png"
+ },
+ {
+  "id": 10104,
+  "name": "정예 검사",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "무기 막기",
+    "desc": "공격 할 때, 〔방어〕를 1 획득합니다."
+   },
+   {
+    "name": "사기의 외침",
+    "desc": "방에 있는 모든 적들에게 〔쇠약〕을 3 부여합니다."
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 160,
+  "escort": 500,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20104,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_104.png"
+ },
+ {
+  "id": 10105,
+  "name": "정예 경비병",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "찌르기",
+    "desc": "적에게 {DMG}의 피해를 입힙니다. 대상의 방어력의 절반만큼 추가 피해를 입힙니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "무장 해제",
+    "desc": "적에게 〔쇠약〕을 5 부여합니다."
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 180,
+  "escort": 520,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20105,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_105.png"
+ },
+ {
+  "id": 10106,
+  "name": "정예 광전사",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "불굴의 의지",
+    "desc": "〔기절〕과 〔경직〕에 면역이 됩니다."
+   },
+   {
+    "name": "회전 베기",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 240,
+  "escort": 580,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20106,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_106.png"
+ },
+ {
+  "id": 10107,
+  "name": "정예 암살자",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "은신",
+    "desc": "전투 시작 시 〔은신〕을 1 얻습니다."
+   },
+   {
+    "name": "연막탄",
+    "desc": "방에 있는 모든 아군들에게 〔회피〕를 2 부여합니다."
+   },
+   {
+    "name": "목조르기",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔공포〕를 3 부여합니다.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 280,
+  "escort": 620,
+  "camps": [
+   {
+    "name": "도둑 소굴",
+    "need": 3,
+    "boss": true
+   },
+   {
+    "name": "그림자 길드",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "그림자 경계",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20107,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_107.png"
+ },
+ {
+  "id": 10108,
+  "name": "정예 도둑",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "직관",
+    "desc": "던전에 입장할 때, 〔함정 회피〕를 5 획득합니다. 함정으로부터 받는 피해가 60% 감소합니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 60,
+  "escort": 400,
+  "camps": [
+   {
+    "name": "도둑 소굴",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "그림자 길드",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "그림자 경계",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20108,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_108.png"
+ },
+ {
+  "id": 10109,
+  "name": "정예 농부",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "도전의 외침",
+    "desc": "〔도발〕 5, 〔방어〕 5을 얻습니다."
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 20,
+  "escort": 360,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20109,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_109.png"
+ },
+ {
+  "id": 10110,
+  "name": "정예 모험가",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "생존본능",
+    "desc": "생명력을 {HEAL} 회복하고 즉시 전투를 이탈합니다. 마왕방에서는 효과가 없습니다.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 100,
+  "escort": 440,
+  "camps": [
+   {
+    "name": "방랑자",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20110,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_110.png"
+ },
+ {
+  "id": 10111,
+  "name": "정예 마을주민",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "교란",
+    "desc": "광역 공격으로 받는 피해를 66% 감소시킵니다."
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 40,
+  "escort": 380,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": true
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20111,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_111.png"
+ },
+ {
+  "id": 10112,
+  "name": "정예 음유시인",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "신의 축복",
+    "desc": "아군에게 〔신속〕 1, 〔가속〕 1, 〔보호막〕 1, 〔집중〕 {BV4}를 부여합니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 140,
+  "escort": 480,
+  "camps": [
+   {
+    "name": "방랑자",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20112,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_112.png"
+ },
+ {
+  "id": 10113,
+  "name": "정예 수도사",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "맹인",
+    "desc": "〔실명〕과 〔공포〕에 면역이 됩니다."
+   },
+   {
+    "name": "심안",
+    "desc": "전투 시작 시, 〔집중〕 15, 〔방어〕 {SBV2}를 획득합니다. 또한, 자신의 공격이 절대 빗나가지 않습니다."
+   },
+   {
+    "name": "예견",
+    "desc": "2번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 220,
+  "escort": 560,
+  "camps": [
+   {
+    "name": "마을",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "그림자 길드",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20113,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_113.png"
+ },
+ {
+  "id": 10114,
+  "name": "정예 기사",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "전설의 무기",
+    "desc": "전투 시작 시 〔증오〕를 20 획득합니다. 또한, 적을 공격 할 때 마다 〔증오〕를 1 획득합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 260,
+  "escort": 600,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20114,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_114.png"
+ },
+ {
+  "id": 10115,
+  "name": "정예 근위대",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "성전사",
+    "desc": "전투방 입장 시, 〔증오〕 3, 〔보호막〕 3를 획득합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 300,
+  "escort": null,
+  "camps": [
+   {
+    "name": "도시",
+    "need": 6,
+    "boss": true
+   },
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20115,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_115.png"
+ },
+ {
+  "id": 10116,
+  "name": "정예 성기사",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "성전사",
+    "desc": "전투방 입장 시, 〔증오〕 3, 〔보호막〕 3를 획득합니다."
+   },
+   {
+    "name": "여신의 가호",
+    "desc": "마왕에게 받는 피해가 60% 감소합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 320,
+  "escort": 640,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": true
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20116,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_116.png"
+ },
+ {
+  "id": 10117,
+  "name": "정예 천사",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 9,
+  "skills": [
+   {
+    "name": "빛의 심판",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔실명〕을 2 부여합니다.",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 340,
+  "escort": 660,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20117,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_117.png"
+ },
+ {
+  "id": 10118,
+  "name": "주방장",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 10,
+  "skills": [
+   {
+    "name": "최후의 만찬",
+    "desc": "던전에 있는 모든 용사들이 잃은 생명력의 10%만큼 생명력을 회복하고 〔흡수〕를 1 획득합니다. 던전 입장 시, 〔흡수〕를 5 획득합니다."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 5,
+  "boss": 680,
+  "escort": 1100,
+  "camps": [
+   {
+    "name": "성",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20118,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_118.png"
+ },
+ {
+  "id": 10119,
+  "name": "원소술사",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 11,
+  "skills": [
+   {
+    "name": "해충 박멸",
+    "desc": "전투방 입장 시, 방에 있는 모든 적들에게 대상의 현재 생명력의 20%만큼 〔중독〕을 부여합니다. 또한, 공격자에게 자신의 공격력만큼 〔중독〕을 부여합니다."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 6,
+  "boss": 700,
+  "escort": 1120,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": true
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20119,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_119.png"
+ },
+ {
+  "id": 10120,
+  "name": "헤비거너",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 12,
+  "skills": [
+   {
+    "name": "바주카",
+    "desc": "일반 공격이 인접한 방에 있는 모든 적들을 대상으로 합니다. 또한, 공격이 빗나가지 않고 〔기절〕에 면역됩니다."
+   },
+   {
+    "name": "마법 무기",
+    "desc": "방어구 관통력이 20% 증가합니다."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 7,
+  "boss": 720,
+  "escort": 1140,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20120,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_120.png"
+ },
+ {
+  "id": 10121,
+  "name": "네크로맨서",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 13,
+  "skills": [
+   {
+    "name": "스며드는 죽음",
+    "desc": "인접한 방에 있는 적들에게 {DMG}의 피해를 입히고 대상이 지닌 모든 〔불사〕 효과를 제거합니다. 또한, 피해를 입힌 적의 수만큼 자신은 〔불사〕를 획득합니다.",
+    "dmg": [
+     80.0,
+     1.0
+    ]
+   },
+   {
+    "name": "죽음의 서약",
+    "desc": "전투 시작 시 〔불사〕를 3 획득합니다. 6번 피해를 입을 때 마다 〔불사〕를 1 획득합니다."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 8,
+  "boss": 740,
+  "escort": 1160,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20121,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_121.png"
+ },
+ {
+  "id": 10122,
+  "name": "세라핌",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 14,
+  "skills": [
+   {
+    "name": "신의 가호",
+    "desc": "던전에 있는 모든 용사들에게 〔보호막〕, 〔면역〕을 3 부여합니다. 사망 시, 모든 몬스터들에게 〔타락〕을 20 부여합니다."
+   },
+   {
+    "name": "신앙",
+    "desc": "〔매혹〕, 〔공포〕, 〔타락〕에 면역 됩니다."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 9,
+  "boss": 760,
+  "escort": 1180,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20122,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_122.png"
+ },
+ {
+  "id": 10123,
+  "name": "아수라",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 15,
+  "skills": [
+   {
+    "name": "아수라파천무",
+    "desc": "전투방 입장 시, 방에 있는 적들에게 〔경직〕을 2 부여합니다. 자신의 전투 능력이 25% 증가합니다. 또한, 2번째 공격마다 〔집중〕, 〔가속〕, 〔회피〕, 〔거울〕을 1 획득합니다."
+   },
+   {
+    "name": "전설의 무기",
+    "desc": "전투 시작 시 〔증오〕를 20 획득합니다. 또한, 적을 공격 할 때 마다 〔증오〕를 1 획득합니다."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 10,
+  "boss": 1200,
+  "escort": 1680,
+  "camps": [
+   {
+    "name": "용병 길드",
+    "need": 15,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20123,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_123.png"
+ },
+ {
+  "id": 10124,
+  "name": "신탁의 무녀",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 16,
+  "skills": [
+   {
+    "name": "정화의 의식",
+    "desc": "방에 있는 모든 아군들의 모든 해로운 효과를 제거하고 〔면역〕을 5 부여합니다. 또한, 〔혼란〕, 〔매혹〕에 면역됩니다."
+   },
+   {
+    "name": "마법보호 룬",
+    "desc": "〔면역〕을 5 얻습니다."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 11,
+  "boss": 1220,
+  "escort": 1700,
+  "camps": [
+   {
+    "name": "마법 도시",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "상아탑",
+    "need": 20,
+    "boss": true
+   },
+   {
+    "name": "신비한 마을",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20124,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_124.png"
+ },
+ {
+  "id": 10125,
+  "name": "이단 심판관",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 17,
+  "skills": [
+   {
+    "name": "빛의 징벌",
+    "desc": "공격 횟수가 1 증가합니다. 적에게 피해를 입힐 때 마다 〔저주〕와 〔타락〕을 3 부여합니다. 또한, 생명력이 낮은 적을 매우 낮은 확률로 즉사 시킵니다."
+   },
+   {
+    "name": "신성한 무기",
+    "desc": "마왕 방에 입장 시 〔증오〕와 〔신속〕를 30 획득합니다."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": 12,
+  "boss": 1240,
+  "escort": 1720,
+  "camps": [
+   {
+    "name": "성역",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20125,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_125.png"
+ },
+ {
+  "id": 10201,
+  "name": "마도학자",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "생태연구",
+    "desc": "전투방 입장 시, 방에 있는 모든 적들의 〔재생〕을 자신에게 옮깁니다."
+   },
+   {
+    "name": "마력 폭발",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "재생 강철",
+    "desc": "자신에게 부여되는 〔재생〕이 두배의 〔갑옷〕으로 변환됩니다."
+   },
+   {
+    "name": "마력 방패",
+    "desc": "아군에게 〔보호막〕을 3 부여합니다."
+   },
+   {
+    "name": "마력 장벽",
+    "desc": "방에 있는 모든 아군들에게 〔보호막〕을 3 부여합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 460,
+  "escort": 880,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20201,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_201.png"
+ },
+ {
+  "id": 10202,
+  "name": "수녀원장",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "진정",
+    "desc": "전투방 입장 시, 모든 용사들에게 〔면역〕을 3 부여합니다. 또한, 피해를 입을 때 마다 〔면역〕을 1 획득합니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "신성한 불꽃",
+    "desc": "대상에게 {DMG}를 입히고 대상에게 부여된 〔불사〕 효과를 제거합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   },
+   {
+    "name": "여신의 가호",
+    "desc": "마왕에게 받는 피해가 60% 감소합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 540,
+  "escort": 960,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20202,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_202.png"
+ },
+ {
+  "id": 10203,
+  "name": "해적",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "러시안 룰렛",
+    "desc": "7번째 공격이 1000%의 피해를 입힙니다."
+   },
+   {
+    "name": "처형인",
+    "desc": "생명력이 절반 이하인 대상에게 입히는 피해가 두배로 증가합니다."
+   },
+   {
+    "name": "예견",
+    "desc": "2번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "위기탈출",
+    "desc": "던전에 입장할 때, 〔함정 회피〕를 2 획득합니다. 함정으로부터 받는 피해가 30% 감소합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 420,
+  "escort": 840,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20203,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_203.png"
+ },
+ {
+  "id": 10204,
+  "name": "기사대장",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "수비대장",
+    "desc": "2번 공격 받을 때 마다 방에 있는 모든 아군들에게 〔방어〕를 3 부여합니다."
+   },
+   {
+    "name": "선봉대",
+    "desc": "전투방 입장 시, 〔도발〕 3, 〔흡수〕 3를 획득합니다."
+   },
+   {
+    "name": "무기 막기",
+    "desc": "공격 할 때, 〔방어〕를 1 획득합니다."
+   },
+   {
+    "name": "돌격대장",
+    "desc": "전투방 입장 시, 방에 있는 모든 적들에게 〔기절〕을 2 부여합니다."
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 500,
+  "escort": 920,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20204,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_204.png"
+ },
+ {
+  "id": 10205,
+  "name": "창기사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "거인 사냥꾼",
+    "desc": "적 공격 시 대상의 현재 생명력의 8%만큼 추가 피해를 입힙니다."
+   },
+   {
+    "name": "방어구 파괴",
+    "desc": "적에게 {DMG}의 피해를 입히고, 〔허약〕을 3 부여합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "선봉대",
+    "desc": "전투방 입장 시, 〔도발〕 3, 〔흡수〕 3를 획득합니다."
+   },
+   {
+    "name": "사슬 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 20%만큼 〔갑옷〕을 획득합니다."
+   },
+   {
+    "name": "마법 무기",
+    "desc": "방어구 관통력이 20% 증가합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 520,
+  "escort": 940,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20205,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_205.png"
+ },
+ {
+  "id": 10206,
+  "name": "야만전사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "전세역전",
+    "desc": "전투방 입장 시, 방에 있는 모든 적들의 〔격노〕를 자신에게 옮깁니다,"
+   },
+   {
+    "name": "강한 힘",
+    "desc": "〔격노〕의 효과를 두배로 적용 받습니다."
+   },
+   {
+    "name": "사령관",
+    "desc": "방에 있는 모든 아군들에게 〔격노〕를 20 (레벨당 +1.5) 부여합니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "전투 격노",
+    "desc": "적을 공격 할 때마다 20 (레벨당 +1)의 〔격노〕를 획득합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 580,
+  "escort": 1000,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20206,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_206.png"
+ },
+ {
+  "id": 10207,
+  "name": "왕 시해자",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "절멸",
+    "desc": "이번 전투에서 처음 만난 적을 공격하면, 대상의 현재 생명력의 60%만큼 추가 피해를 입힙니다."
+   },
+   {
+    "name": "위기탈출",
+    "desc": "던전에 입장할 때, 〔함정 회피〕를 2 획득합니다. 함정으로부터 받는 피해가 30% 감소합니다."
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "은신",
+    "desc": "전투 시작 시 〔은신〕을 1 얻습니다."
+   },
+   {
+    "name": "교란",
+    "desc": "광역 공격으로 받는 피해를 66% 감소시킵니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 620,
+  "escort": 1040,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20207,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_207.png"
+ },
+ {
+  "id": 10208,
+  "name": "방랑무사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "일도양단",
+    "desc": "적 공격 시 20% 확률로 대상의 현재 생명력의 50%만큼 추가 피해입힙니다."
+   },
+   {
+    "name": "맹인",
+    "desc": "〔실명〕과 〔공포〕에 면역이 됩니다."
+   },
+   {
+    "name": "회전 베기",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다.",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "교란",
+    "desc": "광역 공격으로 받는 피해를 66% 감소시킵니다."
+   },
+   {
+    "name": "예견",
+    "desc": "2번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 400,
+  "escort": 820,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20208,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_208.png"
+ },
+ {
+  "id": 10209,
+  "name": "대장장이",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "분해의 망치",
+    "desc": "대상에게 부여된 〔갑옷〕 수치만큼 추가 피해를 입히고, 〔갑옷〕, 〔보호막〕, 〔방어〕를 모두 제거합니다,",
+    "dmg": [
+     10.0,
+     3.0
+    ]
+   },
+   {
+    "name": "무기 파괴",
+    "desc": "적에게 {DMG}의 피해를 입히고, 〔쇠약〕을 3 부여합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "방어구 파괴",
+    "desc": "적에게 {DMG}의 피해를 입히고, 〔허약〕을 3 부여합니다.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "가죽 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 10%만큼 〔갑옷〕을 획득하고, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "불굴의 의지",
+    "desc": "〔기절〕과 〔경직〕에 면역이 됩니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 360,
+  "escort": 780,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20209,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_209.png"
+ },
+ {
+  "id": 10210,
+  "name": "에스키모",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "서리바람",
+    "desc": "〔둔화〕에 면역됩니다. 전투방 입장 시 모든 몬스터에게 〔둔화〕를 8 부여합니다."
+   },
+   {
+    "name": "얼음 회오리",
+    "desc": "방에 있는 모든 적들에게 〔둔화〕를 3 부여합니다."
+   },
+   {
+    "name": "냉기 화살",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔둔화〕를 2 부여합니다.",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   },
+   {
+    "name": "눈사태",
+    "desc": "피해를 입히면, 대상에게 〔둔화〕와 〔동상〕을 3 부여합니다."
+   },
+   {
+    "name": "생존본능",
+    "desc": "생명력을 {HEAL} 회복하고 즉시 전투를 이탈합니다. 마왕방에서는 효과가 없습니다.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 440,
+  "escort": 860,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20210,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_210.png"
+ },
+ {
+  "id": 10211,
+  "name": "메이드",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "대청소",
+    "desc": "대상에게 {DMG}의 피해를 입히고 대상에게 부여된 무작위 이로운 효과를 제거합니다.",
+    "dmg": [
+     24.0,
+     3.0
+    ]
+   },
+   {
+    "name": "모래뿌리기",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔실명〕을 1 부여합니다.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "모래 폭풍",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔실명〕을 2 부여합니다.",
+    "dmg": [
+     16.0,
+     1.5
+    ]
+   },
+   {
+    "name": "대규모 가속",
+    "desc": "방에 있는 모든 아군들에게 〔가속〕을 2 부여합니다."
+   },
+   {
+    "name": "무장 해제",
+    "desc": "적에게 〔쇠약〕을 5 부여합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 380,
+  "escort": 800,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20211,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_211.png"
+ },
+ {
+  "id": 10212,
+  "name": "뱀술사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "뱀의 독",
+    "desc": "적 공격 시 대상의 현재 생명력의 50%만큼 〔중독〕을 부여합니다."
+   },
+   {
+    "name": "붉은 달",
+    "desc": "방에 있는 모든 아군에게 〔흡혈〕 8 (레벨당 +0.8), 〔피의 욕망〕 2을 부여합니다."
+   },
+   {
+    "name": "불사의 육체",
+    "desc": "생명력이 절반 이하일때, 모든 치유 효과가 두배로 증가합니다."
+   },
+   {
+    "name": "연속 베기",
+    "desc": "적에게 {DMG}의 피해를 입힙니다. 3번 반복합니다.",
+    "dmg": [
+     6.0,
+     3.0
+    ]
+   },
+   {
+    "name": "맹인",
+    "desc": "〔실명〕과 〔공포〕에 면역이 됩니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 480,
+  "escort": 900,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20212,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_212.png"
+ },
+ {
+  "id": 10213,
+  "name": "무희",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "궁극의 춤사위",
+    "desc": "피해를 입을 때 마다, 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "직관",
+    "desc": "던전에 입장할 때, 〔함정 회피〕를 5 획득합니다. 함정으로부터 받는 피해가 60% 감소합니다."
+   },
+   {
+    "name": "목조르기",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔공포〕를 3 부여합니다.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "강타",
+    "desc": "적에게 {DMG}의 피해를 입히고 〔기절〕을 2 부여합니다.",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "예견",
+    "desc": "2번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 560,
+  "escort": 980,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20213,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_213.png"
+ },
+ {
+  "id": 10214,
+  "name": "마검사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "저주받은 존재",
+    "desc": "전투방 입장 시, 방에 있는 모든 적들에게 〔저주〕를 10 부여합니다. 적에게 피해를 입힐 때 마다, 적에게 〔저주〕를 3 부여합니다."
+   },
+   {
+    "name": "대폭발",
+    "desc": "인접한 방에 있는 모든 적들에게 {DMG}를 입힙니다.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "마력 장벽",
+    "desc": "방에 있는 모든 아군들에게 〔보호막〕을 3 부여합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   },
+   {
+    "name": "지배자의 장갑",
+    "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔쾌락〕을 20 (레벨당 +2) 획득합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 600,
+  "escort": 1020,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20214,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_214.png"
+ },
+ {
+  "id": 10216,
+  "name": "고위 성기사",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "구원",
+    "desc": "대상의 생명력을 모두 회복시키고 회복된 생명력의 100%만큼 〔갑옷〕을 부여합니다,",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "사령관",
+    "desc": "방에 있는 모든 아군들에게 〔격노〕를 20 (레벨당 +1.5) 부여합니다."
+   },
+   {
+    "name": "신의 축복",
+    "desc": "아군에게 〔신속〕 1, 〔가속〕 1, 〔보호막〕 1, 〔집중〕 {BV4}를 부여합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   },
+   {
+    "name": "성전사",
+    "desc": "전투방 입장 시, 〔증오〕 3, 〔보호막〕 3를 획득합니다."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 640,
+  "escort": 1060,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20216,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_216.png"
+ },
+ {
+  "id": 10217,
+  "name": "대천사",
+  "kind": "전설 용사",
+  "grade": 6,
+  "order": 19,
+  "skills": [
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "빛의 심판",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔실명〕을 2 부여합니다.",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "은제 무기",
+    "desc": "〔불사〕 상태의 적에게 100%의 추가 피해를 입히고, 대상의 〔불사〕를 1.5 감소시킵니다."
+   },
+   {
+    "name": "빛의 감응",
+    "desc": "생명력이 회복 될 때 마다, 〔보호막〕을 2 획득합니다."
+   }
+  ],
+  "mental": 350.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 660,
+  "escort": 1080,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20217,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_217.png"
+ },
+ {
+  "id": 10218,
+  "name": "요리왕",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 25,
+  "skills": [
+   {
+    "name": "극한의 포만감",
+    "desc": "전투 시작 시 〔흡수〕를 5 획득합니다. 8번 공격 할 때 마다, 인접한 방에 있는 모든 몬스터들의 〔격노〕, 〔가속〕, 〔광분〕을 제거하고 〔과중〕을 3 부여합니다."
+   },
+   {
+    "name": "노련함",
+    "desc": "발동형 스킬의 쿨다운이 절반으로 감소합니다."
+   },
+   {
+    "name": "탄력 갑옷",
+    "desc": "전투 시작 시 〔탄력〕을 10 획득합니다. 2번 피해를 입을 때 마다 〔탄력〕을 1 획득합니다."
+   },
+   {
+    "name": "절대 보호막",
+    "desc": "아군에게 〔보호막〕을 5 부여합니다."
+   },
+   {
+    "name": "불사의 육체",
+    "desc": "생명력이 절반 이하일때, 모든 치유 효과가 두배로 증가합니다."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 25,
+  "special": 20,
+  "boss": 1100,
+  "escort": 1580,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20218,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_218.png"
+ },
+ {
+  "id": 10219,
+  "name": "보석술사",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 26,
+  "skills": [
+   {
+    "name": "오색 보석",
+    "desc": "낮은 확률로 자신에게 부여되는 〔화상〕, 〔감전〕, 〔중독〕, 〔시체폭발〕을 〔갑옷〕으로 전환합니다. 적 공격 시 자신의 〔갑옷〕의 10%만큼 추가 피해를 입힙니다."
+   },
+   {
+    "name": "룬 감옥",
+    "desc": "적에게 〔경직〕을 2 부여합니다."
+   },
+   {
+    "name": "얼음 회오리",
+    "desc": "방에 있는 모든 적들에게 〔둔화〕를 3 부여합니다."
+   },
+   {
+    "name": "대규모 가속",
+    "desc": "방에 있는 모든 아군들에게 〔가속〕을 2 부여합니다."
+   },
+   {
+    "name": "지진",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔기절〕을 2 부여합니다.",
+    "dmg": [
+     16.0,
+     1.2
+    ]
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 26,
+  "special": 21,
+  "boss": 1120,
+  "escort": 1600,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20219,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_219.png"
+ },
+ {
+  "id": 10220,
+  "name": "전술병기",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 27,
+  "skills": [
+   {
+    "name": "섬멸포",
+    "desc": "현재 방과 마왕 방에 있는 모든 몬스터를 공격합니다. 공격이 절대 빗나가지 않습니다.",
+    "dmg": [
+     100.0,
+     1.0
+    ]
+   },
+   {
+    "name": "사령관",
+    "desc": "방에 있는 모든 아군들에게 〔격노〕를 20 (레벨당 +1.5) 부여합니다."
+   },
+   {
+    "name": "거울 갑옷",
+    "desc": "전투 시작 시 〔거울〕을 3 획득합니다. 8번 피해를 입을 때 마다 〔거울〕을 1 획득합니다."
+   },
+   {
+    "name": "조사병단",
+    "desc": "함정에 의해 사망 시 모든 용사들에게 〔함정 회피〕를 1 부여합니다. 다른 캐릭터에 의해 사망 시 모든 용사들에게 〔회피〕를 2 부여합니다."
+   },
+   {
+    "name": "판금 갑옷",
+    "desc": "전투 시작 시 최대 생명력의 30%만큼 〔갑옷〕을 획득하지만, 〔둔화〕도 3 획득합니다."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 27,
+  "special": 22,
+  "boss": 1140,
+  "escort": 1620,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20220,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_220.png"
+ },
+ {
+  "id": 10221,
+  "name": "죽음의 마녀",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 28,
+  "skills": [
+   {
+    "name": "사혼의 구슬",
+    "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 대상이 지닌 〔불사〕를 〔저주〕로 전환합니다. 전투 시작 시 〔불사〕를 25 획득합니다.",
+    "dmg": [
+     200.0,
+     2.0
+    ]
+   },
+   {
+    "name": "죽음의 서약",
+    "desc": "전투 시작 시 〔불사〕를 3 획득합니다. 6번 피해를 입을 때 마다 〔불사〕를 1 획득합니다."
+   },
+   {
+    "name": "마력 방패",
+    "desc": "아군에게 〔보호막〕을 3 부여합니다."
+   },
+   {
+    "name": "예견",
+    "desc": "2번 피해를 입으면, 〔회피〕를 1 얻습니다."
+   },
+   {
+    "name": "허상",
+    "desc": "전투 시작 시 〔환영〕을 5 획득합니다. 2번 피해를 입을 때 마다 〔환영〕을 1 획득합니다."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 28,
+  "special": 23,
+  "boss": 1160,
+  "escort": 1640,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20221,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_221.png"
+ },
+ {
+  "id": 10222,
+  "name": "아테네",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 29,
+  "skills": [
+   {
+    "name": "여신 강림",
+    "desc": "전투방 입장 시 모든 몬스터들에게 〔복종〕와 〔매혹〕을 15 부여합니다. 사망 시, 모든 용사들에게 〔거울〕을 1 부여합니다."
+   },
+   {
+    "name": "마력 장벽",
+    "desc": "방에 있는 모든 아군들에게 〔보호막〕을 3 부여합니다."
+   },
+   {
+    "name": "마력 방패",
+    "desc": "아군에게 〔보호막〕을 3 부여합니다."
+   },
+   {
+    "name": "성전사",
+    "desc": "전투방 입장 시, 〔증오〕 3, 〔보호막〕 3를 획득합니다."
+   },
+   {
+    "name": "신의 축복",
+    "desc": "아군에게 〔신속〕 1, 〔가속〕 1, 〔보호막〕 1, 〔집중〕 {BV4}를 부여합니다."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 29,
+  "special": 24,
+  "boss": 1180,
+  "escort": 1660,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20222,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_222.png"
+ },
+ {
+  "id": 10223,
+  "name": "소룡",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 35,
+  "skills": [
+   {
+    "name": "철권",
+    "desc": "공격자에게 〔경직〕을 1 부여합니다. 또한, 적에게 피해를 입거나 피해를 입힐 때 마다 〔회피〕를 1 획득합니다."
+   },
+   {
+    "name": "무기 막기",
+    "desc": "공격 할 때, 〔방어〕를 1 획득합니다."
+   },
+   {
+    "name": "교란",
+    "desc": "광역 공격으로 받는 피해를 66% 감소시킵니다."
+   },
+   {
+    "name": "거울 갑옷",
+    "desc": "전투 시작 시 〔거울〕을 3 획득합니다. 8번 피해를 입을 때 마다 〔거울〕을 1 획득합니다."
+   },
+   {
+    "name": "전투 격노",
+    "desc": "적을 공격 할 때마다 20 (레벨당 +1)의 〔격노〕를 획득합니다."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 35,
+  "special": 30,
+  "boss": 1680,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "공작의 성",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20223,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_223.png"
+ },
+ {
+  "id": 10224,
+  "name": "황녀",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 36,
+  "skills": [
+   {
+    "name": "최후의 통치자",
+    "desc": "전투방 입장 시 모든 용사들에게 〔면역〕과 〔보호막〕을 1 부여합니다."
+   },
+   {
+    "name": "지배자의 지팡이",
+    "desc": "방에 입장한 적에게 〔복종〕을 10 부여합니다."
+   },
+   {
+    "name": "대폭발",
+    "desc": "인접한 방에 있는 모든 적들에게 {DMG}를 입힙니다.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "불굴의 의지",
+    "desc": "〔기절〕과 〔경직〕에 면역이 됩니다."
+   },
+   {
+    "name": "수비대장",
+    "desc": "2번 공격 받을 때 마다 방에 있는 모든 아군들에게 〔방어〕를 3 부여합니다."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 36,
+  "special": 31,
+  "boss": 1700,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "왕성",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20224,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_224.png"
+ },
+ {
+  "id": 10225,
+  "name": "신의 대행자",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 37,
+  "skills": [
+   {
+    "name": "악의 파멸",
+    "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 낮은 확률로 즉사 시킵니다. 이 공격은 빗나가거나 흡수되지 않습니다.",
+    "dmg": [
+     350.0,
+     3.5
+    ]
+   },
+   {
+    "name": "신성한 무기",
+    "desc": "마왕 방에 입장 시 〔증오〕와 〔신속〕를 30 획득합니다."
+   },
+   {
+    "name": "정화의 갑옷",
+    "desc": "전투 시작 시 〔면역〕을 5 획득합니다. 4번 피해를 입을 때 마다 〔면역〕을 1 획득합니다."
+   },
+   {
+    "name": "은제 무기",
+    "desc": "〔불사〕 상태의 적에게 100%의 추가 피해를 입히고, 대상의 〔불사〕를 1.5 감소시킵니다."
+   },
+   {
+    "name": "노련함",
+    "desc": "발동형 스킬의 쿨다운이 절반으로 감소합니다."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": 37,
+  "special": 32,
+  "boss": 1720,
+  "escort": 1740,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20225,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_225.png"
+ },
+ {
+  "id": 10301,
+  "name": "물의 여신",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "물의 여신",
+    "desc": "던전에 입장 시, 던전에 있는 모든 용사가 〔둔화〕, 〔동상〕에 면역되고 모든 몬스터가 더이상 〔회피〕를 획득 할 수 없게됩니다."
+   },
+   {
+    "name": "죽음의 한파",
+    "desc": "모든 몬스터가 행동 할 때 마다 〔과중〕을 3 획득합니다. 또한, 행동을 마치면 보유한 〔과중〕 1당 잃은 생명력의 1%만큼 생명력이 감소합니다."
+   },
+   {
+    "name": "진실의 눈",
+    "desc": "어떠한 효과로도 아군을 공격하게 되지 않습니다."
+   },
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20301,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_301.png"
+ },
+ {
+  "id": 10302,
+  "name": "불의 여신",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "불의 여신",
+    "desc": "던전에 입장 시, 던전에 있는 모든 용사가 〔화상〕, 〔기절〕에 면역되고 모든 몬스터가 더이상 〔격노〕를 획득 할 수 없게됩니다."
+   },
+   {
+    "name": "화약 안개",
+    "desc": "모든 몬스터가 행동 할 때 마다 자신의 공격력만큼 〔화상〕을 획득합니다. 또한, 〔화상〕 상태의 몬스터가 공격받으면 〔화상〕 수치만큼 인접한 방에 있는 모든 몬스터들에게 피해를 입힙니다."
+   },
+   {
+    "name": "진실의 눈",
+    "desc": "어떠한 효과로도 아군을 공격하게 되지 않습니다."
+   },
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20302,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_302.png"
+ },
+ {
+  "id": 10303,
+  "name": "자연의 여신",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "자연의 여신",
+    "desc": "던전에 입장 시, 던전에 있는 모든 용사가 〔중독〕, 〔속박〕에 면역되고 모든 몬스터가 더이상 〔재생〕을 획득 할 수 없게됩니다."
+   },
+   {
+    "name": "광란의 독",
+    "desc": "모든 몬스터가 행동 할 때 마다 최대 생명력의 30%만큼 〔중독〕을 획득합니다. 또한, 용사가 〔중독〕 상태의 몬스터를 공격하면 〔중독〕 수치만큼 〔격노〕와 〔재생〕을 획득합니다."
+   },
+   {
+    "name": "진실의 눈",
+    "desc": "어떠한 효과로도 아군을 공격하게 되지 않습니다."
+   },
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20303,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_303.png"
+ },
+ {
+  "id": 10304,
+  "name": "어둠의 여신",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "어둠의 여신",
+    "desc": "던전에 입장 시, 던전에 있는 모든 용사가 〔시체폭발〕, 〔공포〕에 면역되고 모든 몬스터가 더이상 〔불사〕를 획득 할 수 없게됩니다."
+   },
+   {
+    "name": "어둠의 광기",
+    "desc": "용사에게 〔저주〕나 〔공포〕가 부여 될 때, 같은 수치만큼 〔증오〕와 〔신속〕를 부여합니다."
+   },
+   {
+    "name": "진실의 눈",
+    "desc": "어떠한 효과로도 아군을 공격하게 되지 않습니다."
+   },
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20304,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_304.png"
+ },
+ {
+  "id": 10305,
+  "name": "빛의 여신",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "빛의 여신",
+    "desc": "던전에 입장 시, 던전에 있는 모든 용사가 〔감전〕, 〔실명〕에 면역되고 모든 몬스터가 더이상 〔집중〕을 획득 할 수 없게됩니다."
+   },
+   {
+    "name": "빛의 번개",
+    "desc": "〔감전〕 상태의 적이 공격 받으면, 〔감전〕 수치만큼 추가로 2회 더 피해를 입힙니다. 〔실명〕 상태에는 추가 피해 횟수가 5로 증가합니다."
+   },
+   {
+    "name": "진실의 눈",
+    "desc": "어떠한 효과로도 아군을 공격하게 되지 않습니다."
+   },
+   {
+    "name": "신성한 존재",
+    "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 10 부여합니다. 사망 시, 모든 용사들의 생명력을 모두 회복시킵니다."
+   },
+   {
+    "name": "신성한 광휘",
+    "desc": "방에 있는 모든 아군의 생명력을 {HEAL} 회복하고 해로운 상태를 모두 해제합니다.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "전설",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20305,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_305.png"
+ }
+]

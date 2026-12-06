@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=6453f68e11">
+<link rel="stylesheet" href="style.css?v=9a256803ad">
 </head>
 <body>
 <header class="top">
@@ -14,6 +14,7 @@
     <button role="tab" data-tab="sim" aria-selected="true">배치 시뮬레이터</button>
     <button role="tab" data-tab="dex" aria-selected="false">시설 도감</button>
     <button role="tab" data-tab="mon" aria-selected="false">몬스터 도감</button>
+    <button role="tab" data-tab="hero" aria-selected="false">용사 도감</button>
     <button role="tab" data-tab="tort" aria-selected="false">고문 상성</button>
     <button role="tab" data-tab="ev" aria-selected="false">이벤트</button>
   </nav>
@@ -51,6 +52,22 @@
     <div class="dex-layout">
       <div class="grid mon-grid" id="mon-grid"></div>
       <aside class="detail" id="mon-detail"><p class="muted">몬스터를 누르면 능력치·스킬·키워드와 관련 이벤트가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 용사 도감 ================= -->
+  <section id="tab-hero" class="tab" hidden>
+    <div class="filters">
+      <input id="hero-search" type="search" placeholder="용사 이름·스킬 검색 (예: 성기사, 부활)">
+      <div class="chips" id="hero-kinds"></div>
+      <label>내 난이도 <select id="hero-diff"></select></label>
+      <label>정렬 <select id="hero-sort"><option value="appear">등장 순</option><option value="name">이름 순</option></select></label>
+      <span class="count" id="hero-count"></span>
+    </div>
+    <p class="hint">카드 아래 숫자는 일반·정예 전투에 처음 나올 수 있는 날이에요. 난이도를 고르면 그 난이도 기준으로 계산하고, 아직 안 나오는 용사는 흐리게 보여요.</p>
+    <div class="dex-layout">
+      <div class="grid mon-grid" id="hero-grid"></div>
+      <aside class="detail" id="hero-detail"><p class="muted">용사를 누르면 등장 시점·능력치·스킬이 여기에 나옵니다.</p></aside>
     </div>
   </section>
 
@@ -143,6 +160,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=c8db6662e6"></script>
+<script src="app.js?v=8b29a72953"></script>
 </body>
 </html>

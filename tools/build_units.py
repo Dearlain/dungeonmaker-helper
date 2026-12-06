@@ -64,7 +64,7 @@ def build(WORK, SITE, facility_keys):
             return None
         buffs = [b.split(",") for b in s["BuffID"].split("/") if b and b != "eNone,0" and not b.startswith("eNone")]
         bfac = s["BLvFac"].split(",")
-        sbuff = s["StartBuffID"].split(",")
+        sbuff = s["StartBuffID"].split("/")[0].split(",")  # 용사 스킬은 "버프,값/조건" 꼴도 있다
 
         def sub(m):
             tok = m.group(1)
@@ -439,7 +439,7 @@ def build(WORK, SITE, facility_keys):
     tools = [{"key": t["Key"], "name": tt_ko.get(t["Key"], t["Key"]), "desc": clean(ttd_ko.get(t["Key"], "")), "basic": t["Basic"]}
              for t in T("TortureTool")["Sheet1"]]
     unit_by_idx = {int(u["Idx"]): u for u in units}
-    HERO_KO = {"eHeroGeneral": "일반 용사", "eHeroSpecial": "특수 용사", "eHeroLegend": "전설 용사"}
+    HERO_KO = {"eHeroGeneral": "일반 용사", "eHeroSpecial": "정예 용사", "eHeroLegend": "전설 용사", "eHeroGoddess": "여신"}
     TIERS = ("Best", "Nice", "Normal", "Bad", "Fail", "Immune")
     prisoners = []
     for r in T("TortureEffect")["Sheet1"]:
@@ -456,13 +456,79 @@ def build(WORK, SITE, facility_keys):
                           "mental": u["Mental"], "fallen": hid + 10000 if hid + 10000 in ids else None, "eff": eff})
     torture = {"tiers": ["매우 뛰어남", "뛰어남", "보통", "좋지 않음", "거의 효과 없음", "효과 없음"], "tools": tools, "prisoners": prisoners}
 
+    # ---------------- 용사 도감 (Unit 의 용사 행 + 등장 시점) ----------------
+    # 등장 규칙은 게임 코드(GameData.GetHeroByGrade / GetHeroGradeMax / IsCorrectHeroGrade, 1.11.32)에서 읽었다:
+    #   등급 상한 = min(보스전 횟수, 100), 정예 전투면 +5, 난이도 21(전설) 이상이면 +5.  용사의 ShowGrade 가 상한 이하이고
+    #   MinDifficult 가 현재 난이도 이하일 때 나온다.  일반 전투에는 정예 용사(eHeroSpecial)가 안 나오고,
+    #   정예 전투의 일반 용사는 APPEAR_SPECIALBATTLE 플래그가 있어야 한다.  여신·스토리 유닛은 (돌격 모드 말고는) 안 나온다.
+    #   보스전 용사는 BossBattle 표(일차별 보스·동행 용사)를 따로 쓴다.
+    diff_rows = {d["Level"]: d for d in T("Difficult")["Sheet1"]}
+    ui_ko = ko("UI")
+
+    def diff_name(lv):
+        d = diff_rows.get(lv)
+        if not d:
+            return "난이도 %d" % lv
+        name = ui_ko.get(d["Name"], d["Name"])
+        first = min(l for l, x in diff_rows.items() if x["DiffType"] == d["DiffType"])
+        return name if lv == first else "%s %d" % (name, lv - first + 1)
+
+    boss_first, escort_first = {}, {}
+    for r in sorted(T("BossBattle")["Sheet1"], key=lambda r: r["Cnt"]):
+        if r["Cnt"] < 0:
+            continue  # 로그라이크
+        for col, dst in (("Boss", boss_first), ("Hero", escort_first)):
+            for h in re.split(r"[,/]", r[col]):
+                if h.lstrip("-").isdigit() and int(h) > 0:
+                    dst.setdefault(int(h), r["Day"])
+    bc_ko = ko("BASECAMP")
+    camps = defaultdict(list)
+    for c in T("Basecamp")["Sheet1"]:
+        ids_ = {int(x) for x in c["SpawnUnit"].split(",") if x.lstrip("-").isdigit()}
+        if c["BossUnit"] > 0:
+            ids_.add(int(c["BossUnit"]))
+        for i in ids_:
+            camps[i].append({"name": bc_ko.get(c["ID"], c["ID"]), "need": c["NeedInvade"], "boss": int(c["BossUnit"]) == i})
+    img_src = os.path.join(WORK, "sprites", "heroes")
+    img_dst = os.path.join(SITE, "img", "heroes")
+    os.makedirs(img_dst, exist_ok=True)
+    tort_ids = {p["id"] for p in prisoners}
+    heroes = []
+    for u in units:
+        if u["UnitType"] not in HERO_KO or u["Flag"] == "rogue" or not (10000 <= u["Idx"] < 20000):
+            continue
+        idx, sg = int(u["Idx"]), int(u["ShowGrade"]) & 0xFF  # byShowGrade 는 byte
+        flags = u["Flag"].split(",")
+        goddess = u["UnitType"] == "eHeroGoddess"
+        general = None if goddess or u["UnitType"] == "eHeroSpecial" or sg > 110 else sg
+        special = None if goddess or (u["UnitType"] == "eHeroGeneral" and "APPEAR_SPECIALBATTLE" not in flags) or sg > 110 else max(0, sg - 5)
+        icon = None
+        png = os.path.join(img_src, u["Sprite"] + "_icon.png")
+        if os.path.exists(png):
+            icon = "img/heroes/%s.png" % u["Sprite"]
+            shutil.copyfile(png, os.path.join(SITE, icon))
+        sk = [render_skill(k) for k in u["StartSkill"].split(",") if k not in ("eNone", "-", "")]
+        heroes.append({
+            "id": idx, "name": unit_name(idx), "kind": HERO_KO[u["UnitType"]], "grade": u["Grade"], "order": sg,
+            # 용사 능력치는 표에 없다(전부 1/1/0): 게임이 일차·보스전 횟수로 계산한다 (GetStatFactor)
+            "skills": [s for s in sk if s], "mental": u["Mental"],
+            "minDiff": u["MinDifficult"], "minDiffName": diff_name(u["MinDifficult"]) if u["MinDifficult"] else None,
+            # 그 종류 전투에 나오기 시작하는 보스전 횟수 (전설 난이도 이상은 5 빼기, 0 미만은 0)
+            "general": general, "special": special,
+            "boss": boss_first.get(idx), "escort": escort_first.get(idx),
+            "camps": camps.get(idx, []), "event": u["Event"], "goddess": goddess,
+            "fallen": idx + 10000 if idx + 10000 in ids else None, "prisoner": idx in tort_ids, "icon": icon,
+        })
+
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
     data = os.path.join(SITE, "data")
     json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(heroes, open(os.path.join(data, "heroes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     sys.stdout.reconfigure(encoding="utf-8")
-    left = sorted({t for m in mons for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
+    left = sorted({t for m in mons + heroes for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
+    print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
     print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

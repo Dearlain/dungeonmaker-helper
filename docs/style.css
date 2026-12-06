@@ -197,6 +197,9 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .stats { border-collapse: collapse; font-size: 14px; }
 .stats th { text-align: left; color: var(--muted); font-weight: 500; padding: 2px 14px 2px 0; }
 .stats td { font-weight: 700; }
+.card.locked { opacity: .45; }
+.stats.appear td { font-weight: 500; padding: 3px 0; }
+.stats.appear th { vertical-align: top; padding-top: 3px; white-space: nowrap; }
 .stats .grow { color: #6fcf97; font-weight: 400; font-size: 12px; margin-left: 6px; }
 .skill { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
 .skill .desc, .kw .desc { margin-top: 4px; }

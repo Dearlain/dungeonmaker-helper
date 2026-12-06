@@ -286,6 +286,8 @@ function relatedEvents(ref, title) {
 function followRef(e) {
   const m = e.target.closest("[data-mon]");
   if (m) { showTab("mon"); showMon(Number(m.dataset.mon), true); return true; }
+  const hr = e.target.closest("[data-hero]");
+  if (hr) { showTab("hero"); showHero(Number(hr.dataset.hero), true); return true; }
   const v = e.target.closest("[data-ev]");
   if (v) { showTab("ev"); showEvent(v.dataset.ev, true); return true; }
   return false;
@@ -308,7 +310,7 @@ function monMatches(m, q) {
   if (!q) return true;
   if (matches(m, q)) return true;
   const nq = q.replace(/\s+/g, "");
-  return m.skills.some((s) => (s.name + s.desc).replace(/\s+/g, "").includes(nq)) || m.keywords.some((k) => KW[k] && KW[k].name === nq);
+  return m.skills.some((s) => (s.name + s.desc).replace(/\s+/g, "").includes(nq)) || (m.keywords || []).some((k) => KW[k] && KW[k].name === nq);
 }
 function renderMonList() {
   const list = MONS.filter((m) => (mon.hidden || m.showDic) && (mon.kind === "전체" || m.kind === mon.kind)
@@ -375,15 +377,111 @@ function initMon() {
   renderMonList();
 }
 
+/* ================= 용사 도감 ================= */
+/* 등장 규칙 (게임 코드 1.11.32): 전투에 나오는 용사 등급 상한 = 보스전 횟수, 정예 전투 +5, 전설 난이도 이상 +5.
+   h.general / h.special = 그 전투에 나오기 시작하는 보스전 횟수 (전설 이상이 아닐 때 기준). 보스전은 20일마다. */
+const HERO_KINDS = ["전체", "일반 용사", "정예 용사", "전설 용사", "여신"];
+const HERO_DIFFS = [[0, "일반~시련"], [21, "전설"], [31, "신화"], [41, "현실 이상"]];
+const BOSS_EVERY = 20;
+const hero = { q: "", kind: "전체", diff: 0, sort: "appear", sel: null };
+let HEROES = [];
+const HE = {};  // id -> hero
+
+const bossAt = (h, k, diff) => (k == null ? null : Math.max(0, k - (Math.max(diff, h.minDiff) > 20 ? 5 : 0)));
+const atText = (k) => (k == null ? null : k === 0 ? "처음부터" : `보스전 ${k}회 후 (${k * BOSS_EVERY + 1}일~)`);
+function heroFirst(h, diff) {
+  const ks = [bossAt(h, h.general, diff), bossAt(h, h.special, diff)].filter((k) => k != null);
+  return ks.length ? Math.min(...ks) : null;
+}
+function heroCardSub(h) {
+  const k = heroFirst(h, hero.diff);
+  const lock = h.minDiff > hero.diff ? `${h.minDiffName}~ · ` : "";
+  if (k != null) return lock + (k === 0 ? "1일~" : `${k * BOSS_EVERY + 1}일~`);
+  if (h.boss || h.escort) return lock + `보스전 ${Math.min(...[h.boss, h.escort].filter(Boolean))}일`;
+  return lock + (h.goddess ? "여신" : "이벤트");
+}
+function heroChip(id) {
+  const h = HE[id];
+  if (!h) return "";
+  return `<span class="chipf mchip" data-hero="${h.id}" title="${esc(h.name)}"><img src="${h.icon}" alt="">${esc(h.name)}</span>`;
+}
+function renderHeroList() {
+  const order = (h) => { const k = heroFirst(h, hero.diff); return k == null ? 999 : k; };
+  const list = HEROES.filter((h) => (hero.kind === "전체" || h.kind === hero.kind) && monMatches(h, hero.q))
+    .sort(hero.sort === "name" ? (a, b) => a.name.localeCompare(b.name, "ko")
+      : (a, b) => (a.minDiff > hero.diff) - (b.minDiff > hero.diff) || order(a) - order(b) || a.order - b.order || a.id - b.id);
+  $("#hero-count").textContent = `${list.length}명`;
+  $("#hero-grid").innerHTML = list.map((h) => `<div class="card mcard${h.id === hero.sel ? " active" : ""}${h.minDiff > hero.diff ? " locked" : ""}" data-hero="${h.id}" title="${esc(h.name)}">
+      <span class="gr">${h.grade}등급</span>
+      <img src="${h.icon}" alt="" loading="lazy"><div class="nm">${esc(h.name)}</div>
+      <div class="kws">${esc(heroCardSub(h))}</div></div>`).join("")
+    || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showHero(id, scroll) {
+  const h = HE[id];
+  if (!h) return;
+  hero.sel = id;
+  const b = [`<span class="badge">${h.kind}</span>`, `<span class="badge">${h.grade}등급</span>`];
+  if (h.minDiffName) b.push(`<span class="badge warn">${esc(h.minDiffName)} 난이도부터</span>`);
+  if (h.event) b.push('<span class="badge">이벤트</span>');
+  const row = (th, td) => (td ? `<tr><th>${th}</th><td>${td}</td></tr>` : "");
+  const when = (k) => {
+    if (k == null) return null;
+    const lo = h.minDiff > 20 ? null : atText(k);
+    const hi = atText(bossAt(h, k, 21));
+    return lo && lo !== hi ? `${lo}<div class="muted small">전설 이상: ${hi}</div>` : hi;
+  };
+  const camps = h.camps.map((c) => `${esc(c.name)}${c.boss ? " (보스)" : ""}<span class="muted small"> · ${c.need >= 0 ? (c.need ? `침략 ${c.need}회 후 열림` : "처음부터") : "이벤트 거점"}</span>`);
+  let t = row("최소 난이도", h.minDiffName ? `${esc(h.minDiffName)} 이상` : "제한 없음")
+    + row("일반 전투", when(h.general)) + row("정예 전투", when(h.special))
+    + row("보스전 보스", h.boss && `${h.boss}일 보스전`) + row("보스전 동행", h.escort && `${h.escort}일 보스전부터`)
+    + row("침략 거점", camps.join("<br>"));
+  let note = "";
+  if (h.goddess) note = "여신은 일반 게임의 일반·정예 전투에는 나오지 않아요. 이벤트나 다른 모드에서 만납니다.";
+  else if (h.general == null && h.special == null && !h.boss && !h.escort) note = "일반·정예·보스전에는 나오지 않아요 (이벤트 등 특별한 경로로 등장).";
+  let html = `<div class="head"><img class="mon-img" src="${h.icon}" alt=""><div><h2>${esc(h.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    <h3>등장 시점</h3><table class="stats appear">${t}</table>
+    ${note ? `<p class="muted small">${note}</p>` : ""}
+    <p class="muted small">보스전은 ${BOSS_EVERY}일마다 있어요. 전투에 나오는 용사 등급의 상한이 보스전 횟수만큼 올라가고, 정예 전투와 전설 이상 난이도는 상한이 5씩 더 높아요 (게임 코드 기준).</p>
+    ${h.mental ? `<h3>정신력 <span class="muted small">포로일 때 고문으로 깎는 값</span></h3><p>${+h.mental.toFixed(1)}</p>` : ""}`;
+  if (h.skills.length) {
+    html += `<h3>스킬</h3>` + h.skills.map((s) => `<div class="skill"><b>${esc(s.name)}</b><div class="desc">${renderDesc(s.desc)}</div></div>`).join("");
+  }
+  if (h.prisoner || (h.fallen && MO[h.fallen])) {
+    html += `<h3>포로로 잡으면</h3><div class="mat-list">${h.prisoner ? `<button type="button" data-tort="${h.id}">고문 상성 보기</button>` : ""}${h.fallen && MO[h.fallen] ? monChip(h.fallen) : ""}</div>`;
+  }
+  $("#hero-detail").innerHTML = html;
+  document.querySelectorAll("#hero-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.hero) === id));
+  history.replaceState(null, "", "#h=" + id);
+  scrollDetail("#hero-detail", scroll);
+}
+function initHero(data) {
+  HEROES = data;
+  for (const h of HEROES) HE[h.id] = h;
+  $("#hero-search").addEventListener("input", (e) => { hero.q = e.target.value.trim(); renderHeroList(); });
+  typeChips($("#hero-kinds"), (t) => { hero.kind = t; renderHeroList(); }, HERO_KINDS);
+  $("#hero-diff").innerHTML = HERO_DIFFS.map(([v, n]) => `<option value="${v}">${n}</option>`).join("");
+  $("#hero-diff").addEventListener("change", (e) => { hero.diff = Number(e.target.value); renderHeroList(); });
+  $("#hero-sort").addEventListener("change", (e) => { hero.sort = e.target.value; renderHeroList(); });
+  $("#hero-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showHero(Number(c.dataset.hero), true); });
+  $("#hero-detail").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-tort]");
+    if (t) { showTab("tort"); showTort(Number(t.dataset.tort), true); return; }
+    followRef(e);
+  });
+  renderHeroList();
+}
+
 /* ================= 고문 상성 ================= */
-const TORT_KINDS = ["전체", "일반 용사", "특수 용사", "전설 용사"];
+const TORT_KINDS = ["전체", "일반 용사", "정예 용사", "전설 용사"];
 const tort = { q: "", kind: "전체", tool: "", sel: null };
 let TORT = { tiers: [], tools: [], prisoners: [] };
 const TP = {};   // prisoner id -> prisoner
 const TT = {};   // tool key -> tool
 
 const tierBadge = (t) => t == null ? '<span class="tier tier-x">-</span>' : `<span class="tier tier-${t}">${TORT.tiers[t]}</span>`;
-const tortIcon = (p) => (p.fallen && MO[p.fallen] ? MO[p.fallen].icon : "");
+const tortGrade = (p) => (HE[p.id] ? HE[p.id].grade : p.grade); // p.grade 는 정렬용 ShowGrade
+const tortIcon = (p) => (HE[p.id] ? HE[p.id].icon : p.fallen && MO[p.fallen] ? MO[p.fallen].icon : "");
 function toolChip(k) {
   const t = TT[k];
   return `<button type="button" class="tool-chip${tort.tool === k ? " on" : ""}" data-tool="${k}" title="${esc(t.desc)}">${esc(t.name)}${t.basic ? '<span class="basic">기본</span>' : ""}</button>`;
@@ -395,7 +493,7 @@ function renderTortList() {
     .sort((a, b) => tierOf(a) - tierOf(b) || a.grade - b.grade || a.name.localeCompare(b.name, "ko"));
   $("#tort-count").textContent = `${list.length}명`;
   $("#tort-grid").innerHTML = list.map((p) => `<div class="card mcard${p.id === tort.sel ? " active" : ""}" data-pr="${p.id}" title="${esc(p.name)}">
-      <span class="gr">${p.grade}등급</span>
+      <span class="gr">${tortGrade(p)}등급</span>
       <img src="${tortIcon(p)}" alt="" loading="lazy"><div class="nm">${esc(p.name)}</div>
       <div class="kws">${tort.tool ? tierBadge(p.eff[tort.tool]) : esc(p.kind)}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -404,7 +502,7 @@ function showTort(id, scroll) {
   const p = TP[id];
   if (!p) return;
   tort.sel = id;
-  const b = [`<span class="badge">${p.kind}</span>`, `<span class="badge">${p.grade}등급</span>`, `<span class="badge">정신력 ${+p.mental.toFixed(1)}</span>`];
+  const b = [`<span class="badge">${p.kind}</span>`, `<span class="badge">${tortGrade(p)}등급</span>`, `<span class="badge">정신력 ${+p.mental.toFixed(1)}</span>`];
   let h = `<div class="head"><img class="mon-img" src="${tortIcon(p)}" alt=""><div><h2>${esc(p.name)}</h2><div class="badges">${b.join("")}</div></div></div>
     <h3>도구별 효과</h3><table class="tort-table">`;
   TORT.tiers.forEach((label, t) => {
@@ -412,6 +510,7 @@ function showTort(id, scroll) {
     h += `<tr><th>${tierBadge(t)}</th><td>${ks.length ? ks.map(toolChip).join("") : '<span class="muted small">없음</span>'}</td></tr>`;
   });
   h += `</table><p class="muted small">도구를 누르면 그 도구가 잘 듣는 포로 순으로 목록을 정렬해요. '기본'은 처음부터 쓸 수 있는 도구예요.</p>`;
+  if (HE[p.id]) h += `<h3>용사 정보</h3><div class="mat-list">${heroChip(p.id)}</div>`;
   if (p.fallen && MO[p.fallen]) h += `<h3>타락하면</h3><div class="mat-list">${monChip(p.fallen)}</div>`;
   $("#tort-detail").innerHTML = h;
   document.querySelectorAll("#tort-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.pr) === id));
@@ -1257,7 +1356,7 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events, torture] = await Promise.all(["facilities", "maps", "monsters", "events", "torture"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture, heroes] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   indexUnits(monData, events); // after F: event search text uses facility names
@@ -1303,11 +1402,13 @@ function initSim() {
   initDex();
   initSim();
   initMon();
+  initHero(heroes);
   initTort(torture);
   initEv();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }
   if (hash.startsWith("t=") && TP[hash.slice(2)]) { tab = "tort"; showTort(Number(hash.slice(2))); }
+  if (hash.startsWith("h=") && HE[hash.slice(2)]) { tab = "hero"; showHero(Number(hash.slice(2))); }
   showTab(tab);
 })();
