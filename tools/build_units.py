@@ -293,7 +293,10 @@ def build(WORK, SITE, facility_keys):
     for mw in T("Mawang")["Sheet1"]:
         idx = int(mw["MonID"])
         u = unit_by_idx_all[idx]
-        if idx in unlock_store:
+        mw_chal = [c for c in chal.get(idx, []) if c["what"] == "마왕"]
+        if mw_chal:
+            unlock = "도전모드에서 해금"
+        elif idx in unlock_store:
             unlock = "환생 상점에서 해금"
         elif u["Lock"]:
             unlock = "스토리 진행으로 해금"

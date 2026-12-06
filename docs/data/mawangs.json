@@ -1930,7 +1930,7 @@
   "name": "이레아",
   "race": "언데드",
   "icon": "img/mawang/Mon_1008_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "도전모드에서 해금",
   "challenge": [
    {
     "name": "마왕님을 부탁해",
@@ -2215,7 +2215,7 @@
   "name": "바이퍼",
   "race": "언데드",
   "icon": "img/mawang/Mon_1009_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "도전모드에서 해금",
   "challenge": [
    {
     "name": "원시전투",
