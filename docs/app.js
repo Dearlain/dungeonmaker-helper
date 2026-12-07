@@ -192,7 +192,7 @@ function renderDex() {
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
       <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
       <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
-      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">보관 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">여분 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
 }
 function updateFavBtn() {
@@ -992,9 +992,32 @@ function initBook() {
 const SLOTS = { cur: "현재", goal: "목표" };
 const sim = {
   slot: "cur",
-  boards: { cur: { map: "eNone", layouts: {} }, goal: { map: "eNone", layouts: {} } },
+  boards: { cur: { map: "eNone", layouts: {}, inv: [] }, goal: { map: "eNone", layouts: {}, inv: [] } },
   matMode: "steps", selKey: null, selCell: null, palQ: "", palType: "전체",
+  invSize: 4, // 보관함 칸 수 (모든 맵 공통)
 };
+/* 보관함 = 게임 속 "시설 인벤토리". 환생 상점 eRoomInventory 최대 4칸 + DLC 패키지 eRoomInventory2 3칸 = 최대 7칸.
+   칸 키는 "i0".."i6" (판의 칸 키 "x,y"와 겹치지 않게). 맵과 상관없이 던전(현재·목표)마다 하나. */
+const INV_MAX = 7;
+const isInvK = (k) => typeof k === "string" && k[0] === "i";
+const invIdx = (k) => Number(k.slice(1));
+function boardInv(slot) {
+  const b = sim.boards[slot];
+  if (!Array.isArray(b.inv)) b.inv = [];
+  return b.inv;
+}
+function invItems(slot) {
+  const out = {};
+  boardInv(slot).slice(0, sim.invSize).forEach((v, i) => { if (v && F[v]) out["i" + i] = v; });
+  return out;
+}
+const itemsOf = (slot) => ({ ...boardLayout(slot).p, ...invItems(slot) }); // 판 + 보관함
+const itemAt = (k) => (isInvK(k) ? invItems(sim.slot)[k] : layout().p[k]);
+function setItem(k, v) {
+  if (isInvK(k)) boardInv(sim.slot)[invIdx(k)] = v || null;
+  else if (v) layout().p[k] = v;
+  else delete layout().p[k];
+}
 // sim.map / sim.layouts = the board being viewed
 Object.defineProperty(sim, "map", { get: () => sim.boards[sim.slot].map, set: (v) => { sim.boards[sim.slot].map = v; } });
 Object.defineProperty(sim, "layouts", { get: () => sim.boards[sim.slot].layouts, set: (v) => { sim.boards[sim.slot].layouts = v; } });
@@ -1028,7 +1051,7 @@ function roadOn(cells, a, b) {
   return A.road.includes(dir);
 }
 function save() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 3, slot: sim.slot, boards: sim.boards, matMode: sim.matMode })); } catch (_) { /* storage full or blocked */ }
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ v: 3, slot: sim.slot, boards: sim.boards, matMode: sim.matMode, invSize: sim.invSize })); } catch (_) { /* storage full or blocked */ }
 }
 
 /* geometry: column 0 = 마왕, 1..cols = x (cols-1)..0, cols+1 = 입구 ; row 0..4 = y 2..-2
@@ -1120,14 +1143,48 @@ function renderBoard() {
   h += `<div class="mawang" style="left:${g.mawang.left}px;top:${g.mawang.top}px;width:${C}px;height:${C}px">마왕</div>`;
   for (const y of m.enter) { const p = g.gate(y); h += `<div class="gate" style="left:${p.left}px;top:${p.top}px;width:${C * 0.6}px;height:${C}px" title="입구">《</div>`; }
   board.innerHTML = h;
+  renderInvSlots(C, Math.min(avail, Math.max(g.width, 6 * C)));
   renderCellPanel();
   renderMaterials();
+}
+
+/* 판 아래 보관함 줄. 칸은 판의 칸과 같은 .cell 이라 누르기·끌기·× 가 똑같이 동작한다 */
+function renderInvSlots(C, avail) {
+  const el = $("#inv-slots");
+  const n = sim.invSize;
+  const items = invItems(sim.slot);
+  const used = Object.keys(items).length;
+  const S = Math.max(24, Math.min(C, Math.floor(avail / (n * 1.2 || 1))));
+  let cells = "";
+  for (let i = 0; i < n; i++) {
+    const k = "i" + i, key = items[k];
+    const cls = ["cell", key ? "filled" : "", sim.selCell === k ? "sel" : ""].filter(Boolean).join(" ");
+    const inner = key ? `<img src="${icon(key)}" alt=""><div class="nm">${esc(F[key].name)}</div>`
+      + (sim.selCell === k ? `<button type="button" class="cell-x" data-remove="${k}" aria-label="${esc(F[key].name)} 빼기">×</button>` : "")
+      : '<span class="empty">+</span>';
+    cells += `<div class="${cls}" data-cell="${k}" ${key ? `draggable="true" title="${esc(F[key].name)}"` : `title="보관함 ${i + 1}번 칸"`}>${inner}</div>`;
+  }
+  const opts = Array.from({ length: INV_MAX + 1 }, (_, i) => `<option value="${i}"${i === n ? " selected" : ""}>${i ? i + "칸" : "안 씀"}</option>`).join("");
+  el.style.setProperty("--cell", S + "px");
+  el.style.width = avail + "px";
+  el.innerHTML = `<div class="inv-slots-head"><b>보관함</b><span class="muted">${n ? `${used} / ${n}` : ""}</span>
+    <label class="inv-size">칸 수 <select id="inv-size" aria-label="보관함 칸 수">${opts}</select></label></div>`
+    + (n ? `<div class="inv-slots-row">${cells}</div>` : "");
+}
+function setInvSize(n) {
+  n = Math.max(0, Math.min(INV_MAX, n | 0));
+  const lost = Object.keys(SLOTS).reduce((a, s) => a + boardInv(s).slice(n).filter(Boolean).length, 0);
+  if (lost && !confirm(`줄어드는 칸에 든 시설 ${lost}개가 빠져요. 줄일까요?`)) return renderBoard();
+  for (const s of Object.keys(SLOTS)) boardInv(s).length = Math.min(boardInv(s).length, n);
+  sim.invSize = n;
+  if (isInvK(sim.selCell) && invIdx(sim.selCell) >= n) sim.selCell = null;
+  save(); renderBoard();
 }
 
 function setSlot(slot) {
   if (!SLOTS[slot] || slot === sim.slot) return;
   sim.slot = slot;
-  if (!sameMap()) sim.selCell = null; // 같은 맵이면 고른 칸을 그대로 두고 탭만 바꾼다
+  if (!sameMap() || isInvK(sim.selCell)) sim.selCell = null; // 같은 맵이면 고른 칸을 그대로 두고 탭만 바꾼다
   save();
   renderSlot();
 }
@@ -1160,41 +1217,38 @@ function renderMapInfo() {
 function canPlace(key, cellK, ignoreCell) {
   const f = F[key];
   if (f.unique) {
-    const L = layout();
-    for (const [k, v] of Object.entries(L.p)) if (v === key && k !== cellK && k !== ignoreCell) return `${f.name}은(는) 고유 시설이라 하나만 놓을 수 있어요.`;
+    for (const [k, v] of Object.entries(itemsOf(sim.slot))) if (v === key && k !== cellK && k !== ignoreCell) return `${f.name}은(는) 고유 시설이라 하나만 놓을 수 있어요.`;
   }
   return null;
 }
 function place(key, cellK) {
   const err = canPlace(key, cellK);
   if (err) return toast(err);
-  layout().p[cellK] = key;
+  setItem(cellK, key);
   save(); renderBoard();
 }
 function moveCell(from, to) {
-  const L = layout();
-  const a = L.p[from], b = L.p[to];
+  const a = itemAt(from), b = itemAt(to);
   if (from === to || !a) return;
   const e1 = canPlace(a, to, from) || (b ? canPlace(b, from, to) : null);
   if (e1) return toast(e1);
-  if (b) L.p[from] = b; else delete L.p[from];
-  L.p[to] = a;
+  setItem(from, b);
+  setItem(to, a);
   if (sim.selCell === from) sim.selCell = to;
   save(); renderBoard();
 }
 function removeCell(k) {
-  delete layout().p[k];
+  setItem(k, null);
   if (sim.selCell === k) sim.selCell = null;
   save(); renderBoard();
 }
 
 function onCellClick(k) {
   const cells = mapCells();
-  const L = layout();
-  if (!cells[k]) return;
+  if (isInvK(k) ? invIdx(k) >= sim.invSize : !cells[k]) return;
   if (sim.selKey) return place(sim.selKey, k);
   // 현재 던전에서는 빈 칸이라도 같은 자리에 목표 시설이 있으면 고를 수 있다
-  const pickable = L.p[k] || (sim.slot === "cur" && sameMap() && boardLayout("goal").p[k]);
+  const pickable = itemAt(k) || (sim.slot === "cur" && !isInvK(k) && sameMap() && boardLayout("goal").p[k]);
   sim.selCell = pickable && sim.selCell !== k ? k : null;
   renderBoard();
 }
@@ -1204,7 +1258,7 @@ const sameMap = () => sim.boards.cur.map === sim.boards.goal.map;
 function goalCellHtml(gk, curKey, cellK) {
   const f = F[gk];
   const st = ownedStock(cellK);
-  const movable = curKey !== gk && (st.cur[gk] > 0 ? "현재 던전의 다른 칸" : st.inv[gk] > 0 ? "보관 중인 시설" : "");
+  const movable = curKey !== gk && (st.cur[gk] > 0 ? "현재 던전의 다른 칸" : st.box[gk] > 0 ? "현재 보관함" : st.inv[gk] > 0 ? "여분 시설" : "");
   const cur = curKey && curKey !== gk
     ? `<p class="cell-now">현재 이 칸: ${chip(curKey)}${inTree(gk, curKey) ? ' <span class="good">→ 목표 시설의 재료로 쓸 수 있어요</span>' : ""}</p>` : "";
   const head = `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`;
@@ -1221,10 +1275,17 @@ function renderCellPanel() {
   const dexBtn = (key) => `<button type="button" id="cell-dex" data-key="${key}">도감에서 보기</button>`;
   if (sim.slot === "cur") {
     // 현재 던전: 누른 칸에 놓일 "목표 시설"의 레시피를 보여준다 (현재 시설의 재료는 볼 필요 없음)
-    const gk = k && sameMap() ? boardLayout("goal").p[k] : null;
+    const gk = k && !isInvK(k) && sameMap() ? boardLayout("goal").p[k] : null;
     el.hidden = !k;
     el.parentElement.classList.toggle("solo", !k);
     if (!k) { el.innerHTML = ""; return; }
+    if (isInvK(k)) {
+      const key = itemAt(k), f = F[key];
+      el.innerHTML = `<div class="panel-head"><h2>보관함 ${invIdx(k) + 1}번 칸</h2><div><button type="button" id="cell-remove">빼기</button> ${dexBtn(key)}</div></div>`
+        + `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`
+        + `<p class="hint">보관함에 든 시설도 가진 시설이라, 목표 던전의 필요 재료를 셀 때 현재 던전의 시설 다음으로 먼저 써요.${matchMedia("(pointer: coarse)").matches ? "" : " 판의 칸으로 끌어 옮길 수도 있어요."}</p>`;
+      return;
+    }
     const curKey = layout().p[k];
     el.innerHTML = `<div class="panel-head"><h2>이 칸의 목표 시설</h2><div>${gk ? dexBtn(gk) : ""}</div></div>` + (
       !sameMap() ? '<p class="muted">목표 던전이 다른 맵이라 칸을 맞춰 볼 수 없어요. 목표 던전의 맵을 현재 던전과 같게 하면 칸별로 볼 수 있어요.</p>'
@@ -1235,50 +1296,61 @@ function renderCellPanel() {
   el.hidden = false;
   el.parentElement.classList.remove("solo");
   const L = layout();
-  if (k && L.p[k]) {
-    const curKey = sameMap() ? boardLayout("cur").p[k] : null;
-    el.innerHTML = `<div class="panel-head"><h2>목표 시설</h2><div><button type="button" id="cell-remove">제거</button> ${dexBtn(L.p[k])}</div></div>` + goalCellHtml(L.p[k], curKey, k);
+  if (k && itemAt(k)) {
+    const key = itemAt(k);
+    const curKey = !isInvK(k) && sameMap() ? boardLayout("cur").p[k] : null;
+    const title = isInvK(k) ? `목표 보관함 ${invIdx(k) + 1}번 칸` : "목표 시설";
+    el.innerHTML = `<div class="panel-head"><h2>${title}</h2><div><button type="button" id="cell-remove">제거</button> ${dexBtn(key)}</div></div>` + goalCellHtml(key, curKey, k);
     return;
   }
   const counts = {};
-  for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
+  for (const v of Object.values(itemsOf(sim.slot))) counts[v] = (counts[v] || 0) + 1;
   const n = Object.values(counts).reduce((a, b) => a + b, 0);
+  const nBox = Object.keys(invItems(sim.slot)).length;
   const open = Object.keys(mapCells()).length;
-  el.innerHTML = `<div class="panel-head"><h2>${SLOTS[sim.slot]} 던전 배치</h2><span class="total">${n} / ${open}칸</span></div>` +
+  el.innerHTML = `<div class="panel-head"><h2>${SLOTS[sim.slot]} 던전 배치</h2><span class="total">${n - nBox} / ${open}칸${sim.invSize ? ` · 보관함 ${nBox} / ${sim.invSize}` : ""}</span></div>` +
     (n ? `<div class="mat-list">${sortedCounts(counts).map(([kk, c]) => chip(kk, c)).join("")}</div><p class="hint">칸에 놓인 시설을 누르면 그 시설의 레시피와 단계별 필요 재료를 볼 수 있어요.</p>`
        : '<p class="muted">아직 놓인 시설이 없습니다.</p>');
 }
 
 /* 필요 재료 계산. 이미 가진 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
    그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다.
-   어느 탭에서 보든 "목표 던전 − (현재 던전 + 보관 중인 시설)"을 계산한다.
+   어느 탭에서 보든 "목표 던전(판 + 보관함) − (현재 던전 판 + 현재 보관함 + 여분 시설)"을 계산한다.
    현재 던전 = 이미 가진 것이라, 현재 던전만 놓고 재료를 묻는 일은 없다. */
 const KEEP_CUR = "현재 던전에서 그대로 유지";
 const USED_CUR = "현재 던전 시설을 재료로 씀";
-const KEEP_INV = "보관 중인 시설을 그대로 놓음";
-const USED_INV = "보관 중인 시설을 재료로 씀";
+const KEEP_BOX = "현재 보관함에서 그대로 씀";
+const USED_BOX = "현재 보관함 시설을 재료로 씀";
+const KEEP_INV = "여분 시설을 그대로 씀";
+const USED_INV = "여분 시설을 재료로 씀";
 function countPlaced(slot) {
   const c = {};
   for (const v of Object.values(boardLayout(slot).p)) c[v] = (c[v] || 0) + 1;
   return c;
 }
+function countBox(slot) {
+  const c = {};
+  for (const v of Object.values(invItems(slot))) c[v] = (c[v] || 0) + 1;
+  return c;
+}
 function materialTotals() {
-  const placed = Object.values(boardLayout("goal").p).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
-  const fromCur = countPlaced("cur");
-  const curStock = { ...fromCur }, invStock = { ...prefs.inv };
-  const keepCur = {}, usedCur = {}, keepInv = {}, usedInv = {};
+  const placed = Object.values(itemsOf("goal")).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
+  const fromCur = countPlaced("cur"), fromBox = countBox("cur");
+  const curStock = { ...fromCur }, boxStock = { ...fromBox }, invStock = { ...prefs.inv };
+  const keepCur = {}, usedCur = {}, keepBox = {}, usedBox = {}, keepInv = {}, usedInv = {};
   const take = (k, keep) => {
-    if (curStock[k] > 0) { curStock[k]--; const o = keep ? keepCur : usedCur; o[k] = (o[k] || 0) + 1; return true; }
-    if (invStock[k] > 0) { invStock[k]--; const o = keep ? keepInv : usedInv; o[k] = (o[k] || 0) + 1; return true; }
+    for (const [stock, kp, us] of [[curStock, keepCur, usedCur], [boxStock, keepBox, usedBox], [invStock, keepInv, usedInv]]) {
+      if (stock[k] > 0) { stock[k]--; const o = keep ? kp : us; o[k] = (o[k] || 0) + 1; return true; }
+    }
     return false;
   };
-  const hasStock = Object.keys(fromCur).length + Object.keys(prefs.inv).length > 0;
+  const hasStock = Object.keys(fromCur).length + Object.keys(fromBox).length + Object.keys(prefs.inv).length > 0;
   // 1) 목표에도 그대로 있는 시설은 먼저 그 시설로 채운다 (다른 시설의 재료로 뜯기지 않게)
   const todo = placed.filter((k) => !take(k, true));
   const tail = () => {
     const leftover = {};
-    for (const [k, n] of Object.entries(curStock)) if (n > 0) leftover[k] = n;
-    return [[KEEP_CUR, keepCur], [USED_CUR, usedCur], [KEEP_INV, keepInv], [USED_INV, usedInv], [LEFT_CUR, leftover]];
+    for (const s of [curStock, boxStock]) for (const [k, n] of Object.entries(s)) if (n > 0) leftover[k] = (leftover[k] || 0) + n;
+    return [[KEEP_CUR, keepCur], [USED_CUR, usedCur], [KEEP_BOX, keepBox], [USED_BOX, usedBox], [KEEP_INV, keepInv], [USED_INV, usedInv], [LEFT_CUR, leftover]];
   };
   if (sim.matMode === "base" || sim.matMode === "steps") {
     const t = {}, made = {};
@@ -1317,12 +1389,12 @@ function stepOf(k) {
 }
 /* 배치도에서 고른 시설 하나: 레시피 → 재료 트리 → 처음부터 만들 때 총 재료 (1단계 / 중간 단계 / 최종 바로 이전) */
 /* 이 칸(cellK)의 목표 시설을 만들 때 쓸 수 있는 보유 시설.
-   현재 던전 + 보관 중에서, 목표 던전의 다른 칸에 그대로 놓일 시설은 미리 빼 둔다. */
+   현재 던전 + 현재 보관함 + 여분에서, 목표 던전의 다른 칸(보관함 포함)에 그대로 놓일 시설은 미리 빼 둔다. */
 function ownedStock(cellK) {
-  const stock = { cur: countPlaced("cur"), inv: { ...prefs.inv } };
-  for (const [k, v] of Object.entries(boardLayout("goal").p)) {
+  const stock = { cur: countPlaced("cur"), box: countBox("cur"), inv: { ...prefs.inv } };
+  for (const [k, v] of Object.entries(itemsOf("goal"))) {
     if (k === cellK) continue;
-    if (stock.cur[v] > 0) stock.cur[v]--; else if (stock.inv[v] > 0) stock.inv[v]--;
+    if (stock.cur[v] > 0) stock.cur[v]--; else if (stock.box[v] > 0) stock.box[v]--; else if (stock.inv[v] > 0) stock.inv[v]--;
   }
   return stock;
 }
@@ -1337,8 +1409,9 @@ function targetSections(key, cellK) {
   // 가진 시설(현재 던전 + 보관)은 먼저 쓰고, 없는 것만 만든다. 단, 목표 던전의 다른 칸에
   // 그대로 남길 시설은 재료로 쓰지 않는다 (필요 재료 패널과 같은 규칙).
   const stock = ownedStock(cellK);
-  const take = (k) => { for (const s of ["cur", "inv"]) if (stock[s][k] > 0) { stock[s][k]--; const o = s === "cur" ? usedCur : usedInv; o[k] = (o[k] || 0) + 1; return true; } return false; };
-  const made = {}, lv = {}, usedCur = {}, usedInv = {};
+  const made = {}, lv = {}, usedCur = {}, usedBox = {}, usedInv = {};
+  const into = { cur: usedCur, box: usedBox, inv: usedInv };
+  const take = (k) => { for (const s of ["cur", "box", "inv"]) if (stock[s][k] > 0) { stock[s][k]--; into[s][k] = (into[s][k] || 0) + 1; return true; } return false; };
   const build = (k) => {
     if (!F[k].recipe.length) { lv[k] = (lv[k] || 0) + 1; return; }
     if (k !== key) made[k] = (made[k] || 0) + 1;
@@ -1347,7 +1420,7 @@ function targetSections(key, cellK) {
   build(key);
   const direct = {};
   for (const m of f.recipe) direct[m] = (direct[m] || 0) + 1;
-  const ownedAny = Object.keys(usedCur).length + Object.keys(usedInv).length > 0;
+  const ownedAny = Object.keys(usedCur).length + Object.keys(usedBox).length + Object.keys(usedInv).length > 0;
   const byStep = {};
   for (const [k, n] of Object.entries(made)) (byStep[stepOf(k)] ||= {})[k] = n;
   const group = (title, obj, craft, cls = "") => {
@@ -1362,13 +1435,14 @@ function targetSections(key, cellK) {
   h += Object.keys(lv).length ? group("1단계 · 더 모아야 할 기본 시설", lv, false) : '<p class="good-msg">더 모아야 할 기본 시설은 없어요.</p>';
   for (const s of Object.keys(byStep).map(Number).sort((a, b) => a - b)) h += group(`${s}단계 · 중간 개조`, byStep[s], true);
   if (Object.keys(usedCur).length) h += group("현재 던전에 있는 걸 재료로 씀", usedCur, false, "used");
-  if (Object.keys(usedInv).length) h += group("보관 중인 걸 재료로 씀", usedInv, false, "used");
+  if (Object.keys(usedBox).length) h += group("현재 보관함에 있는 걸 재료로 씀", usedBox, false, "used");
+  if (Object.keys(usedInv).length) h += group("여분 시설을 재료로 씀", usedInv, false, "used");
   if (deep) h += group(`최종 바로 이전 · 이것들을 합치면 ${esc(f.name)}`, direct, false, "final");
   if (deep) h += `<details class="cell-desc"><summary>재료 트리 펼치기</summary><ul class="tree"><li>${chip(key)}${treeHtml(key)}</li></ul></details>`;
   return h;
 }
 const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
-const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_INV, USED_INV, LEFT_CUR]);
+const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_BOX, USED_BOX, KEEP_INV, USED_INV, LEFT_CUR]);
 
 /* 보유 시설 패널 */
 const invUi = { q: "" };
@@ -1395,11 +1469,11 @@ function renderInventory() {
   el.innerHTML = h;
 }
 function updateInvCtl() {
-  if (dex.sel) document.querySelectorAll(".dex-inv").forEach((el) => { el.innerHTML = `보관 ${stepper(dex.sel)}`; });
+  if (dex.sel) document.querySelectorAll(".dex-inv").forEach((el) => { el.innerHTML = `여분 ${stepper(dex.sel)}`; });
 }
 function renderMaterials() {
   const { groups } = materialTotals();
-  const placedN = Object.keys(boardLayout("goal").p).length;
+  const placedN = Object.keys(itemsOf("goal")).length;
   let leafH = "", craftH = "", usedH = "";
   for (const [title, obj, opt = {}] of groups) {
     const entries = sortedCounts(obj);
@@ -1414,12 +1488,13 @@ function renderMaterials() {
   }
   let h;
   if (!placedN) {
-    h = `<p class="muted">목표 던전에 원하는 배치를 놓으면, 현재 던전과 보관 중인 시설에 없는 것만 골라 필요한 재료를 보여줘요.${
+    h = `<p class="muted">목표 던전에 원하는 배치를 놓으면, 현재 던전·보관함에 없는 것만 골라 필요한 재료를 보여줘요.${
       sim.slot === "cur" ? ' 위의 <button type="button" class="linklike" data-goto-goal>목표 던전</button>으로 가서 놓아 보세요.' : ""}</p>
       <p class="hint">처음부터 만들 때의 재료가 궁금하면 현재 던전을 비워두고 목표 던전에만 놓으면 돼요.</p>`;
   } else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
   else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
-  const intro = placedN ? `<p class="hint">목표 던전을 완성하려면 더 필요한 재료예요. 현재 던전${Object.keys(prefs.inv).length ? "과 보관 중인 시설" : ""}에 이미 있는 건 뺐어요.</p>` : "";
+  const owned = ["현재 던전", Object.keys(invItems("cur")).length && "보관함", Object.keys(prefs.inv).length && "여분 시설"].filter(Boolean).join("·");
+  const intro = placedN ? `<p class="hint">목표 던전(보관함 포함)을 완성하려면 더 필요한 재료예요. ${owned}에 이미 있는 건 뺐어요.</p>` : "";
   $("#materials").innerHTML = intro + h;
 }
 
@@ -1428,7 +1503,7 @@ function renderPalette() {
   const fav = sim.palType === "★";
   const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
     .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">보관 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">여분 ${invCount(f.key)}</span>` : ""}</div>`).join("")
     || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`
@@ -1442,10 +1517,16 @@ function selectPalette(key) {
 }
 
 /* share / restore */
-// link carries both boards: { s: viewed slot, c: {m,p}, g: {m,p} }  (old links: {m,p})
+// link carries both boards: { s: viewed slot, n: 보관함 칸 수, c: {m,p,i}, g: {m,p,i} }  (old links: {m,p})
+const cleanInv = (a) => (Array.isArray(a) ? a.slice(0, INV_MAX).map((v) => (v && F[canon(v)] ? canon(v) : null)) : []);
 function encodeState() {
-  const pack = (slot) => ({ m: sim.boards[slot].map, p: boardLayout(slot).p });
-  const data = { s: sim.slot, c: pack("cur"), g: pack("goal") };
+  const pack = (slot) => {
+    const o = { m: sim.boards[slot].map, p: boardLayout(slot).p };
+    const i = boardInv(slot).slice(0, sim.invSize);
+    if (i.some(Boolean)) o.i = i;
+    return o;
+  };
+  const data = { s: sim.slot, n: sim.invSize, c: pack("cur"), g: pack("goal") };
   return btoa(unescape(encodeURIComponent(JSON.stringify(data)))).replace(/=+$/, "");
 }
 function decodeState(s) {
@@ -1457,8 +1538,10 @@ function decodeState(s) {
       for (const [k, v] of Object.entries(b.p || {})) if (F[canon(v)] && /^-?\d+,-?\d+$/.test(k)) p[k] = canon(v);
       sim.boards[slot].map = b.m;
       sim.boards[slot].layouts[b.m] = { p };
+      sim.boards[slot].inv = cleanInv(b.i);
       return true;
     };
+    if (Number.isInteger(d.n) && d.n >= 0 && d.n <= INV_MAX) sim.invSize = d.n;
     if (d.c || d.g) {
       const ok = [load("cur", d.c), load("goal", d.g)].some(Boolean);
       if (ok) sim.slot = SLOTS[d.s] ? d.s : "cur";
@@ -1485,7 +1568,8 @@ async function exportImage() {
   const pad = 32, titleH = 56, footH = 30;
   const listW = withList ? 360 : 0;
   const { groups } = sim.slot === "goal" ? materialTotals() : { groups: [] }; // 현재 던전 이미지는 배치만
-  const keys = new Set(Object.values(L.p));
+  const box = invItems(sim.slot);
+  const keys = new Set([...Object.values(L.p), ...Object.values(box)]);
   if (withList) for (const [, o] of groups) Object.keys(o).forEach((k) => keys.add(k));
   const imgs = {};
   await Promise.all([...keys].map(async (k) => { imgs[k] = await loadImg(icon(k)); }));
@@ -1496,7 +1580,8 @@ async function exportImage() {
   if (withList) {
     const counts = {};
     for (const v of Object.values(L.p)) counts[v] = (counts[v] || 0) + 1;
-    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개` });
+    for (const v of Object.values(box)) counts[v] = (counts[v] || 0) + 1;
+    listLines.push({ head: `배치된 시설 ${Object.values(L.p).length}개${Object.keys(box).length ? ` · 보관함 ${Object.keys(box).length}개` : ""}` });
     for (const [k, n] of sortedCounts(counts)) listLines.push({ k, n });
     for (const [title, o] of groups) {
       const e = sortedCounts(o);
@@ -1505,7 +1590,9 @@ async function exportImage() {
       for (const [k, n] of e) listLines.push({ k, n });
     }
   }
-  const boardH = g.height;
+  const boxN = Object.keys(box).length ? sim.invSize : 0;
+  const boxH = boxN ? 40 + g.C : 0; // 판 아래 보관함 줄
+  const boardH = g.height + boxH;
   const listH = listLines.length * lineH;
   const W = pad * 2 + g.width + (withList ? 32 + listW : 0);
   const H = pad + titleH + Math.max(boardH, listH) + footH + pad;
@@ -1554,6 +1641,24 @@ async function exportImage() {
   ctx.fillStyle = "#c0392b"; ctx.font = font(40);
   for (const y of M[sim.map].enter) { const p = g.gate(y); ctx.fillText("《", ox + p.left + g.C * 0.3, oy + p.top + g.C / 2); }
   ctx.textAlign = "left";
+  if (boxN) {
+    const by = oy + g.height + 40;
+    ctx.fillStyle = "#6b5440"; ctx.font = font(16); ctx.fillText("보관함", ox, by - 18);
+    for (let i = 0; i < boxN; i++) {
+      const X = ox + i * (g.C + g.G / 2), C = g.C, key = box["i" + i];
+      roundRect(ctx, X, by, C, C, 10);
+      ctx.fillStyle = key ? "rgba(255,255,255,.6)" : "rgba(255,255,255,.3)"; ctx.fill();
+      ctx.strokeStyle = "#b49c70"; ctx.lineWidth = 2; ctx.stroke();
+      if (!key) continue;
+      if (imgs[key]) ctx.drawImage(imgs[key], X + 14, by + 6, C - 28, C - 28);
+      ctx.fillStyle = "#3a2a1d"; ctx.font = font(13); ctx.textAlign = "center";
+      let name = F[key].name;
+      while (ctx.measureText(name).width > C - 6 && name.length > 1) name = name.slice(0, -1);
+      if (name !== F[key].name) name = name.slice(0, -1) + "…";
+      ctx.fillText(name, X + C / 2, by + C - 11);
+      ctx.textAlign = "left";
+    }
+  }
 
   if (withList) {
     let lx = ox + g.width + 32, ly = oy;
@@ -1591,17 +1696,19 @@ function initSim() {
   });
   $("#btn-copy-cur").addEventListener("click", () => {
     const cur = sim.boards.cur;
-    const hasGoal = Object.keys(layout().p).length;
-    if (hasGoal && !confirm("목표 배치를 현재 던전 배치로 덮어쓸까요?")) return;
+    const hasGoal = Object.keys(itemsOf("goal")).length;
+    if (hasGoal && !confirm("목표 배치를 현재 던전 배치(보관함 포함)로 덮어쓸까요?")) return;
     sim.boards.goal.map = cur.map;
     sim.boards.goal.layouts[cur.map] = { p: { ...boardLayout("cur").p } };
+    sim.boards.goal.inv = [...boardInv("cur")];
     sim.selCell = null; save(); renderSlot();
     toast("현재 던전 배치를 불러왔어요. 여기서 고쳐 목표를 만드세요.");
   });
   $("#btn-clear").addEventListener("click", () => {
-    if (!Object.keys(layout().p).length) return;
-    if (!confirm("이 맵에 놓인 시설을 모두 지울까요?")) return;
-    layout().p = {}; sim.selCell = null; save(); renderBoard();
+    const box = Object.keys(invItems(sim.slot)).length;
+    if (!Object.keys(layout().p).length && !box) return;
+    if (!confirm(`이 맵에 놓인 시설${box ? "과 보관함" : ""}을 모두 지울까요?`)) return;
+    layout().p = {}; boardInv(sim.slot).length = 0; sim.selCell = null; save(); renderBoard();
   });
   $("#btn-share").addEventListener("click", async () => {
     const url = location.href.split("#")[0] + "#s=" + encodeState();
@@ -1611,7 +1718,8 @@ function initSim() {
   });
   $("#btn-image").addEventListener("click", exportImage);
 
-  const board = $("#board");
+  const board = $("#board-wrap"); // 판 + 보관함 줄
+  board.addEventListener("change", (e) => { if (e.target.id === "inv-size") setInvSize(Number(e.target.value)); });
   board.addEventListener("click", (e) => {
     const x = e.target.closest("[data-remove]");
     if (x) return removeCell(x.dataset.remove);
@@ -1649,7 +1757,7 @@ function initSim() {
   document.addEventListener("drop", (e) => {
     if (e.defaultPrevented) return;
     const d = e.dataTransfer && e.dataTransfer.getData("text/plain");
-    if (d && d.startsWith("cell:") && !e.target.closest("#board")) { e.preventDefault(); removeCell(d.slice(5)); }
+    if (d && d.startsWith("cell:") && !e.target.closest("#board-wrap")) { e.preventDefault(); removeCell(d.slice(5)); }
   });
   document.addEventListener("dragover", (e) => { if (!$("#tab-sim").hidden) e.preventDefault(); });
 
@@ -1724,10 +1832,11 @@ function initSim() {
     const st = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
     if (st) {
       sim.matMode = ["steps", "base", "direct"].includes(st.matMode) && st.v === 3 ? st.matMode : "steps";
+      if (Number.isInteger(st.invSize) && st.invSize >= 0 && st.invSize <= INV_MAX) sim.invSize = st.invSize;
       if (st.v >= 2 && st.boards) {
         for (const s of Object.keys(SLOTS)) {
           const b = st.boards[s];
-          if (b && M[b.map]) sim.boards[s] = { map: b.map, layouts: b.layouts || {} };
+          if (b && M[b.map]) sim.boards[s] = { map: b.map, layouts: b.layouts || {}, inv: cleanInv(b.inv) };
         }
         if (SLOTS[st.slot]) sim.slot = st.slot;
       } else if (M[st.map]) {

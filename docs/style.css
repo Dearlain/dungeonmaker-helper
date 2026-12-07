@@ -154,6 +154,15 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .cell .empty { color: rgba(58, 42, 29, .35); font-size: 22px; pointer-events: none; }
 .cell.shrine .empty::before { content: "◇"; color: var(--shrine); }
 .road { position: absolute; background: var(--red); border-radius: 2px; opacity: .8; }
+/* 판 아래 보관함 줄: 판의 칸과 같은 .cell 이지만 흐름 배치 */
+.inv-slots { margin: 14px auto 0; padding-top: 10px; border-top: 2px dashed rgba(58, 42, 29, .25); }
+.inv-slots-head { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 14px; margin-bottom: 8px; }
+.inv-slots-head .muted { color: #6b5440; }
+.inv-slots-head .inv-size { margin-left: auto; font-size: 13px; color: #6b5440; display: flex; align-items: center; gap: 6px; }
+.inv-slots-head select { padding: 3px 6px; color: var(--text); }
+.inv-slots-row { display: flex; flex-wrap: wrap; gap: calc(var(--cell) * .18); }
+.inv-slots .cell { position: relative; border-style: dashed; }
+.inv-slots .cell.filled { border-style: solid; }
 .mawang, .gate { position: absolute; display: flex; align-items: center; justify-content: center; font-weight: 800; }
 .mawang { background: #8e1d16; color: #f6d6c8; border-radius: 8px; border: 2px solid #5c0f0b; font-size: calc(var(--cell) * .2); }
 .gate { color: var(--red); font-size: calc(var(--cell) * .42); }

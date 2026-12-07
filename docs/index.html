@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=1e83b54ea8">
+<link rel="stylesheet" href="style.css?v=da33118e53">
 </head>
 <body>
 <header class="top">
@@ -182,7 +182,7 @@
       <div class="pal-list" id="pal-list"></div>
     </aside>
 
-    <div class="board-wrap" id="board-wrap"><div class="board" id="board"></div></div>
+    <div class="board-wrap" id="board-wrap"><div class="board" id="board"></div><div class="inv-slots" id="inv-slots"></div></div>
 
     <div class="sim-bottom">
       <section class="panel" id="cell-panel"></section>
@@ -200,8 +200,8 @@
     </div>
 
     <details class="panel inv-panel" id="inv-details">
-      <summary><h2>보관 중인 시설 <span class="total" id="inv-total"></span></h2><span class="muted">던전에 놓지 않고 가지고 있는 시설 (선택)</span></summary>
-      <p class="hint">던전 밖에 보관 중인 시설을 입력하면, 현재 던전의 시설 다음으로 필요 재료에서 먼저 씁니다. 모든 맵에 공통으로 적용돼요.</p>
+      <summary><h2>여분 시설 <span class="total" id="inv-total"></span></h2><span class="muted">판과 보관함 칸 밖에 더 가진 시설 (선택)</span></summary>
+      <p class="hint">보관함 칸이 모자라거나 계승 보관함에 둔 시설처럼, 판과 보관함 말고 더 가진 시설을 개수로 입력하세요. 현재 던전 → 보관함 다음으로 필요 재료에서 먼저 씁니다. 모든 맵에 공통으로 적용돼요.</p>
       <div class="inv-tools">
         <input id="inv-search" type="search" placeholder="시설 추가: 이름 검색">
         <button type="button" id="inv-reset" hidden>전체 초기화</button>
@@ -217,6 +217,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=267c2b5c2d"></script>
+<script src="app.js?v=0299a3cab4"></script>
 </body>
 </html>
