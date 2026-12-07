@@ -7,19 +7,8 @@ const STORE_KEY = "dmh-v1";
 const PREFS_KEY = "dmh-prefs-v1";
 const RECENT_MAX = 12;
 
-/* 즐겨찾기 · 최근 본 시설 · 보유 시설 (브라우저에 저장) */
-const prefs = { favs: [], recent: [], inv: {} };
-const invCount = (k) => prefs.inv[k] || 0;
-function setInv(k, n) {
-  n = Math.max(0, Math.min(999, n | 0));
-  if (n) prefs.inv[k] = n; else delete prefs.inv[k];
-  savePrefs();
-  renderInventory();
-  renderMaterials();
-  renderPalette();
-  renderDex();
-  if (dex.sel === k) updateInvCtl();
-}
+/* 즐겨찾기 · 최근 본 시설 (브라우저에 저장) */
+const prefs = { favs: [], recent: [] };
 function savePrefs() { try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (_) { /* blocked */ } }
 const isFav = (k) => prefs.favs.includes(k);
 function toggleFav(k) {
@@ -192,7 +181,7 @@ function renderDex() {
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
       <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
       <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
-      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div>${invCount(f.key) ? `<span class="inv-n">여분 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+      <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div></div>`).join("")
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
 }
 function updateFavBtn() {
@@ -209,22 +198,19 @@ function showDetail(key, scroll, panel) {
   const f = F[key];
   const el = panel || $("#dex-detail");
   el.innerHTML = `<div class="head"><img src="${f.icon}" alt=""><div><h2>${esc(f.name)}</h2>${badges(f)}
-      <div class="dex-ctl"><button type="button" class="fav-btn dex-fav-btn"></button><span class="dex-inv"></span></div></div></div>
+      <div class="dex-ctl"><button type="button" class="fav-btn dex-fav-btn"></button></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${howToGet(ROOM_GET[key], f.name)}
     ${recipeSections(key)}
     ${relatedEvents("room:" + key, "이 시설이 나오는 이벤트")}
     <p style="margin-top:18px"><button type="button" class="dex-to-sim">배치판에 놓기</button></p>`;
   updateFavBtn();
-  updateInvCtl();
   document.querySelectorAll("#dex-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.key === key));
   syncHash();
   scrollDetail(el, scroll);
 }
 function dexDetailClick(e) {
   if (e.target.closest(".dex-fav-btn")) return toggleFav(dex.sel);
-  const s = e.target.closest("[data-inv]");
-  if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
   if (e.target.closest(".dex-to-sim")) { selectPalette(dex.sel); showTab("sim"); return; }
   if (followRef(e)) return;
   followFacility(e);
@@ -1258,7 +1244,7 @@ const sameMap = () => sim.boards.cur.map === sim.boards.goal.map;
 function goalCellHtml(gk, curKey, cellK) {
   const f = F[gk];
   const st = ownedStock(cellK);
-  const movable = curKey !== gk && (st.cur[gk] > 0 ? "현재 던전의 다른 칸" : st.box[gk] > 0 ? "현재 보관함" : st.inv[gk] > 0 ? "여분 시설" : "");
+  const movable = curKey !== gk && (st.cur[gk] > 0 ? "현재 던전의 다른 칸" : st.box[gk] > 0 ? "현재 보관함" : "");
   const cur = curKey && curKey !== gk
     ? `<p class="cell-now">현재 이 칸: ${chip(curKey)}${inTree(gk, curKey) ? ' <span class="good">→ 목표 시설의 재료로 쓸 수 있어요</span>' : ""}</p>` : "";
   const head = `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`;
@@ -1315,14 +1301,12 @@ function renderCellPanel() {
 
 /* 필요 재료 계산. 이미 가진 시설을 먼저 쓰고, 없을 때만 레시피로 내려간다.
    그래서 중간 단계 시설을 갖고 있으면 그 아래 재료는 필요 없어진다.
-   어느 탭에서 보든 "목표 던전(판 + 보관함) − (현재 던전 판 + 현재 보관함 + 여분 시설)"을 계산한다.
+   어느 탭에서 보든 "목표 던전(판 + 보관함) − (현재 던전 판 + 현재 보관함)"을 계산한다.
    현재 던전 = 이미 가진 것이라, 현재 던전만 놓고 재료를 묻는 일은 없다. */
 const KEEP_CUR = "현재 던전에서 그대로 유지";
 const USED_CUR = "현재 던전 시설을 재료로 씀";
 const KEEP_BOX = "현재 보관함에서 그대로 씀";
 const USED_BOX = "현재 보관함 시설을 재료로 씀";
-const KEEP_INV = "여분 시설을 그대로 씀";
-const USED_INV = "여분 시설을 재료로 씀";
 function countPlaced(slot) {
   const c = {};
   for (const v of Object.values(boardLayout(slot).p)) c[v] = (c[v] || 0) + 1;
@@ -1336,21 +1320,21 @@ function countBox(slot) {
 function materialTotals() {
   const placed = Object.values(itemsOf("goal")).sort((a, b) => F[b].grade - F[a].grade); // 상위 시설부터 가진 것을 쓴다
   const fromCur = countPlaced("cur"), fromBox = countBox("cur");
-  const curStock = { ...fromCur }, boxStock = { ...fromBox }, invStock = { ...prefs.inv };
-  const keepCur = {}, usedCur = {}, keepBox = {}, usedBox = {}, keepInv = {}, usedInv = {};
+  const curStock = { ...fromCur }, boxStock = { ...fromBox };
+  const keepCur = {}, usedCur = {}, keepBox = {}, usedBox = {};
   const take = (k, keep) => {
-    for (const [stock, kp, us] of [[curStock, keepCur, usedCur], [boxStock, keepBox, usedBox], [invStock, keepInv, usedInv]]) {
+    for (const [stock, kp, us] of [[curStock, keepCur, usedCur], [boxStock, keepBox, usedBox]]) {
       if (stock[k] > 0) { stock[k]--; const o = keep ? kp : us; o[k] = (o[k] || 0) + 1; return true; }
     }
     return false;
   };
-  const hasStock = Object.keys(fromCur).length + Object.keys(fromBox).length + Object.keys(prefs.inv).length > 0;
+  const hasStock = Object.keys(fromCur).length + Object.keys(fromBox).length > 0;
   // 1) 목표에도 그대로 있는 시설은 먼저 그 시설로 채운다 (다른 시설의 재료로 뜯기지 않게)
   const todo = placed.filter((k) => !take(k, true));
   const tail = () => {
     const leftover = {};
     for (const s of [curStock, boxStock]) for (const [k, n] of Object.entries(s)) if (n > 0) leftover[k] = (leftover[k] || 0) + n;
-    return [[KEEP_CUR, keepCur], [USED_CUR, usedCur], [KEEP_BOX, keepBox], [USED_BOX, usedBox], [KEEP_INV, keepInv], [USED_INV, usedInv], [LEFT_CUR, leftover]];
+    return [[KEEP_CUR, keepCur], [USED_CUR, usedCur], [KEEP_BOX, keepBox], [USED_BOX, usedBox], [LEFT_CUR, leftover]];
   };
   if (sim.matMode === "base" || sim.matMode === "steps") {
     const t = {}, made = {};
@@ -1389,12 +1373,12 @@ function stepOf(k) {
 }
 /* 배치도에서 고른 시설 하나: 레시피 → 재료 트리 → 처음부터 만들 때 총 재료 (1단계 / 중간 단계 / 최종 바로 이전) */
 /* 이 칸(cellK)의 목표 시설을 만들 때 쓸 수 있는 보유 시설.
-   현재 던전 + 현재 보관함 + 여분에서, 목표 던전의 다른 칸(보관함 포함)에 그대로 놓일 시설은 미리 빼 둔다. */
+   현재 던전 + 현재 보관함에서, 목표 던전의 다른 칸(보관함 포함)에 그대로 놓일 시설은 미리 빼 둔다. */
 function ownedStock(cellK) {
-  const stock = { cur: countPlaced("cur"), box: countBox("cur"), inv: { ...prefs.inv } };
+  const stock = { cur: countPlaced("cur"), box: countBox("cur") };
   for (const [k, v] of Object.entries(itemsOf("goal"))) {
     if (k === cellK) continue;
-    if (stock.cur[v] > 0) stock.cur[v]--; else if (stock.box[v] > 0) stock.box[v]--; else if (stock.inv[v] > 0) stock.inv[v]--;
+    if (stock.cur[v] > 0) stock.cur[v]--; else if (stock.box[v] > 0) stock.box[v]--;
   }
   return stock;
 }
@@ -1409,9 +1393,9 @@ function targetSections(key, cellK) {
   // 가진 시설(현재 던전 + 보관)은 먼저 쓰고, 없는 것만 만든다. 단, 목표 던전의 다른 칸에
   // 그대로 남길 시설은 재료로 쓰지 않는다 (필요 재료 패널과 같은 규칙).
   const stock = ownedStock(cellK);
-  const made = {}, lv = {}, usedCur = {}, usedBox = {}, usedInv = {};
-  const into = { cur: usedCur, box: usedBox, inv: usedInv };
-  const take = (k) => { for (const s of ["cur", "box", "inv"]) if (stock[s][k] > 0) { stock[s][k]--; into[s][k] = (into[s][k] || 0) + 1; return true; } return false; };
+  const made = {}, lv = {}, usedCur = {}, usedBox = {};
+  const into = { cur: usedCur, box: usedBox };
+  const take = (k) => { for (const s of ["cur", "box"]) if (stock[s][k] > 0) { stock[s][k]--; into[s][k] = (into[s][k] || 0) + 1; return true; } return false; };
   const build = (k) => {
     if (!F[k].recipe.length) { lv[k] = (lv[k] || 0) + 1; return; }
     if (k !== key) made[k] = (made[k] || 0) + 1;
@@ -1420,7 +1404,7 @@ function targetSections(key, cellK) {
   build(key);
   const direct = {};
   for (const m of f.recipe) direct[m] = (direct[m] || 0) + 1;
-  const ownedAny = Object.keys(usedCur).length + Object.keys(usedBox).length + Object.keys(usedInv).length > 0;
+  const ownedAny = Object.keys(usedCur).length + Object.keys(usedBox).length > 0;
   const byStep = {};
   for (const [k, n] of Object.entries(made)) (byStep[stepOf(k)] ||= {})[k] = n;
   const group = (title, obj, craft, cls = "") => {
@@ -1436,41 +1420,13 @@ function targetSections(key, cellK) {
   for (const s of Object.keys(byStep).map(Number).sort((a, b) => a - b)) h += group(`${s}단계 · 중간 개조`, byStep[s], true);
   if (Object.keys(usedCur).length) h += group("현재 던전에 있는 걸 재료로 씀", usedCur, false, "used");
   if (Object.keys(usedBox).length) h += group("현재 보관함에 있는 걸 재료로 씀", usedBox, false, "used");
-  if (Object.keys(usedInv).length) h += group("여분 시설을 재료로 씀", usedInv, false, "used");
   if (deep) h += group(`최종 바로 이전 · 이것들을 합치면 ${esc(f.name)}`, direct, false, "final");
   if (deep) h += `<details class="cell-desc"><summary>재료 트리 펼치기</summary><ul class="tree"><li>${chip(key)}${treeHtml(key)}</li></ul></details>`;
   return h;
 }
 const LEFT_CUR = "목표에서 안 쓰는 현재 시설";
-const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_BOX, USED_BOX, KEEP_INV, USED_INV, LEFT_CUR]);
+const INFO_GROUPS = new Set([KEEP_CUR, USED_CUR, KEEP_BOX, USED_BOX, LEFT_CUR]);
 
-/* 보유 시설 패널 */
-const invUi = { q: "" };
-function stepper(k) {
-  const n = invCount(k);
-  return `<span class="stepper"><button type="button" data-inv="${k}" data-d="-1" aria-label="${esc(F[k].name)} 하나 빼기" ${n ? "" : "disabled"}>−</button><span class="n">${n}</span><button type="button" data-inv="${k}" data-d="1" aria-label="${esc(F[k].name)} 하나 더하기">+</button></span>`;
-}
-function invRow(k) {
-  const f = F[k];
-  return `<div class="inv-row${invCount(k) ? " has" : ""}"><span class="chipf" data-key="${k}"><img src="${f.icon}" alt="">${esc(f.name)}</span>${stepper(k)}</div>`;
-}
-function renderInventory() {
-  const el = $("#inventory");
-  if (!el) return;
-  const owned = Object.keys(prefs.inv).map((k) => F[k]).sort(byGradeName).map((f) => f.key);
-  const total = owned.reduce((a, k) => a + invCount(k), 0);
-  $("#inv-total").textContent = owned.length ? `${owned.length}종 ${total}개` : "";
-  $("#inv-reset").hidden = !owned.length;
-  let h = owned.length ? `<div class="inv-list">${owned.map(invRow).join("")}</div>` : '<p class="muted">아직 입력한 보유 시설이 없어요. 아래에서 검색해 추가하세요.</p>';
-  if (invUi.q) {
-    const res = FAC.filter((f) => (f.showDic || invCount(f.key)) && matches(f, invUi.q) && !invCount(f.key)).sort(byGradeName).slice(0, 24);
-    h += `<h4 class="inv-sub">검색 결과</h4>` + (res.length ? `<div class="inv-list">${res.map((f) => invRow(f.key)).join("")}</div>` : '<p class="muted">없음</p>');
-  }
-  el.innerHTML = h;
-}
-function updateInvCtl() {
-  if (dex.sel) document.querySelectorAll(".dex-inv").forEach((el) => { el.innerHTML = `여분 ${stepper(dex.sel)}`; });
-}
 function renderMaterials() {
   const { groups } = materialTotals();
   const placedN = Object.keys(itemsOf("goal")).length;
@@ -1493,7 +1449,7 @@ function renderMaterials() {
       <p class="hint">처음부터 만들 때의 재료가 궁금하면 현재 던전을 비워두고 목표 던전에만 놓으면 돼요.</p>`;
   } else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
   else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
-  const owned = ["현재 던전", Object.keys(invItems("cur")).length && "보관함", Object.keys(prefs.inv).length && "여분 시설"].filter(Boolean).join("·");
+  const owned = ["현재 던전", Object.keys(invItems("cur")).length && "보관함"].filter(Boolean).join("·");
   const intro = placedN ? `<p class="hint">목표 던전(보관함 포함)을 완성하려면 더 필요한 재료예요. ${owned}에 이미 있는 건 뺐어요.</p>` : "";
   $("#materials").innerHTML = intro + h;
 }
@@ -1503,7 +1459,7 @@ function renderPalette() {
   const fav = sim.palType === "★";
   const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
     .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}${invCount(f.key) ? `<span class="inv-n">여분 ${invCount(f.key)}</span>` : ""}</div>`).join("")
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("")
     || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`
@@ -1791,20 +1747,6 @@ function initSim() {
   });
   new ResizeObserver(() => renderBoard()).observe($("#board-wrap"));
 
-  $("#inv-search").addEventListener("input", (e) => { invUi.q = e.target.value.trim(); renderInventory(); });
-  $("#inventory").addEventListener("click", (e) => {
-    const s = e.target.closest("[data-inv]");
-    if (s) return setInv(s.dataset.inv, invCount(s.dataset.inv) + Number(s.dataset.d));
-    const c = e.target.closest(".chipf");
-    if (c) { showTab("dex"); showDetail(c.dataset.key); }
-  });
-  $("#inv-reset").addEventListener("click", () => {
-    if (!confirm("입력한 보유 시설을 모두 지울까요?")) return;
-    prefs.inv = {}; savePrefs(); renderInventory(); renderMaterials(); renderPalette();
-  });
-  renderInventory();
-  $("#inv-details").open = Object.keys(prefs.inv).length > 0;
-
   const matDet = $("#mat-details");
   try { if (localStorage.getItem(STORE_KEY + ":matClosed") === "1") matDet.open = false; } catch (_) { /* blocked */ }
   matDet.addEventListener("toggle", () => { try { localStorage.setItem(STORE_KEY + ":matClosed", matDet.open ? "0" : "1"); } catch (_) { /* blocked */ } });
@@ -1849,10 +1791,6 @@ function initSim() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
     if (p) {
-      for (const [k0, n] of Object.entries(p.inv || {})) {
-        const k = canon(k0);
-        if (F[k] && n > 0) prefs.inv[k] = Math.min(999, (prefs.inv[k] || 0) + (n | 0));
-      }
       prefs.favs = [...new Set((p.favs || []).map(canon))].filter((k) => F[k]);
       prefs.recent = [...new Set((p.recent || []).map(canon))].filter((k) => F[k]).slice(0, RECENT_MAX);
       savePrefs(); // write back renamed (alias) keys
