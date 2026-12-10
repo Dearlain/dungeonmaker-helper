@@ -315,6 +315,8 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .badge.b-bad { color: #f0a08a; border-color: #8a4d3f; }
 .badge.b-anti { color: #c9b6f0; border-color: #6a5a8f; }
 .kw-list { gap: 6px; }
+.kw-grade { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px; }
+.kw-grade .quick-title { flex: none; min-width: 40px; padding-top: 4px; }
 @media (max-width: 600px) {
   #buff-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
   #buff-grid .card { padding: 8px 2px 6px; }

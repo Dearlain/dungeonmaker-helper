@@ -147,7 +147,7 @@ function syncHash() {
   else if (curTab !== "sim") {
     const sel = { dex: dex.sel && "f=" + dex.sel, mon: mon.sel && "m=" + mon.sel, hero: hero.sel && "h=" + hero.sel,
       tort: tort.sel && "t=" + tort.sel, ev: evs.sel && "e=" + evs.sel, relic: rel.sel && "r=" + rel.sel, mw: mwv.sel && "w=" + mwv.sel,
-      buff: bf.sel && "u=" + bf.sel };
+      buff: bf.sel && "u=" + bf.sel, kw: kwv.sel && "k=" + kwv.sel };
     h = sel[curTab] || "c=" + curTab;
   }
   history.replaceState(null, "", location.pathname + location.search + (h ? "#" + h : ""));
@@ -304,6 +304,8 @@ function followRef(e) {
   if (w) { openItem("mw", Number(w.dataset.mw)); return true; }
   const bu = e.target.closest("[data-buff]");
   if (bu) { openItem("buff", bu.dataset.buff); return true; }
+  const kw = e.target.closest("[data-kw]");
+  if (kw) { openItem("kw", kw.dataset.kw); return true; }
   return false;
 }
 function followFacility(e) {
@@ -362,7 +364,7 @@ function showMon(id, scroll, panel) {
     h += `<h3>키워드 <span class="muted small">던전에 같은 키워드가 모일수록 효과</span></h3>` + m.keywords.map((k) => {
       const w = KW[k];
       if (!w) return "";
-      return `<div class="kw"><button type="button" class="kw-btn" data-kw="${k}" title="이 키워드를 가진 몬스터 보기">${esc(w.name)}</button>
+      return `<div class="kw">${kwBtn(k)}
         <div class="desc">${renderDesc(w.desc)}</div>
         ${w.steps.length ? `<ul class="kw-steps">${w.steps.map((s) => `<li><span class="n">${s.n}</span>${esc(s.text)}</li>`).join("")}</ul>` : ""}</div>`;
     }).join("");
@@ -383,13 +385,6 @@ function setMonKw(k) {
   renderMonList();
 }
 function monDetailClick(e) {
-  const k = e.target.closest("[data-kw]");
-  if (k) {
-    if (inBook()) { showTab("mon"); window.scrollTo(0, 0); }
-    setMonKw(k.dataset.kw);
-    toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`);
-    return;
-  }
   if (followRef(e)) return;
   followFacility(e);
 }
@@ -843,7 +838,7 @@ function showBuff(key, scroll, panel) {
   h += sec("마왕 (권능·특성)", u.mw, (m) => mwChip(m.id));
   h += sec("몬스터 스킬", u.mon, (m) => monChip(m.id));
   h += sec("유물", u.relic, (r) => relicChip(r.key));
-  h += sec("몬스터 키워드", u.kw, (k) => `<button type="button" class="kw-btn" data-kw="${k}" title="이 키워드를 가진 몬스터 보기">${esc(KW[k].name)}</button>`, "mat-list kw-list");
+  h += sec("몬스터 키워드", u.kw, (k) => kwBtn(k), "mat-list kw-list");
   h += sec("적 용사 스킬", u.hero, (x) => heroChip(x.id));
   h += sec("설명에 이 효과가 나오는 다른 효과", u.buff, (x) => buffChip(x.key));
   if (!u.n) h += `<p class="muted small">일반 모드의 시설·몬스터·유물·권능 설명에는 나오지 않아요.</p>`;
@@ -854,14 +849,6 @@ function showBuff(key, scroll, panel) {
   scrollDetail(el, scroll);
 }
 function buffDetailClick(e) {
-  const k = e.target.closest("[data-kw]");
-  if (k) {
-    showTab("mon");
-    window.scrollTo(0, 0);
-    setMonKw(k.dataset.kw);
-    toast(`키워드 '${KW[k.dataset.kw].name}' 몬스터만 표시`);
-    return;
-  }
   if (followRef(e)) return;
   followFacility(e);
 }
@@ -873,9 +860,84 @@ function initBuff() {
   renderBuffList();
 }
 
+/* ================= 키워드 도감 ================= */
+/* 몬스터 키워드(시너지). 던전에 같은 키워드 몬스터가 n마리 모이면 단계 효과. 분류(속성/직업)는 Keyword.Category */
+const KW_CATS = ["전체", "속성", "직업"];
+const kwv = { q: "", cat: "전체", sel: null };
+let KWS = []; // [{key, name, cat, desc, steps}]
+const kwMonsMemo = {};
+const kwMons = (k) => (kwMonsMemo[k] ||= MONS.filter((m) => m.keywords.includes(k)).sort(byGradeName));
+const kwShown = (k) => kwMons(k).filter((m) => m.showDic);
+const kwIcon = (k) => { const m = kwShown(k)[0] || kwMons(k)[0]; return m ? m.icon : ""; };
+const kwBtn = (k, n) => (KW[k] ? `<button type="button" class="kw-btn" data-kw="${k}" title="키워드 '${esc(KW[k].name)}' 보기">${esc(KW[k].name)}${n != null ? ` <span class="muted small">${n}</span>` : ""}</button>` : "");
+function kwMatches(w, q) {
+  if (!q) return true;
+  const nq = q.replace(/\s+/g, "");
+  return matches(w, q) || (w.desc + w.steps.map((s) => s.text).join("")).replace(/\s+/g, "").includes(nq);
+}
+function renderKwList() {
+  const list = KWS.filter((w) => (kwv.cat === "전체" || w.cat === kwv.cat) && kwMatches(w, kwv.q))
+    .sort((a, b) => !matches(a, kwv.q) - !matches(b, kwv.q) || a.name.localeCompare(b.name, "ko"));
+  $("#kw-count").textContent = `${list.length}개`;
+  $("#kw-grid").innerHTML = list.map((w) => `<div class="card mcard${w.key === kwv.sel ? " active" : ""}" data-kw-card="${w.key}" title="${esc(w.name)}">
+      <span class="gr">${esc(w.cat)}</span><img src="${kwIcon(w.key)}" alt="" loading="lazy"><div class="nm">${esc(w.name)}</div>
+      <div class="kws">${kwShown(w.key).length}마리 · ${w.steps.map((s) => s.n).join("/")}</div></div>`).join("")
+    || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showKw(key, scroll, panel) {
+  const w = KW[key];
+  if (!w) return;
+  kwv.sel = key;
+  const shown = kwShown(key);
+  const hidden = kwMons(key).length - shown.length;
+  let h = `<div class="head"><img class="mon-img" src="${kwIcon(key)}" alt=""><div><h2>${esc(w.name)}</h2>
+      <div class="badges">${w.cat ? `<span class="badge">${esc(w.cat)} 키워드</span>` : ""}<span class="badge">몬스터 ${shown.length}마리</span></div></div></div>
+    <div class="desc">${renderDesc(w.desc)}</div>`;
+  if (w.steps.length) h += `<h3>단계별 효과 <span class="muted small">같은 키워드 몬스터를 이만큼 배치하면</span></h3>
+    <ul class="kw-steps">${w.steps.map((s) => `<li><span class="n">${s.n}</span>${esc(s.text)}</li>`).join("")}</ul>`;
+  // 등급별로 묶어서: 어떤 몬스터를 모아야 하는지 한눈에
+  const byGrade = {};
+  for (const m of shown) (byGrade[m.grade] ||= []).push(m);
+  h += `<h3>이 키워드를 가진 몬스터 (${shown.length})</h3>` + Object.keys(byGrade).sort((a, b) => a - b).map((g) =>
+    `<div class="kw-grade"><span class="quick-title">${g}등급</span><div class="mat-list">${byGrade[g].map((m) => monChip(m.id)).join("")}</div></div>`).join("");
+  if (hidden) h += `<p class="muted small">도감 비표시 몬스터 ${hidden}마리는 뺐어요.</p>`;
+  h += `<p><button type="button" data-kw-filter="${key}">몬스터 도감에서 이 키워드만 보기</button></p>`;
+  // 같이 붙어 있는 다른 키워드: 한 몬스터로 두 시너지를 같이 채울 때
+  const co = {};
+  for (const m of shown) for (const k of m.keywords) if (k !== key) co[k] = (co[k] || 0) + 1;
+  const coList = Object.entries(co).sort((a, b) => b[1] - a[1] || KW[a[0]].name.localeCompare(KW[b[0]].name, "ko"));
+  if (coList.length) h += `<h3>함께 붙는 키워드 <span class="muted small">숫자 = 두 키워드를 같이 가진 몬스터 수</span></h3>
+    <div class="mat-list kw-list">${coList.map(([k, n]) => kwBtn(k, n)).join("")}</div>`;
+  const el = panel || $("#kw-detail");
+  el.innerHTML = h;
+  document.querySelectorAll("#kw-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.kwCard === key));
+  syncHash();
+  scrollDetail(el, scroll);
+}
+function kwDetailClick(e) {
+  const f = e.target.closest("[data-kw-filter]");
+  if (f) {
+    showTab("mon");
+    window.scrollTo(0, 0);
+    setMonKw(f.dataset.kwFilter);
+    toast(`키워드 '${KW[f.dataset.kwFilter].name}' 몬스터만 표시`);
+    return;
+  }
+  if (followRef(e)) return;
+  followFacility(e);
+}
+function initKw() {
+  KWS = Object.entries(KW).map(([k, w]) => Object.assign(w, { key: k }));
+  $("#kw-search").addEventListener("input", (e) => { kwv.q = e.target.value.trim(); renderKwList(); });
+  typeChips($("#kw-cats"), (t) => { kwv.cat = t; renderKwList(); }, KW_CATS);
+  $("#kw-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showKw(c.dataset.kwCard, true); });
+  $("#kw-detail").addEventListener("click", kwDetailClick);
+  renderKwList();
+}
+
 /* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
-const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic, buff: showBuff };
-const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick, buff: buffDetailClick };
+const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic, buff: showBuff, kw: showKw };
+const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick, buff: buffDetailClick, kw: kwDetailClick };
 const book = { q: "", sel: null }; // sel = {kind, id}
 const BOOK_CAP = 24;
 const BOOK_CATS = [
@@ -888,6 +950,9 @@ const BOOK_CATS = [
   { kind: "mon", name: "몬스터", icon: () => (MO[1] || MONS[0]).icon, n: () => `${MONS.filter((m) => m.showDic).length}마리`,
     search: (q) => MONS.filter((m) => monMatches(m, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || b.showDic - a.showDic || byGradeName(a, b)),
     input: "#mon-search", set: (q) => { mon.q = q; renderMonList(); } },
+  { kind: "kw", name: "키워드", icon: () => kwIcon("eFlame"), n: () => `${KWS.length}개`,
+    search: (q) => KWS.filter((w) => kwMatches(w, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || a.name.localeCompare(b.name, "ko")),
+    input: "#kw-search", set: (q) => { kwv.q = q; renderKwList(); } },
   { kind: "hero", name: "용사", icon: () => (HE[10204] || HEROES[0]).icon, n: () => `${HEROES.length}명`,
     search: (q) => HEROES.filter((h) => monMatches(h, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || a.order - b.order),
     input: "#hero-search", set: (q) => { hero.q = q; renderHeroList(); } },
@@ -917,6 +982,7 @@ function bookCard(kind, x) {
   if (kind === "mw") return card(x.id, x.icon, x.name, x.race, "마왕", " mcard");
   if (kind === "relic") return card(x.key, x.icon, x.name, `${x.grade}등급`, relicSub(x) || "유물");
   if (kind === "buff") return card(x.key, x.icon, x.name, "", x.kind, " buff-card");
+  if (kind === "kw") return card(x.key, kwIcon(x.key), x.name, x.cat, `${kwShown(x.key).length}마리 · ${x.steps.map((s) => s.n).join("/")}`, " mcard");
   if (kind === "mon") return card(x.id, x.icon, x.name, `${x.grade}등급`, x.kind, " mcard");
   if (kind === "hero") return card(x.id, x.icon, x.name, `${x.grade}등급`, `${x.kind} · ${heroCardSub(x)}`, " mcard");
   return card(x.id, tortIcon(x), x.name, `${tortGrade(x)}등급`, "고문 상성", " mcard");
@@ -1811,6 +1877,7 @@ function initSim() {
   initRelic();
   initMw(mawangs);
   initBuff();
+  initKw();
   initBook();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
@@ -1820,6 +1887,7 @@ function initSim() {
   if (hash.startsWith("r=") && RL[hash.slice(2)]) { tab = "relic"; showRelic(hash.slice(2)); }
   if (hash.startsWith("w=") && MW[hash.slice(2)]) { tab = "mw"; showMw(Number(hash.slice(2))); }
   if (hash.startsWith("u=") && BF[hash.slice(2)]) { tab = "buff"; showBuff(hash.slice(2)); }
+  if (hash.startsWith("k=") && KW[hash.slice(2)]) { tab = "kw"; showKw(hash.slice(2)); }
   if (hash.startsWith("c=") && BOOK_CAT[hash.slice(2)]) tab = hash.slice(2);
   let bookSel = null;
   if (hash.startsWith("b=")) {

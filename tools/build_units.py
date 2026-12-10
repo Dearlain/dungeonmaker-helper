@@ -155,7 +155,10 @@ def build(WORK, SITE, facility_keys):
     ids = {m["id"] for m in mons}
     for m in mons:
         m["recipe"] = [r for r in m["recipe"] if r in ids]
-    keywords = {k: {"name": kw_ko.get(k, k), "desc": kw_desc(k), "steps": [kw_step(r) for r in sorted(kw_rows[k], key=lambda r: r["Stack"])]}
+    # Category: eElemental(타락·화염·어둠…) / eJob(암살자·수호자…). 게임 속 분류 이름은 문자열에 없어 속성/직업으로 부른다.
+    KW_CAT = {"eElemental": "속성", "eJob": "직업"}
+    keywords = {k: {"name": kw_ko.get(k, k), "cat": KW_CAT.get(kw_rows[k][0]["Category"], "") if kw_rows[k] else "",
+                    "desc": kw_desc(k), "steps": [kw_step(r) for r in sorted(kw_rows[k], key=lambda r: r["Stack"])]}
                 for k in sorted(used_kw)}
 
     # ---------------- 유물 (로그라이크 전용은 빼 둔다: Flag 에 rogue) ----------------

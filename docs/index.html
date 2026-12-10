@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=4589c03d29">
+<link rel="stylesheet" href="style.css?v=0434b2b011">
 </head>
 <body>
 <header class="top">
@@ -127,6 +127,21 @@
     </div>
   </section>
 
+  <!-- ================= 키워드 도감 ================= -->
+  <section id="tab-kw" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>키워드</b></div>
+    <div class="filters">
+      <input id="kw-search" type="search" placeholder="키워드 이름·효과 검색 (예: 화염, 치명타, 공격 속도)">
+      <div class="chips" id="kw-cats"></div>
+      <span class="count" id="kw-count"></span>
+    </div>
+    <p class="hint">던전에 같은 키워드를 가진 몬스터가 모일수록 효과가 세져요. 카드의 숫자(예: 2/4/7/10)는 단계가 오르는 몬스터 수예요.</p>
+    <div class="dex-layout">
+      <div class="grid mon-grid" id="kw-grid"></div>
+      <aside class="detail" id="kw-detail"><p class="muted">키워드를 누르면 단계별 효과와 그 키워드를 가진 몬스터가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
   <!-- ================= 상태이상 사전 ================= -->
   <section id="tab-buff" class="tab" hidden>
     <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>상태이상</b></div>
@@ -207,6 +222,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=75ee816d30"></script>
+<script src="app.js?v=1cdb26f5ee"></script>
 </body>
 </html>
