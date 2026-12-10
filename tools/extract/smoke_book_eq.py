@@ -80,7 +80,10 @@ with sync_playwright() as p:
     go(pg, "#m=1")
     check("이 몬스터의 보옥" in pg.inner_text("#mon-detail"), "monster shows its 보옥")
     pg.click("#mon-detail [data-equip]"); pg.wait_for_timeout(100)
-    check(pg.is_visible("#tab-eq") and "원래 몬스터" in pg.inner_text("#eq-detail"), "보옥 detail")
+    d = pg.inner_text("#eq-detail")
+    check(pg.is_visible("#tab-eq") and "원래 몬스터" in d and "의식" in d and "고유 특성" in d, "보옥 detail")
+    go(pg, "#m=" + pg.evaluate("String(MONS.find((m) => m.name === '각성 테티스').id)"))
+    check("보옥으로 만들 수 없는" in pg.inner_text("#mon-detail"), "no-gem monster note")
 
     # 이벤트 그림
     go(pg, "#c=ev")

@@ -379,7 +379,8 @@ function showMon(id, scroll, panel) {
   if (m.recipe.length) h += `<h3>합성 재료</h3><div class="recipe">${m.recipe.map((r) => monChip(r)).join('<span class="op">+</span>')}</div>`;
   const used = MADE_FROM[id] || [];
   if (used.length) h += `<h3>이 몬스터로 합성하는 몬스터 (${used.length})</h3><div class="mat-list">${used.map((u) => monChip(u)).join("")}</div>`;
-  if (GEM_OF[id]) h += `<h3>이 몬스터의 보옥 <span class="muted small">장비</span></h3><div class="mat-list">${equipChip(GEM_OF[id])}</div>`;
+  if (GEM_OF[id]) h += `<h3>이 몬스터의 보옥 <span class="muted small">암상인의 의식에서 이 몬스터를 장비로 바꾼 것</span></h3><div class="mat-list">${equipChip(GEM_OF[id])}</div>`;
+  else h += `<h3>보옥</h3><p class="muted small">보옥으로 만들 수 없는 몬스터예요.</p>`;
   const books = BOOKS.filter((x) => x.mon === id);
   if (books.length) h += `<h3>소환서</h3><div class="mat-list">${books.map((x) => bookChip(x.key)).join("")}</div>`;
   h += relatedEvents("mon:" + id, "관련 이벤트");
@@ -1054,7 +1055,8 @@ function showEquip(id, scroll, panel) {
   const rows = [["생명력", x.hp], ["공격력", x.atk], ["방어력", x.def]].filter(([, v]) => v);
   let h = `<div class="head"><img class="${x.kind === "일반 장비" ? "" : "mon-img"}" src="${eqIcon(x)}" alt=""><div><h2>${esc(x.name)}</h2><div class="badges">${badges.join("")}</div></div></div>`;
   if (rows.length) h += `<h3>능력치 <span class="muted small">장착한 몬스터에게 더해짐</span></h3><table class="stats">${rows.map(([n, v]) => `<tr><th>${n}</th><td>+${+v.toFixed(2)}</td></tr>`).join("")}</table>`;
-  if (x.skill) h += `<h3>장비 스킬</h3><div class="skill"><b>${esc(x.skill.name)}</b><div class="desc">${renderDesc(x.skill.desc)}</div>
+  if (x.kind === "보옥") h += `<h3>얻는 방법</h3><p>암상인(암시장)의 <b class="ref">의식</b>에서 ${x.mon && MO[x.mon] ? esc(MO[x.mon].name) : "이 몬스터"}를 골라 보옥으로 바꾸면 얻어요.</p>`;
+  if (x.skill) h += `<h3>${x.kind === "보옥" ? "고유 특성" : "장비 스킬"}</h3><div class="skill"><b>${esc(x.skill.name)}</b><div class="desc">${renderDesc(x.skill.desc)}</div>
     ${x.skill.dmg ? `<div class="muted small">피해 수치: 기본 ${+x.skill.dmg[0].toFixed(2)} · 공격력 계수 ×${+x.skill.dmg[1].toFixed(2)}</div>` : ""}</div>`;
   if (x.mon && MO[x.mon]) h += `<h3>원래 몬스터</h3><div class="mat-list">${monChip(x.mon)}</div>`;
   if (x.kw && KW[x.kw]) h += `<h3>붙는 키워드</h3><div class="mat-list kw-list">${kwBtn(x.kw)}</div>`;
