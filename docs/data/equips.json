@@ -1,0 +1,5141 @@
+[
+ {
+  "id": 1,
+  "name": "부실한 단검",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_04.png"
+ },
+ {
+  "id": 2,
+  "name": "튼튼한 단검",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_02.png"
+ },
+ {
+  "id": 3,
+  "name": "강력한 단검",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_03.png"
+ },
+ {
+  "id": 4,
+  "name": "부실한 장검",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_08.png"
+ },
+ {
+  "id": 5,
+  "name": "튼튼한 장검",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_01.png"
+ },
+ {
+  "id": 6,
+  "name": "강력한 장검",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/sharp_blade_t.png"
+ },
+ {
+  "id": 7,
+  "name": "가벼운 장검",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 48.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_02.png"
+ },
+ {
+  "id": 8,
+  "name": "활력의 검",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 10.0,
+  "atk": 40.0,
+  "def": 4.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_06.png"
+ },
+ {
+  "id": 9,
+  "name": "마법의 검",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 50.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_03.png"
+ },
+ {
+  "id": 10,
+  "name": "사령관의 검",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 42.0,
+  "def": 8.0,
+  "skill": {
+   "name": "사기의 외침",
+   "desc": "방에 있는 모든 적들에게 〔쇠약〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_07.png"
+ },
+ {
+  "id": 11,
+  "name": "부실한 가죽갑옷",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 60.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_12.png"
+ },
+ {
+  "id": 12,
+  "name": "튼튼한 가죽갑옷",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_14.png"
+ },
+ {
+  "id": 13,
+  "name": "강력한 가죽갑옷",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 160.0,
+  "atk": 0.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_10.png"
+ },
+ {
+  "id": 14,
+  "name": "부실한 금속갑옷",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_5.png"
+ },
+ {
+  "id": 15,
+  "name": "튼튼한 금속갑옷",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_20.png"
+ },
+ {
+  "id": 16,
+  "name": "강력한 금속갑옷",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 180.0,
+  "atk": 0.0,
+  "def": 12.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_4.png"
+ },
+ {
+  "id": 17,
+  "name": "가벼운 가죽갑옷",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 240.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_13.png"
+ },
+ {
+  "id": 18,
+  "name": "흡혈 갑옷",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 280.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": {
+   "name": "흡혈",
+   "desc": "〔흡혈〕을 9 (레벨당 +1) 얻습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_8.png"
+ },
+ {
+  "id": 19,
+  "name": "마법 갑옷",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 360.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_9.png"
+ },
+ {
+  "id": 20,
+  "name": "부실한 둥근 방패",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_01.png"
+ },
+ {
+  "id": 21,
+  "name": "튼튼한 둥근 방패",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 18.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_03.png"
+ },
+ {
+  "id": 22,
+  "name": "강력한 둥근 방패",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 27.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_04.png"
+ },
+ {
+  "id": 23,
+  "name": "부실한 롱 실드",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 4.0,
+  "def": 15.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_02.png"
+ },
+ {
+  "id": 24,
+  "name": "튼튼한 롱 실드",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 21.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_06.png"
+ },
+ {
+  "id": 25,
+  "name": "강력한 롱 실드",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 30.0,
+  "atk": 0.0,
+  "def": 30.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_08.png"
+ },
+ {
+  "id": 26,
+  "name": "불사조의 방패",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 40.0,
+  "skill": {
+   "name": "불의 숨결",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 36 (레벨당 +1.5) 부여합니다.",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_07.png"
+ },
+ {
+  "id": 27,
+  "name": "스파이크 실드",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_03.png"
+ },
+ {
+  "id": 28,
+  "name": "도발의 방패",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 45.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": {
+   "name": "도발",
+   "desc": "〔도발〕을 10 얻습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_05.png"
+ },
+ {
+  "id": 29,
+  "name": "마법 방패",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 40.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_01.png"
+ },
+ {
+  "id": 30,
+  "name": "혼란의 지팡이",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 100.0,
+  "atk": 36.0,
+  "def": 5.0,
+  "skill": {
+   "name": "혼란의 지팡이",
+   "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔혼란〕를 3 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqConfuseStaff.png"
+ },
+ {
+  "id": 31,
+  "name": "저주받은 지팡이",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 180.0,
+  "atk": 28.0,
+  "def": 4.0,
+  "skill": {
+   "name": "저주받은 지팡이",
+   "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔저주〕를 3 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCurseStaff.png"
+ },
+ {
+  "id": 32,
+  "name": "지배자의 지팡이",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 260.0,
+  "atk": 20.0,
+  "def": 4.0,
+  "skill": {
+   "name": "지배자의 지팡이",
+   "desc": "방에 입장한 적에게 〔복종〕을 10 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerStaff.png"
+ },
+ {
+  "id": 33,
+  "name": "가시 장갑",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 26.0,
+  "def": 36.0,
+  "skill": {
+   "name": "가시 장갑",
+   "desc": "피해를 입을 때 마다, 〔가시〕를 10 (레벨당 +0.2) 획득합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSpikeGlove.png"
+ },
+ {
+  "id": 34,
+  "name": "어둠 장갑",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 22.0,
+  "def": 42.0,
+  "skill": {
+   "name": "어둠 장갑",
+   "desc": "피해를 입히면, 대상에게 〔시체폭발〕을 18 (레벨당 +1) 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkGlove.png"
+ },
+ {
+  "id": 35,
+  "name": "지배자의 장갑",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 18.0,
+  "def": 48.0,
+  "skill": {
+   "name": "지배자의 장갑",
+   "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔쾌락〕을 20 (레벨당 +2) 획득합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerGlove.png"
+ },
+ {
+  "id": 36,
+  "name": "태양 추적자",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 6.0,
+  "skill": {
+   "name": "태양 추적자",
+   "desc": "적 처치 시 던전에 있는 모든 아군에게 〔집중〕을 10 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunSeeker.png"
+ },
+ {
+  "id": 37,
+  "name": "어둠 추적자",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 80.0,
+  "def": 2.0,
+  "skill": {
+   "name": "어둠 추적자",
+   "desc": "〔공포〕 상태의 적을 공격하면, 〔집중〕을 10 획득합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkSeeker.png"
+ },
+ {
+  "id": 38,
+  "name": "대지 수호자",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 60.0,
+  "def": 12.0,
+  "skill": {
+   "name": "대지 수호자",
+   "desc": "적을 공격 할 때 마다, 〔흡수〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqEarthGuardian.png"
+ },
+ {
+  "id": 39,
+  "name": "칠흑의 도끼",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 52.0,
+  "def": 24.0,
+  "skill": {
+   "name": "칠흑의 도끼",
+   "desc": "피해를 입히면, 대상에게 〔화상〕을 22 (레벨당 +1) 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBlackAxe.png"
+ },
+ {
+  "id": 40,
+  "name": "혹한의 도끼",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 44.0,
+  "def": 28.0,
+  "skill": {
+   "name": "혹한의 도끼",
+   "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔둔화〕를 5 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFrostAxe.png"
+ },
+ {
+  "id": 41,
+  "name": "타락의 도끼",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 32.0,
+  "skill": {
+   "name": "타락의 도끼",
+   "desc": "전투 시작 시 〔불사〕를 100 획득합니다. 2번 공격 할 때 마다, 〔불사〕를 2 얻습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFallenAxe.png"
+ },
+ {
+  "id": 42,
+  "name": "심연의 망치",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 220.0,
+  "atk": 39.0,
+  "def": 0.0,
+  "skill": {
+   "name": "심연의 망치",
+   "desc": "방에 입장한 적에게 〔실명〕을 5 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAbyssHammer.png"
+ },
+ {
+  "id": 43,
+  "name": "매혹의 망치",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 31.0,
+  "def": 0.0,
+  "skill": {
+   "name": "매혹의 망치",
+   "desc": "피해를 입히면, 대상에게 50% 확률로 〔매혹〕을 1 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCharmHammer.png"
+ },
+ {
+  "id": 44,
+  "name": "뼈 망치",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 20.0,
+  "def": 0.0,
+  "skill": {
+   "name": "뼈 망치",
+   "desc": "적 처치 시 던전에 있는 모든 아군에게 〔보호막〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBoneHammer.png"
+ },
+ {
+  "id": 45,
+  "name": "수정 망치",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 35.0,
+  "def": 0.0,
+  "skill": {
+   "name": "수정 망치",
+   "desc": "전투 시작 시 〔흡수〕를 100 획득합니다. 3번 공격 할 때 마다, 인접한 방에 있는 모든 아군들에게 〔흡수〕를 2 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCrystalHammer.png"
+ },
+ {
+  "id": 46,
+  "name": "화산 파괴자",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 88.0,
+  "def": 0.0,
+  "skill": {
+   "name": "화산 파괴자",
+   "desc": "〔화상〕 상태의 적을 공격하면, 대상에게 부여된 〔화상〕 수치의 50%만큼 주변에 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVolcano.png"
+ },
+ {
+  "id": 47,
+  "name": "맹독 포자",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 120.0,
+  "atk": 47.0,
+  "def": 12.0,
+  "skill": {
+   "name": "맹독 포자",
+   "desc": "〔중독〕 상태의 적을 공격하면, 대상에게 부여된 〔중독〕 수치의 50%만큼 주변에 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVenom.png"
+ },
+ {
+  "id": 48,
+  "name": "죽음의 손길",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 54.0,
+  "def": 18.0,
+  "skill": {
+   "name": "죽음의 손길",
+   "desc": "적 공격 시 대상에게 부여된 〔시체폭발〕과 〔중독〕을 발동시킵니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDeathGrip.png"
+ },
+ {
+  "id": 49,
+  "name": "눈사태",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 110.0,
+  "atk": 66.0,
+  "def": 0.0,
+  "skill": {
+   "name": "눈사태",
+   "desc": "피해를 입히면, 대상에게 〔둔화〕와 〔동상〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAvalanche.png"
+ },
+ {
+  "id": 50,
+  "name": "룬 도끼",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 8.0,
+  "skill": {
+   "name": "룬 도끼",
+   "desc": "〔면역〕 상태의 적에게 〔면역〕 수치 1당 20%의 추가 피해를 입히고 〔면역〕 수치를 8 감소시킵니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRuneAxe.png"
+ },
+ {
+  "id": 51,
+  "name": "빛의 활",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "빛의 활",
+   "desc": "〔실명〕 상태의 적에게 500%의 피해를 입히고 〔실명〕 수치를 1 감소시킵니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBowofLight.png"
+ },
+ {
+  "id": 52,
+  "name": "징벌의 손아귀",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "징벌의 손아귀",
+   "desc": "적 공격 시 자신의 현재 생명력의 24%만큼 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqLightGrip.png"
+ },
+ {
+  "id": 53,
+  "name": "태양의 홀",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 280.0,
+  "atk": 46.0,
+  "def": 0.0,
+  "skill": {
+   "name": "태양의 홀",
+   "desc": "피해를 입히면, 대상에게 〔화상〕과 〔감전〕을 60 (레벨당 +0.5) 부여합니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunScepter.png"
+ },
+ {
+  "id": 54,
+  "name": "죽은 자의 검",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 100.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": {
+   "name": "죽은 자의 검",
+   "desc": "〔불사〕 상태의 적에게 100%의 추가 피해를 입히고, 대상의 〔불사〕를 1 감소시킵니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqUndeadSword.png"
+ },
+ {
+  "id": 56,
+  "name": "유전자 분석기",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqGeneAnalyzer.png"
+ },
+ {
+  "id": 57,
+  "name": "몰락한 마계의 검",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "몰락한 마계의 검",
+   "desc": "전투 능력이 100% 증가하고, 여신에게 입히는 피해가 1000% 증가합니다. 여신을 처치 했을 때, 포획할 수 있습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": false,
+  "icon": "img/equips/eEq_57.png"
+ },
+ {
+  "id": 100,
+  "name": "타락",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "타락",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (타락)"
+  },
+  "kw": "eFallen",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 101,
+  "name": "분노",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "분노",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (분노)"
+  },
+  "kw": "eRage",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 102,
+  "name": "불사",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "불사",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (불사)"
+  },
+  "kw": "eUndead",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 103,
+  "name": "화염",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "화염",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (화염)"
+  },
+  "kw": "eFlame",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 104,
+  "name": "맹독",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "맹독",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (맹독)"
+  },
+  "kw": "eVenom",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 105,
+  "name": "야수",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "야수",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (야수)"
+  },
+  "kw": "eBeast",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 106,
+  "name": "칼잡이",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "칼잡이",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (칼잡이)"
+  },
+  "kw": "eSwordman",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 107,
+  "name": "포식자",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "포식자",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (포식자)"
+  },
+  "kw": "ePredator",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 108,
+  "name": "선봉대",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "선봉대",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (선봉대)"
+  },
+  "kw": "eVanguard",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 109,
+  "name": "암살자",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "암살자",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (암살자)"
+  },
+  "kw": "eAssasin",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 110,
+  "name": "마법사",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "마법사",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (마법사)"
+  },
+  "kw": "eMagician",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 111,
+  "name": "정령",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "정령",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (정령)"
+  },
+  "kw": "eElemental",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 112,
+  "name": "요술사",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "요술사",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (요술사)"
+  },
+  "kw": "eSocerer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 113,
+  "name": "싸움꾼",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "싸움꾼",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (싸움꾼)"
+  },
+  "kw": "eBrawler",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 114,
+  "name": "치유사",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "치유사",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (치유사)"
+  },
+  "kw": "eHealer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 115,
+  "name": "광전사",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "광전사",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (광전사)"
+  },
+  "kw": "eBerserker",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 116,
+  "name": "사냥꾼",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "사냥꾼",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (사냥꾼)"
+  },
+  "kw": "eHunter",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 117,
+  "name": "수액",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "수액",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (수액)"
+  },
+  "kw": "eSlime",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 118,
+  "name": "악마",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "악마",
+   "desc": "장착한 아군에게 키워드를 부여합니다. (악마)"
+  },
+  "kw": "eDemon",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 1001,
+  "name": "미노타우르스 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "압도",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔쇠약〕을 3 부여합니다.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 1,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov001.png"
+ },
+ {
+  "id": 1002,
+  "name": "오크 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "분쇄",
+   "desc": "적에게 {DMG}의 피해를 입힙니다. 〔갑옷〕에는 400%의 피해를 입힙니다.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 2,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov002.png"
+ },
+ {
+  "id": 1003,
+  "name": "고블린 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 80.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "속임수",
+   "desc": "〔혼란〕 혹은 〔기절〕 상태의 적에게 두배의 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 3,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov003.png"
+ },
+ {
+  "id": 1004,
+  "name": "엔트 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 8.0,
+  "skill": {
+   "name": "올가미 덩굴",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔속박〕을 1 부여합니다.",
+   "dmg": [
+    18.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 4,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov004.png"
+ },
+ {
+  "id": 1005,
+  "name": "님프 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "피어나는 생명",
+   "desc": "아군에게 {HEAL}의 생명력을 회복시키고, 〔재생〕을 12 (레벨당 +2) 부여합니다.",
+   "dmg": [
+    0.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 5,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov005.png"
+ },
+ {
+  "id": 1006,
+  "name": "임프 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 75.0,
+  "atk": 17.0,
+  "def": 8.75,
+  "skill": {
+   "name": "대혼란",
+   "desc": "방에 있는 모든 적들에게 〔혼란〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 6,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov006.png"
+ },
+ {
+  "id": 1007,
+  "name": "헬하운드 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 85.0,
+  "atk": 16.0,
+  "def": 6.5,
+  "skill": {
+   "name": "지옥불 손톱",
+   "desc": "적에게 {DMG}의 피해를 입힙니다. 대상이 〔화상〕 상태라면, 4번 반복합니다.",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 7,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov007.png"
+ },
+ {
+  "id": 1008,
+  "name": "샐러맨더 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 95.0,
+  "atk": 16.0,
+  "def": 6.75,
+  "skill": {
+   "name": "불타는 검",
+   "desc": "적에게 {DMG}의 피해를 입히고, 대상의 〔화상〕 수치만큼 추가 피해를 입힙니다.",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 8,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov008.png"
+ },
+ {
+  "id": 1009,
+  "name": "나이트메어 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 8.5,
+  "skill": {
+   "name": "악몽의 창",
+   "desc": "적에게 {DMG}의 피해를 입히고, 대상이 〔공포〕 상태라면 〔기절〕을 1 부여합니다.",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 9,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov009.png"
+ },
+ {
+  "id": 1010,
+  "name": "슬라임 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 6.5,
+  "skill": {
+   "name": "치유의 파동",
+   "desc": "공격 받을 때, 방에 있는 모든 아군들에게 〔재생〕을 2 (레벨당 +0.25) 부여합니다."
+  },
+  "kw": null,
+  "mon": 10,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov010.png"
+ },
+ {
+  "id": 1011,
+  "name": "리자드맨 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 6.5,
+  "skill": {
+   "name": "정화의 물결",
+   "desc": "아군의 해로운 상태를 모두 제거합니다."
+  },
+  "kw": null,
+  "mon": 11,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov011.png"
+ },
+ {
+  "id": 1012,
+  "name": "서큐버스 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 120.0,
+  "atk": 23.0,
+  "def": 9.0,
+  "skill": {
+   "name": "사랑의 채찍질",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔매혹〕을 1 부여합니다.",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 12,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov012.png"
+ },
+ {
+  "id": 1013,
+  "name": "흑기사 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 9.0,
+  "skill": {
+   "name": "망자들린 검",
+   "desc": "공격 할 때 대상의 해로운 상태 하나 당, 15%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 13,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov013.png"
+ },
+ {
+  "id": 1014,
+  "name": "피닉스 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 190.0,
+  "atk": 28.0,
+  "def": 12.0,
+  "skill": {
+   "name": "되살아나는 불길",
+   "desc": "사망 시, 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 생명력이 가득 찬 상태로 부활합니다. 이 효과는 전투 당 1번만 발휘됩니다.",
+   "dmg": [
+    999.0,
+    99.0
+   ]
+  },
+  "kw": null,
+  "mon": 14,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov014.png"
+ },
+ {
+  "id": 1015,
+  "name": "메두사 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 170.0,
+  "atk": 29.0,
+  "def": 14.0,
+  "skill": {
+   "name": "석화의 저주",
+   "desc": "방에 있는 모든 적들에게 〔기절〕 1, 〔취약〕 3을 부여합니다."
+  },
+  "kw": null,
+  "mon": 15,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov015.png"
+ },
+ {
+  "id": 1016,
+  "name": "이프리트 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 140.0,
+  "atk": 31.0,
+  "def": 11.5,
+  "skill": {
+   "name": "불의 화신",
+   "desc": "공격자에게 {DMG}의 피해를 입히고, 〔화상〕을 6 (레벨당 +0.35) 부여합니다.",
+   "dmg": [
+    7.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 16,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov016.png"
+ },
+ {
+  "id": 1017,
+  "name": "나가 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 110.0,
+  "atk": 23.0,
+  "def": 11.0,
+  "skill": {
+   "name": "칼춤",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다. 4번 반복합니다.",
+   "dmg": [
+    9.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 17,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov017.png"
+ },
+ {
+  "id": 1018,
+  "name": "리퍼 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 150.0,
+  "atk": 30.0,
+  "def": 14.0,
+  "skill": {
+   "name": "영혼의 절규",
+   "desc": "방에 있는 모든 적들에게 〔취약〕 3, 〔쇠약〕 3, 〔공포〕 3을 부여합니다."
+  },
+  "kw": null,
+  "mon": 18,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov018.png"
+ },
+ {
+  "id": 1019,
+  "name": "구울 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 11.5,
+  "skill": {
+   "name": "맹독 손톱",
+   "desc": "대상에게 피해를 입힐 때 마다, 〔중독〕 15 (레벨당 +0.75)을 부여합니다."
+  },
+  "kw": null,
+  "mon": 19,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov019.png"
+ },
+ {
+  "id": 1020,
+  "name": "가고일 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "대마법 지대",
+   "desc": "방에 있는 모든 아군들에게 〔보호막〕 2, 〔면역〕 2을 부여합니다."
+  },
+  "kw": null,
+  "mon": 20,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov020.png"
+ },
+ {
+  "id": 1021,
+  "name": "가고일 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "대마법 지대",
+   "desc": "방에 있는 모든 아군들에게 〔보호막〕 2, 〔면역〕 2을 부여합니다."
+  },
+  "kw": null,
+  "mon": 21,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov021.png"
+ },
+ {
+  "id": 1022,
+  "name": "리치 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 130.0,
+  "atk": 30.0,
+  "def": 13.0,
+  "skill": {
+   "name": "시체 폭발",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔시체폭발〕을 10 (레벨당 +1) 부여합니다.",
+   "dmg": [
+    20.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 22,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov022.png"
+ },
+ {
+  "id": 1023,
+  "name": "뱀파이어 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "흡혈 오오라",
+   "desc": "적 공격 시, 방에 있는 모든 아군들에게 〔흡혈〕을 6 (레벨당 +0.3) 부여합니다."
+  },
+  "kw": null,
+  "mon": 23,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov023.png"
+ },
+ {
+  "id": 1024,
+  "name": "테티스의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 360.0,
+  "atk": 36.0,
+  "def": 28.0,
+  "skill": {
+   "name": "심해의 저주",
+   "desc": "던전에 입장하는 용사에게 〔멍해짐〕을 3 부여합니다. 또한, 〔둔화〕 혹은 〔멍해짐〕 상태의 적으로 부터 받는 피해가 50% 감소합니다."
+  },
+  "kw": null,
+  "mon": 24,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov024.png"
+ },
+ {
+  "id": 1025,
+  "name": "아라크네의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 42.0,
+  "def": 26.0,
+  "skill": {
+   "name": "거미줄",
+   "desc": "방에 입장하는 용사에게 〔취약〕과 〔둔화〕를 15 부여합니다. 또한, 〔둔화〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+  },
+  "kw": null,
+  "mon": 25,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov025.png"
+ },
+ {
+  "id": 1026,
+  "name": "클레오파트라의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 340.0,
+  "atk": 32.0,
+  "def": 34.0,
+  "skill": {
+   "name": "팜므파탈",
+   "desc": "던전에 입장하는 용사에게 〔매혹〕을 2 부여합니다. 또한, 〔매혹〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+  },
+  "kw": null,
+  "mon": 26,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov026.png"
+ },
+ {
+  "id": 1027,
+  "name": "수파르나의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 48.0,
+  "def": 22.0,
+  "skill": {
+   "name": "화염폭풍",
+   "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔화상〕을 36 (레벨당 +2) 부여합니다. 또한, 〔화상〕 상태의 적으로부터 받는 피해가 30% 감소합니다.",
+   "dmg": [
+    48.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 27,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov027.png"
+ },
+ {
+  "id": 1028,
+  "name": "페어리의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 38.0,
+  "def": 30.0,
+  "skill": {
+   "name": "치유의 바람",
+   "desc": "던전에 있는 모든 아군에게 12 (레벨당 +1)의 〔재생〕와 2의 〔보호막〕을 부여합니다."
+  },
+  "kw": null,
+  "mon": 28,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov028.png"
+ },
+ {
+  "id": 1029,
+  "name": "화이트팽의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 330.0,
+  "atk": 43.0,
+  "def": 24.0,
+  "skill": {
+   "name": "눈사태",
+   "desc": "던전에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔둔화〕를 3 부여합니다. 〔둔화〕 상태의 적에겐 〔기절〕을 추가로 1 부여합니다.",
+   "dmg": [
+    54.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 29,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov029.png"
+ },
+ {
+  "id": 1030,
+  "name": "시바의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 350.0,
+  "atk": 36.0,
+  "def": 29.0,
+  "skill": {
+   "name": "사무치는 한기",
+   "desc": "방에 입장하는 용사에게 〔기절〕을 2 부여합니다. 또한, 자신을 공격한 적에게 〔기절〕을 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 30,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov030.png"
+ },
+ {
+  "id": 1031,
+  "name": "세피로트의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 29.0,
+  "def": 31.0,
+  "skill": {
+   "name": "깊은 뿌리",
+   "desc": "전투중인 모든 적에게 {DMG}의 피해를 입히고 〔속박〕을 1 부여합니다. 또한, 자신을 공격한 적에게 〔속박〕을 1 부여합니다.",
+   "dmg": [
+    22.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 31,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov031.png"
+ },
+ {
+  "id": 1032,
+  "name": "바포매트의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 310.0,
+  "atk": 41.0,
+  "def": 28.0,
+  "skill": {
+   "name": "검은 장막",
+   "desc": "던전에 입장하는 용사에게 〔혼란〕을 5 부여합니다. 또한, 〔혼란〕 상태의 적에게 입히는 피해가 100% 증가합니다."
+  },
+  "kw": null,
+  "mon": 32,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov032.png"
+ },
+ {
+  "id": 1033,
+  "name": "데스나이트의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 370.0,
+  "atk": 38.0,
+  "def": 25.0,
+  "skill": {
+   "name": "죽음의 칼날",
+   "desc": "대상에게 {DMG}의 피해를 입히고 자신에게 부여된 〔불사〕 1당 15%의 추가 피해를 입힙니다. 이 공격으로 적을 처치하면 모든 몬스터에게 〔불사〕를 3 부여합니다.",
+   "dmg": [
+    60.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 33,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov033.png"
+ },
+ {
+  "id": 1034,
+  "name": "레드와이번의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 290.0,
+  "atk": 48.0,
+  "def": 23.0,
+  "skill": {
+   "name": "화염 강습",
+   "desc": "던전에 입장하는 용사에게 〔화상〕을 20 (레벨당 +1) 부여합니다. 또한, 〔화상〕 상태의 적을 공격하면, 〔가속〕을 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 34,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov034.png"
+ },
+ {
+  "id": 1035,
+  "name": "드라이니드의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 390.0,
+  "atk": 34.0,
+  "def": 27.0,
+  "skill": {
+   "name": "치유의 비",
+   "desc": "방에 있는 모든 몬스터의 생명력을 최대로 회복시키고 〔흡수〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 35,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov035.png"
+ },
+ {
+  "id": 1036,
+  "name": "본드래곤의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 33.0,
+  "def": 29.0,
+  "skill": {
+   "name": "부패의 숨결",
+   "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔쇠약〕와 〔취약〕을 5 부여합니다.",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 36,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov036.png"
+ },
+ {
+  "id": 1037,
+  "name": "이그니스의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 171.0,
+  "def": 88.0,
+  "skill": {
+   "name": "화산의 분노",
+   "desc": "던전에 있는 모든 아군들에게 〔집중〕, 〔가속〕, 〔증오〕를 2 씩 부여합니다. 또한, 공격자에게 〔기절〕 2와 〔화상〕 {VATK}를 부여합니다."
+  },
+  "kw": null,
+  "mon": 37,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov037.png"
+ },
+ {
+  "id": 1038,
+  "name": "크로우의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 186.0,
+  "def": 76.0,
+  "skill": {
+   "name": "분노한 영혼",
+   "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 몬스터들에게 〔증오〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 38,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov038.png"
+ },
+ {
+  "id": 1039,
+  "name": "용궁 무녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 192.0,
+  "def": 77.0,
+  "skill": {
+   "name": "심해의 초대",
+   "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕 3, 〔멍해짐〕 2, 〔과중〕 1을 부여합니다.",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 39,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov039.png"
+ },
+ {
+  "id": 1040,
+  "name": "영혼 수확자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 860.0,
+  "atk": 161.0,
+  "def": 73.0,
+  "skill": {
+   "name": "영혼 부여",
+   "desc": "제단의 효과로 영혼을 획득 할 때 마다, 던전에 있는 모든 함정들에게 〔증오〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 40,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov040.png"
+ },
+ {
+  "id": 1041,
+  "name": "창공의 전령의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 168.0,
+  "def": 82.0,
+  "skill": {
+   "name": "천둥",
+   "desc": "던전에 있는 모든 적들에게 24 (레벨당 +2)의 〔감전〕과 2의 〔충전〕을 부여하고, 35% 확률로 〔기절〕을 추가로 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 41,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov041.png"
+ },
+ {
+  "id": 1042,
+  "name": "고대 드루이드의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 159.0,
+  "def": 81.0,
+  "skill": {
+   "name": "고대의 묘약",
+   "desc": "던전에 있는 모든 몬스터들에게 최대 생명력의 12% + 잃은 생명력의 100%만큼 〔재생〕, 〔갑옷〕, 〔격노〕를 부여합니다."
+  },
+  "kw": null,
+  "mon": 42,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov042.png"
+ },
+ {
+  "id": 1043,
+  "name": "차원소녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 167.0,
+  "def": 79.0,
+  "skill": {
+   "name": "초차원 기동",
+   "desc": "행동 할 때 마다 〔회피〕를 1 획득합니다. 또한, 공격이 빗나가거나 흡수되지 않습니다."
+  },
+  "kw": null,
+  "mon": 43,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov043.png"
+ },
+ {
+  "id": 1064,
+  "name": "위스프 소녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 200.0,
+  "atk": 40.0,
+  "def": 20.0,
+  "skill": {
+   "name": "초전도 정령",
+   "desc": "피격 시, 던전에 있는 모든 적들에게 6 (레벨당 +0.6)의 〔감전〕과 1의 〔충전〕을 부여합니다. 받는 피해가 60% 감소합니다."
+  },
+  "kw": null,
+  "mon": 64,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov064.png"
+ },
+ {
+  "id": 1065,
+  "name": "기린의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 1000.0,
+  "atk": 200.0,
+  "def": 100.0,
+  "skill": {
+   "name": "번개의 심판",
+   "desc": "던전에 있는 모든 적들에게 10의 〔누전〕을 부여하고 즉시 〔누전〕을 발동시킵니다."
+  },
+  "kw": null,
+  "mon": 65,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov065.png"
+ },
+ {
+  "id": 1101,
+  "name": "슬라임의 보옥",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 5.0,
+  "def": 2.0,
+  "skill": {
+   "name": "재생",
+   "desc": "공격 받으면 자신에게 〔재생〕을 3 (레벨당 +0.5) 부여합니다."
+  },
+  "kw": null,
+  "mon": 101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov101.png"
+ },
+ {
+  "id": 1102,
+  "name": "다크 슬라임의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 11.0,
+  "def": 4.0,
+  "skill": {
+   "name": "독성 점액",
+   "desc": "자신을 공격한 적이나 자신이 피해를 입힌 적에게 〔중독〕을 4 (레벨당 +0.3) 부여합니다."
+  },
+  "kw": null,
+  "mon": 102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov102.png"
+ },
+ {
+  "id": 1103,
+  "name": "킹 슬라임의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "초자연적 재생",
+   "desc": "공격 받으면 자신에게 〔재생〕을 8 (레벨당 +0.8) 부여합니다."
+  },
+  "kw": null,
+  "mon": 103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov103.png"
+ },
+ {
+  "id": 1104,
+  "name": "임프의 보옥",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 1.5,
+  "skill": {
+   "name": "교활한 속삭임",
+   "desc": "적에게 〔혼란〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov104.png"
+ },
+ {
+  "id": 1105,
+  "name": "고블린의 보옥",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 4.0,
+  "def": 1.0,
+  "skill": {
+   "name": "전리품 수집",
+   "desc": "적을 처치하면, 50% 확률로 1 골드를 획득합니다."
+  },
+  "kw": null,
+  "mon": 105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov105.png"
+ },
+ {
+  "id": 1106,
+  "name": "해골의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "해골",
+   "desc": "〔중독〕에 면역이 됩니다. 전투 시작 시 〔불사〕를 3 얻습니다."
+  },
+  "kw": null,
+  "mon": 106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov106.png"
+ },
+ {
+  "id": 1107,
+  "name": "해골 기사의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "사망병법",
+   "desc": "3번 공격 할 때 마다, 〔불사〕를 2 얻습니다."
+  },
+  "kw": null,
+  "mon": 107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov107.png"
+ },
+ {
+  "id": 1108,
+  "name": "좀비의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.0,
+  "skill": {
+   "name": "끈질긴 생명력",
+   "desc": "피해를 받을 때 마다, 〔갑옷〕을 3 (레벨당 +0.5) 얻습니다."
+  },
+  "kw": null,
+  "mon": 108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov108.png"
+ },
+ {
+  "id": 1109,
+  "name": "머미의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 9.0,
+  "skill": {
+   "name": "미라의 저주",
+   "desc": "방에 있는 모든 적에게 〔쇠약〕을 5 부여합니다."
+  },
+  "kw": null,
+  "mon": 109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov109.png"
+ },
+ {
+  "id": 1110,
+  "name": "샐러맨더의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 3.5,
+  "skill": {
+   "name": "그을린 가죽",
+   "desc": "자신에게 부여되는 〔화상〕을 〔격노〕로 전환합니다. 또한, 〔화상〕 상태의 적으로부터 받는 피해가 50% 감소합니다."
+  },
+  "kw": null,
+  "mon": 110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov110.png"
+ },
+ {
+  "id": 1111,
+  "name": "리자드맨의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 95.0,
+  "atk": 9.0,
+  "def": 3.75,
+  "skill": {
+   "name": "검과 방패",
+   "desc": "공격 할 때 마다, 〔갑옷〕을 3 (레벨당 +0.75) 얻습니다."
+  },
+  "kw": null,
+  "mon": 111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov111.png"
+ },
+ {
+  "id": 1112,
+  "name": "하피의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.5,
+  "skill": {
+   "name": "비행",
+   "desc": "〔회피〕를 3 얻습니다."
+  },
+  "kw": null,
+  "mon": 112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov112.png"
+ },
+ {
+  "id": 1113,
+  "name": "오크의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 85.0,
+  "atk": 10.0,
+  "def": 3.75,
+  "skill": {
+   "name": "광폭화",
+   "desc": "전투 시작 시 〔광분〕를 50 획득합니다."
+  },
+  "kw": null,
+  "mon": 113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov113.png"
+ },
+ {
+  "id": 1114,
+  "name": "하이 오크의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 6.0,
+  "skill": {
+   "name": "전투 함성",
+   "desc": "방에 있는 모든 아군에게 〔격노〕를 6 (레벨당 +1) 부여합니다."
+  },
+  "kw": null,
+  "mon": 114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov114.png"
+ },
+ {
+  "id": 1115,
+  "name": "헬하운드의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "지옥불",
+   "desc": "피해를 입히면, 대상에게 〔화상〕을 12 (레벨당 +1) 부여합니다."
+  },
+  "kw": null,
+  "mon": 115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov115.png"
+ },
+ {
+  "id": 1116,
+  "name": "케로베로스의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 5.5,
+  "skill": {
+   "name": "세개의 머리",
+   "desc": "모든 공격이 2명의 적을 추가로 공격합니다. 공격력이 33% 감소합니다."
+  },
+  "kw": null,
+  "mon": 116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov116.png"
+ },
+ {
+  "id": 1117,
+  "name": "가고일의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.5,
+  "skill": {
+   "name": "보호의 룬",
+   "desc": "자신에게 〔보호막〕 3, 〔면역〕 3을 부여합니다."
+  },
+  "kw": null,
+  "mon": 117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov117.png"
+ },
+ {
+  "id": 1118,
+  "name": "다이어 울프의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 5.5,
+  "skill": {
+   "name": "포식",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔취약〕을 3 부여합니다.",
+   "dmg": [
+    19.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov118.png"
+ },
+ {
+  "id": 1119,
+  "name": "웨어울프의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "피의 사냥",
+   "desc": "인접한 방에 있는 모든 아군에게 〔가속〕 2, 〔집중〕 2을 부여합니다."
+  },
+  "kw": null,
+  "mon": 119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov119.png"
+ },
+ {
+  "id": 1120,
+  "name": "골렘의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "돌 피부",
+   "desc": "〔방어력〕이 5 (레벨당 +0.25) 증가합니다."
+  },
+  "kw": null,
+  "mon": 120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov120.png"
+ },
+ {
+  "id": 1121,
+  "name": "아이스 골렘의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 12.5,
+  "skill": {
+   "name": "얼음 갑옷",
+   "desc": "〔방어력〕이 5 (레벨당 +0.25) 증가합니다. 공격자에게 〔둔화〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov121.png"
+ },
+ {
+  "id": 1122,
+  "name": "뱃트의 보옥",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 2.0,
+  "skill": {
+   "name": "초음파",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔경직〕을 1 부여합니다.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov122.png"
+ },
+ {
+  "id": 1123,
+  "name": "사하긴의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 60.0,
+  "atk": 11.0,
+  "def": 4.5,
+  "skill": {
+   "name": "심해의 창",
+   "desc": "적에게 {DMG}의 피해를 입힙니다. 대상이 〔쇠약〕 상태라면, 두배의 피해를 입힙니다.",
+   "dmg": [
+    24.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov123.png"
+ },
+ {
+  "id": 1124,
+  "name": "나이트메어의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "공포의 존재",
+   "desc": "방에 입장한 적에게 〔공포〕를 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov124.png"
+ },
+ {
+  "id": 1125,
+  "name": "미노타우르스의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 5.5,
+  "skill": {
+   "name": "강한 힘",
+   "desc": "〔격노〕의 효과를 두배로 적용 받습니다."
+  },
+  "kw": null,
+  "mon": 125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov125.png"
+ },
+ {
+  "id": 1126,
+  "name": "미노타우르스 킹의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 170.0,
+  "atk": 20.0,
+  "def": 7.5,
+  "skill": {
+   "name": "압도적인 힘",
+   "desc": "전투 시작 시 〔격노〕를 5 (레벨당 +0.5) 얻습니다. 〔격노〕의 효과를 두배로 적용 받습니다."
+  },
+  "kw": null,
+  "mon": 126,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov126.png"
+ },
+ {
+  "id": 1127,
+  "name": "오우거의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 150.0,
+  "atk": 13.0,
+  "def": 5.0,
+  "skill": {
+   "name": "마구 휘두르기",
+   "desc": "적에게 {DMG}의 피해를 입힙니다. 3번 반복합니다.",
+   "dmg": [
+    16.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 127,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov127.png"
+ },
+ {
+  "id": 1128,
+  "name": "싸이클롭스의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 190.0,
+  "atk": 19.0,
+  "def": 8.0,
+  "skill": {
+   "name": "충격파",
+   "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입히고, 〔취약〕을 3 부여합니다.",
+   "dmg": [
+    14.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 128,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov128.png"
+ },
+ {
+  "id": 1129,
+  "name": "리치의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 100.0,
+  "atk": 24.0,
+  "def": 8.0,
+  "skill": {
+   "name": "시체 수확",
+   "desc": "방에서 아군 혹은 적이 죽을 때 마다 〔불사〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 129,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov129.png"
+ },
+ {
+  "id": 1130,
+  "name": "리퍼의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "영혼 거두기",
+   "desc": "적에게 {DMG}의 피해를 입힙니다. 이 공격으로 적이 죽으면, 방에 있는 모든 아군의 생명력을 {VATK} 회복합니다.",
+   "dmg": [
+    32.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 130,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov130.png"
+ },
+ {
+  "id": 1131,
+  "name": "엔트의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 210.0,
+  "atk": 18.0,
+  "def": 11.0,
+  "skill": {
+   "name": "올가미 덩굴",
+   "desc": "적에게 {DMG}의 피해를 입히고, 〔속박〕을 1 부여합니다.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 131,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov131.png"
+ },
+ {
+  "id": 1132,
+  "name": "피닉스의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 9.0,
+  "skill": {
+   "name": "불의 숨결",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 36 (레벨당 +1.5) 부여합니다.",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 132,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov132.png"
+ },
+ {
+  "id": 1135,
+  "name": "듀라한의 보옥",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 110.0,
+  "atk": 8.0,
+  "def": 3.5,
+  "skill": {
+   "name": "상자에 숨기",
+   "desc": "〔방어〕를 5 얻고, 생명력을 {HEAL} 회복합니다.",
+   "dmg": [
+    0.0,
+    10.0
+   ]
+  },
+  "kw": null,
+  "mon": 134,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov135.png"
+ },
+ {
+  "id": 1136,
+  "name": "미믹의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 20.0,
+  "def": 9.0,
+  "skill": {
+   "name": "지옥불 꼬챙이",
+   "desc": "대상에게 {DMG}의 피해를 입히고 〔화상〕을 36 (레벨당 +1.5) 부여합니다.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 135,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov136.png"
+ },
+ {
+  "id": 1137,
+  "name": "지옥불 임프의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 150.0,
+  "atk": 26.0,
+  "def": 12.0,
+  "skill": {
+   "name": "지옥불 숨결",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고, 〔화상〕을 18 (레벨당 +0.75) 부여합니다.",
+   "dmg": [
+    19.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 136,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov137.png"
+ },
+ {
+  "id": 1138,
+  "name": "파이어 울프의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 220.0,
+  "atk": 32.0,
+  "def": 18.0,
+  "skill": {
+   "name": "용암 피부",
+   "desc": "받는 피해가 40% 감소합니다. 또한, 공격자에게 〔화상〕을 8 (레벨당 +0.4) 부여합니다."
+  },
+  "kw": null,
+  "mon": 137,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov138.png"
+ },
+ {
+  "id": 1139,
+  "name": "라바 골렘의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 16.0,
+  "def": 12.0,
+  "skill": {
+   "name": "부패의 손톱",
+   "desc": "대상에게 {DMG}의 피해를 입히고 〔공포〕와 〔쇠약〕을 4 부여합니다.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 138,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov139.png"
+ },
+ {
+  "id": 1140,
+  "name": "스컬 하운드의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 22.0,
+  "def": 15.0,
+  "skill": {
+   "name": "공포 각인",
+   "desc": "방에 있는 모든 적에게 〔공포〕를 10 부여합니다. 또한, 〔공포〕 상태의 적에게 입히는 피해가 50% 증가합니다."
+  },
+  "kw": null,
+  "mon": 139,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov140.png"
+ },
+ {
+  "id": 1141,
+  "name": "쉐도우메어의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 260.0,
+  "atk": 24.0,
+  "def": 22.0,
+  "skill": {
+   "name": "불사의 존재",
+   "desc": "전투 시작 시, 〔불사〕를 5 획득합니다. 또한, 〔공포〕 상태의 적으로 부터 받는 피해가 75% 감소합니다."
+  },
+  "kw": null,
+  "mon": 140,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov141.png"
+ },
+ {
+  "id": 1142,
+  "name": "고대 미이라의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 20.0,
+  "def": 17.0,
+  "skill": {
+   "name": "우상 숭배",
+   "desc": "받는 피해가 33% 감소하고, 받는 치유효과가 100% 증가합니다."
+  },
+  "kw": null,
+  "mon": 141,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov142.png"
+ },
+ {
+  "id": 1143,
+  "name": "우상족의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 180.0,
+  "atk": 37.0,
+  "def": 17.0,
+  "skill": {
+   "name": "자연의 묘약",
+   "desc": "방에 있는 모든 아군들에게 〔재생〕 36 (레벨당 +1.8), 〔보호막〕 2을 부여합니다."
+  },
+  "kw": null,
+  "mon": 142,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov143.png"
+ },
+ {
+  "id": 1144,
+  "name": "드루이드의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 15.0,
+  "def": 12.0,
+  "skill": {
+   "name": "먹잇감 포착",
+   "desc": "방에 있는 모든 아군에게 〔집중〕을 5 부여합니다."
+  },
+  "kw": null,
+  "mon": 143,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov144.png"
+ },
+ {
+  "id": 1145,
+  "name": "허니비의 보옥",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 14.0,
+  "def": 16.0,
+  "skill": {
+   "name": "유혹의 노래",
+   "desc": "방에 있는 모든 적에게 〔매혹〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 144,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov145.png"
+ },
+ {
+  "id": 1146,
+  "name": "세이렌의 보옥",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 200.0,
+  "atk": 16.0,
+  "def": 17.0,
+  "skill": {
+   "name": "물의 형태",
+   "desc": "공격자에게 〔둔화〕를 2 부여합니다. 또한, 〔둔화〕 상태의 적으로부터 받는 피해가 60% 감소합니다."
+  },
+  "kw": null,
+  "mon": 145,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov146.png"
+ },
+ {
+  "id": 1147,
+  "name": "워터 골렘의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 210.0,
+  "atk": 24.0,
+  "def": 27.0,
+  "skill": {
+   "name": "냉기의 숨결",
+   "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입히고 〔둔화〕를 3, 〔기절〕을 1 부여합니다.",
+   "dmg": [
+    16.0,
+    1.2
+   ]
+  },
+  "kw": null,
+  "mon": 146,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov147.png"
+ },
+ {
+  "id": 1168,
+  "name": "라이트닝 드레이크의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 335.0,
+  "atk": 32.8,
+  "def": 34.4,
+  "skill": {
+   "name": "섬광",
+   "desc": "던전에 있는 모든 적들에게 60 (레벨당 +1.5)의 〔감전〕과 3의 〔충전〕을 부여합니다."
+  },
+  "kw": null,
+  "mon": 168,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov168.png"
+ },
+ {
+  "id": 1169,
+  "name": "라이트닝 울프의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 160.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "번개같은 몸놀림",
+   "desc": "〔감전〕 상태의 적에게 피해 입힐 때 마다 〔신속〕를 2 획득합니다. 행동 속도가 200% 증가합니다."
+  },
+  "kw": null,
+  "mon": 169,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov169.png"
+ },
+ {
+  "id": 2001,
+  "name": "타락한 마법사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "타락한 마법사",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔타락〕을 5 부여합니다.",
+   "dmg": [
+    28.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20001,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov001.png"
+ },
+ {
+  "id": 2002,
+  "name": "타락한 성직자의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 356.0,
+  "atk": 55.5,
+  "def": 37.8,
+  "skill": {
+   "name": "타락한 성직자",
+   "desc": "던전에 있는 모든 몬스터에게 〔불사〕를 1를 부여합니다."
+  },
+  "kw": null,
+  "mon": 20002,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov002.png"
+ },
+ {
+  "id": 2003,
+  "name": "타락한 궁수의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 40.0,
+  "def": 44.0,
+  "skill": {
+   "name": "타락한 궁수",
+   "desc": "방에 있는 모든 적들에게 {DMG}를 입히고, 공격력의 300%만큼 〔중독〕과 〔시체폭발〕을 부여합니다.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 20003,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov003.png"
+ },
+ {
+  "id": 2004,
+  "name": "타락한 검사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 376.0,
+  "atk": 53.0,
+  "def": 38.8,
+  "skill": {
+   "name": "타락한 검사",
+   "desc": "〔화상〕, 〔중독〕에 면역되고, 받는 피해가 50% 감소합니다."
+  },
+  "kw": null,
+  "mon": 20004,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov004.png"
+ },
+ {
+  "id": 2005,
+  "name": "타락한 경비병의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 364.0,
+  "atk": 54.5,
+  "def": 38.2,
+  "skill": {
+   "name": "타락한 경비병",
+   "desc": "던전에 입장한 적에게 〔멍해짐〕를 3 부여합니다. 〔멍해짐〕 상태의 적에게 400%의 추가 피해를 입힌 뒤 〔타락〕를 5 부여합니다."
+  },
+  "kw": null,
+  "mon": 20005,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov005.png"
+ },
+ {
+  "id": 2006,
+  "name": "타락한 광전사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "타락한 광전사",
+   "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔증오〕를 3, 〔타락〕을 1 획득합니다."
+  },
+  "kw": null,
+  "mon": 20006,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov006.png"
+ },
+ {
+  "id": 2007,
+  "name": "타락한 암살자의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 308.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "타락한 암살자",
+   "desc": "적 공격 시 12 (레벨당 +1)의 〔흡혈〕과 〔격노〕를 획득합니다."
+  },
+  "kw": null,
+  "mon": 20007,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov007.png"
+ },
+ {
+  "id": 2008,
+  "name": "타락한 도둑의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 232.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "타락한 도둑",
+   "desc": "던전에 있는 적 사망 시, 〔증오〕를 2획득하고 잃은 생명력의 50%를 회복합니다."
+  },
+  "kw": null,
+  "mon": 20008,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov008.png"
+ },
+ {
+  "id": 2009,
+  "name": "타락한 농부의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 336.0,
+  "atk": 58.0,
+  "def": 36.8,
+  "skill": {
+   "name": "타락한 농부",
+   "desc": "〔생명력〕, 〔공격력〕, 〔방어력〕이 30% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20009,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov009.png"
+ },
+ {
+  "id": 2010,
+  "name": "타락한 모험가의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "타락한 모험가",
+   "desc": "〔흡수〕가 발동 될 때 마다 최대 생명력의 50%만큼 〔갑옷〕을 획득합니다. 전투 시작 시, 〔흡수〕를 10획득합니다."
+  },
+  "kw": null,
+  "mon": 20010,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov010.png"
+ },
+ {
+  "id": 2011,
+  "name": "타락한 마을주민의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 340.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "타락한 마을주민",
+   "desc": "적 공격 시 적에게 부여된 〔둔화〕 1당 1%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20011,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov011.png"
+ },
+ {
+  "id": 2012,
+  "name": "타락한 음유시인의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 320.0,
+  "atk": 60.0,
+  "def": 36.0,
+  "skill": {
+   "name": "타락한 음유시인",
+   "desc": "인접한 방에 있는 모든 적들에게 〔매혹〕을 2, 〔타락〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 20012,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov012.png"
+ },
+ {
+  "id": 2013,
+  "name": "타락한 수도사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 37.5,
+  "def": 45.0,
+  "skill": {
+   "name": "타락한 수도사",
+   "desc": "2번째 공격마다 〔집중〕, 〔회피〕, 〔증오〕를 3 획득합니다."
+  },
+  "kw": null,
+  "mon": 20013,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov013.png"
+ },
+ {
+  "id": 2014,
+  "name": "타락한 기사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 444.0,
+  "atk": 44.5,
+  "def": 42.2,
+  "skill": {
+   "name": "타락한 기사",
+   "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔타락〕을 1, 〔저주〕를 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 20014,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov014.png"
+ },
+ {
+  "id": 2015,
+  "name": "타락한 근위대의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "타락한 근위대",
+   "desc": "〔타락〕 상태의 적에게 입히는 피해가 120% 증가합니다. 또한, 〔타락〕 상태의 적으로부터 받는 피해가 60% 감소합니다."
+  },
+  "kw": null,
+  "mon": 20015,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov015.png"
+ },
+ {
+  "id": 2016,
+  "name": "타락한 성기사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 348.0,
+  "atk": 56.5,
+  "def": 37.4,
+  "skill": {
+   "name": "타락한 성기사",
+   "desc": "적 공격 시 인접한 방에 있는 모든 적들에게 〔타락〕을 1 부여합니다. 적을 공격 할 때, 〔타락〕의 효과를 두배로 적용합니다."
+  },
+  "kw": null,
+  "mon": 20016,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov016.png"
+ },
+ {
+  "id": 2017,
+  "name": "타락한 천사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 천사",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 대상이 지닌 〔집중〕을 〔쇠약〕으로, 〔방어〕를 〔취약〕으로 전환시킵니다.",
+   "dmg": [
+    36.0,
+    0.75
+   ]
+  },
+  "kw": null,
+  "mon": 20017,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov017.png"
+ },
+ {
+  "id": 2018,
+  "name": "타락한 요리사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 710.0,
+  "atk": 50.0,
+  "def": 29.0,
+  "skill": {
+   "name": "타락한 요리사",
+   "desc": "인접한 방에 있는 모든 아군에게 잃은 생명력만큼 〔재생〕을 부여하고 〔광분〕를 5 부여합니다."
+  },
+  "kw": null,
+  "mon": 20018,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov018.png"
+ },
+ {
+  "id": 2019,
+  "name": "타락한 연금술사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 460.0,
+  "atk": 77.0,
+  "def": 27.0,
+  "skill": {
+   "name": "타락한 연금술사",
+   "desc": "모든 함정의 공격력을 15% 증가시킵니다. 또한, 전투 시작 시 던전에 배치된 함정 개수만큼 〔증오〕를 획득합니다."
+  },
+  "kw": null,
+  "mon": 20019,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov019.png"
+ },
+ {
+  "id": 2020,
+  "name": "타락한 거너의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 512.0,
+  "atk": 64.0,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 거너",
+   "desc": "일반 공격 시, 공격 횟수가 1~3회 추가됩니다."
+  },
+  "kw": null,
+  "mon": 20020,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov020.png"
+ },
+ {
+  "id": 2021,
+  "name": "타락한 강령술사의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 410.0,
+  "atk": 89.0,
+  "def": 21.0,
+  "skill": {
+   "name": "타락한 강령술사",
+   "desc": "던전에 입장하는 용사에게 〔공포〕와 〔타락〕을 5 부여합니다. 또한, 〔공포〕 상태의 적에게 150%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20021,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov021.png"
+ },
+ {
+  "id": 2022,
+  "name": "타락한 발키리의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "타락한 발키리",
+   "desc": "함정을 밟은 적들에게 〔타락〕을 2 부여합니다. 또한, 적이 전투방에 입장 시 〔증오〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 20022,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov022.png"
+ },
+ {
+  "id": 2023,
+  "name": "타락한 용 사냥꾼의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 1000.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "타락한 용 사냥꾼",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔타락〕을 10 부여합니다. 이 스킬로 적을 처치하면 던전에 있는 모든 몬스터에게 〔신속〕를 2 부여합니다.",
+   "dmg": [
+    60.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 20023,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov023.png"
+ },
+ {
+  "id": 2024,
+  "name": "타락한 무투가의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 580.0,
+  "atk": 77.0,
+  "def": 20.0,
+  "skill": {
+   "name": "타락한 무투가",
+   "desc": "적에게 피해를 입힐 때 35% 확률로 〔경직〕을 1 부여합니다. 4번째 공격 마다 〔집중〕, 〔가속〕, 〔회피〕, 〔거울〕을 1 획득합니다."
+  },
+  "kw": null,
+  "mon": 20024,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov024.png"
+ },
+ {
+  "id": 2025,
+  "name": "타락한 무녀의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 91.0,
+  "def": 16.0,
+  "skill": {
+   "name": "타락한 무녀",
+   "desc": "적에게 피해를 입힐 때 마다 〔저주〕와 〔타락〕을 3 부여합니다. 대상에게 부여된 〔저주〕 1당 3%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20025,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov025.png"
+ },
+ {
+  "id": 2026,
+  "name": "타락한 집행자의 보옥",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "타락한 집행자",
+   "desc": "인접한 함정들에게 〔집중〕 5, 〔증오〕 1를 부여합니다. 또한, 자신의 공격이 절대 빗나가지 않습니다."
+  },
+  "kw": null,
+  "mon": 20026,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov026.png"
+ },
+ {
+  "id": 2027,
+  "name": "타락한 부두술사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "저주받은 영혼",
+   "desc": "일반 공격이 현재 방의 모든 적들을 대상으로 합니다. 〔면역〕 상태의 적에게 피해를 입힐 때 마다 〔면역〕을 3 감소 시키고 같은 수치만큼 〔저주〕와 〔공포〕를 부여합니다."
+  },
+  "kw": null,
+  "mon": 20027,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov027.png"
+ },
+ {
+  "id": 2028,
+  "name": "타락한 정원사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "검은 독",
+   "desc": "던전에 있는 모든 적들에게 200 (레벨당 +10)의 〔중독〕과 3의 〔포자〕를 부여합니다. 〔중독〕 상태의 적을 공격하면, 대상이 보유한 〔중독〕수치만큼 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20028,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov028.png"
+ },
+ {
+  "id": 2029,
+  "name": "타락한 폭발 전차의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "폭발 주먹",
+   "desc": "적에게 피해를 입힐 때 마다 60 (레벨당 +3)의 〔화상〕과 1의 〔살아있는 폭탄〕을 부여합니다. 자신에게 부여되는 〔화상〕을 〔격노〕로 전환합니다."
+  },
+  "kw": null,
+  "mon": 20029,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov029.png"
+ },
+ {
+  "id": 2030,
+  "name": "타락한 번개 소환사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "연쇄 번개",
+   "desc": "던전에 있는 모든 적들에게 〔감전〕를 150 (레벨당 +5)과 3의 〔누전〕를 부여합니다."
+  },
+  "kw": null,
+  "mon": 20030,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov030.png"
+ },
+ {
+  "id": 2031,
+  "name": "타락한 냉기 소환사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "검은 얼음",
+   "desc": "적에게 피해를 입힐 때 마다 〔과중〕을 3 부여합니다. 대상이 지닌 〔과중〕 1당 5%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20031,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov031.png"
+ },
+ {
+  "id": 2032,
+  "name": "타락한 ID:핑키의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "타락의 손아귀",
+   "desc": "항상 〔탄력〕과 〔반동〕 효과를 받습니다. 피해를 입을 때 마다 〔집중〕을 5 획득합니다."
+  },
+  "kw": null,
+  "mon": 20032,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov032.png"
+ },
+ {
+  "id": 2033,
+  "name": "타락한 ID:운동녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "피로 물든 검",
+   "desc": "적 공격 시 흡수 무시 피해를 입힙니다. 자신의 〔흡혈〕 효과가 두배로 증가합니다."
+  },
+  "kw": null,
+  "mon": 20033,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov033.png"
+ },
+ {
+  "id": 2034,
+  "name": "타락한 ID:여고생의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "저주 방출",
+   "desc": "던전에 있는 모든 적에게 {DMG}의 피해를 입히고 〔저주〕를 10 부여합니다. 자신에게 부여되는 〔저주〕가 〔집중〕로 전환됩니다.",
+   "dmg": [
+    666.0,
+    1.66
+   ]
+  },
+  "kw": null,
+  "mon": 20034,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov034.png"
+ },
+ {
+  "id": 2035,
+  "name": "타락한 ID:별토끼의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "심연의 몸놀림",
+   "desc": "피해를 입을 때 마다 인접한 모든 아군에게 〔회피〕와 〔광분〕을 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 20035,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov035.png"
+ },
+ {
+  "id": 2036,
+  "name": "타락한 ID:lIlllllIII의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "타락의 가위",
+   "desc": "적 공격 시 자신에게 부여된 해로운 효과의 절반을 제거하고 같은 수치만큼 〔격노〕 혹은 〔집중〕를 획득합니다. 항상 〔환영〕의 효과를 받습니다."
+  },
+  "kw": null,
+  "mon": 20036,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov036.png"
+ },
+ {
+  "id": 2101,
+  "name": "타락한 정예 마법사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 정예 마법사",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔불사〕를 3 감소시킵니다. 〔불사〕 상태의 적에게는 200%의 추가 피해를 입힙니다.",
+   "dmg": [
+    48.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov101.png"
+ },
+ {
+  "id": 2102,
+  "name": "타락한 정예 성직자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "타락한 정예 성직자",
+   "desc": "던전에 있는 모든 몬스터에게 8 (레벨당 +0.8)의 〔흡혈〕과 2의 〔피의 욕망〕을 부여합니다. 〔광분〕 상태의 아군에게는 추가로 〔격노〕를 8 (레벨당 +0.8) 부여합니다."
+  },
+  "kw": null,
+  "mon": 20102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov102.png"
+ },
+ {
+  "id": 2103,
+  "name": "타락한 정예 궁수의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "타락한 정예 궁수",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔시체폭발〕을 10 (레벨당 +1) 부여합니다.",
+   "dmg": [
+    60.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov103.png"
+ },
+ {
+  "id": 2104,
+  "name": "타락한 정예 검사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "타락한 정예 검사",
+   "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 12 (레벨당 +1)의 〔화상〕과 〔시체폭발〕을 부여합니다."
+  },
+  "kw": null,
+  "mon": 20104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov104.png"
+ },
+ {
+  "id": 2105,
+  "name": "타락한 정예 경비병의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "타락한 정예 경비병",
+   "desc": "적 공격 시 대상에게 {VATK}의 〔화상〕을 부여하고, 자신은 같은 수치만큼 〔격노〕를 획득합니다."
+  },
+  "kw": null,
+  "mon": 20105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov105.png"
+ },
+ {
+  "id": 2106,
+  "name": "타락한 정예 광전사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "타락한 정예 광전사",
+   "desc": "적에게 피해를 입거나 피해를 입힐 때 마다 〔격노〕를 8 (레벨당 +0.4) 획득합니다. 또한, 〔격노〕의 효과가 100% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov106.png"
+ },
+ {
+  "id": 2107,
+  "name": "타락한 정예 암살자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "타락한 정예 암살자",
+   "desc": "전투 시작 시 〔증오〕를 30 획득합니다. 또한, 적 공격 시 자신에게 부여된 〔증오〕 1당 1%의 확률로 두배의 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov107.png"
+ },
+ {
+  "id": 2108,
+  "name": "타락한 정예 도둑의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "타락한 정예 도둑",
+   "desc": "적에게 피해를 입히면 대상이 지니고 있던 〔방어〕와 〔집중〕을 5만큼 〔타락〕으로 전환합니다."
+  },
+  "kw": null,
+  "mon": 20108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov108.png"
+ },
+ {
+  "id": 2109,
+  "name": "타락한 정예 농부의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "타락한 정예 농부",
+   "desc": "적에게 피해를 입힐 때 마다 〔취약〕을 3, 〔타락〕을 2 부여합니다."
+  },
+  "kw": null,
+  "mon": 20109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov109.png"
+ },
+ {
+  "id": 2110,
+  "name": "타락한 정예 모험가의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "타락한 정예 모험가",
+   "desc": "던전에 있는 모든 용사들의 〔함정 회피〕를 제거하고, 〔멍해짐〕을 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 20110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov110.png"
+ },
+ {
+  "id": 2111,
+  "name": "타락한 정예 마을주민의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "타락한 정예 마을주민",
+   "desc": "던전에 입장하는 용사에게 〔쇠약〕을 4 부여합니다. 또한, 적에게 피해를 입힐 때 마다 〔쇠약〕와 〔취약〕을 4 부여합니다."
+  },
+  "kw": null,
+  "mon": 20111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov111.png"
+ },
+ {
+  "id": 2112,
+  "name": "타락한 정예 음유시인의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "타락한 정예 음유시인",
+   "desc": "인접한 방에 있는 모든 아군에게 〔쾌락〕 12 (레벨당 +1), 〔황홀〕 1을 부여합니다. 적 공격 시 보유한 〔쾌락〕 수치만큼 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov112.png"
+ },
+ {
+  "id": 2113,
+  "name": "타락한 정예 수도사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "타락한 정예 수도사",
+   "desc": "자신에게 부여되는 〔실명〕과 〔혼란〕이 〔증오〕로 전환됩니다. 또한 일반 공격이 2명의 적을 추가로 공격합니다."
+  },
+  "kw": null,
+  "mon": 20113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov113.png"
+ },
+ {
+  "id": 2114,
+  "name": "타락한 정예 기사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "타락한 정예 기사",
+   "desc": "〔불사〕가 발동될때마다 자신의 최대 생명력의 50%만큼 〔갑옷〕을 획득합니다. 일반 공격 시 자신에게 부여된 〔갑옷〕의 25%만큼 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov114.png"
+ },
+ {
+  "id": 2115,
+  "name": "타락한 정예 근위대의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 532.0,
+  "atk": 61.0,
+  "def": 35.6,
+  "skill": {
+   "name": "타락한 정예 근위대",
+   "desc": "2번째 공격마다 〔불사〕를 1 획득합니다. 〔불사〕가 발동 될때마다 〔증오〕를 3 획득합니다."
+  },
+  "kw": null,
+  "mon": 20115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov115.png"
+ },
+ {
+  "id": 2116,
+  "name": "타락한 정예 성기사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "타락한 정예 성기사",
+   "desc": "적을 공격하면 적에게 부여된 〔취약〕을 〔타락〕으로 전환하고 〔취약〕을 5 부여합니다."
+  },
+  "kw": null,
+  "mon": 20116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov116.png"
+ },
+ {
+  "id": 2117,
+  "name": "타락한 정예 천사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "타락한 정예 천사",
+   "desc": "10번째 공격마다 모든 몬스터에게 〔불사〕와 〔불사의 분노〕를 1 부여합니다. 사망 시 모든 용사들에게 〔타락〕을 10 부여합니다."
+  },
+  "kw": null,
+  "mon": 20117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov117.png"
+ },
+ {
+  "id": 2118,
+  "name": "타락한 주방장의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 810.0,
+  "atk": 55.0,
+  "def": 34.0,
+  "skill": {
+   "name": "타락한 주방장",
+   "desc": "방에 있는 아군들의 무작위 해로운 효과를 1개 제거하고 〔광분〕를 10 부여합니다."
+  },
+  "kw": null,
+  "mon": 20118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov118.png"
+ },
+ {
+  "id": 2119,
+  "name": "타락한 원소술사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 82.0,
+  "def": 32.0,
+  "skill": {
+   "name": "타락한 원소술사",
+   "desc": "모든 함정이 적에게 입히는 피해의 10%만큼 〔중독〕을 부여합니다. 함정을 밟은 적에게 2%의 확률로 〔포자〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 20119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov119.png"
+ },
+ {
+  "id": 2120,
+  "name": "타락한 헤비거너의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 69.0,
+  "def": 40.0,
+  "skill": {
+   "name": "타락한 헤비거너",
+   "desc": "일반 공격 시, 방에 있는 모든 적을 공격합니다. 〔집중〕 상태일때는 인접한 방에 있는 모든 적을 공격합니다. 공격력이 33% 감소합니다."
+  },
+  "kw": null,
+  "mon": 20120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov120.png"
+ },
+ {
+  "id": 2121,
+  "name": "타락한 네크로맨서의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 94.0,
+  "def": 26.0,
+  "skill": {
+   "name": "타락한 네크로맨서",
+   "desc": "적 공격 시, 〔불사〕를 소모해서 500%의 추가 피해를 입힙니다. 던전에서 누군가 죽으면 〔불사〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 20121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov121.png"
+ },
+ {
+  "id": 2122,
+  "name": "타락한 세라핌의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 80.0,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 세라핌",
+   "desc": "적 처치 시 모든 몬스터에게 〔증오〕 1, 〔불사〕 1를 부여합니다. 자신에게는 두배로 부여합니다."
+  },
+  "kw": null,
+  "mon": 20122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov122.png"
+ },
+ {
+  "id": 2123,
+  "name": "타락한 아수라의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 82.0,
+  "def": 25.0,
+  "skill": {
+   "name": "타락한 아수라",
+   "desc": "방에 있는 모든 적들에게 {DMG}의 피해를 입히고 〔경직〕을 3 부여합니다. 방에 입장한 적에게 〔경직〕을 1 부여합니다. 자신의 전투 능력이 25% 증가합니다.",
+   "dmg": [
+    48.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov123.png"
+ },
+ {
+  "id": 2124,
+  "name": "타락한 신탁의 무녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 96.0,
+  "def": 21.0,
+  "skill": {
+   "name": "타락한 신탁의 무녀",
+   "desc": "함정이 적을 처치 했을 때 50% 확률로 1의 영혼을 획득합니다. 함정을 밟은 적에게 〔저주〕, 〔쇠약〕, 〔취약〕을 2 부여합니다."
+  },
+  "kw": null,
+  "mon": 20124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov124.png"
+ },
+ {
+  "id": 2125,
+  "name": "타락한 이단 심판관의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 640.0,
+  "atk": 72.0,
+  "def": 39.0,
+  "skill": {
+   "name": "타락한 이단 심판관",
+   "desc": "공격이 절대 빗나가지 않습니다. 자신의 행동 속도가 50% 감소하지만 공격 횟수가 4 증가합니다."
+  },
+  "kw": null,
+  "mon": 20125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov125.png"
+ },
+ {
+  "id": 2201,
+  "name": "타락한 마도학자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 마도학자",
+   "desc": "던전에 있는 모든 아군에게 30 (레벨당 +2)의 〔재생〕와 1의 〔불사〕를 부여합니다. 전투 시작 시 〔불사〕를 10 획득합니다."
+  },
+  "kw": null,
+  "mon": 20201,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov201.png"
+ },
+ {
+  "id": 2202,
+  "name": "타락한 수녀원장의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "타락한 수녀원장",
+   "desc": "전투 시작 시 〔면역〕을 5 획득합니다. 6번째 공격마다 모든 몬스터에게 〔면역〕을 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 20202,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov202.png"
+ },
+ {
+  "id": 2203,
+  "name": "타락한 해적의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "타락한 해적",
+   "desc": "3번째 공격이 700%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20203,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov203.png"
+ },
+ {
+  "id": 2204,
+  "name": "타락한 기사대장의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "타락한 기사대장",
+   "desc": "적에게 피해를 입히면 〔취약〕을 5 부여합니다. 또한, 적에게 부여된 〔취약〕 1당 2.5%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20204,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov204.png"
+ },
+ {
+  "id": 2205,
+  "name": "타락한 창기사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "타락한 창기사",
+   "desc": "적 공격 시 자신의 현재 생명력의 30%만큼 추가 피해를 입힙니다. 또한, 적을 처치 할 때 마다 〔증오〕를 1 획득합니다."
+  },
+  "kw": null,
+  "mon": 20205,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov205.png"
+ },
+ {
+  "id": 2206,
+  "name": "타락한 야만전사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "타락한 야만전사",
+   "desc": "4번째 공격마다 〔격노〕를 36 (레벨당 +3), 〔비정〕을 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 20206,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov206.png"
+ },
+ {
+  "id": 2207,
+  "name": "타락한 왕 시해자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "타락한 왕 시해자",
+   "desc": "이번 전투에서 처음 만난 적을 공격하면, 1200%의 추가 피해를 입히고 〔증오〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 20207,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov207.png"
+ },
+ {
+  "id": 2208,
+  "name": "타락한 방랑무사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "타락한 방랑무사",
+   "desc": "적 공격 시 20% 확률로 500%의 추가 피해를 입힙니다. 추가 피해는 자신에게 부여된 〔불사〕 1당 5% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20208,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov208.png"
+ },
+ {
+  "id": 2209,
+  "name": "타락한 대장장이의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "타락한 대장장이",
+   "desc": "적에게 피해를 입힐 때 마다 〔타락〕을 2, 〔저주〕를 2 부여합니다. 또한, 〔갑옷〕 상태의 적에게 입히는 피해가 대상에게 부여된 〔타락〕 1당 2% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20209,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov209.png"
+ },
+ {
+  "id": 2210,
+  "name": "타락한 에스키모의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "타락한 에스키모",
+   "desc": "자신에게 부여되는 〔둔화〕를 〔증오〕로 전환합니다. 또한, 〔둔화〕 상태의 적에게 피해를 입힐 때 마다 〔증오〕를 2 획득합니다."
+  },
+  "kw": null,
+  "mon": 20210,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov210.png"
+ },
+ {
+  "id": 2211,
+  "name": "타락한 메이드의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "타락한 메이드",
+   "desc": "인접한 방에 있는 모든 적들에게 {DMG}의 피해를 입힙니다. 피해를 입힌 적 하나당 1개의 무작위 해로운 효과를 제거합니다.",
+   "dmg": [
+    36.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20211,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov211.png"
+ },
+ {
+  "id": 2212,
+  "name": "타락한 뱀술사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "타락한 뱀술사",
+   "desc": "인접한 방에 있는 모든 적들에게 〔중독〕을 40 (레벨당 +1), 〔응고〕를 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 20212,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov212.png"
+ },
+ {
+  "id": 2213,
+  "name": "타락한 무희의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "타락한 무희",
+   "desc": "피해를 입을 때 마다, 〔회피〕를 1 획득합니다. 〔회피〕가 발동 될때마다 〔증오〕를 1 획득합니다."
+  },
+  "kw": null,
+  "mon": 20213,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov213.png"
+ },
+ {
+  "id": 2214,
+  "name": "타락한 마검사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "타락한 마검사",
+   "desc": "던전에 입장하는 용사에게 〔저주〕를 3 부여합니다. 적 공격 시 대상에게 부여된 〔저주〕수치만큼 〔증오〕를 획득하고, 대상에게 부여된 〔저주〕 효과를 제거합니다."
+  },
+  "kw": null,
+  "mon": 20214,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov214.png"
+ },
+ {
+  "id": 2216,
+  "name": "타락한 고위 성기사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "타락한 고위 성기사",
+   "desc": "방에 용사가 입장하면 잃은 생명력의 60%만큼 생명력을 회복하고 〔격노〕, 〔재생〕을 획득합니다. 생명력이 200% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20216,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov216.png"
+ },
+ {
+  "id": 2217,
+  "name": "타락한 대천사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "타락한 대천사",
+   "desc": "피해를 받으면 공격력의 100%만큼 〔격노〕를 획득합니다. 또한 사망 시, 모든 몬스터에게 〔증오〕를 25 부여합니다."
+  },
+  "kw": null,
+  "mon": 20217,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov217.png"
+ },
+ {
+  "id": 2218,
+  "name": "타락한 요리왕의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 910.0,
+  "atk": 65.0,
+  "def": 44.0,
+  "skill": {
+   "name": "타락한 요리왕",
+   "desc": "인접한 방에 있는 모든 몬스터들에게 잃은 생명력의 150%만큼 〔재생〕과 〔격노〕를 부여하고 〔광분〕과 〔흡수〕를 추가로 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 20218,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov218.png"
+ },
+ {
+  "id": 2219,
+  "name": "타락한 보석술사의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 660.0,
+  "atk": 92.0,
+  "def": 42.0,
+  "skill": {
+   "name": "타락한 보석술사",
+   "desc": "적 공격 시 6 (레벨당 +0.25)의 〔화상〕, 〔감전〕, 〔중독〕, 〔시체폭발〕을 부여합니다."
+  },
+  "kw": null,
+  "mon": 20219,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov219.png"
+ },
+ {
+  "id": 2220,
+  "name": "타락한 전술병기의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 710.0,
+  "atk": 79.0,
+  "def": 50.0,
+  "skill": {
+   "name": "타락한 전술병기",
+   "desc": "일반 공격이 현재 방의 모든 적을 대상으로 합니다. 또한, 공격에 의한 피해가 흡수되지 않습니다. 행동 속도가 25% 감소합니다."
+  },
+  "kw": null,
+  "mon": 20220,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov220.png"
+ },
+ {
+  "id": 2221,
+  "name": "타락한 죽음의 마녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 104.0,
+  "def": 36.0,
+  "skill": {
+   "name": "타락한 죽음의 마녀",
+   "desc": "자신에게 〔불사〕가 부여 될 때 〔증오〕와 〔불사의 분노〕를 1 획득합니다. 10번 공격 시, 인접한 방에 있는 모든 몬스터들에게 〔불사〕를 3 부여합니다."
+  },
+  "kw": null,
+  "mon": 20221,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov221.png"
+ },
+ {
+  "id": 2222,
+  "name": "타락한 아테네의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 90.0,
+  "def": 45.0,
+  "skill": {
+   "name": "타락한 아테네",
+   "desc": "던전에 입장하는 적에게 〔복종〕와 〔타락〕을 3 부여합니다. 〔복종〕 상태의 적을 공격 시, 적에게 부여된 〔복종〕 1당 15%의 추가 피해를 입힙니다."
+  },
+  "kw": null,
+  "mon": 20222,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov222.png"
+ },
+ {
+  "id": 2223,
+  "name": "타락한 소룡의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 780.0,
+  "atk": 92.0,
+  "def": 35.0,
+  "skill": {
+   "name": "타락한 소룡",
+   "desc": "공격자에게 〔경직〕을 1 부여합니다. 또한, 적에게 피해를 입거나 피해를 입힐 때 마다 〔회피〕를 1 획득합니다. 자신의 전투 능력이 50% 증가합니다."
+  },
+  "kw": null,
+  "mon": 20223,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov223.png"
+ },
+ {
+  "id": 2224,
+  "name": "타락한 황녀의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 106.0,
+  "def": 31.0,
+  "skill": {
+   "name": "타락한 황녀",
+   "desc": "전투 시작 시 모든 몬스터에게 〔면역〕과 〔보호막〕을 3 부여합니다. 10번 공격 할 때 마다 모든 몬스터에게 〔면역〕과 〔보호막〕을 1 부여합니다."
+  },
+  "kw": null,
+  "mon": 20224,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov224.png"
+ },
+ {
+  "id": 2225,
+  "name": "타락한 신의 대행자의 보옥",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 82.0,
+  "def": 49.0,
+  "skill": {
+   "name": "타락한 신의 대행자",
+   "desc": "방에 있는 모든 적에게 {DMG}의 피해를 입힙니다. 이 공격은 빗나가거나 흡수되지 않습니다. 이 공격으로 적을 처치하면 던전에 있는 모든 몬스터에게 〔증오〕를 3 부여합니다.",
+   "dmg": [
+    350.0,
+    3.5
+   ]
+  },
+  "kw": null,
+  "mon": 20225,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov225.png"
+ }
+]

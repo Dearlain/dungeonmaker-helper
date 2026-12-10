@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=0434b2b011">
+<link rel="stylesheet" href="style.css?v=4f4b92cce5">
 </head>
 <body>
 <header class="top">
@@ -142,6 +142,36 @@
     </div>
   </section>
 
+  <!-- ================= 장비 도감 ================= -->
+  <section id="tab-eq" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>장비</b></div>
+    <div class="filters">
+      <input id="eq-search" type="search" placeholder="장비 이름·스킬 검색 (예: 단검, 쇠약, 테티스)">
+      <div class="chips" id="eq-kinds"></div>
+      <span class="count" id="eq-count"></span>
+    </div>
+    <p class="hint">몬스터에게 끼우는 장비예요. 보옥은 몬스터(타락용사 포함)마다 하나씩 있고 그 몬스터의 스킬이 붙어요. 키워드 보석을 끼우면 그 키워드가 붙어요.</p>
+    <div class="dex-layout">
+      <div class="grid" id="eq-grid"></div>
+      <aside class="detail" id="eq-detail"><p class="muted">장비를 누르면 능력치와 스킬이 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
+  <!-- ================= 서적 도감 ================= -->
+  <section id="tab-bk" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>서적</b></div>
+    <div class="filters">
+      <input id="bk-search" type="search" placeholder="책 이름·효과 검색 (예: 마왕의 군세, 가속, 골드)">
+      <div class="chips" id="bk-kinds"></div>
+      <span class="count" id="bk-count"></span>
+    </div>
+    <p class="hint">시리즈는 앞 권을 읽어야 다음 권이 나와요. 효과 책은 등급이 높을수록 수치가 커요.</p>
+    <div class="dex-layout">
+      <div class="grid" id="bk-grid"></div>
+      <aside class="detail" id="bk-detail"><p class="muted">책을 누르면 효과와 해금 방법, 나오는 이벤트가 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
   <!-- ================= 상태이상 사전 ================= -->
   <section id="tab-buff" class="tab" hidden>
     <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>상태이상</b></div>
@@ -222,6 +252,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=1cdb26f5ee"></script>
+<script src="app.js?v=279d8b2abd"></script>
 </body>
 </html>

@@ -4,7 +4,8 @@ Called from build_data.py. Inputs: _work/tables/{Unit,Skill,Keyword,Event,Relic,
 _work/sprites/monsters/*.png (export_sprites.py with _work/monster_sprite_names.json).
 
 Event text keeps links as {{kind:value}} markers; app.js turns them into chips:
-  {{room:eKey}} 시설, {{mon:idx}} 몬스터, {{event:eStartKey}} 이벤트, {{name:표시 이름}} 그 밖의 이름(유물·책·장비·포로)
+  {{room:eKey}} 시설, {{mon:idx}} 몬스터, {{event:eStartKey}} 이벤트, {{relic:eKey}} 유물, {{book:eKey}} 책, {{equip:id}} 장비,
+  {{name:표시 이름}} 그 밖의 이름(포로 등)
 """
 import json, os, re, shutil, sys
 from collections import defaultdict
@@ -149,6 +150,7 @@ def build(WORK, SITE, facility_keys):
             "keywords": kws,
             "recipe": [] if u["Recipe"] in ("-", "", "0") else [int(x) for x in u["Recipe"].split(",")],
             "event": u["Event"],
+            "equip": u["BeEquip"],  # 장비를 낄 수 있는지
             "showDic": u["ShowDic"],
             "icon": icon,
         })
@@ -207,6 +209,109 @@ def build(WORK, SITE, facility_keys):
                        "event": r["Event"], "lock": r["Lock"], "showDic": r["ShowDic"],
                        "mawang": mw_name.get(r["Special"]) if r["Special"] != "eNone" else None, "icon": icon})
     relic_keys = {r["key"] for r in relics}
+
+    # ---------------- 서적 (Book) ----------------
+    # BookGroup 1 = 시리즈(Volume 1→2→…, PreRead = 앞 권)와 한 권짜리(소환서 등), 2 = 효과 책(Garde "0,1,2" 등급마다 V1이 다름).
+    # 잠긴 책(Lock)은 환생 상점 eUnlockBook 으로 푼다: StrValue = 책 키 + 등급 번호(1부터). 소환서 4권은 이벤트로만.
+    bookdsc_ko = ko("BOOKDSC")
+    store_rows = T("RebirthStore")["Sheet1"]
+    book_rows = T("Book")["Sheet1"]
+    book_by_key = {b["Key"]: b for b in book_rows}
+    book_store = defaultdict(int)
+    for r in store_rows:
+        if r["SubCategory"] == "eUnlockBook":
+            v = r["StrValue"]
+            book_store[v if v in book_by_key else re.sub(r"\d+$", "", v)] += 1
+    bk_src = os.path.join(WORK, "sprites", "books")
+    bk_dst = os.path.join(SITE, "img", "books")
+    os.makedirs(bk_dst, exist_ok=True)
+    for g in range(5):
+        if os.path.exists(os.path.join(bk_src, "Book%d.png" % g)):
+            shutil.copyfile(os.path.join(bk_src, "Book%d.png" % g), os.path.join(bk_dst, "Book%d.png" % g))
+
+    def book_name(b):
+        name = ko("BOOK").get(b["NameKey"], b["Key"])
+        buff = b["Buff"].split(",")[0]
+        if "[BUFF]" in name:
+            name = name.replace("[BUFF]", buff_by_key.get(buff, buff))
+        return name + (" %d권" % b["Volume"] if b["Volume"] else "")
+
+    def book_desc(b):
+        grades = b["Garde"].split(",")
+        v1 = b["V1"].split(",")
+        buff = b["Buff"].split(",")
+
+        def val(i, p):
+            x = v1[i] if i < len(v1) else v1[0]
+            return pct(x) if p else fmt(x)
+
+        def sub(m):
+            tok = m.group(1)
+            if tok in ("V1", "V1P"):
+                vals = [val(i, tok == "V1P") for i in range(len(grades))]
+                return " / ".join(dict.fromkeys(vals)) if len(set(vals)) > 1 else vals[0]
+            if tok == "BV" and len(buff) > 1:
+                return fmt(buff[1])
+            if tok == "BUFF" and buff[0] in buff_by_key:
+                return "〔" + buff_by_key[buff[0]] + "〕"
+            if tok.startswith("B_") and tok[2:] in buff_ko:
+                return "〔" + buff_ko[tok[2:]] + "〕"
+            return "{" + tok + "}"
+        return re.sub(r"\[([A-Z0-9_]+)\]", sub, clean(bookdsc_ko.get(b["DescKey"], "")))
+
+    books_out = []
+    for b in book_rows:
+        grades = [int(g) for g in b["Garde"].split(",")]
+        summon = int(float(b["V1"])) if b["DescKey"] == "bookdsc_get_monster" else None
+        books_out.append({
+            "key": b["Key"], "name": book_name(b), "series": ko("BOOK").get(b["NameKey"], b["Key"]).replace("[BUFF] ~ ", ""),
+            "kind": "소환서" if summon else "효과 책" if b["BookGroup"] == 2 else "시리즈" if b["Volume"] else "한 권",
+            "grades": grades, "vol": b["Volume"], "pre": b["PreRead"] if b["PreRead"] in book_by_key else None,
+            "desc": book_desc(b), "lock": b["Lock"], "store": book_store.get(b["Key"], 0),
+            "buff": b["Buff"].split(",")[0] if b["Buff"].split(",")[0] not in ("eNone", "-") else None,
+            "mon": summon if summon in ids else None,
+            "icon": "img/books/Book%d.png" % grades[0],
+        })
+    book_keys = {b["key"] for b in books_out}
+    book_full = {b["key"]: b["name"] for b in books_out}
+
+    # ---------------- 장비 (Equipment) ----------------
+    # 일반 장비(Origin -1, 이름 = EQUIP 문자열), 보옥(Origin = 몬스터·타락용사 Idx, "[V1]의 보옥"), 키워드 보석(Flag KEYWORD).
+    # 로그라이크(Flag rogue)는 뺀다. 잠긴 장비는 환생 상점 eUnlockEquip(Value = 장비 Id)으로 푼다.
+    eq_src = os.path.join(WORK, "sprites", "equips")
+    eq_dst = os.path.join(SITE, "img", "equips")
+    os.makedirs(eq_dst, exist_ok=True)
+    gem_tpl = ko("UI").get("ui_monster_equip", "[V1]의 보옥")
+    equip_store = {int(r["Value"]) for r in store_rows if r["SubCategory"] == "eUnlockEquip"}
+    equips = []
+    for r in T("Equipment")["Sheet1"]:
+        if r["Flag"] == "rogue":
+            continue
+        kw = r["Flag"] == "KEYWORD"
+        origin = int(r["Origin"]) if r["Origin"] != -1 else None
+        icon = None
+        png = os.path.join(eq_src, r["Icon"] + ".png")
+        if not kw and os.path.exists(png):  # 키워드 보석의 Icon(eVenom 등)은 같은 이름의 다른 그림이라 쓰지 않는다
+            icon = "img/equips/%s.png" % r["Icon"]
+            shutil.copyfile(png, os.path.join(SITE, icon))
+        if origin and unit_name(origin).startswith("ID "):
+            continue  # 없는 유닛의 보옥 (Origin 133)
+        if origin:
+            name = gem_tpl.replace("[V1]", unit_name(origin))
+        else:
+            name = equip_ko.get(str(r["Id"]), "장비 %d" % r["Id"])
+        skill = None
+        if r["Skill"] == "Random":
+            skill = {"name": "무작위", "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."}
+        elif r["Skill"] not in ("-", ""):
+            skill = render_skill(r["Skill"])
+        equips.append({
+            "id": r["Id"], "name": name, "kind": "키워드 보석" if kw else "보옥" if origin else "일반 장비",
+            "grade": r["Grade"], "hp": r["HP"], "atk": r["Attack"], "def": r["Defence"], "skill": skill,
+            "kw": r["Icon"] if kw else None, "mon": origin if origin in ids else None,
+            "lock": r["Lock"], "store": r["Id"] in equip_store, "event": r["Event"], "showDic": r["ShowDic"], "icon": icon,
+        })
+    equip_ids = {e["id"] for e in equips}
 
     # ---------------- 마왕 (Mawang + Unit + Power + MWRebirthChar 환생 특성 + BeyondTS 초월 특성) ----------------
     m_src = os.path.join(WORK, "sprites", "mawang")
@@ -346,6 +451,16 @@ def build(WORK, SITE, facility_keys):
     ev_text, ev_name, cmd_ko = ko("EVENT"), ko("EVENTNAME"), ko("COMMAND")
     node = {e["Key"]: e for e in ev_rows}
 
+    ev_src = os.path.join(WORK, "sprites", "events")
+    os.makedirs(os.path.join(SITE, "img", "events"), exist_ok=True)
+
+    def ev_img(name):  # 이벤트 카드의 그림 (Event.Sprite, 256×256)
+        png = os.path.join(ev_src, name + ".png")
+        if not os.path.exists(png):
+            return None
+        shutil.copyfile(png, os.path.join(SITE, "img", "events", name + ".png"))
+        return "img/events/%s.png" % name
+
     def L(kind, v):
         return "{{%s:%s}}" % (kind, v)
 
@@ -460,7 +575,8 @@ def build(WORK, SITE, facility_keys):
         "eMonsterDEFRate": lambda a: "몬스터 방어력 +%s" % pct(a[0]),
         "eEquipAllMonster": lambda a: "모든 몬스터에게 장비",
         "eGainEquip": lambda a: "장비 %s개 획득" % n(a),
-        "eGainSpecificEquip": lambda a: "장비 %s 획득" % L("name", equip_ko.get(a[0], a[0])),
+        "eGainSpecificEquip": lambda a: "장비 %s 획득" % (L("equip", int(a[0])) if a[0].lstrip("-").isdigit() and int(a[0]) in equip_ids
+                                                          else L("name", equip_ko.get(a[0], a[0]))),
         "eGainSpecificRoom": lambda a: "시설 %s 획득" % room(a[0]),
         "eRemoveSpecificRoom": lambda a: "시설 %s 잃음" % room(a[0]),
         "eGainRoomRecipe": lambda a: "시설 %s 레시피 획득" % room(a[0]),
@@ -484,7 +600,7 @@ def build(WORK, SITE, facility_keys):
         "eSelectPrisonerToFallenHero": lambda a: "포로 %s명을 타락용사로" % n(a),
         "eRemoveFallenHero": lambda a: "타락용사 %s명 잃음" % n(a),
         "eGoddessToFallen": lambda a: "여신 포로를 타락시킴",
-        "eGainSpecificBook": lambda a: "책 %s 획득" % L("name", book_ko.get(a[0], a[0])),
+        "eGainSpecificBook": lambda a: "책 %s 획득" % (L("book", a[0]) if a[0] in book_keys else L("name", book_ko.get(a[0], a[0]))),
         "eChooseBook": lambda a: "책 선택 획득 (%s)" % n(a),
         "eAllBookRead": lambda a: "모든 책 완독",
         "eMWLevelUp": lambda a: "마왕 레벨 +%s" % n(a),
@@ -537,7 +653,8 @@ def build(WORK, SITE, facility_keys):
             flags.append("로그라이크 전용")
         name = ev_name.get(st, st)
         nodes = {x["Key"]: node_json(x) for x in ev_rows if x["StartEvent"] == st}
-        events.append({"key": st, "name": name, "series": name.split(" ~ ")[0], "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes})
+        events.append({"key": st, "name": name, "series": name.split(" ~ ")[0], "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes,
+                       "img": ev_img(head["Sprite"])})
 
     # ---------------- 획득 방법 (이벤트 → 선택지 → 몬스터·시설 / 레시피 / 소환서) ----------------
     books = {b["Key"]: b for b in T("Book")["Sheet1"]}
@@ -711,6 +828,8 @@ def build(WORK, SITE, facility_keys):
     json.dump(mawangs, open(os.path.join(data, "mawangs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(buffs, open(os.path.join(data, "buffs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(books_out, open(os.path.join(data, "books.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(equips, open(os.path.join(data, "equips.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     sys.stdout.reconfigure(encoding="utf-8")
@@ -724,4 +843,6 @@ def build(WORK, SITE, facility_keys):
           "dup names:", sorted({b["name"] for b in buffs if [x["name"] for x in buffs].count(b["name"]) > 1}))
     print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
-    print("events:", len(events), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))
+    print("books:", len(books_out), "unrendered:", sorted({t for b in books_out for t in re.findall(r"\{([A-Z0-9_]+)\}", b["desc"])}))
+    print("equips:", len(equips), "with icon:", sum(1 for e in equips if e["icon"]), "kinds:", {k: sum(1 for e in equips if e["kind"] == k) for k in ("일반 장비", "보옥", "키워드 보석")})
+    print("events:", len(events), "with img:", sum(1 for e in events if e["img"]), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

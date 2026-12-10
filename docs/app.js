@@ -147,7 +147,7 @@ function syncHash() {
   else if (curTab !== "sim") {
     const sel = { dex: dex.sel && "f=" + dex.sel, mon: mon.sel && "m=" + mon.sel, hero: hero.sel && "h=" + hero.sel,
       tort: tort.sel && "t=" + tort.sel, ev: evs.sel && "e=" + evs.sel, relic: rel.sel && "r=" + rel.sel, mw: mwv.sel && "w=" + mwv.sel,
-      buff: bf.sel && "u=" + bf.sel, kw: kwv.sel && "k=" + kwv.sel };
+      buff: bf.sel && "u=" + bf.sel, kw: kwv.sel && "k=" + kwv.sel, bk: bkv.sel && "o=" + bkv.sel, eq: eqv.sel != null && "q=" + eqv.sel };
     h = sel[curTab] || "c=" + curTab;
   }
   history.replaceState(null, "", location.pathname + location.search + (h ? "#" + h : ""));
@@ -256,16 +256,18 @@ function evChip(key) {
 }
 /* 이벤트 문장 속 {{kind:value}} 표시를 칩으로 바꾼다 */
 function rich(text) {
-  return esc(text).replace(/\{\{(room|mon|event|relic|name):([^}]+)\}\}/g, (_, kind, v) => {
+  return esc(text).replace(/\{\{(room|mon|event|relic|book|equip|name):([^}]+)\}\}/g, (_, kind, v) => {
     if (kind === "room") return F[v] ? chip(v) : `<b class="ref">${esc(v)}</b>`;
+    if (kind === "book") return bookChip(v) || `<b class="ref">${esc(v)}</b>`;
+    if (kind === "equip") return equipChip(Number(v)) || `<b class="ref">${esc(v)}</b>`;
     if (kind === "relic") return relicChip(v) || `<b class="ref">${esc(v)}</b>`;
     if (kind === "mon") return monChip(Number(v)) || `<b class="ref">${esc(v)}</b>`;
     if (kind === "event") return evChip(v) || esc(v);
     return `<b class="ref">${v}</b>`;
   });
 }
-const plain = (text) => text.replace(/\{\{(room|mon|event|relic|name):([^}]+)\}\}/g, (_, kind, v) =>
-  kind === "room" ? (F[v] ? F[v].name : v) : kind === "relic" ? (RL[v] ? RL[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
+const plain = (text) => text.replace(/\{\{(room|mon|event|relic|book|equip|name):([^}]+)\}\}/g, (_, kind, v) =>
+  kind === "book" ? (BK[v] ? BK[v].name : v) : kind === "equip" ? (EQ[v] ? EQ[v].name : v) : kind === "room" ? (F[v] ? F[v].name : v) : kind === "relic" ? (RL[v] ? RL[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
 /* 획득 방법: 이벤트 › 선택지 › … (선택 결과, 선택 조건, 이벤트 등장 조건) */
 let ROOM_GET = {};
 function howToGet(routes, name) {
@@ -306,6 +308,10 @@ function followRef(e) {
   if (bu) { openItem("buff", bu.dataset.buff); return true; }
   const kw = e.target.closest("[data-kw]");
   if (kw) { openItem("kw", kw.dataset.kw); return true; }
+  const bk = e.target.closest("[data-book]");
+  if (bk) { openItem("bk", bk.dataset.book); return true; }
+  const eq = e.target.closest("[data-equip]");
+  if (eq) { openItem("eq", Number(eq.dataset.equip)); return true; }
   return false;
 }
 function followFacility(e) {
@@ -352,6 +358,7 @@ function showMon(id, scroll, panel) {
   const b = [`<span class="badge">${m.kind}</span>`, `<span class="badge">${m.grade}등급</span>`];
   if (m.event) b.push('<span class="badge warn">이벤트</span>');
   if (!m.showDic) b.push('<span class="badge">도감 비표시</span>');
+  if (!m.equip) b.push('<span class="badge">장비 장착 불가</span>');
   let h = `<div class="head"><img class="mon-img" src="${m.icon}" alt=""><div><h2>${esc(m.name)}</h2><div class="badges">${b.join("")}</div></div></div>
     ${howToGet(m.get, m.name)}
     <h3>능력치 <span class="muted small">1레벨 기준, 레벨당 증가량</span></h3>
@@ -372,6 +379,9 @@ function showMon(id, scroll, panel) {
   if (m.recipe.length) h += `<h3>합성 재료</h3><div class="recipe">${m.recipe.map((r) => monChip(r)).join('<span class="op">+</span>')}</div>`;
   const used = MADE_FROM[id] || [];
   if (used.length) h += `<h3>이 몬스터로 합성하는 몬스터 (${used.length})</h3><div class="mat-list">${used.map((u) => monChip(u)).join("")}</div>`;
+  if (GEM_OF[id]) h += `<h3>이 몬스터의 보옥 <span class="muted small">장비</span></h3><div class="mat-list">${equipChip(GEM_OF[id])}</div>`;
+  const books = BOOKS.filter((x) => x.mon === id);
+  if (books.length) h += `<h3>소환서</h3><div class="mat-list">${books.map((x) => bookChip(x.key)).join("")}</div>`;
   h += relatedEvents("mon:" + id, "관련 이벤트");
   const el = panel || $("#mon-detail");
   el.innerHTML = h;
@@ -596,7 +606,7 @@ function renderEvList() {
   $("#ev-list").innerHTML = groups.map((g) => {
     const one = g.items.length === 1 && !isSeries(g.items[0]);
     const rows = g.items.map((e) => `<div class="ev-row${e.key === evs.sel ? " active" : ""}" data-ev="${e.key}">
-        <span class="ev-nm">${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
+        ${e.img ? `<img class="ev-thumb" src="${e.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
         ${e.terms.length ? `<span class="ev-terms">조건: ${esc(e.terms.map(plain).join(", "))}</span>` : ""}</div>`).join("");
     return one ? rows : `<div class="ev-group"><div class="ev-group-title">${esc(g.series)}</div>${rows}</div>`;
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -629,7 +639,7 @@ function showEvent(key, scroll, panel) {
   if (!ev) return;
   evs.sel = key;
   const chapters = isSeries(ev) ? EVENTS.filter((e) => e.series === ev.series) : [];
-  let h = `<h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div>`;
+  let h = `<div class="head ev-head">${ev.img ? `<img class="ev-img" src="${ev.img}" alt="">` : ""}<div><h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div></div></div>`;
   if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
   h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
   h += `<h3>진행</h3>${nodeHtml(ev, key, new Set(), 0)}`;
@@ -659,7 +669,7 @@ function indexUnits(monData, events) {
   for (const e of EVENTS) {
     const all = [e.name, ...e.terms];
     for (const nd of Object.values(e.nodes)) for (const c of nd.choices) all.push(c.label, ...c.cond, ...c.eff);
-    for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon|relic):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
+    for (const s of all) for (const [, kind, v] of s.matchAll(/\{\{(room|mon|relic|book|equip):([^}]+)\}\}/g)) (REFS[kind + ":" + v] ||= new Set()).add(e.key);
     evSearch[e.key] = all.map(plain).join("|").replace(/\s+/g, "").toLowerCase();
   }
 }
@@ -807,8 +817,10 @@ function buffUses(b) {
     kw: Object.keys(KW).filter((k) => has(KW[k].desc)).sort((a, c) => KW[a].name.localeCompare(KW[c].name, "ko")),
     hero: HEROES.filter((h) => h.skills.some((s) => has(s.desc))).sort((a, c) => a.order - c.order),
     buff: BUFFS.filter((x) => x !== b && has(x.desc)),
+    bk: BOOKS.filter((x) => has(x.desc)),
+    eq: EQUIPS.filter((x) => x.kind === "일반 장비" && x.skill && has(x.skill.desc)).sort(byGradeName),
   };
-  u.n = u.dex.length + u.mw.length + u.mon.length + u.relic.length + u.kw.length + u.hero.length;
+  u.n = u.dex.length + u.mw.length + u.mon.length + u.relic.length + u.kw.length + u.hero.length + u.bk.length + u.eq.length;
   return (usesMemo[b.key] = u);
 }
 function renderBuffList() {
@@ -840,6 +852,8 @@ function showBuff(key, scroll, panel) {
   h += sec("유물", u.relic, (r) => relicChip(r.key));
   h += sec("몬스터 키워드", u.kw, (k) => kwBtn(k), "mat-list kw-list");
   h += sec("적 용사 스킬", u.hero, (x) => heroChip(x.id));
+  h += sec("서적", u.bk, (x) => bookChip(x.key));
+  h += sec("장비 스킬", u.eq, (x) => equipChip(x.id));
   h += sec("설명에 이 효과가 나오는 다른 효과", u.buff, (x) => buffChip(x.key));
   if (!u.n) h += `<p class="muted small">일반 모드의 시설·몬스터·유물·권능 설명에는 나오지 않아요.</p>`;
   const el = panel || $("#buff-detail");
@@ -902,6 +916,8 @@ function showKw(key, scroll, panel) {
     `<div class="kw-grade"><span class="quick-title">${g}등급</span><div class="mat-list">${byGrade[g].map((m) => monChip(m.id)).join("")}</div></div>`).join("");
   if (hidden) h += `<p class="muted small">도감 비표시 몬스터 ${hidden}마리는 뺐어요.</p>`;
   h += `<p><button type="button" data-kw-filter="${key}">몬스터 도감에서 이 키워드만 보기</button></p>`;
+  const gems = EQUIPS.filter((x) => x.kw === key);
+  if (gems.length) h += `<h3>키워드 보석 <span class="muted small">장착하면 이 키워드가 붙는 장비</span></h3><div class="mat-list">${gems.map((x) => equipChip(x.id)).join("")}</div>`;
   // 같이 붙어 있는 다른 키워드: 한 몬스터로 두 시너지를 같이 채울 때
   const co = {};
   for (const m of shown) for (const k of m.keywords) if (k !== key) co[k] = (co[k] || 0) + 1;
@@ -935,9 +951,138 @@ function initKw() {
   renderKwList();
 }
 
+/* ================= 서적 도감 ================= */
+/* 시리즈(1권→2권…, 앞 권을 읽어야 다음 권), 한 권짜리, 효과 책(등급마다 수치가 다름), 소환서(읽으면 몬스터) */
+const BOOK_KINDS = ["전체", "시리즈", "한 권", "효과 책", "소환서"];
+const bkv = { q: "", kind: "전체", sel: null };
+let BOOKS = [];
+const BK = {}; // key -> 책
+function bookChip(key) {
+  const b = BK[key];
+  return b ? `<span class="chipf" data-book="${b.key}" title="${esc(b.name)}"><img src="${b.icon}" alt="">${esc(b.name)}</span>` : "";
+}
+function bookMatches(b, q) {
+  if (!q) return true;
+  return matches(b, q) || plainDesc(b.desc).replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+}
+const plainDesc = (t) => t.replace(/[〔〕]/g, "");
+const gradeText = (b) => (b.grades.length > 1 ? `${b.grades[0]}~${b.grades[b.grades.length - 1]}등급` : `${b.grades[0]}등급`);
+function bookUnlock(b) {
+  if (!b.lock) return "";
+  if (b.store) return b.grades.length > 1 ? `환생 상점에서 등급마다 따로 해금 (${b.store}단계)` : "환생 상점에서 해금";
+  return "이벤트로만 얻음";
+}
+function renderBookList() {
+  const order = { 시리즈: 0, "한 권": 1, 소환서: 2, "효과 책": 3 };
+  const list = BOOKS.filter((b) => (bkv.kind === "전체" || b.kind === bkv.kind) && bookMatches(b, bkv.q))
+    .sort((a, b) => !matches(a, bkv.q) - !matches(b, bkv.q) || order[a.kind] - order[b.kind] || a.series.localeCompare(b.series, "ko") || a.vol - b.vol || a.name.localeCompare(b.name, "ko"));
+  $("#bk-count").textContent = `${list.length}권`;
+  $("#bk-grid").innerHTML = list.map((b) => `<div class="card${b.key === bkv.sel ? " active" : ""}" data-book-card="${b.key}" title="${esc(b.name)}">
+      <span class="gr">${gradeText(b)}</span><img src="${b.icon}" alt="" loading="lazy"><div class="nm">${esc(b.name)}</div>
+      <div class="kws">${esc(b.kind)}${b.lock ? " · 해금" : ""}</div></div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showBook(key, scroll, panel) {
+  const b = BK[key];
+  if (!b) return;
+  bkv.sel = key;
+  const badges = [`<span class="badge">${esc(b.kind)}</span>`, `<span class="badge">${gradeText(b)}</span>`];
+  if (b.lock) badges.push(`<span class="badge warn">${b.store ? "환생 상점 해금" : "이벤트 전용"}</span>`);
+  let h = `<div class="head"><img src="${b.icon}" alt=""><div><h2>${esc(b.name)}</h2><div class="badges">${badges.join("")}</div></div></div>
+    <div class="desc">${renderDesc(b.desc)}</div>`;
+  if (b.grades.length > 1 && b.desc.includes(" / ")) h += `<p class="muted small">수치는 왼쪽부터 ${b.grades.map((g) => g + "등급").join(" · ")} 책일 때예요.</p>`;
+  if (b.mon && MO[b.mon]) h += `<h3>읽으면 얻는 몬스터</h3><div class="mat-list">${monChip(b.mon)}</div>`;
+  if (b.buff && BF[b.buff]) h += `<h3>관련 효과</h3><div class="mat-list">${buffChip(b.buff)}</div>`;
+  if (b.kind === "시리즈") {
+    const vols = BOOKS.filter((x) => x.kind === "시리즈" && x.series === b.series).sort((x, y) => x.vol - y.vol);
+    h += `<h3>시리즈 (${vols.length}권) <span class="muted small">앞 권을 읽어야 다음 권이 나와요</span></h3>
+      <div class="mat-list">${vols.map((x) => (x.key === key ? bookChip(x.key).replace('class="chipf"', 'class="chipf on"') : bookChip(x.key))).join('<span class="op">›</span>')}</div>`;
+  }
+  if (b.lock) h += `<h3>해금</h3><p>${bookUnlock(b)}</p>`;
+  h += relatedEvents("book:" + key, "이 책이 나오는 이벤트");
+  const el = panel || $("#bk-detail");
+  el.innerHTML = h;
+  document.querySelectorAll("#bk-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.bookCard === key));
+  syncHash();
+  scrollDetail(el, scroll);
+}
+function bookDetailClick(e) {
+  if (followRef(e)) return;
+  followFacility(e);
+}
+function initBooks() {
+  $("#bk-search").addEventListener("input", (e) => { bkv.q = e.target.value.trim(); renderBookList(); });
+  typeChips($("#bk-kinds"), (t) => { bkv.kind = t; renderBookList(); }, BOOK_KINDS);
+  $("#bk-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showBook(c.dataset.bookCard, true); });
+  $("#bk-detail").addEventListener("click", bookDetailClick);
+  renderBookList();
+}
+
+/* ================= 장비 도감 ================= */
+/* 일반 장비, 보옥(몬스터·타락용사의 보옥: 그 몬스터의 스킬이 붙음), 키워드 보석(장착하면 키워드가 붙음) */
+const EQ_KINDS = ["전체", "일반 장비", "보옥", "키워드 보석"];
+const eqv = { q: "", kind: "일반 장비", sel: null };
+let EQUIPS = [];
+const EQ = {}; // id -> 장비
+const GEM_OF = {}; // 몬스터 id -> 보옥 id
+const eqIcon = (x) => x.icon || (x.kw ? kwIcon(x.kw) : "");
+function equipChip(id) {
+  const x = EQ[id];
+  return x ? `<span class="chipf${x.kind === "일반 장비" ? "" : " mchip"}" data-equip="${x.id}" title="${esc(x.name)}"><img src="${eqIcon(x)}" alt="">${esc(x.name)}</span>` : "";
+}
+const statLine = (x) => [["생명력", x.hp], ["공격력", x.atk], ["방어력", x.def]].filter(([, v]) => v).map(([n, v]) => `${n} +${+v.toFixed(2)}`).join(" · ");
+function equipMatches(x, q) {
+  if (!q) return true;
+  return matches(x, q) || (x.skill && plainDesc(x.skill.name + x.skill.desc).replace(/\s+/g, "").includes(q.replace(/\s+/g, "")));
+}
+function renderEquipList() {
+  const order = { "일반 장비": 0, 키워드: 1, "키워드 보석": 1, 보옥: 2 };
+  const list = EQUIPS.filter((x) => (eqv.kind === "전체" || x.kind === eqv.kind) && equipMatches(x, eqv.q))
+    .sort((a, b) => !matches(a, eqv.q) - !matches(b, eqv.q) || order[a.kind] - order[b.kind] || byGradeName(a, b));
+  $("#eq-count").textContent = `${list.length}개`;
+  $("#eq-grid").innerHTML = list.map((x) => `<div class="card${x.kind === "일반 장비" ? "" : " mcard"}${x.id === eqv.sel ? " active" : ""}" data-equip-card="${x.id}" title="${esc(x.name)}">
+      <span class="gr">${x.grade}등급</span><img src="${eqIcon(x)}" alt="" loading="lazy"><div class="nm">${esc(x.name)}</div>
+      <div class="kws">${esc(x.kind === "키워드 보석" ? "키워드 보석" : statLine(x).replace(/생명력/, "생").replace(/공격력/, "공").replace(/방어력/, "방"))}</div></div>`).join("")
+    || '<p class="muted">검색 결과가 없습니다.</p>';
+}
+function showEquip(id, scroll, panel) {
+  const x = EQ[id];
+  if (!x) return;
+  eqv.sel = id;
+  const badges = [`<span class="badge">${esc(x.kind)}</span>`, `<span class="badge">${x.grade}등급</span>`];
+  if (x.lock) badges.push(`<span class="badge warn">${x.store ? "환생 상점 해금" : "해금 필요"}</span>`);
+  if (x.event) badges.push('<span class="badge warn">이벤트</span>');
+  const rows = [["생명력", x.hp], ["공격력", x.atk], ["방어력", x.def]].filter(([, v]) => v);
+  let h = `<div class="head"><img class="${x.kind === "일반 장비" ? "" : "mon-img"}" src="${eqIcon(x)}" alt=""><div><h2>${esc(x.name)}</h2><div class="badges">${badges.join("")}</div></div></div>`;
+  if (rows.length) h += `<h3>능력치 <span class="muted small">장착한 몬스터에게 더해짐</span></h3><table class="stats">${rows.map(([n, v]) => `<tr><th>${n}</th><td>+${+v.toFixed(2)}</td></tr>`).join("")}</table>`;
+  if (x.skill) h += `<h3>장비 스킬</h3><div class="skill"><b>${esc(x.skill.name)}</b><div class="desc">${renderDesc(x.skill.desc)}</div>
+    ${x.skill.dmg ? `<div class="muted small">피해 수치: 기본 ${+x.skill.dmg[0].toFixed(2)} · 공격력 계수 ×${+x.skill.dmg[1].toFixed(2)}</div>` : ""}</div>`;
+  if (x.mon && MO[x.mon]) h += `<h3>원래 몬스터</h3><div class="mat-list">${monChip(x.mon)}</div>`;
+  if (x.kw && KW[x.kw]) h += `<h3>붙는 키워드</h3><div class="mat-list kw-list">${kwBtn(x.kw)}</div>`;
+  if (x.lock && x.store) h += `<h3>해금</h3><p>환생 상점에서 해금</p>`;
+  h += relatedEvents("equip:" + id, "이 장비가 나오는 이벤트");
+  const el = panel || $("#eq-detail");
+  el.innerHTML = h;
+  document.querySelectorAll("#eq-grid .card").forEach((c) => c.classList.toggle("active", Number(c.dataset.equipCard) === id));
+  syncHash();
+  scrollDetail(el, scroll);
+}
+function equipDetailClick(e) {
+  if (followRef(e)) return;
+  followFacility(e);
+}
+function initEquips() {
+  $("#eq-search").addEventListener("input", (e) => { eqv.q = e.target.value.trim(); renderEquipList(); });
+  typeChips($("#eq-kinds"), (t) => { eqv.kind = t; renderEquipList(); }, EQ_KINDS);
+  // 기본은 일반 장비 (보옥이 177개라 전체로 열면 일반 장비가 묻힌다)
+  $("#eq-kinds").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.type === eqv.kind));
+  $("#eq-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showEquip(Number(c.dataset.equipCard), true); });
+  $("#eq-detail").addEventListener("click", equipDetailClick);
+  renderEquipList();
+}
+
 /* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
-const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic, buff: showBuff, kw: showKw };
-const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick, buff: buffDetailClick, kw: kwDetailClick };
+const SHOW = { mw: showMw, dex: showDetail, mon: showMon, hero: showHero, tort: showTort, ev: showEvent, relic: showRelic, buff: showBuff, kw: showKw, bk: showBook, eq: showEquip };
+const CLICK = { mw: mwDetailClick, dex: dexDetailClick, mon: monDetailClick, hero: heroDetailClick, tort: tortDetailClick, ev: evDetailClick, relic: relicDetailClick, buff: buffDetailClick, kw: kwDetailClick, bk: bookDetailClick, eq: equipDetailClick };
 const book = { q: "", sel: null }; // sel = {kind, id}
 const BOOK_CAP = 24;
 const BOOK_CATS = [
@@ -962,10 +1107,16 @@ const BOOK_CATS = [
   { kind: "relic", name: "유물", icon: () => (RL.eWetPurse || RELICS[0]).icon, n: () => `${RELICS.filter((r) => r.showDic).length}개`,
     search: (q) => RELICS.filter((r) => relicMatches(r, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || b.showDic - a.showDic || byGradeName(a, b)),
     input: "#relic-search", set: (q) => { rel.q = q; renderRelicList(); } },
+  { kind: "eq", name: "장비", icon: () => (EQ[10] || EQUIPS[0]).icon, n: () => `${EQUIPS.filter((x) => x.kind === "일반 장비").length}개`,
+    search: (q) => EQUIPS.filter((x) => equipMatches(x, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || (a.kind !== "일반 장비") - (b.kind !== "일반 장비") || byGradeName(a, b)),
+    input: "#eq-search", set: (q) => { eqv.q = q; renderEquipList(); } },
+  { kind: "bk", name: "서적", icon: () => "img/books/Book3.png", n: () => `${BOOKS.length}권`,
+    search: (q) => BOOKS.filter((b) => bookMatches(b, q)).sort((a, b) => !matches(a, q) - !matches(b, q) || a.name.localeCompare(b.name, "ko")),
+    input: "#bk-search", set: (q) => { bkv.q = q; renderBookList(); } },
   { kind: "buff", name: "상태이상", icon: () => (BF.eBurn || BUFFS[0]).icon, n: () => `${BUFFS.length}개`,
     search: (q) => BUFFS.filter((b) => buffMatches(b, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
     input: "#buff-search", set: (q) => { bf.q = q; renderBuffList(); } },
-  { kind: "ev", name: "이벤트", icon: () => "img/rooms/eLibrary.png", n: () => `${EVENTS.length}개`,
+  { kind: "ev", name: "이벤트", icon: () => (EV.eAmber && EV.eAmber.img) || "img/rooms/eLibrary.png", n: () => `${EVENTS.length}개`,
     search: (q) => EVENTS.filter((e) => evMatches(e, q)).sort((a, b) => !matches(a, q) - !matches(b, q)),
     input: "#ev-search", set: (q) => { evs.q = q; renderEvList(); } },
 ];
@@ -974,7 +1125,7 @@ const BOOK_CAT = Object.fromEntries(BOOK_CATS.map((c) => [c.kind, c]));
 function bookCard(kind, x) {
   const on = book.sel && book.sel.kind === kind && String(book.sel.id) === String(x.key ?? x.id) ? " active" : "";
   if (kind === "ev") {
-    return `<div class="ev-row${on}" data-kind="ev" data-id="${x.key}"><span class="ev-nm">${esc(x.name)}</span><span class="badges">${flagBadges(x)}</span></div>`;
+    return `<div class="ev-row${on}" data-kind="ev" data-id="${x.key}">${x.img ? `<img class="ev-thumb" src="${x.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${esc(x.name)}</span><span class="badges">${flagBadges(x)}</span></div>`;
   }
   const card = (id, icon, name, gr, sub, cls = "") => `<div class="card${cls}${on}" data-kind="${kind}" data-id="${id}" title="${esc(name)}">
       <span class="gr">${gr}</span><img src="${icon}" alt="" loading="lazy"><div class="nm">${esc(name)}</div>${sub ? `<div class="kws">${esc(sub)}</div>` : ""}</div>`;
@@ -982,6 +1133,8 @@ function bookCard(kind, x) {
   if (kind === "mw") return card(x.id, x.icon, x.name, x.race, "마왕", " mcard");
   if (kind === "relic") return card(x.key, x.icon, x.name, `${x.grade}등급`, relicSub(x) || "유물");
   if (kind === "buff") return card(x.key, x.icon, x.name, "", x.kind, " buff-card");
+  if (kind === "bk") return card(x.key, x.icon, x.name, gradeText(x), x.kind);
+  if (kind === "eq") return card(x.id, eqIcon(x), x.name, `${x.grade}등급`, x.kind, x.kind === "일반 장비" ? "" : " mcard");
   if (kind === "kw") return card(x.key, kwIcon(x.key), x.name, x.cat, `${kwShown(x.key).length}마리 · ${x.steps.map((s) => s.n).join("/")}`, " mcard");
   if (kind === "mon") return card(x.id, x.icon, x.name, `${x.grade}등급`, x.kind, " mcard");
   if (kind === "hero") return card(x.id, x.icon, x.name, `${x.grade}등급`, `${x.kind} · ${heroCardSub(x)}`, " mcard");
@@ -1005,7 +1158,7 @@ function renderBook() {
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
   $("#book-count").textContent = total ? `${total}건` : "";
 }
-const bookId = (kind, id) => (["mon", "hero", "tort", "mw"].includes(kind) ? Number(id) : id);
+const bookId = (kind, id) => (["mon", "hero", "tort", "mw", "eq"].includes(kind) ? Number(id) : id);
 function bookShow(kind, id) {
   book.sel = { kind, id };
   SHOW[kind](id, true, $("#book-detail"));
@@ -1824,13 +1977,17 @@ function initSim() {
 (async function main() {
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events, torture, heroes, relics, mawangs, buffs] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs", "buffs"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture, heroes, relics, mawangs, buffs, books, equips] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs", "buffs", "books", "equips"].map((n) => getJson(`data/${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   RELICS = relics;
   for (const r of RELICS) RL[r.key] = r;
   BUFFS = buffs;
   for (const b of BUFFS) { BF[b.key] = b; BN[b.name] = b.key; }
+  BOOKS = books;
+  for (const b of BOOKS) BK[b.key] = b;
+  EQUIPS = equips;
+  for (const x of EQUIPS) { EQ[x.id] = x; if (x.kind === "보옥" && x.mon) GEM_OF[x.mon] = x.id; }
   indexUnits(monData, events); // after F and RL: event search text uses facility names
   for (const m of MAPS) M[m.key] = m;
   for (const f of FAC) for (const m of new Set(f.recipe)) (USED_IN[m] ||= []).push(f.key);
@@ -1878,6 +2035,8 @@ function initSim() {
   initMw(mawangs);
   initBuff();
   initKw();
+  initBooks();
+  initEquips();
   initBook();
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
@@ -1888,6 +2047,8 @@ function initSim() {
   if (hash.startsWith("w=") && MW[hash.slice(2)]) { tab = "mw"; showMw(Number(hash.slice(2))); }
   if (hash.startsWith("u=") && BF[hash.slice(2)]) { tab = "buff"; showBuff(hash.slice(2)); }
   if (hash.startsWith("k=") && KW[hash.slice(2)]) { tab = "kw"; showKw(hash.slice(2)); }
+  if (hash.startsWith("o=") && BK[hash.slice(2)]) { tab = "bk"; showBook(hash.slice(2)); }
+  if (hash.startsWith("q=") && EQ[hash.slice(2)]) { tab = "eq"; showEquip(Number(hash.slice(2))); }
   if (hash.startsWith("c=") && BOOK_CAT[hash.slice(2)]) tab = hash.slice(2);
   let bookSel = null;
   if (hash.startsWith("b=")) {

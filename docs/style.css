@@ -322,3 +322,11 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
   #buff-grid .card { padding: 8px 2px 6px; }
   #buff-grid .card img { width: 40px; height: 40px; padding: 5px; }
 }
+
+/* 이벤트 그림 */
+.ev-thumb { width: 40px; height: 40px; border-radius: 6px; flex: none; object-fit: cover; }
+.detail .head.ev-head img.ev-img { width: 120px; height: 120px; padding: 0; background: none; border-radius: 8px; }
+.chipf.on { border-color: var(--accent); cursor: default; }
+@media (max-width: 600px) {
+  .detail .head.ev-head img.ev-img { width: 88px; height: 88px; }
+}

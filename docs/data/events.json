@@ -53,7 +53,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAmber.png"
  },
  {
   "key": "eGremlin",
@@ -117,7 +118,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eGremlin.png"
  },
  {
   "key": "eMonsterGate",
@@ -175,7 +177,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eMonsterGate.png"
  },
  {
   "key": "eEggDealer",
@@ -234,7 +237,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eEggDealer.png"
  },
  {
   "key": "eBlacksmith",
@@ -299,7 +303,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eBlacksmith.png"
  },
  {
   "key": "eMysteryEgg",
@@ -361,7 +366,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eMysteryEgg.png"
  },
  {
   "key": "eHammer",
@@ -415,7 +421,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eHammer.png"
  },
  {
   "key": "eBladeTrap",
@@ -498,7 +505,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eBladeTrap.png"
  },
  {
   "key": "eDream",
@@ -557,7 +565,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eDream.png"
  },
  {
   "key": "eBloodPortal",
@@ -619,7 +628,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eBloodPortal.png"
  },
  {
   "key": "eGiologist",
@@ -683,7 +693,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eGiologist.png"
  },
  {
   "key": "eLostSword",
@@ -751,7 +762,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eLostSword.png"
  },
  {
   "key": "eTrade",
@@ -798,7 +810,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrade.png"
  },
  {
   "key": "eSpider",
@@ -853,7 +866,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSpider.png"
  },
  {
   "key": "eNatureGift",
@@ -926,7 +940,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eNatureGift.png"
  },
  {
   "key": "eFallenShrine",
@@ -995,7 +1010,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenShrine.png"
  },
  {
   "key": "eRoamingGiant",
@@ -1056,7 +1072,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eRoamingGiant.png"
  },
  {
   "key": "eSlimeRace",
@@ -1161,7 +1178,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSlimeRace.png"
  },
  {
   "key": "eTrapMaster",
@@ -1222,7 +1240,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapMaster.png"
  },
  {
   "key": "eDeathKnight",
@@ -1298,7 +1317,7 @@
       ],
       "eff": [
        "영혼 −100",
-       "장비 {{name:죽은 자의 검}} 획득"
+       "장비 {{equip:54}} 획득"
       ],
       "next": [
        "eDeathKnightSword"
@@ -1347,7 +1366,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eDeathKnight.png"
  },
  {
   "key": "eRemodelingEntrance",
@@ -1417,7 +1437,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eRemodelingEntrance.png"
  },
  {
   "key": "eTrapResearcher",
@@ -1506,7 +1527,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher.png"
  },
  {
   "key": "eTrapResearcherSub1",
@@ -1560,7 +1582,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher.png"
  },
  {
   "key": "eTrapResearcher2",
@@ -1642,7 +1665,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher.png"
  },
  {
   "key": "eTrapResearcher3",
@@ -1746,7 +1770,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher.png"
  },
  {
   "key": "eTrapResearcher4",
@@ -1804,7 +1829,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher.png"
  },
  {
   "key": "eTrapResearcher4Sub1",
@@ -1887,7 +1913,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTrapResearcher4Sub1.png"
  },
  {
   "key": "eGeneResearch",
@@ -1928,7 +1955,7 @@
       "label": "받는다",
       "cond": [],
       "eff": [
-       "장비 {{name:유전자 분석기}} 획득"
+       "장비 {{equip:56}} 획득"
       ],
       "next": [
        "eGeneResearchSeeYouNext"
@@ -1958,7 +1985,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eGeneResearch.png"
  },
  {
   "key": "eGeneResearch2",
@@ -2019,7 +2047,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eGeneResearch.png"
  },
  {
   "key": "eAncientMonk",
@@ -2152,7 +2181,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAncientMonk.png"
  },
  {
   "key": "eWatchMaster",
@@ -2209,7 +2239,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eWatchMaster.png"
  },
  {
   "key": "eWatchMaster2",
@@ -2307,7 +2338,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eWatchMaster.png"
  },
  {
   "key": "eWatchMaster3",
@@ -2363,7 +2395,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eWatchMaster.png"
  },
  {
   "key": "eShadeGoddess",
@@ -2465,7 +2498,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eShadeGoddess.png"
  },
  {
   "key": "eShadeGoddess2",
@@ -2537,7 +2571,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eShadeGoddess2.png"
  },
  {
   "key": "eSwampMonster",
@@ -2632,7 +2667,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSwampMonster.png"
  },
  {
   "key": "eSwampMonster2",
@@ -2714,7 +2750,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSwampMonster.png"
  },
  {
   "key": "eHolyGrailMaker",
@@ -2785,7 +2822,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eHolyGrailMaker.png"
  },
  {
   "key": "eHolyGrailMaker2",
@@ -2880,7 +2918,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eHolyGrailMaker2.png"
  },
  {
   "key": "eHolyGrailMaker3",
@@ -3048,7 +3087,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eHolyGrailMaker3.png"
  },
  {
   "key": "eAncientFallenAngel",
@@ -3100,7 +3140,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
  },
  {
   "key": "eAncientFallenAngel2",
@@ -3172,7 +3213,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
  },
  {
   "key": "eAncientFallenAngel3",
@@ -3244,7 +3286,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
  },
  {
   "key": "eAncientFallenAngel4",
@@ -3316,7 +3359,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
  },
  {
   "key": "eAnotherDream",
@@ -3414,7 +3458,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAnotherDream.png"
  },
  {
   "key": "eSoullackReaper",
@@ -3489,7 +3534,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSoullackReaper.png"
  },
  {
   "key": "eFallenBlood",
@@ -3571,7 +3617,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenBlood.png"
  },
  {
   "key": "eAngerEcho",
@@ -3627,7 +3674,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAngerEcho.png"
  },
  {
   "key": "eAngerEcho2",
@@ -3694,7 +3742,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAngerEcho.png"
  },
  {
   "key": "eAngerEcho3",
@@ -3797,7 +3846,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eAngerEcho.png"
  },
  {
   "key": "eVisitDragonHunter",
@@ -3878,7 +3928,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eVisitDragonHunter.png"
  },
  {
   "key": "ePrisonerDealer",
@@ -3950,7 +4001,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/ePrisonerDealer.png"
  },
  {
   "key": "eSoulFountain",
@@ -3984,7 +4036,7 @@
       ],
       "eff": [
        "영혼 −100",
-       "책 {{name:영혼이 깃든 소환서}} 획득"
+       "책 {{book:eSoulSummoner}} 획득"
       ],
       "next": [
        "eSoulFountainC"
@@ -4035,7 +4087,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSoulFountain.png"
  },
  {
   "key": "eRescueGirl",
@@ -4054,7 +4107,7 @@
       "cond": [],
       "eff": [
        "시설 {{room:eOpertaion}} 잃음",
-       "책 {{name:알 수 없는 암호문}} 획득"
+       "책 {{book:eUnknownCryptogram}} 획득"
       ],
       "next": [
        "eRescueGirlB"
@@ -4094,7 +4147,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eRescueGirl.png"
  },
  {
   "key": "eInviteDeepSea",
@@ -4272,7 +4326,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eInviteDeepSea.png"
  },
  {
   "key": "eTreeGranches",
@@ -4354,7 +4409,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eTreeGranches.png"
  },
  {
   "key": "eVolcanoHeart",
@@ -4392,7 +4448,7 @@
       "cond": [],
       "eff": [
        "마왕 생명력 −50%",
-       "책 {{name:화산 소환서}} 획득"
+       "책 {{book:eVolcanoSummonor}} 획득"
       ],
       "next": [
        "eVolcanoHeartD"
@@ -4443,7 +4499,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eVolcanoHeart.png"
  },
  {
   "key": "eSoulGap",
@@ -4524,7 +4581,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSoulGap.png"
  },
  {
   "key": "eDangerDimensionDoor",
@@ -4619,7 +4677,7 @@
       "label": "받는다",
       "cond": [],
       "eff": [
-       "책 {{name:번개문양 소환서}} 획득"
+       "책 {{book:eLightningGlyph}} 획득"
       ],
       "next": [
        "eDangerDimensionDoorH"
@@ -4686,7 +4744,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eDangerDimensionDoor.png"
  },
  {
   "key": "eFireContract1A",
@@ -4745,7 +4804,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFireContract1A.png"
  },
  {
   "key": "eFireContract2A",
@@ -4818,7 +4878,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFireContract1A.png"
  },
  {
   "key": "eWaterContract1A",
@@ -4877,7 +4938,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eWaterContract1A.png"
  },
  {
   "key": "eWaterContract2A",
@@ -4950,7 +5012,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eWaterContract1A.png"
  },
  {
   "key": "eNatureContract1A",
@@ -5009,7 +5072,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eNatureContract1A.png"
  },
  {
   "key": "eNatureContract2A",
@@ -5082,7 +5146,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eNatureContract1A.png"
  },
  {
   "key": "eLightContract1A",
@@ -5140,7 +5205,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eLightContract1A.png"
  },
  {
   "key": "eLightContract2A",
@@ -5213,7 +5279,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eLightContract1A.png"
  },
  {
   "key": "eDarkContract1A",
@@ -5271,7 +5338,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eDarkContract1A.png"
  },
  {
   "key": "eDarkContract2A",
@@ -5344,7 +5412,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eDarkContract1A.png"
  },
  {
   "key": "eOldLibrary",
@@ -5425,7 +5494,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eOldLibrary.png"
  },
  {
   "key": "eHiddenDark",
@@ -5484,7 +5554,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eHiddenDark.png"
  },
  {
   "key": "eBloomDark",
@@ -5545,7 +5616,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eBloomDark.png"
  },
  {
   "key": "ePassDark",
@@ -5605,7 +5677,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/ePassDark.png"
  },
  {
   "key": "eFallenGoddess1",
@@ -5663,7 +5736,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenGoddess1.png"
  },
  {
   "key": "eFallenGoddess2",
@@ -5684,7 +5758,7 @@
       "label": "가져간다",
       "cond": [],
       "eff": [
-       "장비 {{name:몰락한 마계의 검}} 획득"
+       "장비 {{equip:57}} 획득"
       ],
       "next": [
        "eFallenGoddess2A"
@@ -5722,7 +5796,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenGoddess2.png"
  },
  {
   "key": "eFallenGoddess3",
@@ -5782,7 +5857,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenGoddess3.png"
  },
  {
   "key": "eFallenGoddess4",
@@ -5830,7 +5906,8 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eFallenGoddess4.png"
  },
  {
   "key": "eSingTheWar",
@@ -5878,6 +5955,7 @@
      }
     ]
    }
-  }
+  },
+  "img": "img/events/eSingTheWar.png"
  }
 ]

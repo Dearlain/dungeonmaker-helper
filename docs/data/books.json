@@ -1,0 +1,2354 @@
+[
+ {
+  "key": "eMWImperial1",
+  "name": "마왕의 군세 1권",
+  "series": "마왕의 군세",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔공격력〕이 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMWImperial2",
+  "name": "마왕의 군세 2권",
+  "series": "마왕의 군세",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eMWImperial1",
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔공격력〕이 더욱 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eMWImperial3",
+  "name": "마왕의 군세 3권",
+  "series": "마왕의 군세",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eMWImperial2",
+  "desc": "몬스터가 레벨업 할 때, 매우 낮은 확률로 〔공격력〕이 대폭 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDungeonDefence1",
+  "name": "던전 지키기 1권",
+  "series": "던전 지키기",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔방어력〕이 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDungeonDefence2",
+  "name": "던전 지키기 2권",
+  "series": "던전 지키기",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDungeonDefence1",
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔방어력〕이 더욱 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDungeonDefence3",
+  "name": "던전 지키기 3권",
+  "series": "던전 지키기",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDungeonDefence2",
+  "desc": "몬스터가 레벨업 할 때, 매우 낮은 확률로 〔방어력〕이 대폭 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalTraining1",
+  "name": "생존 훈련 1권",
+  "series": "생존 훈련",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔생명력〕이 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalTraining2",
+  "name": "생존 훈련 2권",
+  "series": "생존 훈련",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalTraining1",
+  "desc": "몬스터가 레벨업 할 때, 낮은 확률로 〔생명력〕이 더욱 크게 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalTraining3",
+  "name": "생존 훈련 3권",
+  "series": "생존 훈련",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalTraining2",
+  "desc": "몬스터가 레벨업 할 때, 매우 낮은 확률로 〔생명력〕이 대폭 상승합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary1",
+  "name": "생존 일기 1권",
+  "series": "생존 일기",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "마왕의 〔생명력〕이 100 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalDiary2",
+  "name": "생존 일기 2권",
+  "series": "생존 일기",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalDiary1",
+  "desc": "마왕의 〔생명력〕이 200 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalDiary3",
+  "name": "생존 일기 3권",
+  "series": "생존 일기",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalDiary2",
+  "desc": "마왕의 〔생명력〕이 300 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary4",
+  "name": "생존 일기 4권",
+  "series": "생존 일기",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eSurvivalDiary3",
+  "desc": "마왕의 〔생명력〕이 400 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eSurvivalDiary5",
+  "name": "생존 일기 5권",
+  "series": "생존 일기",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eSurvivalDiary4",
+  "desc": "마왕의 〔생명력〕이 500 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eAtkIsBestDef1",
+  "name": "공격은 최선의 방어다 1권",
+  "series": "공격은 최선의 방어다",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "마왕의 〔공격력〕이 20 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eAtkIsBestDef2",
+  "name": "공격은 최선의 방어다 2권",
+  "series": "공격은 최선의 방어다",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eAtkIsBestDef1",
+  "desc": "마왕의 〔공격력〕이 30 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eAtkIsBestDef3",
+  "name": "공격은 최선의 방어다 3권",
+  "series": "공격은 최선의 방어다",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eAtkIsBestDef2",
+  "desc": "마왕의 〔공격력〕이 40 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eAtkIsBestDef4",
+  "name": "공격은 최선의 방어다 4권",
+  "series": "공격은 최선의 방어다",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eAtkIsBestDef3",
+  "desc": "마왕의 〔공격력〕이 50 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eAtkIsBestDef5",
+  "name": "공격은 최선의 방어다 5권",
+  "series": "공격은 최선의 방어다",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eAtkIsBestDef4",
+  "desc": "마왕의 〔공격력〕이 60 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eDefIsBestAtk1",
+  "name": "방어는 최선의 공격이다 1권",
+  "series": "방어는 최선의 공격이다",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "마왕의 〔방어력〕이 12 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDefIsBestAtk2",
+  "name": "방어는 최선의 공격이다 2권",
+  "series": "방어는 최선의 공격이다",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDefIsBestAtk1",
+  "desc": "마왕의 〔방어력〕이 18 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDefIsBestAtk3",
+  "name": "방어는 최선의 공격이다 3권",
+  "series": "방어는 최선의 공격이다",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDefIsBestAtk2",
+  "desc": "마왕의 〔방어력〕이 24 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDefIsBestAtk4",
+  "name": "방어는 최선의 공격이다 4권",
+  "series": "방어는 최선의 공격이다",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eDefIsBestAtk3",
+  "desc": "마왕의 〔방어력〕이 30 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eDefIsBestAtk5",
+  "name": "방어는 최선의 공격이다 5권",
+  "series": "방어는 최선의 공격이다",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eDefIsBestAtk4",
+  "desc": "마왕의 〔방어력〕이 36 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eChemiBioWeapon1",
+  "name": "생화학무기 1권",
+  "series": "생화학무기",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "용사들의 〔생명력〕이 5% 감소합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eChemiBioWeapon2",
+  "name": "생화학무기 2권",
+  "series": "생화학무기",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eChemiBioWeapon1",
+  "desc": "용사들의 〔공격력〕이 5% 감소합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eChemiBioWeapon3",
+  "name": "생화학무기 3권",
+  "series": "생화학무기",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eChemiBioWeapon2",
+  "desc": "용사들의 〔생명력〕이 10% 감소합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eChemiBioWeapon4",
+  "name": "생화학무기 4권",
+  "series": "생화학무기",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eChemiBioWeapon3",
+  "desc": "용사들의 〔공격력〕이 10% 감소합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich1",
+  "name": "부자가 되는 방법 1권",
+  "series": "부자가 되는 방법",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "매일 10 골드를 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eWayRich2",
+  "name": "부자가 되는 방법 2권",
+  "series": "부자가 되는 방법",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eWayRich1",
+  "desc": "매일 10 골드를 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eWayRich3",
+  "name": "부자가 되는 방법 3권",
+  "series": "부자가 되는 방법",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eWayRich2",
+  "desc": "매일 10 골드를 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eWayRich4",
+  "name": "부자가 되는 방법 4권",
+  "series": "부자가 되는 방법",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eWayRich3",
+  "desc": "매일 10 골드를 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich5",
+  "name": "부자가 되는 방법 5권",
+  "series": "부자가 되는 방법",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eWayRich4",
+  "desc": "매일 20 골드를 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eLifeGoliath",
+  "name": "골리앗의 삶",
+  "series": "골리앗의 삶",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "거대화된 몬스터들의 공격력이 40% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge1",
+  "name": "원한과 복수 1권",
+  "series": "원한과 복수",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "몬스터가 죽을 때 마다 다른 모든 몬스터들에게 〔증오〕를 1 부여합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge2",
+  "name": "원한과 복수 2권",
+  "series": "원한과 복수",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eHatredRevenge1",
+  "desc": "몬스터가 죽을 때 마다 마왕에게 〔증오〕를 1 부여합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion1",
+  "name": "홍보의 신 1권",
+  "series": "홍보의 신",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "던전에 입장하는 용사가 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGodPromotion2",
+  "name": "홍보의 신 2권",
+  "series": "홍보의 신",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eGodPromotion1",
+  "desc": "던전에 입장하는 용사가 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion3",
+  "name": "홍보의 신 3권",
+  "series": "홍보의 신",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eGodPromotion2",
+  "desc": "던전에 입장하는 용사가 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eGodPromotion4",
+  "name": "홍보의 신 4권",
+  "series": "홍보의 신",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eGodPromotion3",
+  "desc": "던전에 입장하는 용사가 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eGodPromotion5",
+  "name": "홍보의 신 5권",
+  "series": "홍보의 신",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eGodPromotion4",
+  "desc": "던전에 입장하는 용사가 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "ePrincipleOfElectricity",
+  "name": "전기의 원리",
+  "series": "전기의 원리",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔감전〕으로 인한 추가 피해량이 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMakingPoison",
+  "name": "독 제조법",
+  "series": "독 제조법",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔중독〕의 피해량이 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMurderWeapon",
+  "name": "살인병기",
+  "series": "살인병기",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "용사를 처치한 몬스터는 〔증오〕를 1 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRageKing",
+  "name": "왕의 분노",
+  "series": "왕의 분노",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "권능으로 피해를 입은 용사는 〔타락〕을 1 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGuiltyFeeling",
+  "name": "죄책감",
+  "series": "죄책감",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "몬스터를 죽인 용사에게 〔타락〕을 25 부여합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan1",
+  "name": "마나의 이해 1권",
+  "series": "마나의 이해",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "마나 재생 속도가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan2",
+  "name": "마나의 이해 2권",
+  "series": "마나의 이해",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eManaUnderstan1",
+  "desc": "마나 재생 속도가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eManaUnderstan3",
+  "name": "마나의 이해 3권",
+  "series": "마나의 이해",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eManaUnderstan2",
+  "desc": "마나 재생 속도가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDistriRevolution",
+  "name": "유통 혁명 : 전리품의 반격",
+  "series": "유통 혁명 : 전리품의 반격",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "전투를 통해 획득하는 골드가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRealization",
+  "name": "깨달음",
+  "series": "깨달음",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "전투를 통해 마왕이 획득하는 경험치가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArtOfWar",
+  "name": "손자병법",
+  "series": "손자병법",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "전투를 통해 몬스터가 획득하는 경험치가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArchitecture",
+  "name": "건축학개론",
+  "series": "건축학개론",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "전투를 통해 시설이 획득하는 경험치가 10% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDeadManCity",
+  "name": "죽은 자의 도시",
+  "series": "죽은 자의 도시",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔시체폭발〕로 피해를 입은 적에게 〔타락〕을 5 부여합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eImmortal",
+  "name": "죽지않는 자",
+  "series": "죽지않는 자",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔불사〕가 발동되면, 〔증오〕를 5 획득합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapBurn",
+  "name": "함정이란 1권",
+  "series": "함정이란",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "함정으로 적에게 부여하는 〔화상〕 수치가 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapShock",
+  "name": "함정이란 2권",
+  "series": "함정이란",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eTrapBurn",
+  "desc": "함정으로 적에게 부여하는 〔감전〕 수치가 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eTrapPoison",
+  "name": "함정이란 3권",
+  "series": "함정이란",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eTrapShock",
+  "desc": "함정으로 적에게 부여하는 〔중독〕 수치가 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eTrapSlow",
+  "name": "함정이란 4권",
+  "series": "함정이란",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eTrapPoison",
+  "desc": "함정으로 적에게 부여하는 〔둔화〕 수치가 20% 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eFireSong",
+  "name": "불의 노래",
+  "series": "불의 노래",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "함정이 적에게 부여하는 〔화상〕 수치만큼 피해량이 증가합니다.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSoulSummoner",
+  "name": "영혼이 깃든 소환서",
+  "series": "영혼이 깃든 소환서",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "책에 봉인된 강력한 존재를 하수인으로 부릴 수 있습니다.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 38,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eUnknownCryptogram",
+  "name": "알 수 없는 암호문",
+  "series": "알 수 없는 암호문",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "책에 봉인된 강력한 존재를 하수인으로 부릴 수 있습니다.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 43,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eVolcanoSummonor",
+  "name": "화산 소환서",
+  "series": "화산 소환서",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "책에 봉인된 강력한 존재를 하수인으로 부릴 수 있습니다.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 37,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eLightningGlyph",
+  "name": "번개문양 소환서",
+  "series": "번개문양 소환서",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "책에 봉인된 강력한 존재를 하수인으로 부릴 수 있습니다.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 41,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerHaste",
+  "name": "가속 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔가속〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertHaste",
+  "name": "가속 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔가속〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSlow",
+  "name": "둔화 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔둔화〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertSlow",
+  "name": "둔화 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔둔화〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFocus",
+  "name": "집중 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔집중〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFocus",
+  "name": "집중 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔집중〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyFocus",
+  "name": "집중 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "모든 아군은 자신이 보유한 〔집중〕 1당 공격력이 1 증가합니다.",
+  "lock": true,
+  "store": 5,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertArmor",
+  "name": "갑옷 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔갑옷〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerWeak",
+  "name": "쇠약 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔쇠약〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertWeak",
+  "name": "쇠약 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔쇠약〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyWeak",
+  "name": "쇠약 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔쇠약〕 상태인 적은 〔격노〕의 효과가 15% 감소합니다.",
+  "lock": true,
+  "store": 5,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVulnerable",
+  "name": "취약 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔취약〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVulnerable",
+  "name": "취약 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔취약〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVulnerable",
+  "name": "취약 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔취약〕 상태인 적은 〔갑옷〕의 소모량이 20% 증가합니다.",
+  "lock": true,
+  "store": 5,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerDaze",
+  "name": "멍해짐 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔멍해짐〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eDaze",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBlock",
+  "name": "방어 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔방어〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBlock",
+  "name": "방어 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔방어〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyBlock",
+  "name": "방어 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "모든 아군은 자신이 보유한 〔방어〕 1당 방어력이 1 증가합니다.",
+  "lock": true,
+  "store": 5,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFeeble",
+  "name": "허약 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔허약〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFeeble",
+  "name": "허약 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔허약〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRegen",
+  "name": "재생 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔재생〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRegen",
+  "name": "재생 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔재생〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerThorns",
+  "name": "가시 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔가시〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertThorns",
+  "name": "가시 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔가시〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerObey",
+  "name": "복종 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔복종〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eObey",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFrostbite",
+  "name": "동상 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔동상〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFrostbite",
+  "name": "동상 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔동상〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBloodlust",
+  "name": "피의 욕망 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔피의 욕망〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBloodlust",
+  "name": "피의 욕망 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔피의 욕망〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRebound",
+  "name": "반동 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔반동〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRebound",
+  "name": "반동 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔반동〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerImmortalRage",
+  "name": "불사의 분노 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔불사의 분노〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertImmortalRage",
+  "name": "불사의 분노 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔불사의 분노〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLeakage",
+  "name": "누전 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔누전〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eLeakage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSpore",
+  "name": "포자 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔포자〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSpore",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerPleasure",
+  "name": "쾌락 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔쾌락〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPleasure",
+  "name": "쾌락 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔쾌락〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerGrudge",
+  "name": "원한 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔원한〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyGrudge",
+  "name": "원한 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔원한〕의 〔쾌락〕 획득량이 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBerserk",
+  "name": "광분 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔광분〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBerserk",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVamp",
+  "name": "흡혈 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔흡혈〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVamp",
+  "name": "흡혈 ~ 응용",
+  "series": "응용",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔흡혈〕의 생명력 회복량이 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVamp",
+  "name": "흡혈 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔흡혈〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerCorpsebomb",
+  "name": "시체폭발 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔시체폭발〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eCorpsebomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLivingBomb",
+  "name": "살아있는 폭탄 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적이 받는 〔살아있는 폭탄〕의 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eLivingBomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRage",
+  "name": "격노 ~ 입문",
+  "series": "입문",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔격노〕 기본 효과가 10% / 15% / 25% 증가합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRage",
+  "name": "격노 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔격노〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertShock",
+  "name": "감전 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔감전〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eShock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPoison",
+  "name": "중독 ~ 심화",
+  "series": "심화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔중독〕 소모량이 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePoison",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiMirror",
+  "name": "거울 파편 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔거울 파편〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiMirror",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiShield",
+  "name": "마음의 방벽",
+  "series": "마음의 방벽",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔방심〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiShield",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiEvade",
+  "name": "유연한 발놀림",
+  "series": "유연한 발놀림",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔회피 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEvade",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiUndead",
+  "name": "심화 강령술",
+  "series": "심화 강령술",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔재생된 육체〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiUndead",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiArmor",
+  "name": "신소재 갑옷",
+  "series": "신소재 갑옷",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔갑옷 파편〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiImmune",
+  "name": "면역체계 개선",
+  "series": "면역체계 개선",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔면역 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiImmune",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRegen",
+  "name": "완벽한 재생",
+  "series": "완벽한 재생",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔재생된 피부〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRevenge",
+  "name": "복수의 칼날",
+  "series": "복수의 칼날",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "아군의 〔침착〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRevenge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCurse",
+  "name": "저주 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔저주 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCurse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiConfuse",
+  "name": "혼란 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔혼란 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiConfuse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStun",
+  "name": "기절 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔기절 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStun",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiFear",
+  "name": "공포 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔공포 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiFear",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiEntangle",
+  "name": "속박 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔속박 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEntangle",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCharm",
+  "name": "매혹 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔매혹 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCharm",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiBlind",
+  "name": "실명 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔실명 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiBlind",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStiff",
+  "name": "경직 내성 완화",
+  "series": "[BUFF] 완화",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "적의 〔경직 내성〕 효과가 10% / 15% / 25% 감소합니다.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStiff",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMagicUnderstan",
+  "name": "마법의 이해",
+  "series": "마법의 이해",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "최대 마나가 1 / 2 / 4 증가합니다.",
+  "lock": true,
+  "store": 5,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ }
+]
