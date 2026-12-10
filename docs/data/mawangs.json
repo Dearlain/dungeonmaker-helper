@@ -555,7 +555,7 @@
   "name": "레베카",
   "race": "언데드",
   "icon": "img/mawang/Mon_1003_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "마계 상점에서 해금",
   "challenge": [
    {
     "name": "빈곤한 세입자",
@@ -830,7 +830,7 @@
   "name": "엠마",
   "race": "언데드",
   "icon": "img/mawang/Mon_1004_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "마계 상점에서 해금",
   "challenge": [
    {
     "name": "깨진 환상",
@@ -1105,7 +1105,7 @@
   "name": "타니아",
   "race": "언데드",
   "icon": "img/mawang/Mon_1005_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "마계 상점에서 해금",
   "challenge": [
    {
     "name": "알 수 없는 운명",
@@ -1380,7 +1380,7 @@
   "name": "플로리아",
   "race": "언데드",
   "icon": "img/mawang/Mon_1006_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "마계 상점에서 해금",
   "challenge": [
    {
     "name": "대지진",
@@ -1655,7 +1655,7 @@
   "name": "메리엘",
   "race": "언데드",
   "icon": "img/mawang/Mon_1007_icon.png",
-  "unlock": "환생 상점에서 해금",
+  "unlock": "마계 상점에서 해금",
   "challenge": [
    {
     "name": "고용인의 책임",

@@ -50,7 +50,7 @@ with sync_playwright() as p:
     pg.click("#bk-kinds button[data-type='효과 책']"); pg.fill("#bk-search", "가속"); pg.wait_for_timeout(100)
     pg.click("#bk-grid .card >> nth=0")
     d = pg.inner_text("#bk-detail")
-    check("/" in d and "환생 상점" in d and "등급" in d, "effect book: grade values + store unlock")
+    check("/" in d and "마계 상점" in d and "등급" in d, "effect book: grade values + store unlock")
     pg.click("#bk-detail [data-buff]"); pg.wait_for_timeout(100)
     check(pg.is_visible("#tab-buff") and "서적" in pg.inner_text("#buff-detail"), "buff -> books section")
 
@@ -91,6 +91,7 @@ with sync_playwright() as p:
     check(imgs.count() >= 70, "event thumbs: %d" % imgs.count())
     pg.click("#ev-list .ev-row >> nth=0")
     check(pg.locator("#ev-detail img.ev-img").count() == 1, "event detail image")
+    pg.wait_for_function("[...document.querySelectorAll('#ev-list img')].slice(0,10).every(i => i.complete)", timeout=10000)
     ok = pg.evaluate("[...document.querySelectorAll('#ev-list img')].slice(0,10).every(i => i.complete && i.naturalWidth > 0)")
     check(ok, "event images load")
     pg.screenshot(path=os.path.join(out, "b3-event.png"))

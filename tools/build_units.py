@@ -212,7 +212,7 @@ def build(WORK, SITE, facility_keys):
 
     # ---------------- 서적 (Book) ----------------
     # BookGroup 1 = 시리즈(Volume 1→2→…, PreRead = 앞 권)와 한 권짜리(소환서 등), 2 = 효과 책(Garde "0,1,2" 등급마다 V1이 다름).
-    # 잠긴 책(Lock)은 환생 상점 eUnlockBook 으로 푼다: StrValue = 책 키 + 등급 번호(1부터). 소환서 4권은 이벤트로만.
+    # 잠긴 책(Lock)은 마계 상점(RebirthStore) eUnlockBook 으로 푼다: StrValue = 책 키 + 등급 번호(1부터). 소환서 4권은 이벤트로만.
     bookdsc_ko = ko("BOOKDSC")
     store_rows = T("RebirthStore")["Sheet1"]
     book_rows = T("Book")["Sheet1"]
@@ -277,7 +277,7 @@ def build(WORK, SITE, facility_keys):
 
     # ---------------- 장비 (Equipment) ----------------
     # 일반 장비(Origin -1, 이름 = EQUIP 문자열), 보옥(Origin = 몬스터·타락용사 Idx, "[V1]의 보옥"), 키워드 보석(Flag KEYWORD).
-    # 로그라이크(Flag rogue)는 뺀다. 잠긴 장비는 환생 상점 eUnlockEquip(Value = 장비 Id)으로 푼다.
+    # 로그라이크(Flag rogue)는 뺀다. 잠긴 장비는 마계 상점 eUnlockEquip(Value = 장비 Id)으로 푼다.
     eq_src = os.path.join(WORK, "sprites", "equips")
     eq_dst = os.path.join(SITE, "img", "equips")
     os.makedirs(eq_dst, exist_ok=True)
@@ -405,7 +405,7 @@ def build(WORK, SITE, facility_keys):
         if mw_chal:
             unlock = "도전모드에서 해금"
         elif idx in unlock_store:
-            unlock = "환생 상점에서 해금"
+            unlock = "마계 상점에서 해금"
         elif u["Lock"]:
             unlock = "스토리 진행으로 해금"
         else:
@@ -820,6 +820,135 @@ def build(WORK, SITE, facility_keys):
             "fallen": idx + 10000 if idx + 10000 in ids else None, "prisoner": idx in tort_ids, "icon": icon,
         })
 
+    # ---------------- 마계 상점 (마석으로 카드 팩을 열어 하나씩 해금) ----------------
+    # RebirthStorePack(_work/tables2): Category eMaseog = 마석 팩 (Cost = 마석, NeedOpen = 팩이 열리는 조건 값, Detail = 들어 있는
+    # RebirthStore 키). eForbidden(금단)·eSkinPack·eDLC 는 유료 묶음이라 뺀다. 테이블 이름은 Rebirth지만 게임 화면 이름은 '마계상점'.
+    pack_ko = ko("REBSTOREPACK")
+    rs_name, rs_desc = ko("REBSTORE"), ko("REBSTOREDSC")
+    pack_rows = json.load(open(os.path.join(WORK, "tables2", "RebirthStorePack.json"), encoding="utf-8"))["Sheet1"]
+    store_by_key = {r["Key"]: r for r in store_rows}
+    mw_of_unit = {int(m["MonID"]): m["Idx"] for m in T("Mawang")["Sheet1"]}
+    mwc_owner = {x["Index"]: next((int(m["MonID"]) for m in T("Mawang")["Sheet1"] if m["Idx"] == x["Mawang"]), None)
+                 for x in T("MWRebirthChar")["Sheet1"]}
+    skin_unit = {x["Key"]: x["UnitIdx"] for x in T("UnitSkin")["Sheet1"]}
+    mw_ids = {m["id"] for m in mawangs}
+    ev_keys = {e["key"]: e["name"] for e in events}
+    eq_name = {e["id"]: e["name"] for e in equips}
+    names = {sh: ko(sh) for sh in ("WORLD", "MAP", "TORTURETOOL", "RUMCOMPONENT", "MWRC", "UNITSKIN")}
+    KIND = {"eUnlockRoom": "시설", "eUnlockUnit": "몬스터", "eUnlockRelic": "유물", "eUnlockBook": "서적", "eUnlockEquip": "장비",
+            "eUnlockEvent": "이벤트", "eUnlockWorld": "세계", "eUnlockMap": "던전 맵", "eUnlockMW": "마왕", "eWakeMW": "마왕 각성",
+            "eUnlockMWC": "환생 특성", "eReduceMWCost": "권능 강화", "eUnlockKeyword": "숨겨진 키워드", "eUnlockSkill": "스킬",
+            "eUnlockTorture": "고문 도구", "eUnlockArchitect": "건축가", "eUnlockRoomComponent": "시설 부속품",
+            "eUnlockHeroSkin": "스킨", "eUnlockUnitSkin": "스킨", "eUnlockSkin": "스킨"}
+
+    def store_item(r):
+        sc, sv, v = r["SubCategory"], r["StrValue"], r["Value"]
+        name, link, extra = None, None, None
+        if sc in ("eUnlockRoom", "eUnlockArchitect"):
+            name = room_ko.get(sv, sv)
+            link = ["dex", sv] if sv in facility_keys else None
+            if sc == "eUnlockArchitect":
+                extra = "건축가 행동 카드에서 골드로 살 수 있게 됩니다."
+        elif sc == "eUnlockUnit":
+            name, link = unit_name(v), ["mon", int(v)] if int(v) in ids else None
+        elif sc == "eUnlockRelic":
+            name, link = relic_ko.get(sv, sv), ["relic", sv] if sv in relic_keys else None
+        elif sc == "eUnlockBook":
+            bk = sv if sv in book_keys else re.sub(r"\d+$", "", sv)
+            step = sv[len(bk):]
+            name = book_full.get(bk, sv) + (" (%s단계)" % step if step else "")
+            link = ["bk", bk] if bk in book_keys else None
+        elif sc == "eUnlockEquip":
+            name, link = eq_name.get(int(v), "장비 %d" % v), ["eq", int(v)] if int(v) in equip_ids else None
+        elif sc == "eUnlockEvent":
+            name, link = ev_keys.get(sv, ev_name.get(sv, sv)), ["ev", sv] if sv in ev_keys else None
+        elif sc == "eUnlockWorld":
+            name = names["WORLD"].get(sv, sv)
+        elif sc == "eUnlockMap":
+            name = names["MAP"].get(sv, sv)
+        elif sc == "eUnlockMW":
+            name, link = unit_name(v), ["mw", int(v)] if int(v) in mw_ids else None
+        elif sc == "eWakeMW":
+            u = skin_unit.get(sv)
+            name, link = names["UNITSKIN"].get(sv, sv), ["mw", u] if u in mw_ids else None
+        elif sc == "eUnlockMWC":
+            u = mwc_owner.get(sv)
+            name = "%s: %s" % (unit_name(u), names["MWRC"].get(sv, sv)) if u else names["MWRC"].get(sv, sv)
+            link = ["mw", u] if u in mw_ids else None
+        elif sc == "eReduceMWCost":
+            name = pw_names.get(sv, sv) + " 비용 감소"
+        elif sc == "eUnlockKeyword":
+            name = "%s: %s" % (unit_name(v), kw_ko.get(sv, sv))
+            link = ["mon", int(v)] if int(v) in ids else None
+        elif sc == "eUnlockSkill":
+            name = skill_ko.get(sv, sv)
+        elif sc == "eUnlockTorture":
+            name = names["TORTURETOOL"].get(sv, sv)
+        elif sc == "eUnlockRoomComponent":
+            name = names["RUMCOMPONENT"].get(sv, sv)
+        elif sc in ("eUnlockHeroSkin", "eUnlockUnitSkin", "eUnlockSkin"):
+            name = names["UNITSKIN"].get(sv, "") or (unit_name(v) + " 스킨")
+        # 능력(eAbility·eFunction 등): 상점 이름·설명 그대로, [V1] = 한 번 살 때 오르는 값
+        if name is None:
+            name = rs_name.get(r["StrtName"], r["Key"])
+        if not name or name == "None":
+            name = r["Key"]
+        desc = clean(rs_desc.get(r["StrDesc"], ""))
+        kind = KIND.get(sc, "능력")
+        if kind == "능력":
+            has_v = "[V1P]" in desc or "[V1]" in desc
+            per = pct(v) if "[V1P]" in desc else fmt(v)
+            if r["Max"] > 1:
+                desc = desc.replace("[V1P]", "N").replace("[V1]", "N")
+                extra = ("한 번 살 때마다 +%s, 최대 %d번" % (per, r["Max"])) if has_v else "최대 %d번" % r["Max"]
+            else:
+                desc = desc.replace("[V1P]", per).replace("[V1]", per)
+        else:
+            desc = ""  # 해금 문구("…이 해금됩니다")는 이름과 겹친다
+        if extra is None and r["Max"] > 1 and kind != "능력":
+            extra = "최대 %d번" % r["Max"]
+        if kind == "권능 강화":
+            extra = "권능 마나 비용 −%s, 최대 %d번" % (fmt(v), r["Max"])
+        if kind == "마왕 각성":
+            extra = "최대 레벨이 늘고 새 특성을 익힐 수 있습니다."
+        if kind == "숨겨진 키워드":
+            extra = "이 몬스터에게 숨겨진 키워드 '%s'가 생깁니다." % kw_ko.get(sv, sv)
+        out = {"name": re.sub(r"\[[A-Z_]+\]", "", name).strip() or r["Key"], "kind": kind}
+        if desc:
+            out["desc"] = re.sub(r"\[B_([A-Z]+)\]", lambda m: "〔" + buff_ko.get(m.group(1), m.group(1)) + "〕", desc)
+        if extra:
+            out["note"] = extra
+        if link:
+            out["link"] = link
+        if sc == "eUnlockKeyword":
+            out["kw"] = sv
+        pre = r["PreBuy"] if r["PreBuy"] in store_by_key else None
+        if pre:
+            out["pre"] = pre
+        return out
+
+    shop_packs, shop_items = [], {}
+    for p in pack_rows:
+        if p["Category"] != "eMaseog" or p["Lock"]:
+            continue
+        keys = [k.strip() for k in p["Detail"].split(",") if k.strip() in store_by_key]
+        for k in keys:
+            if k not in shop_items:
+                shop_items[k] = store_item(store_by_key[k])
+                shop_items[k]["pack"] = p["Key"]
+        png = os.path.join(WORK, "sprites", "packs", p["Key"] + ".png")  # 카드 팩 그림 (export_sprites.py … largest)
+        img = None
+        if os.path.exists(png):
+            os.makedirs(os.path.join(SITE, "img", "packs"), exist_ok=True)
+            shutil.copyfile(png, os.path.join(SITE, "img", "packs", p["Key"] + ".png"))
+            img = "img/packs/%s.png" % p["Key"]
+        shop_packs.append({"key": p["Key"], "name": pack_ko.get(p["Key"], p["Key"]), "cost": p["Cost"], "need": p["NeedOpen"],
+                           "img": img, "items": list(dict.fromkeys(keys))})
+    for it in shop_items.values():  # 앞 단계가 다른 팩에만 있으면 버린다
+        if it.get("pre") and it["pre"] not in shop_items:
+            del it["pre"]
+    shop = {"packs": shop_packs, "items": shop_items}
+
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
     data = os.path.join(SITE, "data")
     json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -828,6 +957,7 @@ def build(WORK, SITE, facility_keys):
     json.dump(mawangs, open(os.path.join(data, "mawangs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(buffs, open(os.path.join(data, "buffs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"monsters": mons, "keywords": keywords, "roomGet": room_get},open(os.path.join(data, "monsters.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(shop, open(os.path.join(data, "shop.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(books_out, open(os.path.join(data, "books.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(equips, open(os.path.join(data, "equips.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -843,6 +973,9 @@ def build(WORK, SITE, facility_keys):
           "dup names:", sorted({b["name"] for b in buffs if [x["name"] for x in buffs].count(b["name"]) > 1}))
     print("heroes:", len(heroes), "with icon:", sum(1 for h in heroes if h["icon"]))
     print("monsters:", len(mons), "with icon:", sum(1 for m in mons if m["icon"]), "keywords:", len(keywords), "unrendered skill tokens:", left)
+    print("shop packs:", [(p["name"], p["cost"], len(p["items"])) for p in shop_packs], "items:", len(shop_items),
+          "no-name:", [k for k, v in shop_items.items() if v["name"] == k][:8],
+          "kinds:", dict(__import__("collections").Counter(v["kind"] for v in shop_items.values())))
     print("books:", len(books_out), "unrendered:", sorted({t for b in books_out for t in re.findall(r"\{([A-Z0-9_]+)\}", b["desc"])}))
     print("equips:", len(equips), "with icon:", sum(1 for e in equips if e["icon"]), "kinds:", {k: sum(1 for e in equips if e["kind"] == k) for k in ("일반 장비", "보옥", "키워드 보석")})
     print("events:", len(events), "with img:", sum(1 for e in events if e["img"]), "nodes:", sum(len(e["nodes"]) for e in events), "unknown codes:", sorted(unknown))

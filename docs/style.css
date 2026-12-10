@@ -330,3 +330,14 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 @media (max-width: 600px) {
   .detail .head.ev-head img.ev-img { width: 88px; height: 88px; }
 }
+
+/* 마계 상점 */
+.packs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; }
+.pack { flex: none; width: 92px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.pack img { width: 54px; height: 72px; object-fit: contain; }
+.pack .pack-all { width: 54px; height: 72px; display: flex; align-items: center; justify-content: center; color: var(--muted); }
+.pack b { font-size: 12.5px; }
+.pack.on, .pack:hover { border-color: var(--accent); }
+.pack-sum { background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 10px; }
+.detail .head img.pack-img { width: 54px; height: 72px; object-fit: contain; padding: 0; background: none; }
+.chipf.kw-locked { border-style: dashed; opacity: .85; }

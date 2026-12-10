@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>던전메이커 헬퍼 (비공식)</title>
 <link rel="icon" href="img/rooms/eBallista.png">
-<link rel="stylesheet" href="style.css?v=4f4b92cce5">
+<link rel="stylesheet" href="style.css?v=5065592a02">
 </head>
 <body>
 <header class="top">
@@ -172,6 +172,22 @@
     </div>
   </section>
 
+  <!-- ================= 마계 상점 ================= -->
+  <section id="tab-shop" class="tab" hidden>
+    <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>마계 상점</b></div>
+    <p class="hint">마석으로 카드 팩을 열면 그 팩에 남은 것 중 하나가 해금돼요. 팩을 고르면 들어 있는 것을 종류별로 볼 수 있어요.</p>
+    <div class="packs" id="shop-packs"></div>
+    <div class="filters">
+      <input id="shop-search" type="search" placeholder="이름·효과 검색 (예: 보관함, 테티스, 시작 골드)">
+      <label>종류 <select id="shop-kind"></select></label>
+      <span class="count" id="shop-count"></span>
+    </div>
+    <div class="dex-layout ev-layout">
+      <div class="ev-list" id="shop-list"></div>
+      <aside class="detail" id="shop-detail"><p class="muted">항목을 누르면 설명과 들어 있는 팩, 도감 연결이 여기에 나옵니다.</p></aside>
+    </div>
+  </section>
+
   <!-- ================= 상태이상 사전 ================= -->
   <section id="tab-buff" class="tab" hidden>
     <div class="crumb"><button type="button" data-go="book">‹ 도감</button><b>상태이상</b></div>
@@ -252,6 +268,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=3b36431b99"></script>
+<script src="app.js?v=0e4286a9f3"></script>
 </body>
 </html>
