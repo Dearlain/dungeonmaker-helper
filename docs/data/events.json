@@ -4865,7 +4865,17 @@
     ]
    }
   },
-  "img": "img/events/eFireContract1A.png"
+  "img": "img/events/eFireContract1A.png",
+  "excl": [
+   [
+    "eWaterContract1A",
+    "계약한다"
+   ],
+   [
+    "eNatureContract1A",
+    "계약한다"
+   ]
+  ]
  },
  {
   "key": "eFireContract2A",
@@ -5001,7 +5011,17 @@
     ]
    }
   },
-  "img": "img/events/eWaterContract1A.png"
+  "img": "img/events/eWaterContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "계약한다"
+   ],
+   [
+    "eNatureContract1A",
+    "계약한다"
+   ]
+  ]
  },
  {
   "key": "eWaterContract2A",
@@ -5137,7 +5157,17 @@
     ]
    }
   },
-  "img": "img/events/eNatureContract1A.png"
+  "img": "img/events/eNatureContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "계약한다"
+   ],
+   [
+    "eWaterContract1A",
+    "계약한다"
+   ]
+  ]
  },
  {
   "key": "eNatureContract2A",
@@ -5272,7 +5302,13 @@
     ]
    }
   },
-  "img": "img/events/eLightContract1A.png"
+  "img": "img/events/eLightContract1A.png",
+  "excl": [
+   [
+    "eDarkContract1A",
+    "계약한다"
+   ]
+  ]
  },
  {
   "key": "eLightContract2A",
@@ -5407,7 +5443,13 @@
     ]
    }
   },
-  "img": "img/events/eDarkContract1A.png"
+  "img": "img/events/eDarkContract1A.png",
+  "excl": [
+   [
+    "eLightContract1A",
+    "계약한다"
+   ]
+  ]
  },
  {
   "key": "eDarkContract2A",

@@ -275,12 +275,10 @@ function exclusiveOf(key) {
   if (!EXCL_MEMO) {
     EXCL_MEMO = {};
     const first = (k) => { const e = EV[k]; return e && isSeries(e) ? EVENTS.find((x) => x.series === e.series).key : k; };
-    for (const e of EVENTS) for (const t of e.terms) {
-      const m = /^\{\{event:(\w+)\}\}에서 「([^」]+)」 선택 안 함$/.exec(t);
-      if (!m) continue;
-      const a = first(e.key), b = first(m[1]);
-      const g = EXCL_MEMO[a] || EXCL_MEMO[b] || { keys: [], pick: m[2] };
-      for (const k of [a, b]) { if (!g.keys.includes(k)) g.keys.push(k); EXCL_MEMO[k] = g; }
+    for (const e of EVENTS) for (const [k, pick] of e.excl || []) {
+      const a = first(e.key), b = first(k);
+      const g = EXCL_MEMO[a] || EXCL_MEMO[b] || { keys: [], pick };
+      for (const x of [a, b]) { if (!g.keys.includes(x)) g.keys.push(x); EXCL_MEMO[x] = g; }
     }
   }
   const e = EV[key];
@@ -291,7 +289,7 @@ function exclusiveOf(key) {
 function exclusiveHtml(key) {
   const g = exclusiveOf(key);
   if (!g) return "";
-  return `<div class="excl">⚠ <b>하나만 고를 수 있어요</b>: ${g.keys.map((k) => `<span class="echip" data-ev="${k}">${esc(EV[k].series)}</span>`).join(" ")}<br><span class="small">이 중 하나에서 「${esc(g.pick)}」를 고르면 나머지는 더 이상 나오지 않아요.</span></div>`;
+  return `<div class="excl">⚠ <b>하나만 고를 수 있어요</b>: ${g.keys.map((k) => `<span class="echip" data-ev="${k}">${esc(EV[k].series)}</span>`).join(" ")}<br><span class="small">${L3(`이 중 하나에서 「${esc(g.pick)}」를 고르면 나머지는 더 이상 나오지 않아요.`, `Choosing 「${esc(g.pick)}」 in one of them stops the others from appearing.`, `どれか1つで「${esc(g.pick)}」を選ぶと、残りは出なくなります。`)}</span></div>`;
 }
 /* 획득 방법: 이벤트 › 선택지 › … (선택 결과, 선택 조건, 이벤트 등장 조건) */
 let ROOM_GET = {};
@@ -303,7 +301,7 @@ function howToGet(routes, name) {
     const path = [evChip(r.ev) || esc(r.ev), ...r.path.map((p) => `<span class="step">${esc(p)}</span>`)].join('<span class="op">›</span>');
     let h = `<div class="how"><div class="how-path">${path}</div>`;
     if (r.eff.length) h += `<div class="small">결과: ${r.eff.map(rich).join(" · ")}</div>`;
-    if (r.how === "book") h += `<div class="small next">→ 책 <b class="ref">${esc(r.book)}</b>을(를) 읽으면 ${esc(name)} 획득</div>`;
+    if (r.how === "book") h += `<div class="small next">${L3(`→ 책 <b class="ref">${esc(r.book)}</b>을(를) 읽으면 ${esc(name)} 획득`, `→ Read the book <b class="ref">${esc(r.book)}</b> to get ${esc(name)}`, `→ 本<b class="ref">${esc(r.book)}</b>を読むと${esc(name)}を獲得`)}</div>`;
     if (r.how === "recipe") h += `<div class="small next">→ 레시피를 얻은 뒤 합성해서 획득</div>`;
     if (r.cond.length) h += `<div class="muted small">선택 조건: ${r.cond.map(rich).join(" · ")}</div>`;
     const appear = e ? [...e.flags.filter((f) => f.includes("전용")), ...e.terms] : [];
@@ -394,14 +392,14 @@ function showMon(id, scroll, panel) {
     <table class="stats"><tr><th>생명력</th><td>${statStr(m.hp)}</td></tr><tr><th>공격력</th><td>${statStr(m.atk)}</td></tr><tr><th>방어력</th><td>${statStr(m.def)}</td></tr></table>`;
   if (m.skills.length) {
     h += `<h3>스킬</h3>` + m.skills.map((s) => `<div class="skill"><b>${esc(s.name)}</b><div class="desc">${renderDesc(s.desc)}</div>
-      ${s.dmg ? `<div class="muted small">피해 수치: 기본 ${+s.dmg[0].toFixed(2)} · 공격력 계수 ×${+s.dmg[1].toFixed(2)}</div>` : ""}</div>`).join("");
+      ${s.dmg ? `<div class="muted small">${L3("피해 수치: 기본", "Damage value: base", "ダメージ数値：基本")} ${+s.dmg[0].toFixed(2)} · ${L3("공격력 계수", "ATK", "攻撃力係数")} ×${+s.dmg[1].toFixed(2)}</div>` : ""}</div>`).join("");
   }
   if (m.keywords.length) {
     const lockedKw = Object.fromEntries((SHOP_BY["hkw:" + id] || []).map((sk) => [shopIt(sk).kw, sk]));
     h += `<h3>키워드 <span class="muted small">던전에 같은 키워드가 모일수록 효과</span></h3>` + m.keywords.map((k) => {
       const w = KW[k];
       if (!w) return "";
-      return `<div class="kw">${kwBtn(k)}${lockedKw[k] ? ` <span class="badge warn">해금 필요</span> <span class="muted small">마계 상점 ${shopChip(lockedKw[k])}에서 해금해야 생겨요</span>` : ""}
+      return `<div class="kw">${kwBtn(k)}${lockedKw[k] ? ` <span class="badge warn">해금 필요</span> <span class="muted small">${L3(`마계 상점 ${shopChip(lockedKw[k])}에서 해금해야 생겨요`, `Appears after unlocking ${shopChip(lockedKw[k])} in the Abyss Shop`, `魔界ショップの${shopChip(lockedKw[k])}で解禁すると付きます`)}</span>` : ""}
         <div class="desc">${renderDesc(w.desc)}</div>
         ${w.steps.length ? `<ul class="kw-steps">${w.steps.map((s) => `<li><span class="n">${s.n}</span>${esc(s.text)}</li>`).join("")}</ul>` : ""}</div>`;
     }).join("");
@@ -452,7 +450,7 @@ let HEROES = [];
 const HE = {};  // id -> hero
 
 const bossAt = (h, k, diff) => (k == null ? null : Math.max(0, k - (Math.max(diff, h.minDiff) > 20 ? 5 : 0)));
-const atText = (k) => (k == null ? null : k === 0 ? "처음부터" : `보스전 ${k}회 후 (${k * BOSS_EVERY + 1}일~)`);
+const atText = (k) => (k == null ? null : k === 0 ? t("처음부터") : L3(`보스전 ${k}회 후 (${k * BOSS_EVERY + 1}일~)`, `After ${k} boss battle(s) (day ${k * BOSS_EVERY + 1}+)`, `ボス戦${k}回後（${k * BOSS_EVERY + 1}日目〜）`));
 function heroFirst(h, diff) {
   const ks = [bossAt(h, h.general, diff), bossAt(h, h.special, diff)].filter((k) => k != null);
   return ks.length ? Math.min(...ks) : null;
@@ -460,9 +458,9 @@ function heroFirst(h, diff) {
 function heroCardSub(h) {
   const k = heroFirst(h, hero.diff);
   const lock = h.minDiff > hero.diff ? `${h.minDiffName}~ · ` : "";
-  if (k != null) return lock + (k === 0 ? "1일~" : `${k * BOSS_EVERY + 1}일~`);
-  if (h.boss || h.escort) return lock + `보스전 ${Math.min(...[h.boss, h.escort].filter(Boolean))}일`;
-  return lock + (h.goddess ? "여신" : "이벤트");
+  if (k != null) return lock + L3(`${k * BOSS_EVERY + 1}일~`, `Day ${k * BOSS_EVERY + 1}+`, `${k * BOSS_EVERY + 1}日目〜`);
+  if (h.boss || h.escort) return lock + L3(`보스전 ${Math.min(...[h.boss, h.escort].filter(Boolean))}일`, `Boss battle day ${Math.min(...[h.boss, h.escort].filter(Boolean))}`, `ボス戦 ${Math.min(...[h.boss, h.escort].filter(Boolean))}日目`);
+  return lock + t(h.goddess ? "여신" : "이벤트");
 }
 function heroChip(id) {
   const h = HE[id];
@@ -486,27 +484,27 @@ function showHero(id, scroll, panel) {
   if (!h) return;
   hero.sel = id;
   const b = [`<span class="badge">${h.kind}</span>`, `<span class="badge">${h.grade}등급</span>`];
-  if (h.minDiffName) b.push(`<span class="badge warn">${esc(h.minDiffName)} 난이도부터</span>`);
+  if (h.minDiffName) b.push(`<span class="badge warn">${L3(`${esc(h.minDiffName)} 난이도부터`, `From ${esc(h.minDiffName)} difficulty`, `${esc(h.minDiffName)}難易度から`)}</span>`);
   if (h.event) b.push('<span class="badge">이벤트</span>');
   const row = (th, td) => (td ? `<tr><th>${th}</th><td>${td}</td></tr>` : "");
   const when = (k) => {
     if (k == null) return null;
     const lo = h.minDiff > 20 ? null : atText(k);
     const hi = atText(bossAt(h, k, 21));
-    return lo && lo !== hi ? `${lo}<div class="muted small">전설 이상: ${hi}</div>` : hi;
+    return lo && lo !== hi ? `${lo}<div class="muted small">${L3("전설 이상", "Legend+", "伝説以上")}: ${hi}</div>` : hi;
   };
-  const camps = h.camps.map((c) => `${esc(c.name)}${c.boss ? " (보스)" : ""}<span class="muted small"> · ${c.need >= 0 ? (c.need ? `침략 ${c.need}회 후 열림` : "처음부터") : "이벤트 거점"}</span>`);
-  let t = row("최소 난이도", h.minDiffName ? `${esc(h.minDiffName)} 이상` : "제한 없음")
+  const camps = h.camps.map((c) => `${esc(c.name)}${c.boss ? L3(" (보스)", " (Boss)", "（ボス）") : ""}<span class="muted small"> · ${c.need >= 0 ? (c.need ? L3(`침략 ${c.need}회 후 열림`, `Opens after ${c.need} invasion(s)`, `侵略${c.need}回後に解禁`) : t("처음부터")) : t("이벤트 거점")}</span>`);
+  let tbl = row("최소 난이도", h.minDiffName ? L3(`${esc(h.minDiffName)} 이상`, `${esc(h.minDiffName)}+`, `${esc(h.minDiffName)}以上`) : "제한 없음")
     + row("일반 전투", when(h.general)) + row("정예 전투", when(h.special))
-    + row("보스전 보스", h.boss && `${h.boss}일 보스전`) + row("보스전 동행", h.escort && `${h.escort}일 보스전부터`)
+    + row("보스전 보스", h.boss && L3(`${h.boss}일 보스전`, `Day ${h.boss} boss battle`, `${h.boss}日目のボス戦`)) + row("보스전 동행", h.escort && L3(`${h.escort}일 보스전부터`, `From the day ${h.escort} boss battle`, `${h.escort}日目のボス戦から`))
     + row("침략 거점", camps.join("<br>"));
   let note = "";
-  if (h.goddess) note = "여신은 일반 게임의 일반·정예 전투에는 나오지 않아요. 이벤트나 다른 모드에서 만납니다.";
+  if (h.goddess) note = L3("여신은 일반 게임의 일반·정예 전투에는 나오지 않아요. 이벤트나 다른 모드에서 만납니다.", "Goddesses don't appear in normal or elite battles of a normal game. You meet them in events or other modes.", "女神は通常ゲームの一般・精鋭戦闘には出ません。イベントや他のモードで出会います。");
   else if (h.general == null && h.special == null && !h.boss && !h.escort) note = "일반·정예·보스전에는 나오지 않아요 (이벤트 등 특별한 경로로 등장).";
   let html = `<div class="head"><img class="mon-img" src="${h.icon}" alt=""><div><h2>${esc(h.name)}</h2><div class="badges">${b.join("")}</div></div></div>
-    <h3>등장 시점</h3><table class="stats appear">${t}</table>
+    <h3>등장 시점</h3><table class="stats appear">${tbl}</table>
     ${note ? `<p class="muted small">${note}</p>` : ""}
-    <p class="muted small">보스전은 ${BOSS_EVERY}일마다 있어요. 전투에 나오는 용사 등급의 상한이 보스전 횟수만큼 올라가고, 정예 전투와 전설 이상 난이도는 상한이 5씩 더 높아요 (게임 코드 기준).</p>
+    <p class="muted small">${L3(`보스전은 ${BOSS_EVERY}일마다 있어요. 전투에 나오는 용사 등급의 상한이 보스전 횟수만큼 올라가고, 정예 전투와 전설 이상 난이도는 상한이 5씩 더 높아요 (게임 코드 기준).`, `A boss battle comes every ${BOSS_EVERY} days. The highest hero grade in battles rises by the number of boss battles; elite battles and Legend+ difficulty raise it by 5 more each (from the game code).`, `ボス戦は${BOSS_EVERY}日ごとです。戦闘に出る勇士の等級の上限はボス戦の回数だけ上がり、精鋭戦闘と伝説以上の難易度ではさらに5ずつ高くなります（ゲームコード基準）。`)}</p>
     ${h.mental ? `<h3>정신력 <span class="muted small">포로일 때 고문으로 깎는 값</span></h3><p>${+h.mental.toFixed(1)}</p>` : ""}`;
   if (h.skills.length) {
     html += `<h3>스킬</h3>` + h.skills.map((s) => `<div class="skill"><b>${esc(s.name)}</b><div class="desc">${renderDesc(s.desc)}</div></div>`).join("");
@@ -575,7 +573,7 @@ function showTort(id, scroll, panel) {
     const ks = TORT.tools.map((x) => x.key).filter((k) => p.eff[k] === t);
     h += `<tr><th>${tierBadge(t)}</th><td>${ks.length ? ks.map(toolChip).join("") : '<span class="muted small">없음</span>'}</td></tr>`;
   });
-  h += `</table><p class="muted small">도구를 누르면 그 도구가 잘 듣는 포로 순으로 목록을 정렬해요. '기본'은 처음부터 쓸 수 있는 도구예요.</p>`;
+  h += `</table><p class="muted small">${L3("도구를 누르면 그 도구가 잘 듣는 포로 순으로 목록을 정렬해요. '기본'은 처음부터 쓸 수 있는 도구예요.", "Tap a tool to sort prisoners by how well it works. 'Basic' tools are available from the start.", "道具を押すと、その道具がよく効く順に並べ替えます。「基本」は最初から使える道具です。")}</p>`;
   if (HE[p.id]) h += `<h3>용사 정보</h3><div class="mat-list">${heroChip(p.id)}</div>`;
   if (p.fallen && MO[p.fallen]) h += `<h3>타락하면</h3><div class="mat-list">${monChip(p.fallen)}</div>`;
   const el = panel || $("#tort-detail");
@@ -605,7 +603,7 @@ function initTort(data) {
   for (const t of TORT.tools) TT[t.key] = t;
   $("#tort-search").addEventListener("input", (e) => { tort.q = e.target.value.trim(); renderTortList(); });
   typeChips($("#tort-kinds"), (t) => { tort.kind = t; renderTortList(); }, TORT_KINDS);
-  $("#tort-tool").innerHTML = `<option value="">선택 안 함</option>` + TORT.tools.map((t) => `<option value="${t.key}">${esc(t.name)}${t.basic ? " (기본)" : ""}</option>`).join("");
+  $("#tort-tool").innerHTML = `<option value="">선택 안 함</option>` + TORT.tools.map((t) => `<option value="${t.key}">${esc(t.name)}${t.basic ? L3(" (기본)", " (basic)", "（基本）") : ""}</option>`).join("");
   $("#tort-tool").addEventListener("change", (e) => setTortTool(e.target.value));
   $("#tort-grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) showTort(Number(c.dataset.pr), true); });
   $("#tort-detail").addEventListener("click", tortDetailClick);
@@ -734,7 +732,7 @@ function showMw(id, scroll, panel) {
   const m = MW[id];
   if (!m) return;
   mwv.sel = id;
-  const chal = m.challenge.map((c) => `<li>도전모드 「${esc(c.name)}」 ${esc(c.diff)} 보상: ${c.what === "마왕" ? "마왕 해금" : esc(c.what) + " 해금"}</li>`).join("");
+  const chal = m.challenge.map((c) => `<li>${L3(`도전모드 「${esc(c.name)}」 ${esc(c.diff)} 보상`, `Challenge 「${esc(c.name)}」 ${esc(tt(c.diff))} reward`, `チャレンジ「${esc(c.name)}」${esc(tt(c.diff))}報酬`)}: ${c.what === "마왕" ? tt("마왕 해금") : L3(esc(c.what) + " 해금", esc(tt(c.what)) + " unlock", esc(tt(c.what)) + "解禁")}</li>`).join("");
   let h = `<div class="head"><img class="mon-img" src="${m.icon}" alt=""><div><h2>${esc(m.name)}</h2>
       <div class="badges"><span class="badge">${esc(m.race)}</span><span class="badge warn">${esc(m.unlock)}</span></div></div></div>
     ${chal ? `<ul class="ev-terms-list">${chal}</ul>` : ""}
@@ -746,7 +744,7 @@ function showMw(id, scroll, panel) {
     `<tr><th>Lv ${t.lv}</th><td><b>${esc(t.name)}</b>${t.store ? ' <span class="badge">마계 상점 해금</span>' : ""}<div class="desc">${pwDesc(t.desc)}</div></td></tr>`).join("") + `</table>`;
   h += `<h3>초월 특성 <span class="muted small">단계마다 하나 선택</span></h3>` + m.beyond.map((tier, i) =>
     `<div class="mw-tier"><div class="mw-tier-n">${i + 1}단계</div>${tier.map((b) => `<div class="skill"><b>${esc(b.name)}</b>
-      <div class="desc">${pwDesc(b.desc)}</div><div class="muted small">레벨당 +${esc(b.per)} · 최대 ${b.max}레벨</div></div>`).join("")}</div>`).join("");
+      <div class="desc">${pwDesc(b.desc)}</div><div class="muted small">${L3(`레벨당 +${esc(b.per)} · 최대 ${b.max}레벨`, `+${esc(b.per)} per level · max level ${b.max}`, `レベルごとに+${esc(b.per)} · 最大${b.max}レベル`)}</div></div>`).join("")}</div>`).join("");
   h += shopFor("mw", id, "마계 상점 (해금·각성·환생 특성·권능 강화)");
   const relics = RELICS.filter((r) => r.mawang === m.name).sort(byGradeName);
   if (relics.length) h += `<h3>전용 유물 (${relics.length})</h3><div class="mat-list">${relics.map((r) => relicChip(r.key)).join("")}</div>`;
@@ -940,7 +938,7 @@ function showKw(key, scroll, panel) {
   const shown = kwShown(key);
   const hidden = kwMons(key).length - shown.length;
   let h = `<div class="head"><img class="mon-img" src="${kwIcon(key)}" alt=""><div><h2>${esc(w.name)}</h2>
-      <div class="badges">${w.cat ? `<span class="badge">${esc(w.cat)} 키워드</span>` : ""}<span class="badge">몬스터 ${shown.length}마리</span></div></div></div>
+      <div class="badges">${w.cat ? `<span class="badge">${L3(`${esc(w.cat)} 키워드`, `${esc(tt(w.cat))} keyword`, `${esc(tt(w.cat))}キーワード`)}</span>` : ""}<span class="badge">${L3(`몬스터 ${shown.length}마리`, `${shown.length} monsters`, `魔物${shown.length}体`)}</span></div></div></div>
     <div class="desc">${renderDesc(w.desc)}</div>`;
   if (w.steps.length) h += `<h3>단계별 효과 <span class="muted small">같은 키워드 몬스터를 이만큼 배치하면</span></h3>
     <ul class="kw-steps">${w.steps.map((s) => `<li><span class="n">${s.n}</span>${esc(s.text)}</li>`).join("")}</ul>`;
@@ -949,10 +947,10 @@ function showKw(key, scroll, panel) {
   for (const m of shown) (byGrade[m.grade] ||= []).push(m);
   const locked = new Set((SHOP_BY["kw:" + key] || []).map((k) => shopIt(k).link[1]));
   const nLocked = shown.filter((m) => locked.has(m.id)).length;
-  h += `<h3>이 키워드를 가진 몬스터 (${shown.length})</h3>` + Object.keys(byGrade).sort((a, b) => a - b).map((g) =>
+  h += `<h3>${L3("이 키워드를 가진 몬스터", "Monsters with this keyword", "このキーワードを持つ魔物")} (${shown.length})</h3>` + Object.keys(byGrade).sort((a, b) => a - b).map((g) =>
     `<div class="kw-grade"><span class="quick-title">${g}등급</span><div class="mat-list">${byGrade[g].map((m) => (locked.has(m.id) ? monChip(m.id).replace('class="chipf mchip"', 'class="chipf mchip kw-locked"').replace('</span>', ' 🔒</span>') : monChip(m.id))).join("")}</div></div>`).join("");
-  if (nLocked) h += `<p class="muted small">🔒 ${nLocked}마리는 마계 상점 고대 사전 팩에서 이 키워드를 해금해야 생겨요. 몬스터를 눌러 확인하세요.</p>`;
-  if (hidden) h += `<p class="muted small">도감 비표시 몬스터 ${hidden}마리는 뺐어요.</p>`;
+  if (nLocked) h += `<p class="muted small">${L3(`🔒 ${nLocked}마리는 마계 상점 고대 사전 팩에서 이 키워드를 해금해야 생겨요. 몬스터를 눌러 확인하세요.`, `🔒 ${nLocked} monsters only get this keyword after unlocking it in the Ancient Dictionary pack of the Abyss Shop. Tap a monster to check.`, `🔒 ${nLocked}体は魔界ショップの古代辞書パックでこのキーワードを解禁すると付きます。魔物を押して確認してください。`)}</p>`;
+  if (hidden) h += `<p class="muted small">${L3(`도감 비표시 몬스터 ${hidden}마리는 뺐어요.`, `${hidden} hidden monsters are left out.`, `図鑑非表示の魔物${hidden}体は除いています。`)}</p>`;
 
   h += `<p><button type="button" data-kw-filter="${key}">몬스터 도감에서 이 키워드만 보기</button></p>`;
   const gems = EQUIPS.filter((x) => x.kw === key);
@@ -1005,7 +1003,7 @@ function bookMatches(b, q) {
   return matches(b, q) || plainDesc(b.desc).replace(/\s+/g, "").toLowerCase().includes(q.replace(/\s+/g, "").toLowerCase());
 }
 const plainDesc = (t) => t.replace(/[〔〕]/g, "");
-const gradeText = (b) => (b.grades.length > 1 ? `${b.grades[0]}~${b.grades[b.grades.length - 1]}등급` : `${b.grades[0]}등급`);
+const gradeText = (b) => (b.grades.length > 1 ? tt(`${b.grades[0]}~${b.grades[b.grades.length - 1]}등급`) : tt(`${b.grades[0]}등급`));
 function renderBookList() {
   const order = { 시리즈: 0, "한 권": 1, 소환서: 2, "효과 책": 3 };
   const list = BOOKS.filter((b) => (bkv.kind === "전체" || b.kind === bkv.kind) && bookMatches(b, bkv.q) && unlockPass("bk", b, bkv.unlock))
@@ -1013,7 +1011,7 @@ function renderBookList() {
   $("#bk-count").textContent = `${list.length}권`;
   $("#bk-grid").innerHTML = list.map((b) => `<div class="card${b.key === bkv.sel ? " active" : ""}" data-book-card="${b.key}" title="${esc(b.name)}">
       <span class="gr">${lockMark("bk", b)}${gradeText(b)}</span><img src="${b.icon}" alt="" loading="lazy"><div class="nm">${esc(b.name)}</div>
-      <div class="kws">${esc(b.kind)}${b.lock ? " · 해금" : ""}</div></div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
+      <div class="kws">${esc(b.kind)}${b.lock ? " · " + tt("해금") : ""}</div></div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
 }
 function showBook(key, scroll, panel) {
   const b = BK[key];
@@ -1023,12 +1021,12 @@ function showBook(key, scroll, panel) {
   if (b.lock) badges.push(`<span class="badge warn">${b.store ? "마계 상점 해금" : "이벤트 전용"}</span>`);
   let h = `<div class="head"><img src="${b.icon}" alt=""><div><h2>${esc(b.name)}</h2><div class="badges">${badges.join("")}</div></div></div>
     <div class="desc">${renderDesc(b.desc)}</div>`;
-  if (b.grades.length > 1 && b.desc.includes(" / ")) h += `<p class="muted small">수치는 왼쪽부터 ${b.grades.map((g) => g + "등급").join(" · ")} 책일 때예요.</p>`;
+  if (b.grades.length > 1 && b.desc.includes(" / ")) h += `<p class="muted small">${L3(`수치는 왼쪽부터 ${b.grades.map((g) => g + "등급").join(" · ")} 책일 때예요.`, `Values from left: grade ${b.grades.join(" · ")} book.`, `数値は左から${b.grades.map((g) => g + "等級").join(" · ")}の本のときです。`)}</p>`;
   if (b.mon && MO[b.mon]) h += `<h3>읽으면 얻는 몬스터</h3><div class="mat-list">${monChip(b.mon)}</div>`;
   if (b.buff && BF[b.buff]) h += `<h3>관련 효과</h3><div class="mat-list">${buffChip(b.buff)}</div>`;
   if (b.kind === "시리즈") {
     const vols = BOOKS.filter((x) => x.kind === "시리즈" && x.series === b.series).sort((x, y) => x.vol - y.vol);
-    h += `<h3>시리즈 (${vols.length}권) <span class="muted small">앞 권을 읽어야 다음 권이 나와요</span></h3>
+    h += `<h3>${L3(`시리즈 (${vols.length}권)`, `Series (${vols.length} vols.)`, `シリーズ（${vols.length}巻）`)} <span class="muted small">앞 권을 읽어야 다음 권이 나와요</span></h3>
       <div class="mat-list">${vols.map((x) => (x.key === key ? bookChip(x.key).replace('class="chipf"', 'class="chipf on"') : bookChip(x.key))).join('<span class="op">›</span>')}</div>`;
   }
   h += unlockHtml("bk", b);
@@ -1089,9 +1087,9 @@ function showEquip(id, scroll, panel) {
   const rows = [["생명력", x.hp], ["공격력", x.atk], ["방어력", x.def]].filter(([, v]) => v);
   let h = `<div class="head"><img class="${x.kind === "일반 장비" ? "" : "mon-img"}" src="${eqIcon(x)}" alt=""><div><h2>${esc(x.name)}</h2><div class="badges">${badges.join("")}</div></div></div>`;
   if (rows.length) h += `<h3>능력치 <span class="muted small">장착한 몬스터에게 더해짐</span></h3><table class="stats">${rows.map(([n, v]) => `<tr><th>${n}</th><td>+${+v.toFixed(2)}</td></tr>`).join("")}</table>`;
-  if (x.kind === "보옥") h += `<h3>얻는 방법</h3><p>암상인(암시장)의 <b class="ref">의식</b>에서 ${x.mon && MO[x.mon] ? esc(MO[x.mon].name) : "이 몬스터"}를 골라 보옥으로 바꾸면 얻어요.</p>`;
+  if (x.kind === "보옥") { const mn = x.mon && MO[x.mon] ? esc(MO[x.mon].name) : L3("이 몬스터", "this monster", "この魔物"); h += `<h3>얻는 방법</h3><p>${L3(`암상인(암시장)의 <b class="ref">의식</b>에서 ${mn}를 골라 보옥으로 바꾸면 얻어요.`, `Pick ${mn} at the Dark Dealer's <b class="ref">Ritual</b> and turn it into a Gem.`, `闇商人の<b class="ref">儀式</b>で${mn}を選んで宝玉に変えると手に入ります。`)}</p>`; }
   if (x.skill) h += `<h3>${x.kind === "보옥" ? "고유 특성" : "장비 스킬"}</h3><div class="skill"><b>${esc(x.skill.name)}</b><div class="desc">${renderDesc(x.skill.desc)}</div>
-    ${x.skill.dmg ? `<div class="muted small">피해 수치: 기본 ${+x.skill.dmg[0].toFixed(2)} · 공격력 계수 ×${+x.skill.dmg[1].toFixed(2)}</div>` : ""}</div>`;
+    ${x.skill.dmg ? `<div class="muted small">${L3("피해 수치: 기본", "Damage value: base", "ダメージ数値：基本")} ${+x.skill.dmg[0].toFixed(2)} · ${L3("공격력 계수", "ATK", "攻撃力係数")} ×${+x.skill.dmg[1].toFixed(2)}</div>` : ""}</div>`;
   if (x.mon && MO[x.mon]) h += `<h3>원래 몬스터</h3><div class="mat-list">${monChip(x.mon)}</div>`;
   if (x.kw && KW[x.kw]) h += `<h3>붙는 키워드</h3><div class="mat-list kw-list">${kwBtn(x.kw)}</div>`;
   h += unlockHtml("eq", x);
@@ -1160,8 +1158,8 @@ function renderShopList() {
   if (p) {
     const kinds = {};
     for (const k of p.items) kinds[shopIt(k).kind] = (kinds[shopIt(k).kind] || 0) + 1;
-    head = `<div class="pack-sum"><b>${esc(p.name)}</b> · 마석 ${p.cost}개 · ${p.items.length}장${p.need ? ` · 열리는 조건 ${p.need}` : " · 처음부터 열림"}
-      <div class="muted small">${Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${esc(k)} ${n}`).join(" · ")}</div></div>`;
+    head = `<div class="pack-sum"><b>${esc(p.name)}</b> · ${L3(`마석 ${p.cost}개 · ${p.items.length}장`, `${p.cost} Devil Stones · ${p.items.length} cards`, `魔石${p.cost}個 · ${p.items.length}枚`)}${p.need ? " · " + L3(`열리는 조건 ${p.need}`, `opens at ${p.need}`, `解放条件 ${p.need}`) : " · " + tt("처음부터 열림")}
+      <div class="muted small">${Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${esc(tt(k))} ${n}`).join(" · ")}</div></div>`;
   }
   // 종류별로 묶어서
   const groups = {};
@@ -1177,7 +1175,7 @@ function showShop(k, scroll, panel) {
   shv.sel = k;
   const p = PK[it.pack];
   let h = `<div class="head">${p.img ? `<img class="pack-img" src="${p.img}" alt="">` : ""}<div><h2>${esc(it.name)}</h2>
-      <div class="badges"><span class="badge">${esc(it.kind)}</span><span class="badge warn">${esc(p.name)} · 마석 ${p.cost}</span></div></div></div>`;
+      <div class="badges"><span class="badge">${esc(it.kind)}</span><span class="badge warn">${esc(p.name)} · ${tt("마석 " + p.cost)}</span></div></div></div>`;
   if (it.desc) h += `<div class="desc">${renderDesc(it.desc)}</div>`;
   if (it.note) h += `<p class="small">${esc(it.note)}</p>`;
   if (it.link) h += `<h3>도감에서 보기</h3><div class="mat-list">${linkChip(it.link)}</div>`;
@@ -1185,8 +1183,8 @@ function showShop(k, scroll, panel) {
   if (it.pre) h += `<h3>먼저 해금해야 하는 것</h3><div class="mat-list">${shopChip(it.pre)}</div>`;
   const next = Object.keys(SHOP.items).filter((x) => shopIt(x).pre === k);
   if (next.length) h += `<h3>이걸 해금하면 열리는 것</h3><div class="mat-list">${next.map(shopChip).join("")}</div>`;
-  h += `<h3>들어 있는 팩</h3><p><button type="button" data-shop-pack="${p.key}">${esc(p.name)} 전체 보기</button>
-    <span class="muted small">마석 ${p.cost}개로 팩을 열 때마다 이 팩에 남은 것 중 하나가 해금돼요.</span></p>`;
+  h += `<h3>들어 있는 팩</h3><p><button type="button" data-shop-pack="${p.key}">${L3(`${esc(p.name)} 전체 보기`, `Show all of ${esc(p.name)}`, `${esc(p.name)}をすべて見る`)}</button>
+    <span class="muted small">${L3(`마석 ${p.cost}개로 팩을 열 때마다 이 팩에 남은 것 중 하나가 해금돼요.`, `Each time you open this pack for ${p.cost} Devil Stones, one of its remaining items is unlocked.`, `魔石${p.cost}個でパックを開けるたびに、このパックに残っているものから1つが解禁されます。`)}</span></p>`;
   const el = panel || $("#shop-detail");
   el.innerHTML = h;
   document.querySelectorAll("#shop-list .ev-row").forEach((r) => r.classList.toggle("active", r.dataset.shopRow === k));
@@ -1243,15 +1241,33 @@ function prevChapter(e) {
 const ulMemo = {};
 /* 다른 유물이 자라서 바뀌는 유물: 게임 표에 없고 코드(pageDefence.OnKillUnit/SetNight, GC 상수)에서 처리돼서 직접 적어 둔다 */
 const RELIC_GROW = {
-  eAsceticToken1: () => `${evChip("eAncientMonk")}에서 ${relicChip("eAsceticMark")}을 받은 뒤, <b>마왕이 직접</b> 용사를 처치(막타)할 때마다 1씩 쌓여요. <b>100명</b>을 채우면 첫번째 증표를 얻어요. 낙인은 그대로 남아요.`,
-  eAsceticToken2: () => `${relicChip("eAsceticToken1")}을 얻은 뒤, 마왕이 용사를 <b>250명 더</b> 처치하면 얻어요.`,
-  eAsceticToken3: () => `${relicChip("eAsceticToken2")}을 얻은 뒤, 마왕이 용사를 <b>500명 더</b> 처치하면 얻어요.`,
-  eAsceticToken4: () => `${relicChip("eAsceticToken3")}을 얻은 뒤, 마왕이 용사를 <b>1000명 더</b> 처치하면 얻어요. (낙인부터 모두 합쳐 1850명)`,
-  eUpgradeGene: () => `${evChip("eGeneResearch")}에서 ${relicChip("eIncompleteGene")}와 ${equipChip(56)}를 받아요. 분석기를 낀 몬스터나 마왕이 용사를 <b>1000명</b> 처치(막타)하면 개량된 유전자로 바뀌어요.`,
-  eCompleteGene: () => `${relicChip("eUpgradeGene")}가 된 뒤, 분석기를 낀 몬스터나 마왕이 용사를 <b>3000명 더</b> 처치하면 완성된 유전자로 바뀌어요. 그러면 ${evChip("eGeneResearch2")}이 열려 지배자·수호자의 유전자 중 하나를 골라요.`,
-  eElderDragon: () => `${evChip("eMysteryEgg")}에서 알을 가져가 ${relicChip("eDragonEgg")}을 얻은 날부터 <b>100일</b>이 지나면, 그날 아침 둥지를 지키는 드래곤으로 부화해요.`,
-  eBrokenEgg: () => `${relicChip("eDragonEgg")}을 가진 채로 <b>한 번의 전투에서 마왕이 101번 이상 맞으면</b>, 전투가 끝날 때 알이 깨져서 이 유물로 바뀌어요. (타락한 고대의 알은 깨지지 않아요)`,
-  eFallenDragon: () => `${evChip("eMysteryEgg")}에서 ${relicChip("eDragonEgg")}을 얻고, 부화하기 전(100일이 지나기 전)에 ${evChip("eFallenBlood")}에서 「알」을 골라 ${relicChip("eFallenDragonEgg")}로 바꿔요. 그 뒤 밤마다 얻는 <b>영혼이 모두 합쳐 10000</b>이 되면 타락한 드래곤으로 부화해요. (날짜가 아니라 영혼 양으로 정해져요)`,
+  eAsceticToken1: () => L3(`${evChip("eAncientMonk")}에서 ${relicChip("eAsceticMark")}을 받은 뒤, <b>마왕이 직접</b> 용사를 처치(막타)할 때마다 1씩 쌓여요. <b>100명</b>을 채우면 첫번째 증표를 얻어요. 낙인은 그대로 남아요.`,
+    `After getting ${relicChip("eAsceticMark")} from ${evChip("eAncientMonk")}, the count goes up by 1 each time <b>the Dark Lord itself</b> lands the killing blow on a hero. At <b>100</b> you get the first token. The mark stays.`,
+    `${evChip("eAncientMonk")}で${relicChip("eAsceticMark")}を受けた後、<b>魔王自身</b>が勇士にとどめを刺すたびに1ずつたまります。<b>100人</b>で最初の証を得ます。烙印はそのまま残ります。`),
+  eAsceticToken2: () => L3(`${relicChip("eAsceticToken1")}을 얻은 뒤, 마왕이 용사를 <b>250명 더</b> 처치하면 얻어요.`,
+    `After ${relicChip("eAsceticToken1")}, the Dark Lord must kill <b>250 more</b> heroes.`,
+    `${relicChip("eAsceticToken1")}を得た後、魔王が勇士を<b>さらに250人</b>倒すと得られます。`),
+  eAsceticToken3: () => L3(`${relicChip("eAsceticToken2")}을 얻은 뒤, 마왕이 용사를 <b>500명 더</b> 처치하면 얻어요.`,
+    `After ${relicChip("eAsceticToken2")}, the Dark Lord must kill <b>500 more</b> heroes.`,
+    `${relicChip("eAsceticToken2")}を得た後、魔王が勇士を<b>さらに500人</b>倒すと得られます。`),
+  eAsceticToken4: () => L3(`${relicChip("eAsceticToken3")}을 얻은 뒤, 마왕이 용사를 <b>1000명 더</b> 처치하면 얻어요. (낙인부터 모두 합쳐 1850명)`,
+    `After ${relicChip("eAsceticToken3")}, the Dark Lord must kill <b>1000 more</b> heroes (1850 in total from the mark).`,
+    `${relicChip("eAsceticToken3")}を得た後、魔王が勇士を<b>さらに1000人</b>倒すと得られます（烙印から合計1850人）。`),
+  eUpgradeGene: () => L3(`${evChip("eGeneResearch")}에서 ${relicChip("eIncompleteGene")}와 ${equipChip(56)}를 받아요. 분석기를 낀 몬스터나 마왕이 용사를 <b>1000명</b> 처치(막타)하면 개량된 유전자로 바뀌어요.`,
+    `${evChip("eGeneResearch")} gives ${relicChip("eIncompleteGene")} and ${equipChip(56)}. When a monster or the Dark Lord wearing the analyzer lands the killing blow on <b>1000</b> heroes, it becomes the improved DNA.`,
+    `${evChip("eGeneResearch")}で${relicChip("eIncompleteGene")}と${equipChip(56)}をもらいます。分析器を付けた魔物か魔王が勇士を<b>1000人</b>倒す（とどめ）と、改良された遺伝子に変わります。`),
+  eCompleteGene: () => L3(`${relicChip("eUpgradeGene")}가 된 뒤, 분석기를 낀 몬스터나 마왕이 용사를 <b>3000명 더</b> 처치하면 완성된 유전자로 바뀌어요. 그러면 ${evChip("eGeneResearch2")}이 열려 지배자·수호자의 유전자 중 하나를 골라요.`,
+    `After it becomes ${relicChip("eUpgradeGene")}, a unit wearing the analyzer must kill <b>3000 more</b> heroes to complete it. Then ${evChip("eGeneResearch2")} opens and you pick the Ruler's or the Guardian's DNA.`,
+    `${relicChip("eUpgradeGene")}になった後、分析器を付けた魔物か魔王が勇士を<b>さらに3000人</b>倒すと完成した遺伝子に変わります。すると${evChip("eGeneResearch2")}が開き、支配者か守護者の遺伝子を選びます。`),
+  eElderDragon: () => L3(`${evChip("eMysteryEgg")}에서 알을 가져가 ${relicChip("eDragonEgg")}을 얻은 날부터 <b>100일</b>이 지나면, 그날 아침 둥지를 지키는 드래곤으로 부화해요.`,
+    `Take the egg in ${evChip("eMysteryEgg")} to get ${relicChip("eDragonEgg")}. <b>100 days</b> later it hatches into this dragon that morning.`,
+    `${evChip("eMysteryEgg")}で卵を持ち帰り${relicChip("eDragonEgg")}を得た日から<b>100日</b>たつと、その朝に孵化します。`),
+  eBrokenEgg: () => L3(`${relicChip("eDragonEgg")}을 가진 채로 <b>한 번의 전투에서 마왕이 101번 이상 맞으면</b>, 전투가 끝날 때 알이 깨져서 이 유물로 바뀌어요. (타락한 고대의 알은 깨지지 않아요)`,
+    `If <b>the Dark Lord is hit 101+ times in one battle</b> while you hold ${relicChip("eDragonEgg")}, the egg breaks into this relic when the battle ends. (The corrupted egg never breaks.)`,
+    `${relicChip("eDragonEgg")}を持ったまま<b>1回の戦闘で魔王が101回以上攻撃を受けると</b>、戦闘終了時に卵が割れてこの遺物になります。（堕落した卵は割れません）`),
+  eFallenDragon: () => L3(`${evChip("eMysteryEgg")}에서 ${relicChip("eDragonEgg")}을 얻고, 부화하기 전(100일이 지나기 전)에 ${evChip("eFallenBlood")}에서 「알」을 골라 ${relicChip("eFallenDragonEgg")}로 바꿔요. 그 뒤 밤마다 얻는 <b>영혼이 모두 합쳐 10000</b>이 되면 타락한 드래곤으로 부화해요. (날짜가 아니라 영혼 양으로 정해져요)`,
+    `Get ${relicChip("eDragonEgg")} from ${evChip("eMysteryEgg")}, then before it hatches (within 100 days) pick the egg in ${evChip("eFallenBlood")} to turn it into ${relicChip("eFallenDragonEgg")}. It hatches when the <b>Soul you harvest each night adds up to 10000</b> (soul amount, not days).`,
+    `${evChip("eMysteryEgg")}で${relicChip("eDragonEgg")}を得て、孵化する前（100日以内）に${evChip("eFallenBlood")}で卵を選び${relicChip("eFallenDragonEgg")}に変えます。その後、毎晩得る<b>霊の合計が10000</b>になると孵化します（日数ではなく霊の量で決まります）。`),
 };
 function unlockOf(kind, x) {
   const id = ulId(kind, x);
@@ -1273,12 +1289,12 @@ function unlockOf(kind, x) {
     u.lock = x.lock;
     // 자라서 바뀌는 유물은 이벤트가 이름만 언급(필요·잃음)할 뿐 주지 않는다
     u.event = !RELIC_GROW[x.key] && !!REFS["relic:" + x.key];
-    if (x.mawang) u.other.push(`${x.mawang} 전용 유물`);
+    if (x.mawang) u.other.push(L3(`${x.mawang} 전용 유물`, `Exclusive relic of ${x.mawang}`, `${x.mawang}の専用遺物`));
     if (RELIC_GROW[x.key]) u.other.push(RELIC_GROW[x.key]());
   } else if (kind === "eq") {
     u.lock = x.lock || !!x.chal;
     u.event = !!REFS["equip:" + x.id];
-    for (const c of x.chal || []) u.other.push(`도전모드 「${c.name}」 ${c.diff} 보상`);
+    for (const c of x.chal || []) u.other.push(L3(`도전모드 「${c.name}」 ${c.diff} 보상`, `Challenge 「${c.name}」 ${tt(c.diff)} reward`, `チャレンジ「${c.name}」${tt(c.diff)}報酬`));
     if (x.kind === "보옥") u.other.push("암상인의 의식에서 몬스터를 보옥으로 바꿔서");
   } else if (kind === "bk") {
     u.lock = x.lock;
@@ -1286,10 +1302,10 @@ function unlockOf(kind, x) {
   } else if (kind === "ev") {
     const prev = prevChapter(x);
     u.lock = items.length > 0 || !!prev;
-    if (prev) u.other.push(`앞 장 ${evChip(prev.key)}을(를) 마치면 열려요`);
+    if (prev) u.other.push(L3(`앞 장 ${evChip(prev.key)}을(를) 마치면 열려요`, `Opens after finishing the previous chapter ${evChip(prev.key)}`, `前の章${evChip(prev.key)}を終えると開きます`));
   } else if (kind === "mw") {
     u.lock = !x.unlock.startsWith("처음부터");
-    for (const c of x.challenge.filter((c) => c.what === "마왕")) u.other.push(`도전모드 「${esc(c.name)}」 ${esc(c.diff)} 보상`);
+    for (const c of x.challenge.filter((c) => c.what === "마왕")) u.other.push(L3(`도전모드 「${esc(c.name)}」 ${esc(c.diff)} 보상`, `Challenge 「${esc(c.name)}」 ${esc(tt(c.diff))} reward`, `チャレンジ「${esc(c.name)}」${esc(tt(c.diff))}報酬`));
     if (x.unlock.startsWith("스토리")) u.other.push("스토리 진행으로 해금");
   }
   if (u.lock && !u.packs.length && !u.event && !u.other.length) u.other.push("게임 데이터에서 해금 경로를 찾지 못했어요");
@@ -1433,7 +1449,7 @@ function renderBook() {
     total += hits.length;
     if (!hits.length) return "";
     const grid = c.kind === "ev" || c.kind === "shop" ? "ev-list" : c.kind === "dex" ? "grid" : "grid mon-grid";
-    const more = hits.length > BOOK_CAP ? `<button type="button" class="book-more" data-go="${c.kind}" data-q="${esc(q)}">${c.name}에서 ${hits.length}개 모두 보기 ›</button>` : "";
+    const more = hits.length > BOOK_CAP ? `<button type="button" class="book-more" data-go="${c.kind}" data-q="${esc(q)}">${L3(`${c.name}에서 ${hits.length}개 모두 보기 ›`, `See all ${hits.length} in ${tt(c.name)} ›`, `${tt(c.name)}で${hits.length}件すべて見る ›`)}</button>` : "";
     return `<div class="book-group"><h3>${c.name} <span class="muted small">${hits.length}</span></h3>
       <div class="${grid}">${hits.slice(0, BOOK_CAP).map((x) => bookCard(c.kind, x)).join("")}</div>${more}</div>`;
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -1703,7 +1719,7 @@ function renderMapInfo() {
 function canPlace(key, cellK, ignoreCell) {
   const f = F[key];
   if (f.unique) {
-    for (const [k, v] of Object.entries(itemsOf(sim.slot))) if (v === key && k !== cellK && k !== ignoreCell) return `${f.name}은(는) 고유 시설이라 하나만 놓을 수 있어요.`;
+    for (const [k, v] of Object.entries(itemsOf(sim.slot))) if (v === key && k !== cellK && k !== ignoreCell) return L3(`${f.name}은(는) 고유 시설이라 하나만 놓을 수 있어요.`, `${f.name} is unique, so you can place only one.`, `${f.name}は固有施設なので1つしか置けません。`);
   }
   return null;
 }
@@ -1749,7 +1765,7 @@ function goalCellHtml(gk, curKey, cellK) {
     ? `<p class="cell-now">현재 이 칸: ${chip(curKey)}${inTree(gk, curKey) ? ' <span class="good">→ 목표 시설의 재료로 쓸 수 있어요</span>' : ""}</p>` : "";
   const head = `<div class="head" style="display:flex;gap:10px;align-items:center"><img src="${f.icon}" alt="" style="width:56px;height:56px"><div><strong>${esc(f.name)}</strong>${badges(f)}</div></div>`;
   if (curKey === gk) return head + '<p class="good-msg">이 칸은 이미 목표 시설이 놓여 있어요.</p>';
-  if (movable) return head + cur + `<p class="good-msg">${movable}에 이미 있어요. 만들 필요 없이 옮기기만 하면 돼요.</p>`;
+  if (movable) return head + cur + `<p class="good-msg">${L3(`${movable}에 이미 있어요. 만들 필요 없이 옮기기만 하면 돼요.`, `Already in ${tt(movable).toLowerCase()}. No need to build it; just move it.`, `${tt(movable)}にすでにあります。作らずに移すだけでOKです。`)}</p>`;
   return head + cur + targetSections(gk, cellK)
     + `<details class="cell-desc"><summary>시설 설명</summary><div class="desc">${renderDesc(f.desc)}</div></details>`;
 }
@@ -1950,7 +1966,7 @@ function renderMaterials() {
   } else if (!leafH && !craftH) h = '<p class="good-msg">더 모으거나 만들 시설이 없어요.</p>' + usedH;
   else h = (leafH || '<p class="good-msg">더 모아야 할 기본 시설은 없어요. 아래 순서대로 개조만 하면 돼요.</p>') + craftH + usedH;
   const owned = ["현재 던전", Object.keys(invItems("cur")).length && "보관함"].filter(Boolean).join("·");
-  const intro = placedN ? `<p class="hint">목표 던전(보관함 포함)을 완성하려면 더 필요한 재료예요. ${owned}에 이미 있는 건 뺐어요.</p>` : "";
+  const intro = placedN ? `<p class="hint">${L3(`목표 던전(보관함 포함)을 완성하려면 더 필요한 재료예요. ${owned}에 이미 있는 건 뺐어요.`, `Materials still needed to finish the goal dungeon (incl. storage). Things already in ${owned.split("·").map((x) => tt(x).toLowerCase()).join(" / ")} are left out.`, `目標ダンジョン（保管箱含む）の完成にさらに必要な素材です。${owned.split("·").map(tt).join("・")}にすでにあるものは除いています。`)}</p>` : "";
   $("#materials").innerHTML = intro + h;
 }
 
@@ -1959,7 +1975,7 @@ function renderPalette() {
   const fav = sim.palType === "★";
   const list = FAC.filter((f) => (f.showDic || isFav(f.key)) && (fav ? isFav(f.key) : sim.palType === "전체" || f.type === sim.palType) && matches(f, sim.palQ))
     .sort((a, b) => isFav(b.key) - isFav(a.key) || byGradeName(a, b));
-  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${f.type} ${f.grade}등급)"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("")
+  $("#pal-list").innerHTML = list.map((f) => `<div class="pal-item${sim.selKey === f.key ? " sel" : ""}${isFav(f.key) ? " fav" : ""}" draggable="true" data-key="${f.key}" title="${esc(f.name)} (${tt(f.type)} ${tt(f.grade + "등급")})"><img src="${f.icon}" alt="" loading="lazy">${esc(f.name)}</div>`).join("")
     || `<p class="muted">${fav ? "즐겨찾기한 시설이 없습니다. 도감에서 ☆를 눌러 추가하세요." : "없음"}</p>`;
   const s = sim.selKey && F[sim.selKey];
   $("#pal-selected").innerHTML = s ? `<img src="${s.icon}" alt=""><span>놓을 시설: <strong>${esc(s.name)}</strong></span><button type="button" id="pal-clear">선택 해제</button>`

@@ -39,6 +39,8 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
          "Jpn": {"perlv": "（レベルごとに+%s）", "mana": "マナ", "vol": " %d巻", "atk": "%s(+攻撃力×%s)", "cost": " コスト減少",
                  "skin": " コスチューム", "step": "（%s段階）", "equip": "装備 %d"}}.get(COL, {})
     w = lambda k, ko_: W.get(k, ko_)
+    from i18n_build import make_K  # 빌드가 만드는 문장의 영어·일본어판
+    K = make_K(COL)
     ko = lambda sheet: {x["ID"]: tr(x) for x in S[sheet]}
     unit_ko, skill_ko, skdsc_ko = ko("UNIT"), ko("SKILL"), ko("SKLDSC")
     buff_ko = {x["ID"][1:].upper(): tr(x) for x in S["BUFF"]}
@@ -497,44 +499,44 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
         st = node[k]["StartEvent"]
         p = parent.get(k)
         if k == st or not p:
-            return "이벤트 %s %s" % (L("event", st), "진행" if done else "미진행")
-        s = "%s에서 「%s」 %s" % (L("event", st), p[1].rstrip("."), "선택" if done else "선택 안 함")
+            return K("이벤트 %s %s") % (L("event", st), K("진행") if done else K("미진행"))
+        s = K("%s에서 「%s」 %s") % (L("event", st), p[1].rstrip("."), K("선택") if done else K("선택 안 함"))
         suf = next((v for suf, v in OUTCOME_KO.items() if k.endswith(suf)), None)
-        return s + (" (%s)" % suf if suf else "")
+        return s + (" (%s)" % K(suf) if suf else "")
 
     TERMS = {
-        "eNeedRoomCount": lambda a: "시설 %s개 이상" % a[0],
-        "eNeedNoneUpgradeRoom": lambda a: "개조하지 않은 시설 %s개 이상" % a[0],
-        "eNeedMonsterCount": lambda a: "몬스터 %s마리 이상" % a[0],
-        "eNeedGold": lambda a: "골드 %s 이상" % a[0],
-        "eNeedGoldBuyRelic": lambda a: "골드 %s 이상" % a[0],
-        "eNeedGoldSlimeTicket": lambda a: "골드 %s 이상" % a[0],
-        "eNeedGoldPrisonerBuy5": lambda a: "골드 %s 이상" % a[0],
-        "eNeedGoldPrisonerBuy10": lambda a: "골드 %s 이상" % a[0],
-        "eNeedSoul": lambda a: "영혼 %s 이상" % a[0],
-        "eNeedSoulBuyDream": lambda a: "영혼 %s 이상" % a[0],
-        "eNeedPrison": lambda a: "감옥 보유",
-        "eNeedAlter": lambda a: "제단 보유",
-        "eNeedRelicCount": lambda a: "유물 %s개 이상" % a[0],
-        "eNeedRelic": lambda a: "유물 %s 보유" % relic(a[0]),
-        "eUnNeedRelic": lambda a: "유물 %s 없음" % relic(a[0]),
+        "eNeedRoomCount": lambda a: K("시설 %s개 이상") % a[0],
+        "eNeedNoneUpgradeRoom": lambda a: K("개조하지 않은 시설 %s개 이상") % a[0],
+        "eNeedMonsterCount": lambda a: K("몬스터 %s마리 이상") % a[0],
+        "eNeedGold": lambda a: K("골드 %s 이상") % a[0],
+        "eNeedGoldBuyRelic": lambda a: K("골드 %s 이상") % a[0],
+        "eNeedGoldSlimeTicket": lambda a: K("골드 %s 이상") % a[0],
+        "eNeedGoldPrisonerBuy5": lambda a: K("골드 %s 이상") % a[0],
+        "eNeedGoldPrisonerBuy10": lambda a: K("골드 %s 이상") % a[0],
+        "eNeedSoul": lambda a: K("영혼 %s 이상") % a[0],
+        "eNeedSoulBuyDream": lambda a: K("영혼 %s 이상") % a[0],
+        "eNeedPrison": lambda a: K("감옥 보유"),
+        "eNeedAlter": lambda a: K("제단 보유"),
+        "eNeedRelicCount": lambda a: K("유물 %s개 이상") % a[0],
+        "eNeedRelic": lambda a: K("유물 %s 보유") % relic(a[0]),
+        "eUnNeedRelic": lambda a: K("유물 %s 없음") % relic(a[0]),
         "eNeedEvent": lambda a: event_ref(a[0]),
         "eUnNeedEvent": lambda a: event_ref(a[0], False),
-        "eNeedRoom": lambda a: "시설 %s 보유" % room(a[0]),
-        "eNeedRoomType": lambda a: "%s 시설 보유" % {"eFight": "전투", "eTrap": "함정", "eFunction": "기능", "eShrine": "성소"}.get(a[0], a[0]),
-        "eNeedMonster": lambda a: "몬스터 %s 보유" % mon(a[0]),
-        "eNeedPrisoner": lambda a: "포로 %s 보유" % prisoner(a[0]),
-        "eNeedPrisonerCount": lambda a: "포로 %s명 이상" % a[0],
-        "eNeedFallenHeroCount": lambda a: "타락용사 %s명 이상" % a[0],
-        "eNeedDifficult": lambda a: "난이도 %s 이상" % a[0],
-        "eNeedDays": lambda a: "%s일 이상 생존" % a[0],
-        "eAfterDay_Get_eHeartofHell": lambda a: "유물 %s 획득 후 %s일 경과" % (relic("eHeartofHell"), a[0]),
-        "eAbleGetBook": lambda a: "얻을 수 있는 책이 남아 있음",
-        "eAbleReadBook": lambda a: "읽을 수 있는 책이 있음",
-        "eGoddessRemainMental": lambda a: "정신력 1 이상인 여신 포로",
-        "eGoddessZeroMentalCount": lambda a: "정신력 0인 여신 포로",
-        "eMinimunLockAngerStatue": lambda a: "봉인된 분노 석상 조건 충족",
-        "ePossibleSingTheWar": lambda a: "전쟁 군주의 영혼 사용 가능",
+        "eNeedRoom": lambda a: K("시설 %s 보유") % room(a[0]),
+        "eNeedRoomType": lambda a: K("%s 시설 보유") % {"eFight": K("전투"), "eTrap": K("함정"), "eFunction": K("기능"), "eShrine": K("성소")}.get(a[0], a[0]),
+        "eNeedMonster": lambda a: K("몬스터 %s 보유") % mon(a[0]),
+        "eNeedPrisoner": lambda a: K("포로 %s 보유") % prisoner(a[0]),
+        "eNeedPrisonerCount": lambda a: K("포로 %s명 이상") % a[0],
+        "eNeedFallenHeroCount": lambda a: K("타락용사 %s명 이상") % a[0],
+        "eNeedDifficult": lambda a: K("난이도 %s 이상") % a[0],
+        "eNeedDays": lambda a: K("%s일 이상 생존") % a[0],
+        "eAfterDay_Get_eHeartofHell": lambda a: K("유물 %s 획득 후 %s일 경과") % (relic("eHeartofHell"), a[0]),
+        "eAbleGetBook": lambda a: K("얻을 수 있는 책이 남아 있음"),
+        "eAbleReadBook": lambda a: K("읽을 수 있는 책이 있음"),
+        "eGoddessRemainMental": lambda a: K("정신력 1 이상인 여신 포로"),
+        "eGoddessZeroMentalCount": lambda a: K("정신력 0인 여신 포로"),
+        "eMinimunLockAngerStatue": lambda a: K("봉인된 분노 석상 조건 충족"),
+        "ePossibleSingTheWar": lambda a: K("전쟁 군주의 영혼 사용 가능"),
     }
 
     def terms(spec):
@@ -550,75 +552,75 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
         return fmt(a[i]) if len(a) > i and a[i] not in ("",) else ""
 
     CMDS = {
-        "eGainGold": lambda a: "골드 +%s" % n(a),
-        "eLoseGold": lambda a: "골드 −%s" % n(a),
-        "eGainSoul": lambda a: "영혼 +%s" % n(a),
-        "eLoseSoul": lambda a: "영혼 −%s" % n(a),
-        "eGainSoulRate": lambda a: "영혼 획득 (×%s)" % n(a),
-        "eBuyDream": lambda a: "영혼 −%s" % n(a),
-        "eSlimeTicket": lambda a: "참가비 골드 −%s" % n(a),
-        "eSlimeHigh": lambda a: "우승 시 큰 배당 (%s)" % n(a),
-        "eSlimeLow": lambda a: "우승 시 작은 배당 (%s)" % n(a),
-        "eBuyRelic": lambda a: "골드 −%s, 유물 구매" % n(a),
-        "eBuyPrisoner5": lambda a: "골드 −%s, 포로 5명" % n(a),
-        "eBuyPrisoner10": lambda a: "골드 −%s, 포로 10명" % n(a),
-        "eGainSpecificRelic": lambda a: "유물 %s 획득" % relic(a[0]),
-        "eRemoveSpecialRelic": lambda a: "유물 %s 잃음" % relic(a[0]),
-        "eGainRelic": lambda a: "무작위 유물 획득",
-        "eDestroyRelic": lambda a: "유물 %s개 파괴" % n(a),
-        "eGainAmber": lambda a: "호박석 획득",
-        "eGainMonster": lambda a: "몬스터 획득",
-        "eGainRareMonster": lambda a: "희귀 몬스터 획득 (%s)" % n(a),
-        "eGainSpecificMonster": lambda a: "몬스터 %s 획득" % mon(a[0]),
-        "eRemoveSpecificMonster": lambda a: "몬스터 %s 잃음" % mon(a[0]),
-        "eGainMonsterRecipe": lambda a: "몬스터 %s 레시피 획득" % mon(a[0]),
-        "eChooseMonster": lambda a: "몬스터 선택 획득 (%s)" % n(a),
-        "ePromoteMonster": lambda a: "몬스터 %s마리 승급" % n(a),
-        "eDestroyMonster": lambda a: "몬스터 %s마리 제물 (선택)" % n(a),
-        "eDestroyRandMonster": lambda a: "무작위 몬스터 %s마리 잃음" % n(a),
-        "eUpgradeMonsterAll": lambda a: "모든 몬스터 강화",
-        "eMonsterLevel": lambda a: "몬스터 레벨 +%s" % n(a),
-        "eMonsterHPRate": lambda a: "몬스터 생명력 +%s" % pct(a[0]),
-        "eMonsterATKRate": lambda a: "몬스터 공격력 +%s" % pct(a[0]),
-        "eMonsterDEFRate": lambda a: "몬스터 방어력 +%s" % pct(a[0]),
-        "eEquipAllMonster": lambda a: "모든 몬스터에게 장비",
-        "eGainEquip": lambda a: "장비 %s개 획득" % n(a),
-        "eGainSpecificEquip": lambda a: "장비 %s 획득" % (L("equip", int(a[0])) if a[0].lstrip("-").isdigit() and int(a[0]) in equip_ids
+        "eGainGold": lambda a: K("골드 +%s") % n(a),
+        "eLoseGold": lambda a: K("골드 −%s") % n(a),
+        "eGainSoul": lambda a: K("영혼 +%s") % n(a),
+        "eLoseSoul": lambda a: K("영혼 −%s") % n(a),
+        "eGainSoulRate": lambda a: K("영혼 획득 (×%s)") % n(a),
+        "eBuyDream": lambda a: K("영혼 −%s") % n(a),
+        "eSlimeTicket": lambda a: K("참가비 골드 −%s") % n(a),
+        "eSlimeHigh": lambda a: K("우승 시 큰 배당 (%s)") % n(a),
+        "eSlimeLow": lambda a: K("우승 시 작은 배당 (%s)") % n(a),
+        "eBuyRelic": lambda a: K("골드 −%s, 유물 구매") % n(a),
+        "eBuyPrisoner5": lambda a: K("골드 −%s, 포로 5명") % n(a),
+        "eBuyPrisoner10": lambda a: K("골드 −%s, 포로 10명") % n(a),
+        "eGainSpecificRelic": lambda a: K("유물 %s 획득") % relic(a[0]),
+        "eRemoveSpecialRelic": lambda a: K("유물 %s 잃음") % relic(a[0]),
+        "eGainRelic": lambda a: K("무작위 유물 획득"),
+        "eDestroyRelic": lambda a: K("유물 %s개 파괴") % n(a),
+        "eGainAmber": lambda a: K("호박석 획득"),
+        "eGainMonster": lambda a: K("몬스터 획득"),
+        "eGainRareMonster": lambda a: K("희귀 몬스터 획득 (%s)") % n(a),
+        "eGainSpecificMonster": lambda a: K("몬스터 %s 획득") % mon(a[0]),
+        "eRemoveSpecificMonster": lambda a: K("몬스터 %s 잃음") % mon(a[0]),
+        "eGainMonsterRecipe": lambda a: K("몬스터 %s 레시피 획득") % mon(a[0]),
+        "eChooseMonster": lambda a: K("몬스터 선택 획득 (%s)") % n(a),
+        "ePromoteMonster": lambda a: K("몬스터 %s마리 승급") % n(a),
+        "eDestroyMonster": lambda a: K("몬스터 %s마리 제물 (선택)") % n(a),
+        "eDestroyRandMonster": lambda a: K("무작위 몬스터 %s마리 잃음") % n(a),
+        "eUpgradeMonsterAll": lambda a: K("모든 몬스터 강화"),
+        "eMonsterLevel": lambda a: K("몬스터 레벨 +%s") % n(a),
+        "eMonsterHPRate": lambda a: K("몬스터 생명력 +%s") % pct(a[0]),
+        "eMonsterATKRate": lambda a: K("몬스터 공격력 +%s") % pct(a[0]),
+        "eMonsterDEFRate": lambda a: K("몬스터 방어력 +%s") % pct(a[0]),
+        "eEquipAllMonster": lambda a: K("모든 몬스터에게 장비"),
+        "eGainEquip": lambda a: K("장비 %s개 획득") % n(a),
+        "eGainSpecificEquip": lambda a: K("장비 %s 획득") % (L("equip", int(a[0])) if a[0].lstrip("-").isdigit() and int(a[0]) in equip_ids
                                                           else L("name", equip_ko.get(a[0], a[0]))),
-        "eGainSpecificRoom": lambda a: "시설 %s 획득" % room(a[0]),
-        "eRemoveSpecificRoom": lambda a: "시설 %s 잃음" % room(a[0]),
-        "eGainRoomRecipe": lambda a: "시설 %s 레시피 획득" % room(a[0]),
-        "eChooseFacility": lambda a: "시설 선택 획득 (%s)" % n(a),
-        "eDestroyRoom": lambda a: "시설 %s개 파괴 (선택)" % n(a),
-        "eDestroyRandRoom": lambda a: "무작위 시설 %s개 파괴" % n(a),
-        "eChangeRoom": lambda a: "시설 %s개 변환" % n(a),
-        "eUpgradeRoom": lambda a: "시설 %s개 개조" % n(a),
-        "ePromoteRoom": lambda a: "시설 %s개 승급" % n(a),
-        "eSealRoom": lambda a: "시설 %s개 봉인" % n(a),
-        "eAllRoomLevelDown": lambda a: "모든 시설 레벨 −%s" % n(a),
-        "eUpgradeTrapAll": lambda a: "모든 함정 강화",
-        "eTrapDamageRate": lambda a: "함정 피해 +%s" % pct(a[0]),
-        "eAllTrapAdditiveEffectRate": lambda a: "함정 부가 효과 +%s" % pct(a[0]),
-        "eShrine": lambda a: "%s 시설이 던전 빈칸에 무작위로 설치됨" % room(a[0]),  # 사용자 확인: 버려진 신단 → 타락
-        "eRandomShrine": lambda a: "무작위 성소 효과",
-        "eChoosePrisoner": lambda a: "포로 선택 획득 (%s)" % n(a),
-        "eRemovePrisoner": lambda a: "포로 %s명 잃음" % n(a),
-        "eRemoveSpecificPrisoner": lambda a: "포로 %s 잃음" % prisoner(a[0]),
-        "eRemoveAllPrisoner": lambda a: "모든 포로 잃음",
-        "eSelectPrisonerToFallenHero": lambda a: "포로 %s명을 타락용사로" % n(a),
-        "eRemoveFallenHero": lambda a: "타락용사 %s명 잃음" % n(a),
-        "eGoddessToFallen": lambda a: "여신 포로를 타락시킴",
-        "eGainSpecificBook": lambda a: "책 %s 획득" % (L("book", a[0]) if a[0] in book_keys else L("name", book_ko.get(a[0], a[0]))),
-        "eChooseBook": lambda a: "책 선택 획득 (%s)" % n(a),
-        "eAllBookRead": lambda a: "모든 책 완독",
-        "eMWLevelUp": lambda a: "마왕 레벨 +%s" % n(a),
-        "eMWRest": lambda a: "마왕 휴식 (%s)" % pct(a[0]),
-        "eLoseHPRate": lambda a: "마왕 생명력 −%s" % pct(a[0]),
-        "eLoseMaxHP": lambda a: "마왕 최대 생명력 −%s" % n(a),
-        "eHealHPRate": lambda a: "마왕 생명력 %s 회복" % pct(a[0]),
-        "eHealMaxHP": lambda a: "마왕 생명력 모두 회복" if float(a[0]) == 1 else "마왕 생명력 회복 (%s)" % pct(a[0]),
-        "eDooverEvent": lambda a: "이벤트 %s 다시 발생" % L("event", node[a[0]]["StartEvent"]) if a[0] in node else a[0],
-        "eApplySingTheWar": lambda a: "전쟁 군주의 영혼 적용",
+        "eGainSpecificRoom": lambda a: K("시설 %s 획득") % room(a[0]),
+        "eRemoveSpecificRoom": lambda a: K("시설 %s 잃음") % room(a[0]),
+        "eGainRoomRecipe": lambda a: K("시설 %s 레시피 획득") % room(a[0]),
+        "eChooseFacility": lambda a: K("시설 선택 획득 (%s)") % n(a),
+        "eDestroyRoom": lambda a: K("시설 %s개 파괴 (선택)") % n(a),
+        "eDestroyRandRoom": lambda a: K("무작위 시설 %s개 파괴") % n(a),
+        "eChangeRoom": lambda a: K("시설 %s개 변환") % n(a),
+        "eUpgradeRoom": lambda a: K("시설 %s개 개조") % n(a),
+        "ePromoteRoom": lambda a: K("시설 %s개 승급") % n(a),
+        "eSealRoom": lambda a: K("시설 %s개 봉인") % n(a),
+        "eAllRoomLevelDown": lambda a: K("모든 시설 레벨 −%s") % n(a),
+        "eUpgradeTrapAll": lambda a: K("모든 함정 강화"),
+        "eTrapDamageRate": lambda a: K("함정 피해 +%s") % pct(a[0]),
+        "eAllTrapAdditiveEffectRate": lambda a: K("함정 부가 효과 +%s") % pct(a[0]),
+        "eShrine": lambda a: K("%s 시설이 던전 빈칸에 무작위로 설치됨") % room(a[0]),  # 사용자 확인: 버려진 신단 → 타락
+        "eRandomShrine": lambda a: K("무작위 성소 효과"),
+        "eChoosePrisoner": lambda a: K("포로 선택 획득 (%s)") % n(a),
+        "eRemovePrisoner": lambda a: K("포로 %s명 잃음") % n(a),
+        "eRemoveSpecificPrisoner": lambda a: K("포로 %s 잃음") % prisoner(a[0]),
+        "eRemoveAllPrisoner": lambda a: K("모든 포로 잃음"),
+        "eSelectPrisonerToFallenHero": lambda a: K("포로 %s명을 타락용사로") % n(a),
+        "eRemoveFallenHero": lambda a: K("타락용사 %s명 잃음") % n(a),
+        "eGoddessToFallen": lambda a: K("여신 포로를 타락시킴"),
+        "eGainSpecificBook": lambda a: K("책 %s 획득") % (L("book", a[0]) if a[0] in book_keys else L("name", book_ko.get(a[0], a[0]))),
+        "eChooseBook": lambda a: K("책 선택 획득 (%s)") % n(a),
+        "eAllBookRead": lambda a: K("모든 책 완독"),
+        "eMWLevelUp": lambda a: K("마왕 레벨 +%s") % n(a),
+        "eMWRest": lambda a: K("마왕 휴식 (%s)") % pct(a[0]),
+        "eLoseHPRate": lambda a: K("마왕 생명력 −%s") % pct(a[0]),
+        "eLoseMaxHP": lambda a: K("마왕 최대 생명력 −%s") % n(a),
+        "eHealHPRate": lambda a: K("마왕 생명력 %s 회복") % pct(a[0]),
+        "eHealMaxHP": lambda a: K("마왕 생명력 모두 회복") if float(a[0]) == 1 else K("마왕 생명력 회복 (%s)") % pct(a[0]),
+        "eDooverEvent": lambda a: K("이벤트 %s 다시 발생") % L("event", node[a[0]]["StartEvent"]) if a[0] in node else a[0],
+        "eApplySingTheWar": lambda a: K("전쟁 군주의 영혼 적용"),
     }
 
     def effects(spec):
@@ -663,6 +665,14 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
         nodes = {x["Key"]: node_json(x) for x in ev_rows if x["StartEvent"] == st}
         events.append({"key": st, "name": name, "series": re.split(r" ~ |～", name)[0].strip(), "ch": (re.split(r" ~ |～", name, 1) + [""])[1].strip("～ "), "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes,
                        "img": ev_img(head["Sprite"])})
+        # 서로 막는 이벤트 (조건 "X에서 「…」 선택 안 함"): [그 이벤트, 그 선택지] — 화면 글은 언어마다 달라서 따로 둔다
+        excl = []
+        for t in head["Terms"].split("/"):
+            k, *a = t.split(",")
+            if k == "eUnNeedEvent" and a and a[0] in node and parent.get(a[0]):
+                excl.append([node[a[0]]["StartEvent"], parent[a[0]][1].rstrip(".")])
+        if excl:
+            events[-1]["excl"] = excl
 
     # ---------------- 획득 방법 (이벤트 → 선택지 → 몬스터·시설 / 레시피 / 소환서) ----------------
     books = {b["Key"]: b for b in T("Book")["Sheet1"]}
@@ -724,22 +734,22 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
                     continue
                 target.append(route(e, i, how, extra))
     # 게임 데이터에 없는 획득 방법 (게임 코드 안의 규칙) — 출처를 밝혀 둔다
-    TREE_SRC = "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
-    TREE_TIP = " 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다."
+    TREE_SRC = K("나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다.")
+    TREE_TIP = K(" 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.")
     MANUAL_ROOM = {
-        "eWorldTree": ("{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. "
-                       "용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정)." + TREE_TIP, TREE_SRC),
-        "eWorldSeedling": ("용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 "
-                           "(일반·정예·보스 전투만 인정)." + TREE_TIP, TREE_SRC),
+        "eWorldTree": (K("{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. ")
+                       + K("용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정).") + TREE_TIP, TREE_SRC),
+        "eWorldSeedling": (K("용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 ")
+                           + K("(일반·정예·보스 전투만 인정).") + TREE_TIP, TREE_SRC),
     }
     for k, (note, src) in MANUAL_ROOM.items():
         if k in facility_keys:
             room_get[k].append({"note": note, "src": src})
-    LORD_NOTE = ("합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. "
-                 "정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).")
+    LORD_NOTE = (K("합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. ")
+                 + K("정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음)."))
     for i in range(163, 168):
         if i in ids:
-            mon_get[i].append({"note": LORD_NOTE, "src": "나무위키 (게임 데이터에는 없음)"})
+            mon_get[i].append({"note": LORD_NOTE, "src": K("나무위키 (게임 데이터에는 없음)")})
     for m in mons:
         if m["id"] in mon_get:
             m["get"] = mon_get[m["id"]]
@@ -858,7 +868,7 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
             name = room_ko.get(sv, sv)
             link = ["dex", sv] if sv in facility_keys else None
             if sc == "eUnlockArchitect":
-                extra = "건축가 행동 카드에서 골드로 살 수 있게 됩니다."
+                extra = K("건축가 행동 카드에서 골드로 살 수 있게 됩니다.")
         elif sc == "eUnlockUnit":
             name, link = unit_name(v), ["mon", int(v)] if int(v) in ids else None
         elif sc == "eUnlockRelic":
@@ -910,19 +920,19 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
             per = pct(v) if "[V1P]" in desc else fmt(v)
             if r["Max"] > 1:
                 desc = desc.replace("[V1P]", "N").replace("[V1]", "N")
-                extra = ("한 번 살 때마다 +%s, 최대 %d번" % (per, r["Max"])) if has_v else "최대 %d번" % r["Max"]
+                extra = (K("한 번 살 때마다 +%s, 최대 %d번") % (per, r["Max"])) if has_v else K("최대 %d번") % r["Max"]
             else:
                 desc = desc.replace("[V1P]", per).replace("[V1]", per)
         else:
             desc = ""  # 해금 문구("…이 해금됩니다")는 이름과 겹친다
         if extra is None and r["Max"] > 1 and kind != "능력":
-            extra = "최대 %d번" % r["Max"]
+            extra = K("최대 %d번") % r["Max"]
         if kind == "권능 강화":
-            extra = "권능 마나 비용 −%s, 최대 %d번" % (fmt(v), r["Max"])
+            extra = K("권능 마나 비용 −%s, 최대 %d번") % (fmt(v), r["Max"])
         if kind == "마왕 각성":
-            extra = "최대 레벨이 늘고 새 특성을 익힐 수 있습니다."
+            extra = K("최대 레벨이 늘고 새 특성을 익힐 수 있습니다.")
         if kind == "숨겨진 키워드":
-            extra = "이 몬스터에게 숨겨진 키워드 '%s'가 생깁니다." % kw_ko.get(sv, sv)
+            extra = K("이 몬스터에게 숨겨진 키워드 '%s'가 생깁니다.") % kw_ko.get(sv, sv)
         out = {"name": re.sub(r"\[[A-Z_]+\]", "", name).strip() or r["Key"], "kind": kind}
         if desc:
             out["desc"] = re.sub(r"\[B_([A-Z]+)\]", lambda m: "〔" + buff_ko.get(m.group(1), m.group(1)) + "〕", desc)
@@ -984,6 +994,8 @@ def build(WORK, SITE, facility_keys, COL="Kor", data=None):
     json.dump(events, open(os.path.join(data, "events.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     sys.stdout.reconfigure(encoding="utf-8")
+    if K.missing:
+        print("!! 번역 없는 틀 (tools/i18n_build.py 에 추가):", sorted(K.missing))
     left = sorted({t for m in mons + heroes for s in m["skills"] for t in re.findall(r"\{([A-Z0-9_]+)\}", s["desc"])})
     print("relics:", len(relics), "with icon:", sum(1 for r in relics if r["icon"]),
           "unrendered:", sorted({t for r in relics for t in re.findall(r"\{([A-Z0-9_]+)\}", r["desc"])}))

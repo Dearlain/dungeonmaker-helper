@@ -14,7 +14,7 @@
       "label": "Dig",
       "cond": [],
       "eff": [
-       "호박석 획득"
+       "Acquire Amber Stone"
       ],
       "next": [
        "eAmberMining"
@@ -24,7 +24,7 @@
       "label": "Wake",
       "cond": [],
       "eff": [
-       "몬스터 획득"
+       "Gain a monster"
       ],
       "next": [
        "eAmberAwaken"
@@ -74,10 +74,10 @@
      {
       "label": "Destroy",
       "cond": [
-       "시설 1개 이상"
+       "1+ facilities"
       ],
       "eff": [
-       "시설 1개 파괴 (선택)"
+       "Destroy 1 facility(-ies) (your choice)"
       ],
       "next": [
        "eGremlinLeave"
@@ -86,10 +86,10 @@
      {
       "label": "Convert",
       "cond": [
-       "시설 1개 이상"
+       "1+ facilities"
       ],
       "eff": [
-       "시설 1개 변환"
+       "Transform 1 facility(-ies)"
       ],
       "next": [
        "eGremlinLeave"
@@ -98,10 +98,10 @@
      {
       "label": "Upgrade",
       "cond": [
-       "개조하지 않은 시설 1개 이상"
+       "1+ unupgraded facilities"
       ],
       "eff": [
-       "시설 1개 개조"
+       "Upgrade 1 facility(-ies)"
       ],
       "next": [
        "eGremlinLeave"
@@ -139,10 +139,10 @@
      {
       "label": "Accept",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "몬스터 1마리 승급"
+       "Promote 1 monster(s)"
       ],
       "next": [
        "eMonsterGateUse",
@@ -199,11 +199,11 @@
      {
       "label": "Buy 1",
       "cond": [
-       "골드 500 이상"
+       "Gold 500+"
       ],
       "eff": [
-       "골드 −500",
-       "희귀 몬스터 획득 (2)"
+       "Gold −500",
+       "Gain a rare monster (2)"
       ],
       "next": [
        "eEggDealerBuy"
@@ -212,11 +212,11 @@
      {
       "label": "Buy 2",
       "cond": [
-       "골드 1000 이상"
+       "Gold 1000+"
       ],
       "eff": [
-       "골드 −1000",
-       "희귀 몬스터 획득 (5)"
+       "Gold −1000",
+       "Gain a rare monster (5)"
       ],
       "next": [
        "eEggDealerBuy"
@@ -260,11 +260,11 @@
      {
       "label": "Use the anvil",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "모든 몬스터에게 장비",
-       "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+       "Equipment for all monsters",
+       "{{room:ePower}} is placed on a random empty tile of the dungeon"
       ],
       "next": [
        "eBlacksmithShrine"
@@ -274,7 +274,7 @@
       "label": "Take the equipment",
       "cond": [],
       "eff": [
-       "장비 1개 획득"
+       "Gain 1 equipment"
       ],
       "next": []
      },
@@ -326,7 +326,7 @@
       "label": "Cook",
       "cond": [],
       "eff": [
-       "몬스터 생명력 +10%"
+       "Monster LIFE +10%"
       ],
       "next": [
        "eMysteryEggFry"
@@ -336,7 +336,7 @@
       "label": "Take",
       "cond": [],
       "eff": [
-       "유물 {{relic:eDragonEgg}} 획득"
+       "Gain relic {{relic:eDragonEgg}}"
       ],
       "next": [
        "eMysteryEggHatch"
@@ -390,7 +390,7 @@
       "label": "Use",
       "cond": [],
       "eff": [
-       "시설 1개 승급"
+       "Promote 1 facility(-ies)"
       ],
       "next": [
        "eHammerUse",
@@ -448,8 +448,8 @@
       "label": "Catch the blade",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%",
-       "유물 {{relic:eTrapCriticalChance}} 획득"
+       "Dark Lord LIFE −60%",
+       "Gain relic {{relic:eTrapCriticalChance}}"
       ],
       "next": [
        "eBladeTrapAcquire"
@@ -458,11 +458,11 @@
      {
       "label": "Send a monster",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eTrapCriticalChance}} 획득"
+       "Sacrifice 1 monster(s) (your choice)",
+       "Gain relic {{relic:eTrapCriticalChance}}"
       ],
       "next": [
        "eBladeTrapAcquireMon"
@@ -505,7 +505,7 @@
       "label": "Retry",
       "cond": [],
       "eff": [
-       "이벤트 {{event:eBladeTrap}} 다시 발생"
+       "Event {{event:eBladeTrap}} happens again"
       ],
       "next": [
        "eBladeTrap"
@@ -533,7 +533,7 @@
       "label": "Facility",
       "cond": [],
       "eff": [
-       "시설 선택 획득 (1)"
+       "Choose a facility (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -543,7 +543,7 @@
       "label": "Monster",
       "cond": [],
       "eff": [
-       "몬스터 선택 획득 (1)"
+       "Choose a monster (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -552,10 +552,10 @@
      {
       "label": "Prisoner",
       "cond": [
-       "감옥 보유"
+       "Have a Prison"
       ],
       "eff": [
-       "포로 선택 획득 (1)"
+       "Choose a prisoner (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -594,8 +594,8 @@
       "label": "Sacrifice",
       "cond": [],
       "eff": [
-       "마왕 생명력 −40%",
-       "몬스터 생명력 +20%"
+       "Dark Lord LIFE −40%",
+       "Monster LIFE +20%"
       ],
       "next": [
        "eBloodPortalPray"
@@ -604,11 +604,11 @@
      {
       "label": "Watch",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "마왕 레벨 +10"
+       "Sacrifice 1 monster(s) (your choice)",
+       "Dark Lord level +10"
       ],
       "next": [
        "eBloodPortalStay"
@@ -658,7 +658,7 @@
       "label": "Lie",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeroMoreRoam}} 획득"
+       "Gain relic {{relic:eHeroMoreRoam}}"
       ],
       "next": [
        "eGiologistSimple"
@@ -668,7 +668,7 @@
       "label": "Tell him everything",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeroDontRoam}} 획득"
+       "Gain relic {{relic:eHeroDontRoam}}"
       ],
       "next": [
        "eGiologistDetail"
@@ -724,8 +724,8 @@
       "label": "Equip",
       "cond": [],
       "eff": [
-       "마왕 생명력 −70%",
-       "유물 {{relic:eMWVampGiveHate}} 획득"
+       "Dark Lord LIFE −70%",
+       "Gain relic {{relic:eMWVampGiveHate}}"
       ],
       "next": [
        "eLostSwordGet"
@@ -734,11 +734,11 @@
      {
       "label": "Melt it",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eHateOnMonsterDead}} 획득"
+       "Sacrifice 1 monster(s) (your choice)",
+       "Gain relic {{relic:eHateOnMonsterDead}}"
       ],
       "next": [
        "eLostSwordSmelt"
@@ -794,11 +794,11 @@
      {
       "label": "Trade",
       "cond": [
-       "골드 250 이상"
+       "Gold 250+"
       ],
       "eff": [
-       "골드 −250, 유물 구매",
-       "무작위 유물 획득"
+       "Gold −250, buy a relic",
+       "Gain a random relic"
       ],
       "next": [
        "eTradeEnd"
@@ -841,8 +841,8 @@
       "label": "Attack",
       "cond": [],
       "eff": [
-       "마왕 최대 생명력 −50",
-       "유물 {{relic:eEmerald}} 획득"
+       "Dark Lord max LIFE −50",
+       "Gain relic {{relic:eEmerald}}"
       ],
       "next": [
        "eSpiderKill"
@@ -851,11 +851,11 @@
      {
       "label": "Offer sacrifice",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eEmerald}} 획득"
+       "Sacrifice 1 monster(s) (your choice)",
+       "Gain relic {{relic:eEmerald}}"
       ],
       "next": [
        "eSpiderKill"
@@ -897,11 +897,11 @@
      {
       "label": "Offer sacrifice",
       "cond": [
-       "유물 1개 이상"
+       "1+ relics"
       ],
       "eff": [
-       "유물 1개 파괴",
-       "몬스터 방어력 +20%"
+       "Destroy 1 relic(s)",
+       "Monster DEF +20%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -910,11 +910,11 @@
      {
       "label": "Offer sacrifice",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "무작위 몬스터 1마리 잃음",
-       "몬스터 공격력 +20%"
+       "Lose 1 random monster(s)",
+       "Monster ATK +20%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -924,8 +924,8 @@
       "label": "Offer sacrifice",
       "cond": [],
       "eff": [
-       "무작위 시설 1개 파괴",
-       "몬스터 생명력 +30%"
+       "Destroy 1 random facility(-ies)",
+       "Monster LIFE +30%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -972,11 +972,11 @@
      {
       "label": "Pray",
       "cond": [
-       "골드 500 이상"
+       "Gold 500+"
       ],
       "eff": [
-       "골드 −500",
-       "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+       "Gold −500",
+       "{{room:eCorrupt}} is placed on a random empty tile of the dungeon"
       ],
       "next": [
        "eFallenShrineActivate"
@@ -986,7 +986,7 @@
       "label": "Pray",
       "cond": [],
       "eff": [
-       "무작위 성소 효과"
+       "Random shrine effect"
       ],
       "next": [
        "eFallenShrineActivate"
@@ -996,7 +996,7 @@
       "label": "Offer sacrifice",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%"
+       "Dark Lord LIFE −60%"
       ],
       "next": [
        "eFallenShrineOffer"
@@ -1045,11 +1045,11 @@
      {
       "label": "Defeat it",
       "cond": [
-       "몬스터 1마리 이상"
+       "1+ monsters"
       ],
       "eff": [
-       "마왕 생명력 −40%",
-       "모든 몬스터 강화"
+       "Dark Lord LIFE −40%",
+       "Upgrade all monsters"
       ],
       "next": [
        "eRoamingGiantKill"
@@ -1059,7 +1059,7 @@
       "label": "Watch",
       "cond": [],
       "eff": [
-       "시설 3개 봉인"
+       "Seal 3 facility(-ies)"
       ],
       "next": [
        "eRoamingGiantStay"
@@ -1109,10 +1109,10 @@
      {
       "label": "Participate",
       "cond": [
-       "골드 50 이상"
+       "Gold 50+"
       ],
       "eff": [
-       "참가비 골드 −50"
+       "Entry fee Gold −50"
       ],
       "next": [
        "eSlimeRaceAccept"
@@ -1135,7 +1135,7 @@
       "label": "Green Slime",
       "cond": [],
       "eff": [
-       "우승 시 큰 배당 (50)"
+       "Big payout if it wins (50)"
       ],
       "next": [
        "eSlimeRaceWin",
@@ -1150,7 +1150,7 @@
       "label": "Blue Slime",
       "cond": [],
       "eff": [
-       "우승 시 작은 배당 (50)"
+       "Small payout if it wins (50)"
       ],
       "next": [
        "eSlimeRaceWin",
@@ -1208,7 +1208,7 @@
    "로그라이크"
   ],
   "terms": [
-   "제단 보유"
+   "Have an Altar"
   ],
   "nodes": {
    "eTrapMaster": {
@@ -1217,11 +1217,11 @@
      {
       "label": "Accept",
       "cond": [
-       "영혼 100 이상"
+       "Soul 100+"
       ],
       "eff": [
-       "영혼 −100",
-       "모든 함정 강화"
+       "Soul −100",
+       "Upgrade all traps"
       ],
       "next": [
        "eTrapMasterAccept"
@@ -1277,7 +1277,7 @@
       "label": "Uncover",
       "cond": [],
       "eff": [
-       "마왕 생명력 −5%"
+       "Dark Lord LIFE −5%"
       ],
       "next": [
        "eDeathKnightDig"
@@ -1300,7 +1300,7 @@
       "label": "Keep digging",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDeathKnightDig2"
@@ -1323,8 +1323,8 @@
       "label": "Revive",
       "cond": [],
       "eff": [
-       "마왕 생명력 −20%",
-       "몬스터 {{mon:13}} 획득"
+       "Dark Lord LIFE −20%",
+       "Gain monster {{mon:13}}"
       ],
       "next": [
        "eDeathKnightRevive"
@@ -1333,11 +1333,11 @@
      {
       "label": "Burn",
       "cond": [
-       "영혼 100 이상"
+       "Soul 100+"
       ],
       "eff": [
-       "영혼 −100",
-       "장비 {{equip:54}} 획득"
+       "Soul −100",
+       "Gain equipment {{equip:54}}"
       ],
       "next": [
        "eDeathKnightSword"
@@ -1403,11 +1403,11 @@
      {
       "label": "Accept",
       "cond": [
-       "골드 1000 이상"
+       "Gold 1000+"
       ],
       "eff": [
-       "골드 −1000, 유물 구매",
-       "유물 {{relic:eBigDimensionDoor}} 획득"
+       "Gold −1000, buy a relic",
+       "Gain relic {{relic:eBigDimensionDoor}}"
       ],
       "next": [
        "eRemodelingSuccess"
@@ -1416,11 +1416,11 @@
      {
       "label": "Accept",
       "cond": [
-       "골드 1000 이상"
+       "Gold 1000+"
       ],
       "eff": [
-       "골드 −1000, 유물 구매",
-       "유물 {{relic:eSmallDimensionDoor}} 획득"
+       "Gold −1000, buy a relic",
+       "Gain relic {{relic:eSmallDimensionDoor}}"
       ],
       "next": [
        "eRemodelingSuccess"
@@ -1468,10 +1468,10 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCrudeCube}} 없음",
-   "유물 {{relic:eUpgradeCube}} 없음",
-   "유물 {{relic:eShiningCube}} 없음",
-   "유물 {{relic:eDarkCube}} 없음"
+   "No relic {{relic:eCrudeCube}}",
+   "No relic {{relic:eUpgradeCube}}",
+   "No relic {{relic:eShiningCube}}",
+   "No relic {{relic:eDarkCube}}"
   ],
   "nodes": {
    "eTrapResearcher": {
@@ -1480,10 +1480,10 @@
      {
       "label": "Big investment",
       "cond": [
-       "골드 1000 이상"
+       "Gold 1000+"
       ],
       "eff": [
-       "골드 −1000"
+       "Gold −1000"
       ],
       "next": [
        "eTrapResearcherSuccess"
@@ -1492,10 +1492,10 @@
      {
       "label": "Small investment",
       "cond": [
-       "골드 250 이상"
+       "Gold 250+"
       ],
       "eff": [
-       "골드 −250"
+       "Gold −250"
       ],
       "next": [
        "eTrapResearcherSuccess",
@@ -1559,8 +1559,8 @@
   "ch": "Chapter 1-1",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher}}에서 「Small investment」 선택 (실패)",
-   "유물 {{relic:eCrudeCube}} 없음"
+   "{{event:eTrapResearcher}}: 「Small investment」 chosen (failure)",
+   "No relic {{relic:eCrudeCube}}"
   ],
   "nodes": {
    "eTrapResearcherSub1": {
@@ -1569,10 +1569,10 @@
      {
       "label": "Big investment",
       "cond": [
-       "골드 1000 이상"
+       "Gold 1000+"
       ],
       "eff": [
-       "골드 −1000"
+       "Gold −1000"
       ],
       "next": [
        "eTrapResearcherSuccess"
@@ -1581,10 +1581,10 @@
      {
       "label": "Small investment",
       "cond": [
-       "골드 250 이상"
+       "Gold 250+"
       ],
       "eff": [
-       "골드 −250"
+       "Gold −250"
       ],
       "next": [
        "eTrapResearcherSuccess",
@@ -1615,8 +1615,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher}}에서 「Big investment」 선택 (성공)",
-   "유물 {{relic:eCrudeCube}} 없음"
+   "{{event:eTrapResearcher}}: 「Big investment」 chosen (success)",
+   "No relic {{relic:eCrudeCube}}"
   ],
   "nodes": {
    "eTrapResearcher2": {
@@ -1626,7 +1626,7 @@
       "label": "Take the completed cube",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCrudeCube}} 획득"
+       "Gain relic {{relic:eCrudeCube}}"
       ],
       "next": [
        "eTrapResearcher2UpgradeCube"
@@ -1648,10 +1648,10 @@
      {
       "label": "Big investment",
       "cond": [
-       "골드 2500 이상"
+       "Gold 2500+"
       ],
       "eff": [
-       "골드 −2500"
+       "Gold −2500"
       ],
       "next": [
        "eTrapResearcher2Invest"
@@ -1699,8 +1699,8 @@
   "ch": "Chapter 3",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher2}}에서 「Big investment」 선택",
-   "유물 {{relic:eCrudeCube}} 보유"
+   "{{event:eTrapResearcher2}}: 「Big investment」 chosen",
+   "Have relic {{relic:eCrudeCube}}"
   ],
   "nodes": {
    "eTrapResearcher3": {
@@ -1709,11 +1709,11 @@
      {
       "label": "Take the completed cube",
       "cond": [
-       "유물 {{relic:eCrudeCube}} 보유"
+       "Have relic {{relic:eCrudeCube}}"
       ],
       "eff": [
-       "유물 {{relic:eCrudeCube}} 잃음",
-       "유물 {{relic:eUpgradeCube}} 획득"
+       "Lose relic {{relic:eCrudeCube}}",
+       "Gain relic {{relic:eUpgradeCube}}"
       ],
       "next": [
        "eTrapResearcher3UpgradeCube"
@@ -1735,10 +1735,10 @@
      {
       "label": "Inject Soul",
       "cond": [
-       "영혼 500 이상"
+       "Soul 500+"
       ],
       "eff": [
-       "영혼 −500"
+       "Soul −500"
       ],
       "next": [
        "eTrapResearcher3Invest"
@@ -1805,8 +1805,8 @@
   "ch": "Chapter 4",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher3}}에서 「Inject Soul」 선택",
-   "유물 {{relic:eUpgradeCube}} 보유"
+   "{{event:eTrapResearcher3}}: 「Inject Soul」 chosen",
+   "Have relic {{relic:eUpgradeCube}}"
   ],
   "nodes": {
    "eTrapResearcher4": {
@@ -1816,8 +1816,8 @@
       "label": "Take the completed cube",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음",
-       "유물 {{relic:eShiningCube}} 획득"
+       "Lose relic {{relic:eUpgradeCube}}",
+       "Gain relic {{relic:eShiningCube}}"
       ],
       "next": [
        "eTrapResearcher4Success"
@@ -1865,8 +1865,8 @@
   "ch": "Chapter 4-1",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher3}}에서 「Sacrifice the researcher」 선택",
-   "유물 {{relic:eUpgradeCube}} 보유"
+   "{{event:eTrapResearcher3}}: 「Sacrifice the researcher」 chosen",
+   "Have relic {{relic:eUpgradeCube}}"
   ],
   "nodes": {
    "eTrapResearcher4Sub1": {
@@ -1876,7 +1876,7 @@
       "label": "Touch the cube",
       "cond": [],
       "eff": [
-       "마왕 생명력 −50%"
+       "Dark Lord LIFE −50%"
       ],
       "next": [
        "eTrapResearcher4Sub1ShowCube"
@@ -1886,7 +1886,7 @@
       "label": "Abandon",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음"
+       "Lose relic {{relic:eUpgradeCube}}"
       ],
       "next": [
        "eTrapResearcher4Sub1AbandonCube"
@@ -1901,8 +1901,8 @@
       "label": "Take the completed cube",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음",
-       "유물 {{relic:eDarkCube}} 획득"
+       "Lose relic {{relic:eUpgradeCube}}",
+       "Gain relic {{relic:eDarkCube}}"
       ],
       "next": [
        "eTrapResearcher4Sub1Finish"
@@ -1950,7 +1950,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eIncompleteGene}} 없음"
+   "No relic {{relic:eIncompleteGene}}"
   ],
   "nodes": {
    "eGeneResearch": {
@@ -1960,7 +1960,7 @@
       "label": "Help",
       "cond": [],
       "eff": [
-       "유물 {{relic:eIncompleteGene}} 획득"
+       "Gain relic {{relic:eIncompleteGene}}"
       ],
       "next": [
        "eGeneResearchGetTool"
@@ -1983,7 +1983,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "장비 {{equip:56}} 획득"
+       "Gain equipment {{equip:56}}"
       ],
       "next": [
        "eGeneResearchSeeYouNext"
@@ -2023,7 +2023,7 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCompleteGene}} 보유"
+   "Have relic {{relic:eCompleteGene}}"
   ],
   "nodes": {
    "eGeneResearch2": {
@@ -2032,11 +2032,11 @@
      {
       "label": "Ruler",
       "cond": [
-       "유물 {{relic:eRulerGene}} 없음"
+       "No relic {{relic:eRulerGene}}"
       ],
       "eff": [
-       "유물 {{relic:eCompleteGene}} 잃음",
-       "유물 {{relic:eRulerGene}} 획득"
+       "Lose relic {{relic:eCompleteGene}}",
+       "Gain relic {{relic:eRulerGene}}"
       ],
       "next": [
        "eGeneResearch2Thanks"
@@ -2045,11 +2045,11 @@
      {
       "label": "Guardian",
       "cond": [
-       "유물 {{relic:eTutelarGene}} 없음"
+       "No relic {{relic:eTutelarGene}}"
       ],
       "eff": [
-       "유물 {{relic:eCompleteGene}} 잃음",
-       "유물 {{relic:eTutelarGene}} 획득"
+       "Lose relic {{relic:eCompleteGene}}",
+       "Gain relic {{relic:eTutelarGene}}"
       ],
       "next": [
        "eGeneResearch2Thanks"
@@ -2123,7 +2123,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAsceticMark}} 획득"
+       "Gain relic {{relic:eAsceticMark}}"
       ],
       "next": [
        "eAncientMonkCarveMark"
@@ -2157,8 +2157,8 @@
       "label": "Fight",
       "cond": [],
       "eff": [
-       "마왕 생명력 −75%",
-       "마왕 레벨 +50"
+       "Dark Lord LIFE −75%",
+       "Dark Lord level +50"
       ],
       "next": [
        "eAncientMonkManyDamage"
@@ -2167,11 +2167,11 @@
      {
       "label": "Send a monster",
       "cond": [
-       "몬스터 3마리 이상"
+       "3+ monsters"
       ],
       "eff": [
-       "무작위 몬스터 3마리 잃음",
-       "몬스터 레벨 +10"
+       "Lose 3 random monster(s)",
+       "Monster level +10"
       ],
       "next": [
        "eAncientMonkManyDamage"
@@ -2181,7 +2181,7 @@
       "label": "Surrender",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAsceticMark}} 획득"
+       "Gain relic {{relic:eAsceticMark}}"
       ],
       "next": [
        "eAncientMonkCarveMark"
@@ -2221,7 +2221,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic12}} 보유"
+   "Have relic {{relic:eUnknowRelic12}}"
   ],
   "nodes": {
    "eWatchMaster": {
@@ -2231,8 +2231,8 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic12}} 잃음",
-       "유물 {{relic:eAccelerationWatch}} 획득"
+       "Lose relic {{relic:eUnknowRelic12}}",
+       "Gain relic {{relic:eAccelerationWatch}}"
       ],
       "next": [
        "eWatchMasterGivePotion"
@@ -2280,7 +2280,7 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "유물 {{relic:eAccelerationWatch}} 보유"
+   "Have relic {{relic:eAccelerationWatch}}"
   ],
   "nodes": {
    "eWatchMaster2": {
@@ -2290,7 +2290,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAccelerationWatch}} 잃음"
+       "Lose relic {{relic:eAccelerationWatch}}"
       ],
       "next": [
        "eWatchMaster2Invest"
@@ -2312,10 +2312,10 @@
      {
       "label": "Accept",
       "cond": [
-       "영혼 500 이상"
+       "Soul 500+"
       ],
       "eff": [
-       "영혼 −500"
+       "Soul −500"
       ],
       "next": [
        "eWatchMaster2Upgrade"
@@ -2325,7 +2325,7 @@
       "label": "Refuse",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAccelerationWatch}} 획득"
+       "Gain relic {{relic:eAccelerationWatch}}"
       ],
       "next": [
        "eWatchMaster2Fail"
@@ -2351,7 +2351,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCursedWatch}} 획득"
+       "Gain relic {{relic:eCursedWatch}}"
       ],
       "next": [
        "eWatchMaster2Leave"
@@ -2380,7 +2380,7 @@
   "ch": "Chapter 3",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCursedWatch}} 보유"
+   "Have relic {{relic:eCursedWatch}}"
   ],
   "nodes": {
    "eWatchMaster3": {
@@ -2390,7 +2390,7 @@
       "label": "Hire",
       "cond": [],
       "eff": [
-       "시설 {{room:eInfiniteWatch}} 획득"
+       "Gain facility {{room:eInfiniteWatch}}"
       ],
       "next": [
        "eWatchMaster3Hire"
@@ -2438,7 +2438,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic7}} 보유"
+   "Have relic {{relic:eUnknowRelic7}}"
   ],
   "nodes": {
    "eShadeGoddess": {
@@ -2448,7 +2448,7 @@
       "label": "Insert rune",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic7}} 잃음"
+       "Lose relic {{relic:eUnknowRelic7}}"
       ],
       "next": [
        "eShadeGoddessShowGoddess"
@@ -2471,7 +2471,7 @@
       "label": "Vow loyalty",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShadowMark}} 획득"
+       "Gain relic {{relic:eShadowMark}}"
       ],
       "next": [
        "eShadeGoddessGetMark"
@@ -2516,7 +2516,7 @@
       "label": "Vow loyalty",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShadowMark}} 획득"
+       "Gain relic {{relic:eShadowMark}}"
       ],
       "next": [
        "eShadeGoddessGetMark"
@@ -2526,7 +2526,7 @@
       "label": "Refuse",
       "cond": [],
       "eff": [
-       "마왕 생명력 −100000%"
+       "Dark Lord LIFE −100000%"
       ],
       "next": []
      }
@@ -2542,7 +2542,7 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "유물 {{relic:eShiningShadowMark}} 보유"
+   "Have relic {{relic:eShiningShadowMark}}"
   ],
   "nodes": {
    "eShadeGoddess2": {
@@ -2552,7 +2552,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShiningShadowMark}} 잃음"
+       "Lose relic {{relic:eShiningShadowMark}}"
       ],
       "next": [
        "eShadeGoddess2Blessing"
@@ -2567,7 +2567,7 @@
       "label": "Full moon",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFullMoonNecklace}} 획득"
+       "Gain relic {{relic:eFullMoonNecklace}}"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2577,7 +2577,7 @@
       "label": "Half moon",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHalfMoonNecklace}} 획득"
+       "Gain relic {{relic:eHalfMoonNecklace}}"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2587,7 +2587,7 @@
       "label": "Crescent",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCrescentNecklace}} 획득"
+       "Gain relic {{relic:eCrescentNecklace}}"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2616,7 +2616,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic13}} 보유"
+   "Have relic {{relic:eUnknowRelic13}}"
   ],
   "nodes": {
    "eSwampMonster": {
@@ -2626,7 +2626,7 @@
       "label": "Catch it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic13}} 잃음"
+       "Lose relic {{relic:eUnknowRelic13}}"
       ],
       "next": [
        "eSwampMonsterGet"
@@ -2649,8 +2649,8 @@
       "label": "Withdraw the net",
       "cond": [],
       "eff": [
-       "유물 {{relic:eStickyNet}} 획득",
-       "유물 {{relic:eLittleSwampMonster}} 획득"
+       "Gain relic {{relic:eStickyNet}}",
+       "Gain relic {{relic:eLittleSwampMonster}}"
       ],
       "next": [
        "eSwampMonsterRest"
@@ -2660,7 +2660,7 @@
       "label": "Burn it whole",
       "cond": [],
       "eff": [
-       "유물 {{relic:eSwampMonsterCurse}} 획득"
+       "Gain relic {{relic:eSwampMonsterCurse}}"
       ],
       "next": [
        "eSwampMonsterFire"
@@ -2675,7 +2675,7 @@
       "label": "Cleaner",
       "cond": [],
       "eff": [
-       "모든 시설 레벨 −5"
+       "All facility levels −5"
       ],
       "next": []
      }
@@ -2713,7 +2713,7 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLittleSwampMonster}} 보유"
+   "Have relic {{relic:eLittleSwampMonster}}"
   ],
   "nodes": {
    "eSwampMonster2": {
@@ -2723,8 +2723,8 @@
       "label": "Facility",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLittleSwampMonster}} 잃음",
-       "시설 {{room:eSwampMonster}} 획득"
+       "Lose relic {{relic:eLittleSwampMonster}}",
+       "Gain facility {{room:eSwampMonster}}"
       ],
       "next": [
        "eSwampMonster2MakePlayRoom"
@@ -2733,12 +2733,12 @@
      {
       "label": "Dungeon",
       "cond": [
-       "골드 1500 이상"
+       "Gold 1500+"
       ],
       "eff": [
-       "골드 −1500",
-       "유물 {{relic:eLittleSwampMonster}} 잃음",
-       "유물 {{relic:eWallSwampMonster}} 획득"
+       "Gold −1500",
+       "Lose relic {{relic:eLittleSwampMonster}}",
+       "Gain relic {{relic:eWallSwampMonster}}"
       ],
       "next": [
        "eSwampMonster2MakeBigDungeon"
@@ -2797,7 +2797,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "유물 {{relic:eAltarRangeInc}} 보유"
+   "Have relic {{relic:eAltarRangeInc}}"
   ],
   "nodes": {
    "eHolyGrailMaker": {
@@ -2807,7 +2807,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAltarRangeInc}} 잃음"
+       "Lose relic {{relic:eAltarRangeInc}}"
       ],
       "next": [
        "eHolyGrailMakerMake"
@@ -2830,7 +2830,7 @@
       "label": "Holy Grail",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBrokenHolyGrail}} 획득"
+       "Gain relic {{relic:eBrokenHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMakerContinue"
@@ -2870,8 +2870,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "{{event:eHolyGrailMaker}}에서 「Holy Grail」 선택",
-   "포로 5명 이상"
+   "{{event:eHolyGrailMaker}}: 「Holy Grail」 chosen",
+   "5+ prisoners"
   ],
   "nodes": {
    "eHolyGrailMaker2": {
@@ -2880,10 +2880,10 @@
      {
       "label": "Offer sacrifice",
       "cond": [
-       "포로 5명 이상"
+       "5+ prisoners"
       ],
       "eff": [
-       "포로 5명 잃음"
+       "Lose 5 prisoner(s)"
       ],
       "next": [
        "eHolyGrailMaker2Restore"
@@ -2892,10 +2892,10 @@
      {
       "label": "Sacrifice Soul",
       "cond": [
-       "영혼 500 이상"
+       "Soul 500+"
       ],
       "eff": [
-       "영혼 −500"
+       "Soul −500"
       ],
       "next": [
        "eHolyGrailMaker2Restore"
@@ -2918,8 +2918,8 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBrokenHolyGrail}} 잃음",
-       "유물 {{relic:eRestoreHolyGrail}} 획득"
+       "Lose relic {{relic:eBrokenHolyGrail}}",
+       "Gain relic {{relic:eRestoreHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker2Continue"
@@ -2967,7 +2967,7 @@
   "ch": "Chapter 3",
   "flags": [],
   "terms": [
-   "유물 {{relic:eRestoreHolyGrail}} 보유"
+   "Have relic {{relic:eRestoreHolyGrail}}"
   ],
   "nodes": {
    "eHolyGrailMaker3": {
@@ -2977,7 +2977,7 @@
       "label": "Sacrifice the girl",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "Lose relic {{relic:eRestoreHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker3B"
@@ -3000,7 +3000,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBlackHolyGrail}} 획득"
+       "Gain relic {{relic:eBlackHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker3J"
@@ -3023,7 +3023,7 @@
       "label": "Sacrifice the girl",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "Lose relic {{relic:eRestoreHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker3B"
@@ -3033,7 +3033,7 @@
       "label": "Sacrifice the chalice maker",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "Lose relic {{relic:eRestoreHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker3E"
@@ -3043,7 +3043,7 @@
       "label": "Ignore",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "Lose relic {{relic:eRestoreHolyGrail}}"
       ],
       "next": [
        "eHolyGrailMaker3F"
@@ -3097,7 +3097,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eSoulPot}} 획득"
+       "Gain relic {{relic:eSoulPot}}"
       ],
       "next": [
        "eHolyGrailMaker3H"
@@ -3191,8 +3191,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel}}에서 「Accept」 선택",
-   "포로 {{name:Angel}} 보유"
+   "{{event:eAncientFallenAngel}}: 「Accept」 chosen",
+   "Have prisoner {{name:Angel}}"
   ],
   "nodes": {
    "eAncientFallenAngel2": {
@@ -3202,7 +3202,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "포로 {{name:Angel}} 잃음"
+       "Lose prisoner {{name:Angel}}"
       ],
       "next": [
        "eAncientFallenAngel2B"
@@ -3225,7 +3225,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBlackMask}} 획득"
+       "Gain relic {{relic:eBlackMask}}"
       ],
       "next": [
        "eAncientFallenAngel2D"
@@ -3265,8 +3265,8 @@
   "ch": "Chapter 3",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel2}}에서 「Take it」 선택",
-   "포로 {{name:Elite Angel}} 보유"
+   "{{event:eAncientFallenAngel2}}: 「Take it」 chosen",
+   "Have prisoner {{name:Elite Angel}}"
   ],
   "nodes": {
    "eAncientFallenAngel3": {
@@ -3276,7 +3276,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "포로 {{name:Elite Angel}} 잃음"
+       "Lose prisoner {{name:Elite Angel}}"
       ],
       "next": [
        "eAncientFallenAngel3B"
@@ -3299,7 +3299,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFallenController}} 획득"
+       "Gain relic {{relic:eFallenController}}"
       ],
       "next": [
        "eAncientFallenAngel3D"
@@ -3339,8 +3339,8 @@
   "ch": "Chapter 4",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel3}}에서 「Take it」 선택",
-   "포로 {{name:Archangel}} 보유"
+   "{{event:eAncientFallenAngel3}}: 「Take it」 chosen",
+   "Have prisoner {{name:Archangel}}"
   ],
   "nodes": {
    "eAncientFallenAngel4": {
@@ -3350,7 +3350,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "포로 {{name:Archangel}} 잃음"
+       "Lose prisoner {{name:Archangel}}"
       ],
       "next": [
        "eAncientFallenAngel4B"
@@ -3373,7 +3373,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFallenSoulMarble}} 획득"
+       "Gain relic {{relic:eFallenSoulMarble}}"
       ],
       "next": [
        "eAncientFallenAngel4D"
@@ -3415,8 +3415,8 @@
    "반복"
   ],
   "terms": [
-   "제단 보유",
-   "이벤트 {{event:eDream}} 진행"
+   "Have an Altar",
+   "Event {{event:eDream}} completed"
   ],
   "nodes": {
    "eAnotherDream": {
@@ -3425,10 +3425,10 @@
      {
       "label": "Accept",
       "cond": [
-       "영혼 50 이상"
+       "Soul 50+"
       ],
       "eff": [
-       "영혼 −50"
+       "Soul −50"
       ],
       "next": [
        "eAnotherDreamB"
@@ -3451,7 +3451,7 @@
       "label": "Facility",
       "cond": [],
       "eff": [
-       "시설 선택 획득 (1)"
+       "Choose a facility (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3461,7 +3461,7 @@
       "label": "Monster",
       "cond": [],
       "eff": [
-       "몬스터 선택 획득 (1)"
+       "Choose a monster (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3470,10 +3470,10 @@
      {
       "label": "Prisoner",
       "cond": [
-       "감옥 보유"
+       "Have a Prison"
       ],
       "eff": [
-       "포로 선택 획득 (1)"
+       "Choose a prisoner (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3513,7 +3513,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "제단 보유"
+   "Have an Altar"
   ],
   "nodes": {
    "eSoullackReaper": {
@@ -3522,11 +3522,11 @@
      {
       "label": "Small Soul",
       "cond": [
-       "영혼 400 이상"
+       "Soul 400+"
       ],
       "eff": [
-       "영혼 −400",
-       "함정 피해 +25%"
+       "Soul −400",
+       "Trap damage +25%"
       ],
       "next": [
        "eSoullackReaperB"
@@ -3535,12 +3535,12 @@
      {
       "label": "Large Soul",
       "cond": [
-       "영혼 1000 이상"
+       "Soul 1000+"
       ],
       "eff": [
-       "영혼 −1000",
-       "함정 피해 +20%",
-       "함정 부가 효과 +20%"
+       "Soul −1000",
+       "Trap damage +20%",
+       "Trap side effects +20%"
       ],
       "next": [
        "eSoullackReaperB"
@@ -3574,7 +3574,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eReaperSoulPiece}} 획득"
+       "Gain relic {{relic:eReaperSoulPiece}}"
       ],
       "next": []
      }
@@ -3590,7 +3590,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "포로 1명 이상"
+   "1+ prisoners"
   ],
   "nodes": {
    "eFallenBlood": {
@@ -3599,11 +3599,11 @@
      {
       "label": "Egg",
       "cond": [
-       "유물 {{relic:eDragonEgg}} 보유"
+       "Have relic {{relic:eDragonEgg}}"
       ],
       "eff": [
-       "유물 {{relic:eDragonEgg}} 잃음",
-       "유물 {{relic:eFallenDragonEgg}} 획득"
+       "Lose relic {{relic:eDragonEgg}}",
+       "Gain relic {{relic:eFallenDragonEgg}}"
       ],
       "next": [
        "eFallenBloodB"
@@ -3612,10 +3612,10 @@
      {
       "label": "Prisoner",
       "cond": [
-       "포로 1명 이상"
+       "1+ prisoners"
       ],
       "eff": [
-       "포로 1명을 타락용사로"
+       "Turn 1 prisoner(s) into corrupted heroes"
       ],
       "next": [
        "eFallenBloodC"
@@ -3682,7 +3682,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLockAngerStatue}} 획득"
+       "Gain relic {{relic:eLockAngerStatue}}"
       ],
       "next": [
        "eAngerEchoB"
@@ -3692,7 +3692,7 @@
       "label": "Destroy",
       "cond": [],
       "eff": [
-       "몬스터 공격력 +10%"
+       "Monster ATK +10%"
       ],
       "next": [
        "eAngerEchoC"
@@ -3732,8 +3732,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLockAngerStatue}} 보유",
-   "봉인된 분노 석상 조건 충족"
+   "Have relic {{relic:eLockAngerStatue}}",
+   "Sealed Rage Statue condition met"
   ],
   "nodes": {
    "eAngerEcho2": {
@@ -3742,10 +3742,10 @@
      {
       "label": "Leave it alone",
       "cond": [
-       "몬스터 2마리 이상"
+       "2+ monsters"
       ],
       "eff": [
-       "무작위 몬스터 2마리 잃음"
+       "Lose 2 random monster(s)"
       ],
       "next": [
        "eAngerEcho2B",
@@ -3760,8 +3760,8 @@
       "label": "Destroy",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLockAngerStatue}} 잃음",
-       "몬스터 공격력 +10%"
+       "Lose relic {{relic:eLockAngerStatue}}",
+       "Monster ATK +10%"
       ],
       "next": [
        "eAngerEcho2C"
@@ -3801,7 +3801,7 @@
   "ch": "Chapter 3",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLiberatedAngerStatue}} 보유"
+   "Have relic {{relic:eLiberatedAngerStatue}}"
   ],
   "nodes": {
    "eAngerEcho3": {
@@ -3811,8 +3811,8 @@
       "label": "Infiltrate into the village",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "유물 {{relic:eRuinedTownPicture}} 획득"
+       "Lose relic {{relic:eLiberatedAngerStatue}}",
+       "Gain relic {{relic:eRuinedTownPicture}}"
       ],
       "next": [
        "eAngerEcho3B"
@@ -3821,11 +3821,11 @@
      {
       "label": "Prison camp",
       "cond": [
-       "포로 1명 이상"
+       "1+ prisoners"
       ],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "모든 포로 잃음"
+       "Lose relic {{relic:eLiberatedAngerStatue}}",
+       "Lose all prisoners"
       ],
       "next": [
        "eAngerEcho3C"
@@ -3835,8 +3835,8 @@
       "label": "Destroy",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "몬스터 공격력 +15%"
+       "Lose relic {{relic:eLiberatedAngerStatue}}",
+       "Monster ATK +15%"
       ],
       "next": [
        "eAngerEcho3D"
@@ -3851,7 +3851,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eTemperateAngerStatue}} 획득"
+       "Gain relic {{relic:eTemperateAngerStatue}}"
       ],
       "next": [
        "eAngerEcho3E"
@@ -3866,7 +3866,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "유물 {{relic:eTemperateAngerStatue}} 획득"
+       "Gain relic {{relic:eTemperateAngerStatue}}"
       ],
       "next": [
        "eAngerEcho3E"
@@ -3906,7 +3906,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "유물 {{relic:eElderDragon}} 보유"
+   "Have relic {{relic:eElderDragon}}"
   ],
   "nodes": {
    "eVisitDragonHunter": {
@@ -3916,7 +3916,7 @@
       "label": "Hand it over",
       "cond": [],
       "eff": [
-       "유물 {{relic:eElderDragon}} 잃음"
+       "Lose relic {{relic:eElderDragon}}"
       ],
       "next": [
        "eVisitDragonHunterB"
@@ -3925,10 +3925,10 @@
      {
       "label": "Attack",
       "cond": [
-       "몬스터 3마리 이상"
+       "3+ monsters"
       ],
       "eff": [
-       "무작위 몬스터 3마리 잃음"
+       "Lose 3 random monster(s)"
       ],
       "next": [
        "eVisitDragonHunterC"
@@ -3938,7 +3938,7 @@
       "label": "Ignore",
       "cond": [],
       "eff": [
-       "유물 {{relic:eDragonHunterMark}} 획득"
+       "Gain relic {{relic:eDragonHunterMark}}"
       ],
       "next": [
        "eVisitDragonHunterD"
@@ -3991,7 +3991,7 @@
    "반복"
   ],
   "terms": [
-   "감옥 보유"
+   "Have a Prison"
   ],
   "nodes": {
    "ePrisonerDealer": {
@@ -4000,10 +4000,10 @@
      {
       "label": "Buy",
       "cond": [
-       "골드 250 이상"
+       "Gold 250+"
       ],
       "eff": [
-       "골드 −250, 포로 5명"
+       "Gold −250, 5 prisoners"
       ],
       "next": [
        "ePrisonerDealerB"
@@ -4012,10 +4012,10 @@
      {
       "label": "Buy",
       "cond": [
-       "골드 500 이상"
+       "Gold 500+"
       ],
       "eff": [
-       "골드 −500, 포로 10명"
+       "Gold −500, 10 prisoners"
       ],
       "next": [
        "ePrisonerDealerB"
@@ -4063,7 +4063,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "난이도 11 이상"
+   "Difficulty 11+"
   ],
   "nodes": {
    "eSoulFountain": {
@@ -4072,11 +4072,11 @@
      {
       "label": "Prisoner",
       "cond": [
-       "포로 10명 이상"
+       "10+ prisoners"
       ],
       "eff": [
-       "포로 10명 잃음",
-       "몬스터 {{mon:38}} 획득"
+       "Lose 10 prisoner(s)",
+       "Gain monster {{mon:38}}"
       ],
       "next": [
        "eSoulFountainB"
@@ -4085,11 +4085,11 @@
      {
       "label": "Soul",
       "cond": [
-       "영혼 100 이상"
+       "Soul 100+"
       ],
       "eff": [
-       "영혼 −100",
-       "책 {{book:eSoulSummoner}} 획득"
+       "Soul −100",
+       "Gain book {{book:eSoulSummoner}}"
       ],
       "next": [
        "eSoulFountainC"
@@ -4099,7 +4099,7 @@
       "label": "Harvest",
       "cond": [],
       "eff": [
-       "영혼 +100"
+       "Soul +100"
       ],
       "next": [
        "eSoulFountainD"
@@ -4150,7 +4150,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "시설 {{room:eOpertaion}} 보유"
+   "Have facility {{room:eOpertaion}}"
   ],
   "nodes": {
    "eRescueGirl": {
@@ -4160,8 +4160,8 @@
       "label": "Receive signal",
       "cond": [],
       "eff": [
-       "시설 {{room:eOpertaion}} 잃음",
-       "책 {{book:eUnknownCryptogram}} 획득"
+       "Lose facility {{room:eOpertaion}}",
+       "Gain book {{book:eUnknownCryptogram}}"
       ],
       "next": [
        "eRescueGirlB"
@@ -4171,7 +4171,7 @@
       "label": "Disassemble",
       "cond": [],
       "eff": [
-       "골드 +500"
+       "Gold +500"
       ],
       "next": [
        "eRescueGirlC"
@@ -4219,7 +4219,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −15%"
+       "Dark Lord LIFE −15%"
       ],
       "next": [
        "eInviteDeepSeaB"
@@ -4242,7 +4242,7 @@
       "label": "Go deeper",
       "cond": [],
       "eff": [
-       "마왕 생명력 −20%"
+       "Dark Lord LIFE −20%"
       ],
       "next": [
        "eInviteDeepSeaD"
@@ -4252,7 +4252,7 @@
       "label": "Escape",
       "cond": [],
       "eff": [
-       "마왕 생명력 −15%"
+       "Dark Lord LIFE −15%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4278,7 +4278,7 @@
       "label": "Go deeper",
       "cond": [],
       "eff": [
-       "마왕 생명력 −25%"
+       "Dark Lord LIFE −25%"
       ],
       "next": [
        "eInviteDeepSeaF"
@@ -4288,7 +4288,7 @@
       "label": "Escape",
       "cond": [],
       "eff": [
-       "마왕 생명력 −35%"
+       "Dark Lord LIFE −35%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4314,7 +4314,7 @@
       "label": "Go deeper",
       "cond": [],
       "eff": [
-       "마왕 생명력 −30%"
+       "Dark Lord LIFE −30%"
       ],
       "next": [
        "eInviteDeepSeaG"
@@ -4324,7 +4324,7 @@
       "label": "Escape",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%"
+       "Dark Lord LIFE −60%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4339,8 +4339,8 @@
       "label": "Help of Dragon Palace",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:39}} 획득",
-       "마왕 생명력 모두 회복"
+       "Gain monster {{mon:39}}",
+       "Dark Lord fully recovers LIFE"
       ],
       "next": [
        "eInviteDeepSeaH"
@@ -4350,8 +4350,8 @@
       "label": "Treasure",
       "cond": [],
       "eff": [
-       "골드 +1500",
-       "마왕 생명력 모두 회복"
+       "Gold +1500",
+       "Dark Lord fully recovers LIFE"
       ],
       "next": [
        "eInviteDeepSeaI"
@@ -4391,7 +4391,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:143}} 보유"
+   "Have monster {{mon:143}}"
   ],
   "nodes": {
    "eTreeGranches": {
@@ -4401,7 +4401,7 @@
       "label": "Plant it in the dungeon",
       "cond": [],
       "eff": [
-       "시설 {{room:eWorldSeedling}} 획득"
+       "Gain facility {{room:eWorldSeedling}}"
       ],
       "next": [
        "eTreeGranchesB"
@@ -4410,11 +4410,11 @@
      {
       "label": "Use",
       "cond": [
-       "몬스터 {{mon:143}} 보유"
+       "Have monster {{mon:143}}"
       ],
       "eff": [
-       "몬스터 {{mon:143}} 잃음",
-       "몬스터 {{mon:42}} 획득"
+       "Lose monster {{mon:143}}",
+       "Gain monster {{mon:42}}"
       ],
       "next": [
        "eTreeGranchesC"
@@ -4424,7 +4424,7 @@
       "label": "Eat it",
       "cond": [],
       "eff": [
-       "마왕 생명력 20% 회복"
+       "Dark Lord recovers 20% LIFE"
       ],
       "next": [
        "eTreeGranchesD"
@@ -4504,8 +4504,8 @@
       "label": "Go get the book",
       "cond": [],
       "eff": [
-       "마왕 생명력 −50%",
-       "책 {{book:eVolcanoSummonor}} 획득"
+       "Dark Lord LIFE −50%",
+       "Gain book {{book:eVolcanoSummonor}}"
       ],
       "next": [
        "eVolcanoHeartD"
@@ -4515,7 +4515,7 @@
       "label": "Close the door",
       "cond": [],
       "eff": [
-       "마왕 생명력 −30%"
+       "Dark Lord LIFE −30%"
       ],
       "next": [
        "eVolcanoHeartE"
@@ -4566,8 +4566,8 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "난이도 11 이상",
-   "포로 {{name:Voodoo Magician}} 보유"
+   "Difficulty 11+",
+   "Have prisoner {{name:Voodoo Magician}}"
   ],
   "nodes": {
    "eSoulGap": {
@@ -4577,7 +4577,7 @@
       "label": "Absorb it",
       "cond": [],
       "eff": [
-       "영혼 획득 (×1)"
+       "Gain Soul (×1)"
       ],
       "next": [
        "eSoulGapB"
@@ -4586,11 +4586,11 @@
      {
       "label": "Offer sacrifice",
       "cond": [
-       "포로 {{name:Voodoo Magician}} 보유"
+       "Have prisoner {{name:Voodoo Magician}}"
       ],
       "eff": [
-       "포로 {{name:Voodoo Magician}} 잃음",
-       "몬스터 {{mon:40}} 획득"
+       "Lose prisoner {{name:Voodoo Magician}}",
+       "Gain monster {{mon:40}}"
       ],
       "next": [
        "eSoulGapC"
@@ -4657,7 +4657,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4685,7 +4685,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDangerDimensionDoorE",
@@ -4705,7 +4705,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4736,7 +4736,7 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "책 {{book:eLightningGlyph}} 획득"
+       "Gain book {{book:eLightningGlyph}}"
       ],
       "next": [
        "eDangerDimensionDoorH"
@@ -4759,7 +4759,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDangerDimensionDoorE",
@@ -4779,7 +4779,7 @@
       "label": "Enter",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "Dark Lord LIFE −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4813,8 +4813,8 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "{{event:eWaterContract1A}}에서 「Make a contract」 선택 안 함",
-   "{{event:eNatureContract1A}}에서 「Make a contract」 선택 안 함"
+   "{{event:eWaterContract1A}}: 「Make a contract」 not chosen",
+   "{{event:eNatureContract1A}}: 「Make a contract」 not chosen"
   ],
   "nodes": {
    "eFireContract1A": {
@@ -4845,9 +4845,9 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:151}} 획득",
-       "몬스터 {{mon:156}} 레시피 획득",
-       "몬스터 {{mon:161}} 레시피 획득"
+       "Gain monster {{mon:151}}",
+       "Gain recipe: monster {{mon:156}}",
+       "Gain recipe: monster {{mon:161}}"
       ],
       "next": []
      }
@@ -4865,7 +4865,17 @@
     ]
    }
   },
-  "img": "img/events/eFireContract1A.png"
+  "img": "img/events/eFireContract1A.png",
+  "excl": [
+   [
+    "eWaterContract1A",
+    "Make a contract"
+   ],
+   [
+    "eNatureContract1A",
+    "Make a contract"
+   ]
+  ]
  },
  {
   "key": "eFireContract2A",
@@ -4874,8 +4884,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:161}} 보유",
-   "시설 {{room:eFireStorm}} 보유"
+   "Have monster {{mon:161}}",
+   "Have facility {{room:eFireStorm}}"
   ],
   "nodes": {
    "eFireContract2A": {
@@ -4885,8 +4895,8 @@
       "label": "Summon",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:161}} 잃음",
-       "시설 {{room:eFireStorm}} 잃음"
+       "Lose monster {{mon:161}}",
+       "Lose facility {{room:eFireStorm}}"
       ],
       "next": [
        "eFireContract2B"
@@ -4909,7 +4919,7 @@
       "label": "Make a contract",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:166}} 획득"
+       "Gain monster {{mon:166}}"
       ],
       "next": [
        "eFireContract2D"
@@ -4949,8 +4959,8 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "{{event:eFireContract1A}}에서 「Make a contract」 선택 안 함",
-   "{{event:eNatureContract1A}}에서 「Make a contract」 선택 안 함"
+   "{{event:eFireContract1A}}: 「Make a contract」 not chosen",
+   "{{event:eNatureContract1A}}: 「Make a contract」 not chosen"
   ],
   "nodes": {
    "eWaterContract1A": {
@@ -4981,9 +4991,9 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:150}} 획득",
-       "몬스터 {{mon:155}} 레시피 획득",
-       "몬스터 {{mon:160}} 레시피 획득"
+       "Gain monster {{mon:150}}",
+       "Gain recipe: monster {{mon:155}}",
+       "Gain recipe: monster {{mon:160}}"
       ],
       "next": []
      }
@@ -5001,7 +5011,17 @@
     ]
    }
   },
-  "img": "img/events/eWaterContract1A.png"
+  "img": "img/events/eWaterContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "Make a contract"
+   ],
+   [
+    "eNatureContract1A",
+    "Make a contract"
+   ]
+  ]
  },
  {
   "key": "eWaterContract2A",
@@ -5010,8 +5030,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:160}} 보유",
-   "시설 {{room:eFrostStorm}} 보유"
+   "Have monster {{mon:160}}",
+   "Have facility {{room:eFrostStorm}}"
   ],
   "nodes": {
    "eWaterContract2A": {
@@ -5021,8 +5041,8 @@
       "label": "Summon",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:160}} 잃음",
-       "시설 {{room:eFrostStorm}} 잃음"
+       "Lose monster {{mon:160}}",
+       "Lose facility {{room:eFrostStorm}}"
       ],
       "next": [
        "eWaterContract2B"
@@ -5045,7 +5065,7 @@
       "label": "Make a contract",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:165}} 획득"
+       "Gain monster {{mon:165}}"
       ],
       "next": [
        "eWaterContract2D"
@@ -5085,8 +5105,8 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "{{event:eFireContract1A}}에서 「Make a contract」 선택 안 함",
-   "{{event:eWaterContract1A}}에서 「Make a contract」 선택 안 함"
+   "{{event:eFireContract1A}}: 「Make a contract」 not chosen",
+   "{{event:eWaterContract1A}}: 「Make a contract」 not chosen"
   ],
   "nodes": {
    "eNatureContract1A": {
@@ -5117,9 +5137,9 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:149}} 획득",
-       "몬스터 {{mon:154}} 레시피 획득",
-       "몬스터 {{mon:159}} 레시피 획득"
+       "Gain monster {{mon:149}}",
+       "Gain recipe: monster {{mon:154}}",
+       "Gain recipe: monster {{mon:159}}"
       ],
       "next": []
      }
@@ -5137,7 +5157,17 @@
     ]
    }
   },
-  "img": "img/events/eNatureContract1A.png"
+  "img": "img/events/eNatureContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "Make a contract"
+   ],
+   [
+    "eWaterContract1A",
+    "Make a contract"
+   ]
+  ]
  },
  {
   "key": "eNatureContract2A",
@@ -5146,8 +5176,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:159}} 보유",
-   "시설 {{room:eTreeofLife}} 보유"
+   "Have monster {{mon:159}}",
+   "Have facility {{room:eTreeofLife}}"
   ],
   "nodes": {
    "eNatureContract2A": {
@@ -5157,8 +5187,8 @@
       "label": "Summon",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:159}} 잃음",
-       "시설 {{room:eTreeofLife}} 잃음"
+       "Lose monster {{mon:159}}",
+       "Lose facility {{room:eTreeofLife}}"
       ],
       "next": [
        "eNatureContract2B"
@@ -5181,7 +5211,7 @@
       "label": "Make a contract",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:164}} 획득"
+       "Gain monster {{mon:164}}"
       ],
       "next": [
        "eNatureContract2D"
@@ -5221,7 +5251,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "{{event:eDarkContract1A}}에서 「Make a contract」 선택 안 함"
+   "{{event:eDarkContract1A}}: 「Make a contract」 not chosen"
   ],
   "nodes": {
    "eLightContract1A": {
@@ -5252,9 +5282,9 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:152}} 획득",
-       "몬스터 {{mon:157}} 레시피 획득",
-       "몬스터 {{mon:162}} 레시피 획득"
+       "Gain monster {{mon:152}}",
+       "Gain recipe: monster {{mon:157}}",
+       "Gain recipe: monster {{mon:162}}"
       ],
       "next": []
      }
@@ -5272,7 +5302,13 @@
     ]
    }
   },
-  "img": "img/events/eLightContract1A.png"
+  "img": "img/events/eLightContract1A.png",
+  "excl": [
+   [
+    "eDarkContract1A",
+    "Make a contract"
+   ]
+  ]
  },
  {
   "key": "eLightContract2A",
@@ -5281,8 +5317,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:162}} 보유",
-   "시설 {{room:ePrism}} 보유"
+   "Have monster {{mon:162}}",
+   "Have facility {{room:ePrism}}"
   ],
   "nodes": {
    "eLightContract2A": {
@@ -5292,8 +5328,8 @@
       "label": "Summon",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:162}} 잃음",
-       "시설 {{room:ePrism}} 잃음"
+       "Lose monster {{mon:162}}",
+       "Lose facility {{room:ePrism}}"
       ],
       "next": [
        "eLightContract2B"
@@ -5316,7 +5352,7 @@
       "label": "Make a contract",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:167}} 획득"
+       "Gain monster {{mon:167}}"
       ],
       "next": [
        "eLightContract2D"
@@ -5356,7 +5392,7 @@
   "ch": "Chapter 1",
   "flags": [],
   "terms": [
-   "{{event:eLightContract1A}}에서 「Make a contract」 선택 안 함"
+   "{{event:eLightContract1A}}: 「Make a contract」 not chosen"
   ],
   "nodes": {
    "eDarkContract1A": {
@@ -5387,9 +5423,9 @@
       "label": "Take it",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:148}} 획득",
-       "몬스터 {{mon:153}} 레시피 획득",
-       "몬스터 {{mon:158}} 레시피 획득"
+       "Gain monster {{mon:148}}",
+       "Gain recipe: monster {{mon:153}}",
+       "Gain recipe: monster {{mon:158}}"
       ],
       "next": []
      }
@@ -5407,7 +5443,13 @@
     ]
    }
   },
-  "img": "img/events/eDarkContract1A.png"
+  "img": "img/events/eDarkContract1A.png",
+  "excl": [
+   [
+    "eLightContract1A",
+    "Make a contract"
+   ]
+  ]
  },
  {
   "key": "eDarkContract2A",
@@ -5416,8 +5458,8 @@
   "ch": "Chapter 2",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:158}} 보유",
-   "시설 {{room:eGraveyard}} 보유"
+   "Have monster {{mon:158}}",
+   "Have facility {{room:eGraveyard}}"
   ],
   "nodes": {
    "eDarkContract2A": {
@@ -5427,8 +5469,8 @@
       "label": "Summon",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:158}} 잃음",
-       "시설 {{room:eGraveyard}} 잃음"
+       "Lose monster {{mon:158}}",
+       "Lose facility {{room:eGraveyard}}"
       ],
       "next": [
        "eDarkContract2B"
@@ -5451,7 +5493,7 @@
       "label": "Make a contract",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:163}} 획득"
+       "Gain monster {{mon:163}}"
       ],
       "next": [
        "eDarkContract2D"
@@ -5491,7 +5533,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "얻을 수 있는 책이 남아 있음"
+   "Books left to get"
   ],
   "nodes": {
    "eOldLibrary": {
@@ -5501,7 +5543,7 @@
       "label": "Take",
       "cond": [],
       "eff": [
-       "책 선택 획득 (5)"
+       "Choose a book (5)"
       ],
       "next": [
        "eOldLibraryA"
@@ -5510,10 +5552,10 @@
      {
       "label": "Read",
       "cond": [
-       "읽을 수 있는 책이 있음"
+       "Have a book to read"
       ],
       "eff": [
-       "모든 책 완독"
+       "All books read"
       ],
       "next": [
        "eOldLibraryB"
@@ -5523,7 +5565,7 @@
       "label": "Rest",
       "cond": [],
       "eff": [
-       "마왕 휴식 (15%)"
+       "Dark Lord rests (15%)"
       ],
       "next": [
        "eOldLibraryC"
@@ -5576,7 +5618,7 @@
    "마계"
   ],
   "terms": [
-   "영혼 10000 이상"
+   "Soul 10000+"
   ],
   "nodes": {
    "eHiddenDark": {
@@ -5586,8 +5628,8 @@
       "label": "Take",
       "cond": [],
       "eff": [
-       "영혼 −10000",
-       "시설 {{room:eHazyHellstone}} 획득"
+       "Soul −10000",
+       "Gain facility {{room:eHazyHellstone}}"
       ],
       "next": [
        "eHiddenDarkA"
@@ -5637,8 +5679,8 @@
    "마계"
   ],
   "terms": [
-   "영혼 25000 이상",
-   "시설 {{room:eHazyHellstone}} 보유"
+   "Soul 25000+",
+   "Have facility {{room:eHazyHellstone}}"
   ],
   "nodes": {
    "eBloomDark": {
@@ -5648,9 +5690,9 @@
       "label": "Unleash",
       "cond": [],
       "eff": [
-       "영혼 −25000",
-       "시설 {{room:eHazyHellstone}} 잃음",
-       "시설 {{room:eHellStone}} 획득"
+       "Soul −25000",
+       "Lose facility {{room:eHazyHellstone}}",
+       "Gain facility {{room:eHellStone}}"
       ],
       "next": [
        "eBloomDarkA"
@@ -5700,8 +5742,8 @@
    "마계"
   ],
   "terms": [
-   "영혼 50000 이상",
-   "시설 {{room:eHellStone}} 보유"
+   "Soul 50000+",
+   "Have facility {{room:eHellStone}}"
   ],
   "nodes": {
    "ePassDark": {
@@ -5711,8 +5753,8 @@
       "label": "Injecting",
       "cond": [],
       "eff": [
-       "영혼 −50000",
-       "시설 {{room:eHellGate}} 레시피 획득"
+       "Soul −50000",
+       "Gain recipe: facility {{room:eHellGate}}"
       ],
       "next": [
        "ePassDarkA"
@@ -5762,7 +5804,7 @@
    "마계"
   ],
   "terms": [
-   "100일 이상 생존"
+   "Survive 100+ days"
   ],
   "nodes": {
    "eFallenGoddess1": {
@@ -5772,7 +5814,7 @@
       "label": "Take",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeartofHell}} 획득"
+       "Gain relic {{relic:eHeartofHell}}"
       ],
       "next": [
        "eFallenGoddess1A"
@@ -5822,8 +5864,8 @@
    "마계"
   ],
   "terms": [
-   "유물 {{relic:eHeartofHell}} 보유",
-   "유물 {{relic:eHeartofHell}} 획득 후 100일 경과"
+   "Have relic {{relic:eHeartofHell}}",
+   "{{relic:eHeartofHell}}: 100 days after getting it"
   ],
   "nodes": {
    "eFallenGoddess2": {
@@ -5833,7 +5875,7 @@
       "label": "Take",
       "cond": [],
       "eff": [
-       "장비 {{equip:57}} 획득"
+       "Gain equipment {{equip:57}}"
       ],
       "next": [
        "eFallenGoddess2A"
@@ -5884,8 +5926,8 @@
    "반복"
   ],
   "terms": [
-   "정신력 1 이상인 여신 포로",
-   "타락용사 1명 이상"
+   "Goddess prisoner with Mental 1+",
+   "1+ corrupted heroes"
   ],
   "nodes": {
    "eFallenGoddess3": {
@@ -5895,7 +5937,7 @@
       "label": "Offer sacrifice",
       "cond": [],
       "eff": [
-       "타락용사 1명 잃음"
+       "Lose 1 corrupted hero(es)"
       ],
       "next": [
        "eFallenGoddess3A"
@@ -5946,8 +5988,8 @@
    "반복"
   ],
   "terms": [
-   "정신력 0인 여신 포로",
-   "영혼 50000 이상"
+   "Goddess prisoner with Mental 0",
+   "Soul 50000+"
   ],
   "nodes": {
    "eFallenGoddess4": {
@@ -5957,8 +5999,8 @@
       "label": "Corrupt",
       "cond": [],
       "eff": [
-       "영혼 −50000",
-       "여신 포로를 타락시킴"
+       "Soul −50000",
+       "Corrupt the goddess prisoner"
       ],
       "next": [
        "eFallenGoddess4A"
@@ -5996,7 +6038,7 @@
    "반복"
   ],
   "terms": [
-   "전투 시설 보유"
+   "Have a Battle facility"
   ],
   "nodes": {
    "eSingTheWar": {
@@ -6005,10 +6047,10 @@
      {
       "label": "Tell",
       "cond": [
-       "전쟁 군주의 영혼 사용 가능"
+       "War Lord's soul available"
       ],
       "eff": [
-       "전쟁 군주의 영혼 적용"
+       "Apply the War Lord's soul"
       ],
       "next": [
        "eSingTheWarA"

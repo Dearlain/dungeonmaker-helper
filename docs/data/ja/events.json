@@ -14,7 +14,7 @@
       "label": "掘り出す",
       "cond": [],
       "eff": [
-       "호박석 획득"
+       "琥珀石獲得"
       ],
       "next": [
        "eAmberMining"
@@ -24,7 +24,7 @@
       "label": "起す",
       "cond": [],
       "eff": [
-       "몬스터 획득"
+       "魔物獲得"
       ],
       "next": [
        "eAmberAwaken"
@@ -74,10 +74,10 @@
      {
       "label": "壊す",
       "cond": [
-       "시설 1개 이상"
+       "施設1個以上"
       ],
       "eff": [
-       "시설 1개 파괴 (선택)"
+       "施設1個を破壊（選択）"
       ],
       "next": [
        "eGremlinLeave"
@@ -86,10 +86,10 @@
      {
       "label": "変換",
       "cond": [
-       "시설 1개 이상"
+       "施設1個以上"
       ],
       "eff": [
-       "시설 1개 변환"
+       "施設1個を変換"
       ],
       "next": [
        "eGremlinLeave"
@@ -98,10 +98,10 @@
      {
       "label": "改造",
       "cond": [
-       "개조하지 않은 시설 1개 이상"
+       "改造していない施設1個以上"
       ],
       "eff": [
-       "시설 1개 개조"
+       "施設1個を改造"
       ],
       "next": [
        "eGremlinLeave"
@@ -139,10 +139,10 @@
      {
       "label": "受け入れる",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "몬스터 1마리 승급"
+       "魔物1体を昇級"
       ],
       "next": [
        "eMonsterGateUse",
@@ -199,11 +199,11 @@
      {
       "label": "ひとつ買う",
       "cond": [
-       "골드 500 이상"
+       "ゴールド500以上"
       ],
       "eff": [
-       "골드 −500",
-       "희귀 몬스터 획득 (2)"
+       "ゴールド −500",
+       "レア魔物獲得 (2)"
       ],
       "next": [
        "eEggDealerBuy"
@@ -212,11 +212,11 @@
      {
       "label": "ふたつ買う",
       "cond": [
-       "골드 1000 이상"
+       "ゴールド1000以上"
       ],
       "eff": [
-       "골드 −1000",
-       "희귀 몬스터 획득 (5)"
+       "ゴールド −1000",
+       "レア魔物獲得 (5)"
       ],
       "next": [
        "eEggDealerBuy"
@@ -260,11 +260,11 @@
      {
       "label": "金敷を使う",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "모든 몬스터에게 장비",
-       "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+       "全魔物に装備",
+       "{{room:ePower}} がダンジョンの空きマスにランダムで設置される"
       ],
       "next": [
        "eBlacksmithShrine"
@@ -274,7 +274,7 @@
       "label": "装備を持って帰る",
       "cond": [],
       "eff": [
-       "장비 1개 획득"
+       "装備1個獲得"
       ],
       "next": []
      },
@@ -326,7 +326,7 @@
       "label": "料理する",
       "cond": [],
       "eff": [
-       "몬스터 생명력 +10%"
+       "魔物HP +10%"
       ],
       "next": [
        "eMysteryEggFry"
@@ -336,7 +336,7 @@
       "label": "持っていく",
       "cond": [],
       "eff": [
-       "유물 {{relic:eDragonEgg}} 획득"
+       "遺物 {{relic:eDragonEgg}} 獲得"
       ],
       "next": [
        "eMysteryEggHatch"
@@ -390,7 +390,7 @@
       "label": "使用する",
       "cond": [],
       "eff": [
-       "시설 1개 승급"
+       "施設1個を昇級"
       ],
       "next": [
        "eHammerUse",
@@ -448,8 +448,8 @@
       "label": "つかめる",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%",
-       "유물 {{relic:eTrapCriticalChance}} 획득"
+       "魔王HP −60%",
+       "遺物 {{relic:eTrapCriticalChance}} 獲得"
       ],
       "next": [
        "eBladeTrapAcquire"
@@ -458,11 +458,11 @@
      {
       "label": "部下を寄こす",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eTrapCriticalChance}} 획득"
+       "魔物1体を生贄（選択）",
+       "遺物 {{relic:eTrapCriticalChance}} 獲得"
       ],
       "next": [
        "eBladeTrapAcquireMon"
@@ -505,7 +505,7 @@
       "label": "再挑戦",
       "cond": [],
       "eff": [
-       "이벤트 {{event:eBladeTrap}} 다시 발생"
+       "イベント {{event:eBladeTrap}} が再発生"
       ],
       "next": [
        "eBladeTrap"
@@ -533,7 +533,7 @@
       "label": "施設",
       "cond": [],
       "eff": [
-       "시설 선택 획득 (1)"
+       "施設を選んで獲得 (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -543,7 +543,7 @@
       "label": "魔物",
       "cond": [],
       "eff": [
-       "몬스터 선택 획득 (1)"
+       "魔物を選んで獲得 (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -552,10 +552,10 @@
      {
       "label": "捕虜",
       "cond": [
-       "감옥 보유"
+       "監獄を所持"
       ],
       "eff": [
-       "포로 선택 획득 (1)"
+       "捕虜を選んで獲得 (1)"
       ],
       "next": [
        "eDreamAfter"
@@ -594,8 +594,8 @@
       "label": "犠牲",
       "cond": [],
       "eff": [
-       "마왕 생명력 −40%",
-       "몬스터 생명력 +20%"
+       "魔王HP −40%",
+       "魔物HP +20%"
       ],
       "next": [
        "eBloodPortalPray"
@@ -604,11 +604,11 @@
      {
       "label": "様子を見る",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "마왕 레벨 +10"
+       "魔物1体を生贄（選択）",
+       "魔王レベル +10"
       ],
       "next": [
        "eBloodPortalStay"
@@ -658,7 +658,7 @@
       "label": "嘘をつく",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeroMoreRoam}} 획득"
+       "遺物 {{relic:eHeroMoreRoam}} 獲得"
       ],
       "next": [
        "eGiologistSimple"
@@ -668,7 +668,7 @@
       "label": "構図を詳しく教える",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeroDontRoam}} 획득"
+       "遺物 {{relic:eHeroDontRoam}} 獲得"
       ],
       "next": [
        "eGiologistDetail"
@@ -724,8 +724,8 @@
       "label": "装備する",
       "cond": [],
       "eff": [
-       "마왕 생명력 −70%",
-       "유물 {{relic:eMWVampGiveHate}} 획득"
+       "魔王HP −70%",
+       "遺物 {{relic:eMWVampGiveHate}} 獲得"
       ],
       "next": [
        "eLostSwordGet"
@@ -734,11 +734,11 @@
      {
       "label": "溶かす",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eHateOnMonsterDead}} 획득"
+       "魔物1体を生贄（選択）",
+       "遺物 {{relic:eHateOnMonsterDead}} 獲得"
       ],
       "next": [
        "eLostSwordSmelt"
@@ -794,11 +794,11 @@
      {
       "label": "取引する",
       "cond": [
-       "골드 250 이상"
+       "ゴールド250以上"
       ],
       "eff": [
-       "골드 −250, 유물 구매",
-       "무작위 유물 획득"
+       "ゴールド −250、遺物を購入",
+       "ランダムな遺物を獲得"
       ],
       "next": [
        "eTradeEnd"
@@ -841,8 +841,8 @@
       "label": "攻撃する",
       "cond": [],
       "eff": [
-       "마왕 최대 생명력 −50",
-       "유물 {{relic:eEmerald}} 획득"
+       "魔王最大HP −50",
+       "遺物 {{relic:eEmerald}} 獲得"
       ],
       "next": [
        "eSpiderKill"
@@ -851,11 +851,11 @@
      {
       "label": "祭物を準備する",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "몬스터 1마리 제물 (선택)",
-       "유물 {{relic:eEmerald}} 획득"
+       "魔物1体を生贄（選択）",
+       "遺物 {{relic:eEmerald}} 獲得"
       ],
       "next": [
        "eSpiderKill"
@@ -897,11 +897,11 @@
      {
       "label": "祭物を準備する",
       "cond": [
-       "유물 1개 이상"
+       "遺物1個以上"
       ],
       "eff": [
-       "유물 1개 파괴",
-       "몬스터 방어력 +20%"
+       "遺物1個を破壊",
+       "魔物防御力 +20%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -910,11 +910,11 @@
      {
       "label": "祭物を準備する",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "무작위 몬스터 1마리 잃음",
-       "몬스터 공격력 +20%"
+       "ランダムな魔物1体を失う",
+       "魔物攻撃力 +20%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -924,8 +924,8 @@
       "label": "祭物を準備する",
       "cond": [],
       "eff": [
-       "무작위 시설 1개 파괴",
-       "몬스터 생명력 +30%"
+       "ランダムな施設1個を破壊",
+       "魔物HP +30%"
       ],
       "next": [
        "eNatureGiftGet"
@@ -972,11 +972,11 @@
      {
       "label": "祈る",
       "cond": [
-       "골드 500 이상"
+       "ゴールド500以上"
       ],
       "eff": [
-       "골드 −500",
-       "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+       "ゴールド −500",
+       "{{room:eCorrupt}} がダンジョンの空きマスにランダムで設置される"
       ],
       "next": [
        "eFallenShrineActivate"
@@ -986,7 +986,7 @@
       "label": "祈る",
       "cond": [],
       "eff": [
-       "무작위 성소 효과"
+       "ランダムな聖所効果"
       ],
       "next": [
        "eFallenShrineActivate"
@@ -996,7 +996,7 @@
       "label": "祭物を準備する",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%"
+       "魔王HP −60%"
       ],
       "next": [
        "eFallenShrineOffer"
@@ -1045,11 +1045,11 @@
      {
       "label": "倒す",
       "cond": [
-       "몬스터 1마리 이상"
+       "魔物1体以上"
       ],
       "eff": [
-       "마왕 생명력 −40%",
-       "모든 몬스터 강화"
+       "魔王HP −40%",
+       "全魔物を強化"
       ],
       "next": [
        "eRoamingGiantKill"
@@ -1059,7 +1059,7 @@
       "label": "様子を見る",
       "cond": [],
       "eff": [
-       "시설 3개 봉인"
+       "施設3個を封印"
       ],
       "next": [
        "eRoamingGiantStay"
@@ -1109,10 +1109,10 @@
      {
       "label": "参加する",
       "cond": [
-       "골드 50 이상"
+       "ゴールド50以上"
       ],
       "eff": [
-       "참가비 골드 −50"
+       "参加費 ゴールド −50"
       ],
       "next": [
        "eSlimeRaceAccept"
@@ -1135,7 +1135,7 @@
       "label": "緑スライム",
       "cond": [],
       "eff": [
-       "우승 시 큰 배당 (50)"
+       "優勝時に高配当 (50)"
       ],
       "next": [
        "eSlimeRaceWin",
@@ -1150,7 +1150,7 @@
       "label": "青スライム",
       "cond": [],
       "eff": [
-       "우승 시 작은 배당 (50)"
+       "優勝時に低配当 (50)"
       ],
       "next": [
        "eSlimeRaceWin",
@@ -1208,7 +1208,7 @@
    "로그라이크"
   ],
   "terms": [
-   "제단 보유"
+   "祭壇を所持"
   ],
   "nodes": {
    "eTrapMaster": {
@@ -1217,11 +1217,11 @@
      {
       "label": "受け入れる",
       "cond": [
-       "영혼 100 이상"
+       "霊100以上"
       ],
       "eff": [
-       "영혼 −100",
-       "모든 함정 강화"
+       "霊 −100",
+       "全罠を強化"
       ],
       "next": [
        "eTrapMasterAccept"
@@ -1277,7 +1277,7 @@
       "label": "暴く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −5%"
+       "魔王HP −5%"
       ],
       "next": [
        "eDeathKnightDig"
@@ -1300,7 +1300,7 @@
       "label": "さらに暴く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDeathKnightDig2"
@@ -1323,8 +1323,8 @@
       "label": "甦らせる",
       "cond": [],
       "eff": [
-       "마왕 생명력 −20%",
-       "몬스터 {{mon:13}} 획득"
+       "魔王HP −20%",
+       "魔物 {{mon:13}} 獲得"
       ],
       "next": [
        "eDeathKnightRevive"
@@ -1333,11 +1333,11 @@
      {
       "label": "燃やす",
       "cond": [
-       "영혼 100 이상"
+       "霊100以上"
       ],
       "eff": [
-       "영혼 −100",
-       "장비 {{equip:54}} 획득"
+       "霊 −100",
+       "装備 {{equip:54}} 獲得"
       ],
       "next": [
        "eDeathKnightSword"
@@ -1403,11 +1403,11 @@
      {
       "label": "受け入れる",
       "cond": [
-       "골드 1000 이상"
+       "ゴールド1000以上"
       ],
       "eff": [
-       "골드 −1000, 유물 구매",
-       "유물 {{relic:eBigDimensionDoor}} 획득"
+       "ゴールド −1000、遺物を購入",
+       "遺物 {{relic:eBigDimensionDoor}} 獲得"
       ],
       "next": [
        "eRemodelingSuccess"
@@ -1416,11 +1416,11 @@
      {
       "label": "受け入れる",
       "cond": [
-       "골드 1000 이상"
+       "ゴールド1000以上"
       ],
       "eff": [
-       "골드 −1000, 유물 구매",
-       "유물 {{relic:eSmallDimensionDoor}} 획득"
+       "ゴールド −1000、遺物を購入",
+       "遺物 {{relic:eSmallDimensionDoor}} 獲得"
       ],
       "next": [
        "eRemodelingSuccess"
@@ -1468,10 +1468,10 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCrudeCube}} 없음",
-   "유물 {{relic:eUpgradeCube}} 없음",
-   "유물 {{relic:eShiningCube}} 없음",
-   "유물 {{relic:eDarkCube}} 없음"
+   "遺物 {{relic:eCrudeCube}} なし",
+   "遺物 {{relic:eUpgradeCube}} なし",
+   "遺物 {{relic:eShiningCube}} なし",
+   "遺物 {{relic:eDarkCube}} なし"
   ],
   "nodes": {
    "eTrapResearcher": {
@@ -1480,10 +1480,10 @@
      {
       "label": "巨額投資",
       "cond": [
-       "골드 1000 이상"
+       "ゴールド1000以上"
       ],
       "eff": [
-       "골드 −1000"
+       "ゴールド −1000"
       ],
       "next": [
        "eTrapResearcherSuccess"
@@ -1492,10 +1492,10 @@
      {
       "label": "少額投資",
       "cond": [
-       "골드 250 이상"
+       "ゴールド250以上"
       ],
       "eff": [
-       "골드 −250"
+       "ゴールド −250"
       ],
       "next": [
        "eTrapResearcherSuccess",
@@ -1559,8 +1559,8 @@
   "ch": "1-1章",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher}}에서 「少額投資」 선택 (실패)",
-   "유물 {{relic:eCrudeCube}} 없음"
+   "{{event:eTrapResearcher}}で「少額投資」を選択 (失敗)",
+   "遺物 {{relic:eCrudeCube}} なし"
   ],
   "nodes": {
    "eTrapResearcherSub1": {
@@ -1569,10 +1569,10 @@
      {
       "label": "巨額投資",
       "cond": [
-       "골드 1000 이상"
+       "ゴールド1000以上"
       ],
       "eff": [
-       "골드 −1000"
+       "ゴールド −1000"
       ],
       "next": [
        "eTrapResearcherSuccess"
@@ -1581,10 +1581,10 @@
      {
       "label": "少額投資",
       "cond": [
-       "골드 250 이상"
+       "ゴールド250以上"
       ],
       "eff": [
-       "골드 −250"
+       "ゴールド −250"
       ],
       "next": [
        "eTrapResearcherSuccess",
@@ -1615,8 +1615,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher}}에서 「巨額投資」 선택 (성공)",
-   "유물 {{relic:eCrudeCube}} 없음"
+   "{{event:eTrapResearcher}}で「巨額投資」を選択 (成功)",
+   "遺物 {{relic:eCrudeCube}} なし"
   ],
   "nodes": {
    "eTrapResearcher2": {
@@ -1626,7 +1626,7 @@
       "label": "完成されたキューブを受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCrudeCube}} 획득"
+       "遺物 {{relic:eCrudeCube}} 獲得"
       ],
       "next": [
        "eTrapResearcher2UpgradeCube"
@@ -1648,10 +1648,10 @@
      {
       "label": "巨額投資",
       "cond": [
-       "골드 2500 이상"
+       "ゴールド2500以上"
       ],
       "eff": [
-       "골드 −2500"
+       "ゴールド −2500"
       ],
       "next": [
        "eTrapResearcher2Invest"
@@ -1699,8 +1699,8 @@
   "ch": "3章",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher2}}에서 「巨額投資」 선택",
-   "유물 {{relic:eCrudeCube}} 보유"
+   "{{event:eTrapResearcher2}}で「巨額投資」を選択",
+   "遺物 {{relic:eCrudeCube}} を所持"
   ],
   "nodes": {
    "eTrapResearcher3": {
@@ -1709,11 +1709,11 @@
      {
       "label": "完成されたキューブを受け取る",
       "cond": [
-       "유물 {{relic:eCrudeCube}} 보유"
+       "遺物 {{relic:eCrudeCube}} を所持"
       ],
       "eff": [
-       "유물 {{relic:eCrudeCube}} 잃음",
-       "유물 {{relic:eUpgradeCube}} 획득"
+       "遺物 {{relic:eCrudeCube}} を失う",
+       "遺物 {{relic:eUpgradeCube}} 獲得"
       ],
       "next": [
        "eTrapResearcher3UpgradeCube"
@@ -1735,10 +1735,10 @@
      {
       "label": "霊注入",
       "cond": [
-       "영혼 500 이상"
+       "霊500以上"
       ],
       "eff": [
-       "영혼 −500"
+       "霊 −500"
       ],
       "next": [
        "eTrapResearcher3Invest"
@@ -1805,8 +1805,8 @@
   "ch": "4章",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher3}}에서 「霊注入」 선택",
-   "유물 {{relic:eUpgradeCube}} 보유"
+   "{{event:eTrapResearcher3}}で「霊注入」を選択",
+   "遺物 {{relic:eUpgradeCube}} を所持"
   ],
   "nodes": {
    "eTrapResearcher4": {
@@ -1816,8 +1816,8 @@
       "label": "完成されたキューブを受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음",
-       "유물 {{relic:eShiningCube}} 획득"
+       "遺物 {{relic:eUpgradeCube}} を失う",
+       "遺物 {{relic:eShiningCube}} 獲得"
       ],
       "next": [
        "eTrapResearcher4Success"
@@ -1865,8 +1865,8 @@
   "ch": "4-1章",
   "flags": [],
   "terms": [
-   "{{event:eTrapResearcher3}}에서 「研究者を祭物にする」 선택",
-   "유물 {{relic:eUpgradeCube}} 보유"
+   "{{event:eTrapResearcher3}}で「研究者を祭物にする」を選択",
+   "遺物 {{relic:eUpgradeCube}} を所持"
   ],
   "nodes": {
    "eTrapResearcher4Sub1": {
@@ -1876,7 +1876,7 @@
       "label": "キューブを触る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −50%"
+       "魔王HP −50%"
       ],
       "next": [
        "eTrapResearcher4Sub1ShowCube"
@@ -1886,7 +1886,7 @@
       "label": "捨てておく",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음"
+       "遺物 {{relic:eUpgradeCube}} を失う"
       ],
       "next": [
        "eTrapResearcher4Sub1AbandonCube"
@@ -1901,8 +1901,8 @@
       "label": "完成されたキューブを受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUpgradeCube}} 잃음",
-       "유물 {{relic:eDarkCube}} 획득"
+       "遺物 {{relic:eUpgradeCube}} を失う",
+       "遺物 {{relic:eDarkCube}} 獲得"
       ],
       "next": [
        "eTrapResearcher4Sub1Finish"
@@ -1950,7 +1950,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eIncompleteGene}} 없음"
+   "遺物 {{relic:eIncompleteGene}} なし"
   ],
   "nodes": {
    "eGeneResearch": {
@@ -1960,7 +1960,7 @@
       "label": "助ける",
       "cond": [],
       "eff": [
-       "유물 {{relic:eIncompleteGene}} 획득"
+       "遺物 {{relic:eIncompleteGene}} 獲得"
       ],
       "next": [
        "eGeneResearchGetTool"
@@ -1983,7 +1983,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "장비 {{equip:56}} 획득"
+       "装備 {{equip:56}} 獲得"
       ],
       "next": [
        "eGeneResearchSeeYouNext"
@@ -2023,7 +2023,7 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCompleteGene}} 보유"
+   "遺物 {{relic:eCompleteGene}} を所持"
   ],
   "nodes": {
    "eGeneResearch2": {
@@ -2032,11 +2032,11 @@
      {
       "label": "支配者",
       "cond": [
-       "유물 {{relic:eRulerGene}} 없음"
+       "遺物 {{relic:eRulerGene}} なし"
       ],
       "eff": [
-       "유물 {{relic:eCompleteGene}} 잃음",
-       "유물 {{relic:eRulerGene}} 획득"
+       "遺物 {{relic:eCompleteGene}} を失う",
+       "遺物 {{relic:eRulerGene}} 獲得"
       ],
       "next": [
        "eGeneResearch2Thanks"
@@ -2045,11 +2045,11 @@
      {
       "label": "守護者",
       "cond": [
-       "유물 {{relic:eTutelarGene}} 없음"
+       "遺物 {{relic:eTutelarGene}} なし"
       ],
       "eff": [
-       "유물 {{relic:eCompleteGene}} 잃음",
-       "유물 {{relic:eTutelarGene}} 획득"
+       "遺物 {{relic:eCompleteGene}} を失う",
+       "遺物 {{relic:eTutelarGene}} 獲得"
       ],
       "next": [
        "eGeneResearch2Thanks"
@@ -2123,7 +2123,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAsceticMark}} 획득"
+       "遺物 {{relic:eAsceticMark}} 獲得"
       ],
       "next": [
        "eAncientMonkCarveMark"
@@ -2157,8 +2157,8 @@
       "label": "戦う",
       "cond": [],
       "eff": [
-       "마왕 생명력 −75%",
-       "마왕 레벨 +50"
+       "魔王HP −75%",
+       "魔王レベル +50"
       ],
       "next": [
        "eAncientMonkManyDamage"
@@ -2167,11 +2167,11 @@
      {
       "label": "部下を寄こす",
       "cond": [
-       "몬스터 3마리 이상"
+       "魔物3体以上"
       ],
       "eff": [
-       "무작위 몬스터 3마리 잃음",
-       "몬스터 레벨 +10"
+       "ランダムな魔物3体を失う",
+       "魔物レベル +10"
       ],
       "next": [
        "eAncientMonkManyDamage"
@@ -2181,7 +2181,7 @@
       "label": "降伏する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAsceticMark}} 획득"
+       "遺物 {{relic:eAsceticMark}} 獲得"
       ],
       "next": [
        "eAncientMonkCarveMark"
@@ -2221,7 +2221,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic12}} 보유"
+   "遺物 {{relic:eUnknowRelic12}} を所持"
   ],
   "nodes": {
    "eWatchMaster": {
@@ -2231,8 +2231,8 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic12}} 잃음",
-       "유물 {{relic:eAccelerationWatch}} 획득"
+       "遺物 {{relic:eUnknowRelic12}} を失う",
+       "遺物 {{relic:eAccelerationWatch}} 獲得"
       ],
       "next": [
        "eWatchMasterGivePotion"
@@ -2280,7 +2280,7 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eAccelerationWatch}} 보유"
+   "遺物 {{relic:eAccelerationWatch}} を所持"
   ],
   "nodes": {
    "eWatchMaster2": {
@@ -2290,7 +2290,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAccelerationWatch}} 잃음"
+       "遺物 {{relic:eAccelerationWatch}} を失う"
       ],
       "next": [
        "eWatchMaster2Invest"
@@ -2312,10 +2312,10 @@
      {
       "label": "受け入れる",
       "cond": [
-       "영혼 500 이상"
+       "霊500以上"
       ],
       "eff": [
-       "영혼 −500"
+       "霊 −500"
       ],
       "next": [
        "eWatchMaster2Upgrade"
@@ -2325,7 +2325,7 @@
       "label": "断る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAccelerationWatch}} 획득"
+       "遺物 {{relic:eAccelerationWatch}} 獲得"
       ],
       "next": [
        "eWatchMaster2Fail"
@@ -2351,7 +2351,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCursedWatch}} 획득"
+       "遺物 {{relic:eCursedWatch}} 獲得"
       ],
       "next": [
        "eWatchMaster2Leave"
@@ -2380,7 +2380,7 @@
   "ch": "3章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eCursedWatch}} 보유"
+   "遺物 {{relic:eCursedWatch}} を所持"
   ],
   "nodes": {
    "eWatchMaster3": {
@@ -2390,7 +2390,7 @@
       "label": "採用する",
       "cond": [],
       "eff": [
-       "시설 {{room:eInfiniteWatch}} 획득"
+       "施設 {{room:eInfiniteWatch}} 獲得"
       ],
       "next": [
        "eWatchMaster3Hire"
@@ -2438,7 +2438,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic7}} 보유"
+   "遺物 {{relic:eUnknowRelic7}} を所持"
   ],
   "nodes": {
    "eShadeGoddess": {
@@ -2448,7 +2448,7 @@
       "label": "ルーンを入れる",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic7}} 잃음"
+       "遺物 {{relic:eUnknowRelic7}} を失う"
       ],
       "next": [
        "eShadeGoddessShowGoddess"
@@ -2471,7 +2471,7 @@
       "label": "忠誠する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShadowMark}} 획득"
+       "遺物 {{relic:eShadowMark}} 獲得"
       ],
       "next": [
        "eShadeGoddessGetMark"
@@ -2516,7 +2516,7 @@
       "label": "忠誠する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShadowMark}} 획득"
+       "遺物 {{relic:eShadowMark}} 獲得"
       ],
       "next": [
        "eShadeGoddessGetMark"
@@ -2526,7 +2526,7 @@
       "label": "断る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −100000%"
+       "魔王HP −100000%"
       ],
       "next": []
      }
@@ -2542,7 +2542,7 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eShiningShadowMark}} 보유"
+   "遺物 {{relic:eShiningShadowMark}} を所持"
   ],
   "nodes": {
    "eShadeGoddess2": {
@@ -2552,7 +2552,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eShiningShadowMark}} 잃음"
+       "遺物 {{relic:eShiningShadowMark}} を失う"
       ],
       "next": [
        "eShadeGoddess2Blessing"
@@ -2567,7 +2567,7 @@
       "label": "満月",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFullMoonNecklace}} 획득"
+       "遺物 {{relic:eFullMoonNecklace}} 獲得"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2577,7 +2577,7 @@
       "label": "半月",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHalfMoonNecklace}} 획득"
+       "遺物 {{relic:eHalfMoonNecklace}} 獲得"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2587,7 +2587,7 @@
       "label": "三日月",
       "cond": [],
       "eff": [
-       "유물 {{relic:eCrescentNecklace}} 획득"
+       "遺物 {{relic:eCrescentNecklace}} 獲得"
       ],
       "next": [
        "eShadeGoddess2Loyal"
@@ -2616,7 +2616,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eUnknowRelic13}} 보유"
+   "遺物 {{relic:eUnknowRelic13}} を所持"
   ],
   "nodes": {
    "eSwampMonster": {
@@ -2626,7 +2626,7 @@
       "label": "つかむ",
       "cond": [],
       "eff": [
-       "유물 {{relic:eUnknowRelic13}} 잃음"
+       "遺物 {{relic:eUnknowRelic13}} を失う"
       ],
       "next": [
        "eSwampMonsterGet"
@@ -2649,8 +2649,8 @@
       "label": "網をあげる",
       "cond": [],
       "eff": [
-       "유물 {{relic:eStickyNet}} 획득",
-       "유물 {{relic:eLittleSwampMonster}} 획득"
+       "遺物 {{relic:eStickyNet}} 獲得",
+       "遺物 {{relic:eLittleSwampMonster}} 獲得"
       ],
       "next": [
        "eSwampMonsterRest"
@@ -2660,7 +2660,7 @@
       "label": "そのまま燃やす",
       "cond": [],
       "eff": [
-       "유물 {{relic:eSwampMonsterCurse}} 획득"
+       "遺物 {{relic:eSwampMonsterCurse}} 獲得"
       ],
       "next": [
        "eSwampMonsterFire"
@@ -2675,7 +2675,7 @@
       "label": "大掃除",
       "cond": [],
       "eff": [
-       "모든 시설 레벨 −5"
+       "全施設レベル −5"
       ],
       "next": []
      }
@@ -2713,7 +2713,7 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLittleSwampMonster}} 보유"
+   "遺物 {{relic:eLittleSwampMonster}} を所持"
   ],
   "nodes": {
    "eSwampMonster2": {
@@ -2723,8 +2723,8 @@
       "label": "施設",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLittleSwampMonster}} 잃음",
-       "시설 {{room:eSwampMonster}} 획득"
+       "遺物 {{relic:eLittleSwampMonster}} を失う",
+       "施設 {{room:eSwampMonster}} 獲得"
       ],
       "next": [
        "eSwampMonster2MakePlayRoom"
@@ -2733,12 +2733,12 @@
      {
       "label": "ダンジョン",
       "cond": [
-       "골드 1500 이상"
+       "ゴールド1500以上"
       ],
       "eff": [
-       "골드 −1500",
-       "유물 {{relic:eLittleSwampMonster}} 잃음",
-       "유물 {{relic:eWallSwampMonster}} 획득"
+       "ゴールド −1500",
+       "遺物 {{relic:eLittleSwampMonster}} を失う",
+       "遺物 {{relic:eWallSwampMonster}} 獲得"
       ],
       "next": [
        "eSwampMonster2MakeBigDungeon"
@@ -2797,7 +2797,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eAltarRangeInc}} 보유"
+   "遺物 {{relic:eAltarRangeInc}} を所持"
   ],
   "nodes": {
    "eHolyGrailMaker": {
@@ -2807,7 +2807,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eAltarRangeInc}} 잃음"
+       "遺物 {{relic:eAltarRangeInc}} を失う"
       ],
       "next": [
        "eHolyGrailMakerMake"
@@ -2830,7 +2830,7 @@
       "label": "聖杯",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBrokenHolyGrail}} 획득"
+       "遺物 {{relic:eBrokenHolyGrail}} 獲得"
       ],
       "next": [
        "eHolyGrailMakerContinue"
@@ -2870,8 +2870,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "{{event:eHolyGrailMaker}}에서 「聖杯」 선택",
-   "포로 5명 이상"
+   "{{event:eHolyGrailMaker}}で「聖杯」を選択",
+   "捕虜5人以上"
   ],
   "nodes": {
    "eHolyGrailMaker2": {
@@ -2880,10 +2880,10 @@
      {
       "label": "祭物を準備する",
       "cond": [
-       "포로 5명 이상"
+       "捕虜5人以上"
       ],
       "eff": [
-       "포로 5명 잃음"
+       "捕虜5人を失う"
       ],
       "next": [
        "eHolyGrailMaker2Restore"
@@ -2892,10 +2892,10 @@
      {
       "label": "霊を祭物にする",
       "cond": [
-       "영혼 500 이상"
+       "霊500以上"
       ],
       "eff": [
-       "영혼 −500"
+       "霊 −500"
       ],
       "next": [
        "eHolyGrailMaker2Restore"
@@ -2918,8 +2918,8 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBrokenHolyGrail}} 잃음",
-       "유물 {{relic:eRestoreHolyGrail}} 획득"
+       "遺物 {{relic:eBrokenHolyGrail}} を失う",
+       "遺物 {{relic:eRestoreHolyGrail}} 獲得"
       ],
       "next": [
        "eHolyGrailMaker2Continue"
@@ -2967,7 +2967,7 @@
   "ch": "3章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eRestoreHolyGrail}} 보유"
+   "遺物 {{relic:eRestoreHolyGrail}} を所持"
   ],
   "nodes": {
    "eHolyGrailMaker3": {
@@ -2977,7 +2977,7 @@
       "label": "少女を祭物にする",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "遺物 {{relic:eRestoreHolyGrail}} を失う"
       ],
       "next": [
        "eHolyGrailMaker3B"
@@ -3000,7 +3000,7 @@
       "label": "入手する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBlackHolyGrail}} 획득"
+       "遺物 {{relic:eBlackHolyGrail}} 獲得"
       ],
       "next": [
        "eHolyGrailMaker3J"
@@ -3023,7 +3023,7 @@
       "label": "少女を祭物にする",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "遺物 {{relic:eRestoreHolyGrail}} を失う"
       ],
       "next": [
        "eHolyGrailMaker3B"
@@ -3033,7 +3033,7 @@
       "label": "職人を祭物にする",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "遺物 {{relic:eRestoreHolyGrail}} を失う"
       ],
       "next": [
        "eHolyGrailMaker3E"
@@ -3043,7 +3043,7 @@
       "label": "無視する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+       "遺物 {{relic:eRestoreHolyGrail}} を失う"
       ],
       "next": [
        "eHolyGrailMaker3F"
@@ -3097,7 +3097,7 @@
       "label": "入手する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eSoulPot}} 획득"
+       "遺物 {{relic:eSoulPot}} 獲得"
       ],
       "next": [
        "eHolyGrailMaker3H"
@@ -3191,8 +3191,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel}}에서 「受け入れる」 선택",
-   "포로 {{name:天使}} 보유"
+   "{{event:eAncientFallenAngel}}で「受け入れる」を選択",
+   "捕虜 {{name:天使}} を所持"
   ],
   "nodes": {
    "eAncientFallenAngel2": {
@@ -3202,7 +3202,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "포로 {{name:天使}} 잃음"
+       "捕虜 {{name:天使}} を失う"
       ],
       "next": [
        "eAncientFallenAngel2B"
@@ -3225,7 +3225,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eBlackMask}} 획득"
+       "遺物 {{relic:eBlackMask}} 獲得"
       ],
       "next": [
        "eAncientFallenAngel2D"
@@ -3265,8 +3265,8 @@
   "ch": "3章",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel2}}에서 「受け取る」 선택",
-   "포로 {{name:精鋭天使}} 보유"
+   "{{event:eAncientFallenAngel2}}で「受け取る」を選択",
+   "捕虜 {{name:精鋭天使}} を所持"
   ],
   "nodes": {
    "eAncientFallenAngel3": {
@@ -3276,7 +3276,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "포로 {{name:精鋭天使}} 잃음"
+       "捕虜 {{name:精鋭天使}} を失う"
       ],
       "next": [
        "eAncientFallenAngel3B"
@@ -3299,7 +3299,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFallenController}} 획득"
+       "遺物 {{relic:eFallenController}} 獲得"
       ],
       "next": [
        "eAncientFallenAngel3D"
@@ -3339,8 +3339,8 @@
   "ch": "4章",
   "flags": [],
   "terms": [
-   "{{event:eAncientFallenAngel3}}에서 「受け取る」 선택",
-   "포로 {{name:大天使}} 보유"
+   "{{event:eAncientFallenAngel3}}で「受け取る」を選択",
+   "捕虜 {{name:大天使}} を所持"
   ],
   "nodes": {
    "eAncientFallenAngel4": {
@@ -3350,7 +3350,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "포로 {{name:大天使}} 잃음"
+       "捕虜 {{name:大天使}} を失う"
       ],
       "next": [
        "eAncientFallenAngel4B"
@@ -3373,7 +3373,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eFallenSoulMarble}} 획득"
+       "遺物 {{relic:eFallenSoulMarble}} 獲得"
       ],
       "next": [
        "eAncientFallenAngel4D"
@@ -3415,8 +3415,8 @@
    "반복"
   ],
   "terms": [
-   "제단 보유",
-   "이벤트 {{event:eDream}} 진행"
+   "祭壇を所持",
+   "イベント「{{event:eDream}}」進行済み"
   ],
   "nodes": {
    "eAnotherDream": {
@@ -3425,10 +3425,10 @@
      {
       "label": "受け入れる",
       "cond": [
-       "영혼 50 이상"
+       "霊50以上"
       ],
       "eff": [
-       "영혼 −50"
+       "霊 −50"
       ],
       "next": [
        "eAnotherDreamB"
@@ -3451,7 +3451,7 @@
       "label": "施設",
       "cond": [],
       "eff": [
-       "시설 선택 획득 (1)"
+       "施設を選んで獲得 (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3461,7 +3461,7 @@
       "label": "魔物",
       "cond": [],
       "eff": [
-       "몬스터 선택 획득 (1)"
+       "魔物を選んで獲得 (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3470,10 +3470,10 @@
      {
       "label": "捕虜",
       "cond": [
-       "감옥 보유"
+       "監獄を所持"
       ],
       "eff": [
-       "포로 선택 획득 (1)"
+       "捕虜を選んで獲得 (1)"
       ],
       "next": [
        "eAnotherDreamD"
@@ -3513,7 +3513,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "제단 보유"
+   "祭壇を所持"
   ],
   "nodes": {
    "eSoullackReaper": {
@@ -3522,11 +3522,11 @@
      {
       "label": "霊少し",
       "cond": [
-       "영혼 400 이상"
+       "霊400以上"
       ],
       "eff": [
-       "영혼 −400",
-       "함정 피해 +25%"
+       "霊 −400",
+       "罠ダメージ +25%"
       ],
       "next": [
        "eSoullackReaperB"
@@ -3535,12 +3535,12 @@
      {
       "label": "霊多め",
       "cond": [
-       "영혼 1000 이상"
+       "霊1000以上"
       ],
       "eff": [
-       "영혼 −1000",
-       "함정 피해 +20%",
-       "함정 부가 효과 +20%"
+       "霊 −1000",
+       "罠ダメージ +20%",
+       "罠の付加効果 +20%"
       ],
       "next": [
        "eSoullackReaperB"
@@ -3574,7 +3574,7 @@
       "label": "入手する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eReaperSoulPiece}} 획득"
+       "遺物 {{relic:eReaperSoulPiece}} 獲得"
       ],
       "next": []
      }
@@ -3590,7 +3590,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "포로 1명 이상"
+   "捕虜1人以上"
   ],
   "nodes": {
    "eFallenBlood": {
@@ -3599,11 +3599,11 @@
      {
       "label": "卵",
       "cond": [
-       "유물 {{relic:eDragonEgg}} 보유"
+       "遺物 {{relic:eDragonEgg}} を所持"
       ],
       "eff": [
-       "유물 {{relic:eDragonEgg}} 잃음",
-       "유물 {{relic:eFallenDragonEgg}} 획득"
+       "遺物 {{relic:eDragonEgg}} を失う",
+       "遺物 {{relic:eFallenDragonEgg}} 獲得"
       ],
       "next": [
        "eFallenBloodB"
@@ -3612,10 +3612,10 @@
      {
       "label": "捕虜",
       "cond": [
-       "포로 1명 이상"
+       "捕虜1人以上"
       ],
       "eff": [
-       "포로 1명을 타락용사로"
+       "捕虜1人を堕落勇士に"
       ],
       "next": [
        "eFallenBloodC"
@@ -3682,7 +3682,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLockAngerStatue}} 획득"
+       "遺物 {{relic:eLockAngerStatue}} 獲得"
       ],
       "next": [
        "eAngerEchoB"
@@ -3692,7 +3692,7 @@
       "label": "壊す",
       "cond": [],
       "eff": [
-       "몬스터 공격력 +10%"
+       "魔物攻撃力 +10%"
       ],
       "next": [
        "eAngerEchoC"
@@ -3732,8 +3732,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLockAngerStatue}} 보유",
-   "봉인된 분노 석상 조건 충족"
+   "遺物 {{relic:eLockAngerStatue}} を所持",
+   "封印された怒りの石像の条件を満たす"
   ],
   "nodes": {
    "eAngerEcho2": {
@@ -3742,10 +3742,10 @@
      {
       "label": "そのままにしておく",
       "cond": [
-       "몬스터 2마리 이상"
+       "魔物2体以上"
       ],
       "eff": [
-       "무작위 몬스터 2마리 잃음"
+       "ランダムな魔物2体を失う"
       ],
       "next": [
        "eAngerEcho2B",
@@ -3760,8 +3760,8 @@
       "label": "壊す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLockAngerStatue}} 잃음",
-       "몬스터 공격력 +10%"
+       "遺物 {{relic:eLockAngerStatue}} を失う",
+       "魔物攻撃力 +10%"
       ],
       "next": [
        "eAngerEcho2C"
@@ -3801,7 +3801,7 @@
   "ch": "3章",
   "flags": [],
   "terms": [
-   "유물 {{relic:eLiberatedAngerStatue}} 보유"
+   "遺物 {{relic:eLiberatedAngerStatue}} を所持"
   ],
   "nodes": {
    "eAngerEcho3": {
@@ -3811,8 +3811,8 @@
       "label": "町に潜入",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "유물 {{relic:eRuinedTownPicture}} 획득"
+       "遺物 {{relic:eLiberatedAngerStatue}} を失う",
+       "遺物 {{relic:eRuinedTownPicture}} 獲得"
       ],
       "next": [
        "eAngerEcho3B"
@@ -3821,11 +3821,11 @@
      {
       "label": "捕虜収容所",
       "cond": [
-       "포로 1명 이상"
+       "捕虜1人以上"
       ],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "모든 포로 잃음"
+       "遺物 {{relic:eLiberatedAngerStatue}} を失う",
+       "全捕虜を失う"
       ],
       "next": [
        "eAngerEcho3C"
@@ -3835,8 +3835,8 @@
       "label": "壊す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
-       "몬스터 공격력 +15%"
+       "遺物 {{relic:eLiberatedAngerStatue}} を失う",
+       "魔物攻撃力 +15%"
       ],
       "next": [
        "eAngerEcho3D"
@@ -3851,7 +3851,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eTemperateAngerStatue}} 획득"
+       "遺物 {{relic:eTemperateAngerStatue}} 獲得"
       ],
       "next": [
        "eAngerEcho3E"
@@ -3866,7 +3866,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "유물 {{relic:eTemperateAngerStatue}} 획득"
+       "遺物 {{relic:eTemperateAngerStatue}} 獲得"
       ],
       "next": [
        "eAngerEcho3E"
@@ -3906,7 +3906,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "유물 {{relic:eElderDragon}} 보유"
+   "遺物 {{relic:eElderDragon}} を所持"
   ],
   "nodes": {
    "eVisitDragonHunter": {
@@ -3916,7 +3916,7 @@
       "label": "渡す",
       "cond": [],
       "eff": [
-       "유물 {{relic:eElderDragon}} 잃음"
+       "遺物 {{relic:eElderDragon}} を失う"
       ],
       "next": [
        "eVisitDragonHunterB"
@@ -3925,10 +3925,10 @@
      {
       "label": "攻撃する",
       "cond": [
-       "몬스터 3마리 이상"
+       "魔物3体以上"
       ],
       "eff": [
-       "무작위 몬스터 3마리 잃음"
+       "ランダムな魔物3体を失う"
       ],
       "next": [
        "eVisitDragonHunterC"
@@ -3938,7 +3938,7 @@
       "label": "無視する",
       "cond": [],
       "eff": [
-       "유물 {{relic:eDragonHunterMark}} 획득"
+       "遺物 {{relic:eDragonHunterMark}} 獲得"
       ],
       "next": [
        "eVisitDragonHunterD"
@@ -3991,7 +3991,7 @@
    "반복"
   ],
   "terms": [
-   "감옥 보유"
+   "監獄を所持"
   ],
   "nodes": {
    "ePrisonerDealer": {
@@ -4000,10 +4000,10 @@
      {
       "label": "購入する",
       "cond": [
-       "골드 250 이상"
+       "ゴールド250以上"
       ],
       "eff": [
-       "골드 −250, 포로 5명"
+       "ゴールド −250、捕虜5人"
       ],
       "next": [
        "ePrisonerDealerB"
@@ -4012,10 +4012,10 @@
      {
       "label": "購入する",
       "cond": [
-       "골드 500 이상"
+       "ゴールド500以上"
       ],
       "eff": [
-       "골드 −500, 포로 10명"
+       "ゴールド −500、捕虜10人"
       ],
       "next": [
        "ePrisonerDealerB"
@@ -4063,7 +4063,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "난이도 11 이상"
+   "難易度11以上"
   ],
   "nodes": {
    "eSoulFountain": {
@@ -4072,11 +4072,11 @@
      {
       "label": "捕虜",
       "cond": [
-       "포로 10명 이상"
+       "捕虜10人以上"
       ],
       "eff": [
-       "포로 10명 잃음",
-       "몬스터 {{mon:38}} 획득"
+       "捕虜10人を失う",
+       "魔物 {{mon:38}} 獲得"
       ],
       "next": [
        "eSoulFountainB"
@@ -4085,11 +4085,11 @@
      {
       "label": "霊",
       "cond": [
-       "영혼 100 이상"
+       "霊100以上"
       ],
       "eff": [
-       "영혼 −100",
-       "책 {{book:eSoulSummoner}} 획득"
+       "霊 −100",
+       "本 {{book:eSoulSummoner}} 獲得"
       ],
       "next": [
        "eSoulFountainC"
@@ -4099,7 +4099,7 @@
       "label": "収穫",
       "cond": [],
       "eff": [
-       "영혼 +100"
+       "霊 +100"
       ],
       "next": [
        "eSoulFountainD"
@@ -4150,7 +4150,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "시설 {{room:eOpertaion}} 보유"
+   "施設 {{room:eOpertaion}} を所持"
   ],
   "nodes": {
    "eRescueGirl": {
@@ -4160,8 +4160,8 @@
       "label": "信号受信",
       "cond": [],
       "eff": [
-       "시설 {{room:eOpertaion}} 잃음",
-       "책 {{book:eUnknownCryptogram}} 획득"
+       "施設 {{room:eOpertaion}} を失う",
+       "本 {{book:eUnknownCryptogram}} 獲得"
       ],
       "next": [
        "eRescueGirlB"
@@ -4171,7 +4171,7 @@
       "label": "分解",
       "cond": [],
       "eff": [
-       "골드 +500"
+       "ゴールド +500"
       ],
       "next": [
        "eRescueGirlC"
@@ -4219,7 +4219,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −15%"
+       "魔王HP −15%"
       ],
       "next": [
        "eInviteDeepSeaB"
@@ -4242,7 +4242,7 @@
       "label": "より深く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −20%"
+       "魔王HP −20%"
       ],
       "next": [
        "eInviteDeepSeaD"
@@ -4252,7 +4252,7 @@
       "label": "脱出",
       "cond": [],
       "eff": [
-       "마왕 생명력 −15%"
+       "魔王HP −15%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4278,7 +4278,7 @@
       "label": "より深く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −25%"
+       "魔王HP −25%"
       ],
       "next": [
        "eInviteDeepSeaF"
@@ -4288,7 +4288,7 @@
       "label": "脱出",
       "cond": [],
       "eff": [
-       "마왕 생명력 −35%"
+       "魔王HP −35%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4314,7 +4314,7 @@
       "label": "より深く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −30%"
+       "魔王HP −30%"
       ],
       "next": [
        "eInviteDeepSeaG"
@@ -4324,7 +4324,7 @@
       "label": "脱出",
       "cond": [],
       "eff": [
-       "마왕 생명력 −60%"
+       "魔王HP −60%"
       ],
       "next": [
        "eInviteDeepSeaE"
@@ -4339,8 +4339,8 @@
       "label": "竜宮の助け",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:39}} 획득",
-       "마왕 생명력 모두 회복"
+       "魔物 {{mon:39}} 獲得",
+       "魔王HPを全回復"
       ],
       "next": [
        "eInviteDeepSeaH"
@@ -4350,8 +4350,8 @@
       "label": "宝物",
       "cond": [],
       "eff": [
-       "골드 +1500",
-       "마왕 생명력 모두 회복"
+       "ゴールド +1500",
+       "魔王HPを全回復"
       ],
       "next": [
        "eInviteDeepSeaI"
@@ -4391,7 +4391,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:143}} 보유"
+   "魔物 {{mon:143}} を所持"
   ],
   "nodes": {
    "eTreeGranches": {
@@ -4401,7 +4401,7 @@
       "label": "ダンジョンに植える",
       "cond": [],
       "eff": [
-       "시설 {{room:eWorldSeedling}} 획득"
+       "施設 {{room:eWorldSeedling}} 獲得"
       ],
       "next": [
        "eTreeGranchesB"
@@ -4410,11 +4410,11 @@
      {
       "label": "使用する",
       "cond": [
-       "몬스터 {{mon:143}} 보유"
+       "魔物 {{mon:143}} を所持"
       ],
       "eff": [
-       "몬스터 {{mon:143}} 잃음",
-       "몬스터 {{mon:42}} 획득"
+       "魔物 {{mon:143}} を失う",
+       "魔物 {{mon:42}} 獲得"
       ],
       "next": [
        "eTreeGranchesC"
@@ -4424,7 +4424,7 @@
       "label": "食べる",
       "cond": [],
       "eff": [
-       "마왕 생명력 20% 회복"
+       "魔王HPを20%回復"
       ],
       "next": [
        "eTreeGranchesD"
@@ -4504,8 +4504,8 @@
       "label": "本を取りに行く",
       "cond": [],
       "eff": [
-       "마왕 생명력 −50%",
-       "책 {{book:eVolcanoSummonor}} 획득"
+       "魔王HP −50%",
+       "本 {{book:eVolcanoSummonor}} 獲得"
       ],
       "next": [
        "eVolcanoHeartD"
@@ -4515,7 +4515,7 @@
       "label": "扉を閉じる",
       "cond": [],
       "eff": [
-       "마왕 생명력 −30%"
+       "魔王HP −30%"
       ],
       "next": [
        "eVolcanoHeartE"
@@ -4566,8 +4566,8 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "난이도 11 이상",
-   "포로 {{name:降霊術士}} 보유"
+   "難易度11以上",
+   "捕虜 {{name:降霊術士}} を所持"
   ],
   "nodes": {
    "eSoulGap": {
@@ -4577,7 +4577,7 @@
       "label": "吸収する",
       "cond": [],
       "eff": [
-       "영혼 획득 (×1)"
+       "霊獲得 (×1)"
       ],
       "next": [
        "eSoulGapB"
@@ -4586,11 +4586,11 @@
      {
       "label": "祭物を準備する",
       "cond": [
-       "포로 {{name:降霊術士}} 보유"
+       "捕虜 {{name:降霊術士}} を所持"
       ],
       "eff": [
-       "포로 {{name:降霊術士}} 잃음",
-       "몬스터 {{mon:40}} 획득"
+       "捕虜 {{name:降霊術士}} を失う",
+       "魔物 {{mon:40}} 獲得"
       ],
       "next": [
        "eSoulGapC"
@@ -4657,7 +4657,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4685,7 +4685,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDangerDimensionDoorE",
@@ -4705,7 +4705,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4736,7 +4736,7 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "책 {{book:eLightningGlyph}} 획득"
+       "本 {{book:eLightningGlyph}} 獲得"
       ],
       "next": [
        "eDangerDimensionDoorH"
@@ -4759,7 +4759,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDangerDimensionDoorE",
@@ -4779,7 +4779,7 @@
       "label": "入る",
       "cond": [],
       "eff": [
-       "마왕 생명력 −10%"
+       "魔王HP −10%"
       ],
       "next": [
        "eDangerDimensionDoorB",
@@ -4813,8 +4813,8 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "{{event:eWaterContract1A}}에서 「契約する」 선택 안 함",
-   "{{event:eNatureContract1A}}에서 「契約する」 선택 안 함"
+   "{{event:eWaterContract1A}}で「契約する」を選択していない",
+   "{{event:eNatureContract1A}}で「契約する」を選択していない"
   ],
   "nodes": {
    "eFireContract1A": {
@@ -4845,9 +4845,9 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:151}} 획득",
-       "몬스터 {{mon:156}} 레시피 획득",
-       "몬스터 {{mon:161}} 레시피 획득"
+       "魔物 {{mon:151}} 獲得",
+       "魔物 {{mon:156}} のレシピ獲得",
+       "魔物 {{mon:161}} のレシピ獲得"
       ],
       "next": []
      }
@@ -4865,7 +4865,17 @@
     ]
    }
   },
-  "img": "img/events/eFireContract1A.png"
+  "img": "img/events/eFireContract1A.png",
+  "excl": [
+   [
+    "eWaterContract1A",
+    "契約する"
+   ],
+   [
+    "eNatureContract1A",
+    "契約する"
+   ]
+  ]
  },
  {
   "key": "eFireContract2A",
@@ -4874,8 +4884,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:161}} 보유",
-   "시설 {{room:eFireStorm}} 보유"
+   "魔物 {{mon:161}} を所持",
+   "施設 {{room:eFireStorm}} を所持"
   ],
   "nodes": {
    "eFireContract2A": {
@@ -4885,8 +4895,8 @@
       "label": "召喚する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:161}} 잃음",
-       "시설 {{room:eFireStorm}} 잃음"
+       "魔物 {{mon:161}} を失う",
+       "施設 {{room:eFireStorm}} を失う"
       ],
       "next": [
        "eFireContract2B"
@@ -4909,7 +4919,7 @@
       "label": "契約する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:166}} 획득"
+       "魔物 {{mon:166}} 獲得"
       ],
       "next": [
        "eFireContract2D"
@@ -4949,8 +4959,8 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "{{event:eFireContract1A}}에서 「契約する」 선택 안 함",
-   "{{event:eNatureContract1A}}에서 「契約する」 선택 안 함"
+   "{{event:eFireContract1A}}で「契約する」を選択していない",
+   "{{event:eNatureContract1A}}で「契約する」を選択していない"
   ],
   "nodes": {
    "eWaterContract1A": {
@@ -4981,9 +4991,9 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:150}} 획득",
-       "몬스터 {{mon:155}} 레시피 획득",
-       "몬스터 {{mon:160}} 레시피 획득"
+       "魔物 {{mon:150}} 獲得",
+       "魔物 {{mon:155}} のレシピ獲得",
+       "魔物 {{mon:160}} のレシピ獲得"
       ],
       "next": []
      }
@@ -5001,7 +5011,17 @@
     ]
    }
   },
-  "img": "img/events/eWaterContract1A.png"
+  "img": "img/events/eWaterContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "契約する"
+   ],
+   [
+    "eNatureContract1A",
+    "契約する"
+   ]
+  ]
  },
  {
   "key": "eWaterContract2A",
@@ -5010,8 +5030,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:160}} 보유",
-   "시설 {{room:eFrostStorm}} 보유"
+   "魔物 {{mon:160}} を所持",
+   "施設 {{room:eFrostStorm}} を所持"
   ],
   "nodes": {
    "eWaterContract2A": {
@@ -5021,8 +5041,8 @@
       "label": "召喚する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:160}} 잃음",
-       "시설 {{room:eFrostStorm}} 잃음"
+       "魔物 {{mon:160}} を失う",
+       "施設 {{room:eFrostStorm}} を失う"
       ],
       "next": [
        "eWaterContract2B"
@@ -5045,7 +5065,7 @@
       "label": "契約する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:165}} 획득"
+       "魔物 {{mon:165}} 獲得"
       ],
       "next": [
        "eWaterContract2D"
@@ -5085,8 +5105,8 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "{{event:eFireContract1A}}에서 「契約する」 선택 안 함",
-   "{{event:eWaterContract1A}}에서 「契約する」 선택 안 함"
+   "{{event:eFireContract1A}}で「契約する」を選択していない",
+   "{{event:eWaterContract1A}}で「契約する」を選択していない"
   ],
   "nodes": {
    "eNatureContract1A": {
@@ -5117,9 +5137,9 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:149}} 획득",
-       "몬스터 {{mon:154}} 레시피 획득",
-       "몬스터 {{mon:159}} 레시피 획득"
+       "魔物 {{mon:149}} 獲得",
+       "魔物 {{mon:154}} のレシピ獲得",
+       "魔物 {{mon:159}} のレシピ獲得"
       ],
       "next": []
      }
@@ -5137,7 +5157,17 @@
     ]
    }
   },
-  "img": "img/events/eNatureContract1A.png"
+  "img": "img/events/eNatureContract1A.png",
+  "excl": [
+   [
+    "eFireContract1A",
+    "契約する"
+   ],
+   [
+    "eWaterContract1A",
+    "契約する"
+   ]
+  ]
  },
  {
   "key": "eNatureContract2A",
@@ -5146,8 +5176,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:159}} 보유",
-   "시설 {{room:eTreeofLife}} 보유"
+   "魔物 {{mon:159}} を所持",
+   "施設 {{room:eTreeofLife}} を所持"
   ],
   "nodes": {
    "eNatureContract2A": {
@@ -5157,8 +5187,8 @@
       "label": "召喚する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:159}} 잃음",
-       "시설 {{room:eTreeofLife}} 잃음"
+       "魔物 {{mon:159}} を失う",
+       "施設 {{room:eTreeofLife}} を失う"
       ],
       "next": [
        "eNatureContract2B"
@@ -5181,7 +5211,7 @@
       "label": "契約する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:164}} 획득"
+       "魔物 {{mon:164}} 獲得"
       ],
       "next": [
        "eNatureContract2D"
@@ -5221,7 +5251,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "{{event:eDarkContract1A}}에서 「契約する」 선택 안 함"
+   "{{event:eDarkContract1A}}で「契約する」を選択していない"
   ],
   "nodes": {
    "eLightContract1A": {
@@ -5252,9 +5282,9 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:152}} 획득",
-       "몬스터 {{mon:157}} 레시피 획득",
-       "몬스터 {{mon:162}} 레시피 획득"
+       "魔物 {{mon:152}} 獲得",
+       "魔物 {{mon:157}} のレシピ獲得",
+       "魔物 {{mon:162}} のレシピ獲得"
       ],
       "next": []
      }
@@ -5272,7 +5302,13 @@
     ]
    }
   },
-  "img": "img/events/eLightContract1A.png"
+  "img": "img/events/eLightContract1A.png",
+  "excl": [
+   [
+    "eDarkContract1A",
+    "契約する"
+   ]
+  ]
  },
  {
   "key": "eLightContract2A",
@@ -5281,8 +5317,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:162}} 보유",
-   "시설 {{room:ePrism}} 보유"
+   "魔物 {{mon:162}} を所持",
+   "施設 {{room:ePrism}} を所持"
   ],
   "nodes": {
    "eLightContract2A": {
@@ -5292,8 +5328,8 @@
       "label": "召喚する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:162}} 잃음",
-       "시설 {{room:ePrism}} 잃음"
+       "魔物 {{mon:162}} を失う",
+       "施設 {{room:ePrism}} を失う"
       ],
       "next": [
        "eLightContract2B"
@@ -5316,7 +5352,7 @@
       "label": "契約する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:167}} 획득"
+       "魔物 {{mon:167}} 獲得"
       ],
       "next": [
        "eLightContract2D"
@@ -5356,7 +5392,7 @@
   "ch": "1章",
   "flags": [],
   "terms": [
-   "{{event:eLightContract1A}}에서 「契約する」 선택 안 함"
+   "{{event:eLightContract1A}}で「契約する」を選択していない"
   ],
   "nodes": {
    "eDarkContract1A": {
@@ -5387,9 +5423,9 @@
       "label": "受け取る",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:148}} 획득",
-       "몬스터 {{mon:153}} 레시피 획득",
-       "몬스터 {{mon:158}} 레시피 획득"
+       "魔物 {{mon:148}} 獲得",
+       "魔物 {{mon:153}} のレシピ獲得",
+       "魔物 {{mon:158}} のレシピ獲得"
       ],
       "next": []
      }
@@ -5407,7 +5443,13 @@
     ]
    }
   },
-  "img": "img/events/eDarkContract1A.png"
+  "img": "img/events/eDarkContract1A.png",
+  "excl": [
+   [
+    "eLightContract1A",
+    "契約する"
+   ]
+  ]
  },
  {
   "key": "eDarkContract2A",
@@ -5416,8 +5458,8 @@
   "ch": "2章",
   "flags": [],
   "terms": [
-   "몬스터 {{mon:158}} 보유",
-   "시설 {{room:eGraveyard}} 보유"
+   "魔物 {{mon:158}} を所持",
+   "施設 {{room:eGraveyard}} を所持"
   ],
   "nodes": {
    "eDarkContract2A": {
@@ -5427,8 +5469,8 @@
       "label": "召喚する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:158}} 잃음",
-       "시설 {{room:eGraveyard}} 잃음"
+       "魔物 {{mon:158}} を失う",
+       "施設 {{room:eGraveyard}} を失う"
       ],
       "next": [
        "eDarkContract2B"
@@ -5451,7 +5493,7 @@
       "label": "契約する",
       "cond": [],
       "eff": [
-       "몬스터 {{mon:163}} 획득"
+       "魔物 {{mon:163}} 獲得"
       ],
       "next": [
        "eDarkContract2D"
@@ -5491,7 +5533,7 @@
   "ch": "",
   "flags": [],
   "terms": [
-   "얻을 수 있는 책이 남아 있음"
+   "入手できる本が残っている"
   ],
   "nodes": {
    "eOldLibrary": {
@@ -5501,7 +5543,7 @@
       "label": "持っていく",
       "cond": [],
       "eff": [
-       "책 선택 획득 (5)"
+       "本を選んで獲得 (5)"
       ],
       "next": [
        "eOldLibraryA"
@@ -5510,10 +5552,10 @@
      {
       "label": "読む",
       "cond": [
-       "읽을 수 있는 책이 있음"
+       "読める本がある"
       ],
       "eff": [
-       "모든 책 완독"
+       "全ての本を読破"
       ],
       "next": [
        "eOldLibraryB"
@@ -5523,7 +5565,7 @@
       "label": "休む",
       "cond": [],
       "eff": [
-       "마왕 휴식 (15%)"
+       "魔王休息 (15%)"
       ],
       "next": [
        "eOldLibraryC"
@@ -5576,7 +5618,7 @@
    "마계"
   ],
   "terms": [
-   "영혼 10000 이상"
+   "霊10000以上"
   ],
   "nodes": {
    "eHiddenDark": {
@@ -5586,8 +5628,8 @@
       "label": "持っていく",
       "cond": [],
       "eff": [
-       "영혼 −10000",
-       "시설 {{room:eHazyHellstone}} 획득"
+       "霊 −10000",
+       "施設 {{room:eHazyHellstone}} 獲得"
       ],
       "next": [
        "eHiddenDarkA"
@@ -5637,8 +5679,8 @@
    "마계"
   ],
   "terms": [
-   "영혼 25000 이상",
-   "시설 {{room:eHazyHellstone}} 보유"
+   "霊25000以上",
+   "施設 {{room:eHazyHellstone}} を所持"
   ],
   "nodes": {
    "eBloomDark": {
@@ -5648,9 +5690,9 @@
       "label": "解放",
       "cond": [],
       "eff": [
-       "영혼 −25000",
-       "시설 {{room:eHazyHellstone}} 잃음",
-       "시설 {{room:eHellStone}} 획득"
+       "霊 −25000",
+       "施設 {{room:eHazyHellstone}} を失う",
+       "施設 {{room:eHellStone}} 獲得"
       ],
       "next": [
        "eBloomDarkA"
@@ -5700,8 +5742,8 @@
    "마계"
   ],
   "terms": [
-   "영혼 50000 이상",
-   "시설 {{room:eHellStone}} 보유"
+   "霊50000以上",
+   "施設 {{room:eHellStone}} を所持"
   ],
   "nodes": {
    "ePassDark": {
@@ -5711,8 +5753,8 @@
       "label": "注入",
       "cond": [],
       "eff": [
-       "영혼 −50000",
-       "시설 {{room:eHellGate}} 레시피 획득"
+       "霊 −50000",
+       "施設 {{room:eHellGate}} のレシピ獲得"
       ],
       "next": [
        "ePassDarkA"
@@ -5762,7 +5804,7 @@
    "마계"
   ],
   "terms": [
-   "100일 이상 생존"
+   "100日以上生存"
   ],
   "nodes": {
    "eFallenGoddess1": {
@@ -5772,7 +5814,7 @@
       "label": "持っていく",
       "cond": [],
       "eff": [
-       "유물 {{relic:eHeartofHell}} 획득"
+       "遺物 {{relic:eHeartofHell}} 獲得"
       ],
       "next": [
        "eFallenGoddess1A"
@@ -5822,8 +5864,8 @@
    "마계"
   ],
   "terms": [
-   "유물 {{relic:eHeartofHell}} 보유",
-   "유물 {{relic:eHeartofHell}} 획득 후 100일 경과"
+   "遺物 {{relic:eHeartofHell}} を所持",
+   "遺物 {{relic:eHeartofHell}} 入手後100日経過"
   ],
   "nodes": {
    "eFallenGoddess2": {
@@ -5833,7 +5875,7 @@
       "label": "持っていく",
       "cond": [],
       "eff": [
-       "장비 {{equip:57}} 획득"
+       "装備 {{equip:57}} 獲得"
       ],
       "next": [
        "eFallenGoddess2A"
@@ -5884,8 +5926,8 @@
    "반복"
   ],
   "terms": [
-   "정신력 1 이상인 여신 포로",
-   "타락용사 1명 이상"
+   "精神力1以上の女神の捕虜",
+   "堕落勇士1人以上"
   ],
   "nodes": {
    "eFallenGoddess3": {
@@ -5895,7 +5937,7 @@
       "label": "祭物を準備する",
       "cond": [],
       "eff": [
-       "타락용사 1명 잃음"
+       "堕落勇士1人を失う"
       ],
       "next": [
        "eFallenGoddess3A"
@@ -5946,8 +5988,8 @@
    "반복"
   ],
   "terms": [
-   "정신력 0인 여신 포로",
-   "영혼 50000 이상"
+   "精神力0の女神の捕虜",
+   "霊50000以上"
   ],
   "nodes": {
    "eFallenGoddess4": {
@@ -5957,8 +5999,8 @@
       "label": "堕落",
       "cond": [],
       "eff": [
-       "영혼 −50000",
-       "여신 포로를 타락시킴"
+       "霊 −50000",
+       "女神の捕虜を堕落させる"
       ],
       "next": [
        "eFallenGoddess4A"
@@ -5996,7 +6038,7 @@
    "반복"
   ],
   "terms": [
-   "전투 시설 보유"
+   "戦闘施設を所持"
   ],
   "nodes": {
    "eSingTheWar": {
@@ -6005,10 +6047,10 @@
      {
       "label": "教えてあげる",
       "cond": [
-       "전쟁 군주의 영혼 사용 가능"
+       "戦争君主の魂が使用可能"
       ],
       "eff": [
-       "전쟁 군주의 영혼 적용"
+       "戦争君主の魂を適用"
       ],
       "next": [
        "eSingTheWarA"

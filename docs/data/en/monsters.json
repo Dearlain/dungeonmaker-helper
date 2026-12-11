@@ -484,10 +484,10 @@
      ],
      "cond": [],
      "eff": [
-      "마왕 생명력 −5%",
-      "마왕 생명력 −10%",
-      "마왕 생명력 −20%",
-      "몬스터 {{mon:13}} 획득"
+      "Dark Lord LIFE −5%",
+      "Dark Lord LIFE −10%",
+      "Dark Lord LIFE −20%",
+      "Gain monster {{mon:13}}"
      ]
     }
    ]
@@ -1396,8 +1396,8 @@
      ],
      "cond": [],
      "eff": [
-      "마왕 생명력 −50%",
-      "책 {{book:eVolcanoSummonor}} 획득"
+      "Dark Lord LIFE −50%",
+      "Gain book {{book:eVolcanoSummonor}}"
      ]
     }
    ]
@@ -1443,11 +1443,11 @@
       "Prisoner"
      ],
      "cond": [
-      "포로 10명 이상"
+      "10+ prisoners"
      ],
      "eff": [
-      "포로 10명 잃음",
-      "몬스터 {{mon:38}} 획득"
+      "Lose 10 prisoner(s)",
+      "Gain monster {{mon:38}}"
      ]
     },
     {
@@ -1458,11 +1458,11 @@
       "Soul"
      ],
      "cond": [
-      "영혼 100 이상"
+      "Soul 100+"
      ],
      "eff": [
-      "영혼 −100",
-      "책 {{book:eSoulSummoner}} 획득"
+      "Soul −100",
+      "Gain book {{book:eSoulSummoner}}"
      ]
     }
    ]
@@ -1517,12 +1517,12 @@
      ],
      "cond": [],
      "eff": [
-      "마왕 생명력 −15%",
-      "마왕 생명력 −20%",
-      "마왕 생명력 −25%",
-      "마왕 생명력 −30%",
-      "몬스터 {{mon:39}} 획득",
-      "마왕 생명력 모두 회복"
+      "Dark Lord LIFE −15%",
+      "Dark Lord LIFE −20%",
+      "Dark Lord LIFE −25%",
+      "Dark Lord LIFE −30%",
+      "Gain monster {{mon:39}}",
+      "Dark Lord fully recovers LIFE"
      ]
     }
    ]
@@ -1568,11 +1568,11 @@
       "Offer sacrifice"
      ],
      "cond": [
-      "포로 {{name:Voodoo Magician}} 보유"
+      "Have prisoner {{name:Voodoo Magician}}"
      ],
      "eff": [
-      "포로 {{name:Voodoo Magician}} 잃음",
-      "몬스터 {{mon:40}} 획득"
+      "Lose prisoner {{name:Voodoo Magician}}",
+      "Gain monster {{mon:40}}"
      ]
     }
    ]
@@ -1622,9 +1622,9 @@
      ],
      "cond": [],
      "eff": [
-      "마왕 생명력 −10%",
-      "마왕 생명력 −10%",
-      "책 {{book:eLightningGlyph}} 획득"
+      "Dark Lord LIFE −10%",
+      "Dark Lord LIFE −10%",
+      "Gain book {{book:eLightningGlyph}}"
      ]
     }
    ]
@@ -1670,11 +1670,11 @@
       "Use"
      ],
      "cond": [
-      "몬스터 {{mon:143}} 보유"
+      "Have monster {{mon:143}}"
      ],
      "eff": [
-      "몬스터 {{mon:143}} 잃음",
-      "몬스터 {{mon:42}} 획득"
+      "Lose monster {{mon:143}}",
+      "Gain monster {{mon:42}}"
      ]
     }
    ]
@@ -1722,8 +1722,8 @@
      ],
      "cond": [],
      "eff": [
-      "시설 {{room:eOpertaion}} 잃음",
-      "책 {{book:eUnknownCryptogram}} 획득"
+      "Lose facility {{room:eOpertaion}}",
+      "Gain book {{book:eUnknownCryptogram}}"
      ]
     }
    ]
@@ -4331,9 +4331,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:148}} 획득",
-      "몬스터 {{mon:153}} 레시피 획득",
-      "몬스터 {{mon:158}} 레시피 획득"
+      "Gain monster {{mon:148}}",
+      "Gain recipe: monster {{mon:153}}",
+      "Gain recipe: monster {{mon:158}}"
      ]
     }
    ]
@@ -4381,9 +4381,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:149}} 획득",
-      "몬스터 {{mon:154}} 레시피 획득",
-      "몬스터 {{mon:159}} 레시피 획득"
+      "Gain monster {{mon:149}}",
+      "Gain recipe: monster {{mon:154}}",
+      "Gain recipe: monster {{mon:159}}"
      ]
     }
    ]
@@ -4431,9 +4431,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:150}} 획득",
-      "몬스터 {{mon:155}} 레시피 획득",
-      "몬스터 {{mon:160}} 레시피 획득"
+      "Gain monster {{mon:150}}",
+      "Gain recipe: monster {{mon:155}}",
+      "Gain recipe: monster {{mon:160}}"
      ]
     }
    ]
@@ -4481,9 +4481,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:151}} 획득",
-      "몬스터 {{mon:156}} 레시피 획득",
-      "몬스터 {{mon:161}} 레시피 획득"
+      "Gain monster {{mon:151}}",
+      "Gain recipe: monster {{mon:156}}",
+      "Gain recipe: monster {{mon:161}}"
      ]
     }
    ]
@@ -4531,9 +4531,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:152}} 획득",
-      "몬스터 {{mon:157}} 레시피 획득",
-      "몬스터 {{mon:162}} 레시피 획득"
+      "Gain monster {{mon:152}}",
+      "Gain recipe: monster {{mon:157}}",
+      "Gain recipe: monster {{mon:162}}"
      ]
     }
    ]
@@ -4589,9 +4589,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:148}} 획득",
-      "몬스터 {{mon:153}} 레시피 획득",
-      "몬스터 {{mon:158}} 레시피 획득"
+      "Gain monster {{mon:148}}",
+      "Gain recipe: monster {{mon:153}}",
+      "Gain recipe: monster {{mon:158}}"
      ]
     }
    ]
@@ -4647,9 +4647,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:149}} 획득",
-      "몬스터 {{mon:154}} 레시피 획득",
-      "몬스터 {{mon:159}} 레시피 획득"
+      "Gain monster {{mon:149}}",
+      "Gain recipe: monster {{mon:154}}",
+      "Gain recipe: monster {{mon:159}}"
      ]
     }
    ]
@@ -4709,9 +4709,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:150}} 획득",
-      "몬스터 {{mon:155}} 레시피 획득",
-      "몬스터 {{mon:160}} 레시피 획득"
+      "Gain monster {{mon:150}}",
+      "Gain recipe: monster {{mon:155}}",
+      "Gain recipe: monster {{mon:160}}"
      ]
     }
    ]
@@ -4771,9 +4771,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:151}} 획득",
-      "몬스터 {{mon:156}} 레시피 획득",
-      "몬스터 {{mon:161}} 레시피 획득"
+      "Gain monster {{mon:151}}",
+      "Gain recipe: monster {{mon:156}}",
+      "Gain recipe: monster {{mon:161}}"
      ]
     }
    ]
@@ -4833,9 +4833,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:152}} 획득",
-      "몬스터 {{mon:157}} 레시피 획득",
-      "몬스터 {{mon:162}} 레시피 획득"
+      "Gain monster {{mon:152}}",
+      "Gain recipe: monster {{mon:157}}",
+      "Gain recipe: monster {{mon:162}}"
      ]
     }
    ]
@@ -4895,9 +4895,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:148}} 획득",
-      "몬스터 {{mon:153}} 레시피 획득",
-      "몬스터 {{mon:158}} 레시피 획득"
+      "Gain monster {{mon:148}}",
+      "Gain recipe: monster {{mon:153}}",
+      "Gain recipe: monster {{mon:158}}"
      ]
     }
    ]
@@ -4957,9 +4957,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:149}} 획득",
-      "몬스터 {{mon:154}} 레시피 획득",
-      "몬스터 {{mon:159}} 레시피 획득"
+      "Gain monster {{mon:149}}",
+      "Gain recipe: monster {{mon:154}}",
+      "Gain recipe: monster {{mon:159}}"
      ]
     }
    ]
@@ -5023,9 +5023,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:150}} 획득",
-      "몬스터 {{mon:155}} 레시피 획득",
-      "몬스터 {{mon:160}} 레시피 획득"
+      "Gain monster {{mon:150}}",
+      "Gain recipe: monster {{mon:155}}",
+      "Gain recipe: monster {{mon:160}}"
      ]
     }
    ]
@@ -5089,9 +5089,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:151}} 획득",
-      "몬스터 {{mon:156}} 레시피 획득",
-      "몬스터 {{mon:161}} 레시피 획득"
+      "Gain monster {{mon:151}}",
+      "Gain recipe: monster {{mon:156}}",
+      "Gain recipe: monster {{mon:161}}"
      ]
     }
    ]
@@ -5155,9 +5155,9 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:152}} 획득",
-      "몬스터 {{mon:157}} 레시피 획득",
-      "몬스터 {{mon:162}} 레시피 획득"
+      "Gain monster {{mon:152}}",
+      "Gain recipe: monster {{mon:157}}",
+      "Gain recipe: monster {{mon:162}}"
      ]
     }
    ]
@@ -5221,14 +5221,14 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:158}} 잃음",
-      "시설 {{room:eGraveyard}} 잃음",
-      "몬스터 {{mon:163}} 획득"
+      "Lose monster {{mon:158}}",
+      "Lose facility {{room:eGraveyard}}",
+      "Gain monster {{mon:163}}"
      ]
     },
     {
-     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
-     "src": "나무위키 (게임 데이터에는 없음)"
+     "note": "It comes as an event reward, not by fusion, so it often ends up at a lower level than the Grand Elemental you offered. Elemental Lords have 5 unique skills and never die (they can't be sent to invasion battles).",
+     "src": "Namuwiki (not in game data)"
     }
    ]
   },
@@ -5291,14 +5291,14 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:159}} 잃음",
-      "시설 {{room:eTreeofLife}} 잃음",
-      "몬스터 {{mon:164}} 획득"
+      "Lose monster {{mon:159}}",
+      "Lose facility {{room:eTreeofLife}}",
+      "Gain monster {{mon:164}}"
      ]
     },
     {
-     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
-     "src": "나무위키 (게임 데이터에는 없음)"
+     "note": "It comes as an event reward, not by fusion, so it often ends up at a lower level than the Grand Elemental you offered. Elemental Lords have 5 unique skills and never die (they can't be sent to invasion battles).",
+     "src": "Namuwiki (not in game data)"
     }
    ]
   },
@@ -5365,14 +5365,14 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:160}} 잃음",
-      "시설 {{room:eFrostStorm}} 잃음",
-      "몬스터 {{mon:165}} 획득"
+      "Lose monster {{mon:160}}",
+      "Lose facility {{room:eFrostStorm}}",
+      "Gain monster {{mon:165}}"
      ]
     },
     {
-     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
-     "src": "나무위키 (게임 데이터에는 없음)"
+     "note": "It comes as an event reward, not by fusion, so it often ends up at a lower level than the Grand Elemental you offered. Elemental Lords have 5 unique skills and never die (they can't be sent to invasion battles).",
+     "src": "Namuwiki (not in game data)"
     }
    ]
   },
@@ -5439,14 +5439,14 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:161}} 잃음",
-      "시설 {{room:eFireStorm}} 잃음",
-      "몬스터 {{mon:166}} 획득"
+      "Lose monster {{mon:161}}",
+      "Lose facility {{room:eFireStorm}}",
+      "Gain monster {{mon:166}}"
      ]
     },
     {
-     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
-     "src": "나무위키 (게임 데이터에는 없음)"
+     "note": "It comes as an event reward, not by fusion, so it often ends up at a lower level than the Grand Elemental you offered. Elemental Lords have 5 unique skills and never die (they can't be sent to invasion battles).",
+     "src": "Namuwiki (not in game data)"
     }
    ]
   },
@@ -5513,14 +5513,14 @@
      ],
      "cond": [],
      "eff": [
-      "몬스터 {{mon:162}} 잃음",
-      "시설 {{room:ePrism}} 잃음",
-      "몬스터 {{mon:167}} 획득"
+      "Lose monster {{mon:162}}",
+      "Lose facility {{room:ePrism}}",
+      "Gain monster {{mon:167}}"
      ]
     },
     {
-     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
-     "src": "나무위키 (게임 데이터에는 없음)"
+     "note": "It comes as an event reward, not by fusion, so it often ends up at a lower level than the Grand Elemental you offered. Elemental Lords have 5 unique skills and never die (they can't be sent to invasion battles).",
+     "src": "Namuwiki (not in game data)"
     }
    ]
   },
@@ -9474,11 +9474,11 @@
      "Use the anvil"
     ],
     "cond": [
-     "몬스터 1마리 이상"
+     "1+ monsters"
     ],
     "eff": [
-     "모든 몬스터에게 장비",
-     "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+     "Equipment for all monsters",
+     "{{room:ePower}} is placed on a random empty tile of the dungeon"
     ]
    }
   ],
@@ -9490,11 +9490,11 @@
      "Pray"
     ],
     "cond": [
-     "골드 500 이상"
+     "Gold 500+"
     ],
     "eff": [
-     "골드 −500",
-     "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+     "Gold −500",
+     "{{room:eCorrupt}} is placed on a random empty tile of the dungeon"
     ]
    }
   ],
@@ -9507,7 +9507,7 @@
     ],
     "cond": [],
     "eff": [
-     "시설 {{room:eInfiniteWatch}} 획득"
+     "Gain facility {{room:eInfiniteWatch}}"
     ]
    }
   ],
@@ -9520,8 +9520,8 @@
     ],
     "cond": [],
     "eff": [
-     "유물 {{relic:eLittleSwampMonster}} 잃음",
-     "시설 {{room:eSwampMonster}} 획득"
+     "Lose relic {{relic:eLittleSwampMonster}}",
+     "Gain facility {{room:eSwampMonster}}"
     ]
    }
   ],
@@ -9534,12 +9534,12 @@
     ],
     "cond": [],
     "eff": [
-     "시설 {{room:eWorldSeedling}} 획득"
+     "Gain facility {{room:eWorldSeedling}}"
     ]
    },
    {
-    "note": "용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 (일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
-    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+    "note": "After 100 battle days in total in which no hero walks through this room, it grows into a {{room:eWorldTree}} of the same level (only normal, elite and boss battles count). Essential when playing Floria; otherwise most players pick the Ancient Druid.",
+    "src": "Namuwiki · DC Dungeon Maker gallery (not in game data). The gallery post says '100 days including non-battle days', unlike the wiki."
    }
   ],
   "eHazyHellstone": [
@@ -9551,8 +9551,8 @@
     ],
     "cond": [],
     "eff": [
-     "영혼 −10000",
-     "시설 {{room:eHazyHellstone}} 획득"
+     "Soul −10000",
+     "Gain facility {{room:eHazyHellstone}}"
     ]
    }
   ],
@@ -9565,9 +9565,9 @@
     ],
     "cond": [],
     "eff": [
-     "영혼 −25000",
-     "시설 {{room:eHazyHellstone}} 잃음",
-     "시설 {{room:eHellStone}} 획득"
+     "Soul −25000",
+     "Lose facility {{room:eHazyHellstone}}",
+     "Gain facility {{room:eHellStone}}"
     ]
    }
   ],
@@ -9580,15 +9580,15 @@
     ],
     "cond": [],
     "eff": [
-     "영혼 −50000",
-     "시설 {{room:eHellGate}} 레시피 획득"
+     "Soul −50000",
+     "Gain recipe: facility {{room:eHellGate}}"
     ]
    }
   ],
   "eWorldTree": [
    {
-    "note": "{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. 용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
-    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+    "note": "After you get {{room:eWorldSeedling}}, it becomes a World Tree of the same level after 100 battle days in total. Days when heroes walk through the seedling's room don't count (only normal, elite and boss battles count). Essential when playing Floria; otherwise most players pick the Ancient Druid.",
+    "src": "Namuwiki · DC Dungeon Maker gallery (not in game data). The gallery post says '100 days including non-battle days', unlike the wiki."
    }
   ]
  }
