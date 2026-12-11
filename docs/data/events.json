@@ -259,7 +259,7 @@
       ],
       "eff": [
        "모든 몬스터에게 장비",
-       "성소 효과"
+       "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
       ],
       "next": [
        "eBlacksmithShrine"
@@ -960,7 +960,7 @@
       ],
       "eff": [
        "골드 −500",
-       "성소 효과"
+       "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
       ],
       "next": [
        "eFallenShrineActivate"

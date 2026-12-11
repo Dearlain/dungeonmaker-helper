@@ -111,7 +111,7 @@ function recipeSections(key) {
       h += `<h3>기본 시설 합계 (${total}개)</h3><div class="mat-list">${sortedCounts(lv).map(([k, n]) => chip(k, n)).join("")}</div>`;
     }
   } else {
-    h += `<h3>레시피</h3><p class="muted">${F[key].event ? "레시피 없음 (이벤트로 획득 — 위 획득 방법 참고)" : "레시피 없음 (기본 시설)"}</p>`;
+    h += `<h3>레시피</h3><p class="muted">${F[key].event || (ROOM_GET[key] || []).length ? "레시피 없음 (이벤트로 획득 — 위 획득 방법 참고)" : "레시피 없음 (기본 시설)"}</p>`;
   }
   const used = USED_IN[key] || [];
   if (used.length) {
@@ -1261,7 +1261,7 @@ function unlockHtml(kind, x) {
   if (!u.lock && !u.other.length) return `<h3>해금</h3><p class="muted small">처음부터 열려 있어요.</p>`;
   const rows = [];
   if (u.items.length) rows.push(`마계 상점: <span class="mat-list">${u.items.map(shopChip).join("")}</span>`);
-  if (u.event) rows.push(`이벤트에서 얻기 <span class="muted small">(아래 획득 방법·관련 이벤트)</span>`);
+  if (u.event) rows.push(`이벤트에서 얻기 <span class="muted small">(획득 방법·관련 이벤트 참고)</span>`);
   rows.push(...u.other);
   return `<h3>해금 방법</h3><ul class="unlock-list">${rows.map((r) => `<li>${r}</li>`).join("")}</ul>`;
 }

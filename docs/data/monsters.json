@@ -9466,6 +9466,38 @@
   }
  },
  "roomGet": {
+  "ePower": [
+   {
+    "ev": "eBlacksmith",
+    "how": "shrine",
+    "path": [
+     "모루를 사용한다"
+    ],
+    "cond": [
+     "몬스터 1마리 이상"
+    ],
+    "eff": [
+     "모든 몬스터에게 장비",
+     "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
+  "eCorrupt": [
+   {
+    "ev": "eFallenShrine",
+    "how": "shrine",
+    "path": [
+     "기도한다"
+    ],
+    "cond": [
+     "골드 500 이상"
+    ],
+    "eff": [
+     "골드 −500",
+     "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
   "eInfiniteWatch": [
    {
     "ev": "eWatchMaster3",

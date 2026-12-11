@@ -592,7 +592,7 @@ def build(WORK, SITE, facility_keys):
         "eUpgradeTrapAll": lambda a: "모든 함정 강화",
         "eTrapDamageRate": lambda a: "함정 피해 +%s" % pct(a[0]),
         "eAllTrapAdditiveEffectRate": lambda a: "함정 부가 효과 +%s" % pct(a[0]),
-        "eShrine": lambda a: "성소 효과",
+        "eShrine": lambda a: "%s 시설이 던전 빈칸에 무작위로 설치됨" % room(a[0]),  # 사용자 확인: 버려진 신단 → 타락
         "eRandomShrine": lambda a: "무작위 성소 효과",
         "eChoosePrisoner": lambda a: "포로 선택 획득 (%s)" % n(a),
         "eRemovePrisoner": lambda a: "포로 %s명 잃음" % n(a),
@@ -707,6 +707,8 @@ def build(WORK, SITE, facility_keys):
                     target, how = mon_get[int(float(a[0]))], "recipe" if k == "eGainMonsterRecipe" else "direct"
                 elif k in ("eGainSpecificRoom", "eGainRoomRecipe") and a[0] in facility_keys:
                     target, how = room_get[a[0]], "recipe" if k == "eGainRoomRecipe" else "direct"
+                elif k == "eShrine" and a and a[0] in facility_keys:
+                    target, how = room_get[a[0]], "shrine"
                 elif k == "eGainSpecificBook" and a[0] in books and books[a[0]]["DescKey"] == "bookdsc_get_monster" \
                         and int(float(books[a[0]]["V1"])) in ids:
                     target, how = mon_get[int(float(books[a[0]]["V1"]))], "book"
