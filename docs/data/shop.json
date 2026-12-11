@@ -1346,7 +1346,14 @@
    "kind": "능력",
    "desc": "마왕이 죽거나 게임을 포기하면, 지니고 있던 몬스터를 다음 게임으로 계승 시킬 수 있습니다.",
    "note": "최대 4번",
-   "pack": "eRebirthPack1"
+   "pack": "eRebirthPack1",
+   "chal": [
+    {
+     "name": "깨진 환상",
+     "diff": "어려움",
+     "n": 1
+    }
+   ]
   },
   "eSuccessionSkillCnt": {
    "name": "마왕 무작위 스킬 계승",
@@ -1411,7 +1418,14 @@
    "kind": "능력",
    "desc": "마왕이 죽거나 게임을 포기하면, 던전에 설치된 N개의 시설을 다음 게임으로 계승 시킬 수 있습니다. 단, 계승된 시설의 레벨은 1이 됩니다.",
    "note": "한 번 살 때마다 +1, 최대 2번",
-   "pack": "eRebirthPack1"
+   "pack": "eRebirthPack1",
+   "chal": [
+    {
+     "name": "대지진",
+     "diff": "어려움",
+     "n": 1
+    }
+   ]
   },
   "eDungeonExpand": {
    "name": "던전 확장",
@@ -2155,14 +2169,28 @@
    "kind": "능력",
    "desc": "계승하지 않은 몬스터를 다음 게임까지 보존시켜 둡니다.",
    "note": "최대 10번",
-   "pack": "eWakePack"
+   "pack": "eWakePack",
+   "chal": [
+    {
+     "name": "양자택일",
+     "diff": "보통",
+     "n": 5
+    }
+   ]
   },
   "eRoomContainer": {
    "name": "시설 보관함",
    "kind": "능력",
    "desc": "계승하지 않은 시설을 다음 게임까지 보존시켜 둡니다.",
    "note": "최대 10번",
-   "pack": "eWakePack"
+   "pack": "eWakePack",
+   "chal": [
+    {
+     "name": "양자택일",
+     "diff": "어려움",
+     "n": 5
+    }
+   ]
   },
   "eRoomChaosbolt": {
    "name": "혼돈의 화살",

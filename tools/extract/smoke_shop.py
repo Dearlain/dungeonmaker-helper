@@ -51,7 +51,7 @@ with sync_playwright() as p:
     d = pg.inner_text("#shop-detail")
     check("먼저 해금해야 하는 것" in d and "도감에서 보기" in d, "prereq + link")
     pg.click("#shop-detail [data-book]"); pg.wait_for_timeout(100)
-    check(pg.is_visible("#tab-bk") and "마계 상점에서 해금" in pg.inner_text("#bk-detail"), "book shows shop chips")
+    check(pg.is_visible("#tab-bk") and "해금 방법" in pg.inner_text("#bk-detail") and pg.locator("#bk-detail [data-shop]").count() > 0, "book shows shop chips")
     pg.click("#bk-detail [data-shop] >> nth=0"); pg.wait_for_timeout(100)
     check(pg.is_visible("#tab-shop"), "shop chip -> shop")
 
@@ -69,6 +69,30 @@ with sync_playwright() as p:
     check("마계 상점" in pg.inner_text("#book-results"), "book search includes shop")
     pg.click("#book-results [data-kind=shop] >> nth=0"); pg.wait_for_timeout(100)
     check("마석" in pg.inner_text("#book-detail"), "book side panel shop item")
+
+    # 잠긴 것 정리
+    go(pg, "#c=shop")
+    check(pg.locator("#unlock-sum .ul-table tr").count() == 8, "summary table rows")
+    btn = pg.locator("#unlock-sum .ul-go[data-k=mon][data-v=shop]")
+    n_btn = int(btn.inner_text())
+    btn.click(); pg.wait_for_timeout(200)
+    check(pg.is_visible("#tab-mon") and pg.locator("#mon-grid .card").count() == n_btn, "summary -> monster list filtered (%d)" % n_btn)
+    pg.screenshot(path=os.path.join(out, "s3-mon-shop.png"))
+    pg.select_option("#tab-mon .unlock-sel", "other"); pg.wait_for_timeout(100)
+    check(pg.locator("#mon-grid .card").count() >= 80, "monster 'other' filter (fallen heroes): %d" % pg.locator("#mon-grid .card").count())
+    cases = [("#m=" + pg.evaluate("String(MONS.find((m) => m.name === '각성 테티스').id)"), "#mon-detail", ["해금 방법", "팩", "합성"]),
+             ("#m=" + pg.evaluate("String(MONS.find((m) => m.name === '타락한 마법사').id)"), "#mon-detail", ["고문"]),
+             ("#e=" + pg.evaluate("EVENTS.find((e) => e.name === '큐브 연구 ~ 2장').key"), "#ev-detail", ["앞 장"]),
+             ("#q=46", "#eq-detail", ["도전모드"]),
+             ("#f=eMeteor", "#dex-detail", ["해금 방법", "마계 상점"]),
+             ("#f=eHeal", "#dex-detail", ["처음부터"])]
+    for h, sel, words in cases:
+        go(pg, h)
+        t = pg.inner_text(sel)
+        check(all(w in t for w in words), "%s has %s" % (h, words))
+    go(pg, "#c=ev")
+    pg.select_option("#tab-ev .unlock-sel", "pack:eAdventurePack"); pg.wait_for_timeout(100)
+    check(pg.locator("#ev-list .ev-row").count() > 5, "event list filtered by 탐험 팩")
 
     m = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=3, is_mobile=True, has_touch=True)
     m.on("pageerror", lambda e: errors.append(str(e)))

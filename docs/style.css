@@ -341,3 +341,14 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .pack-sum { background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 10px; }
 .detail .head img.pack-img { width: 54px; height: 72px; object-fit: contain; padding: 0; background: none; }
 .chipf.kw-locked { border-style: dashed; opacity: .85; }
+
+/* 해금 정리 */
+.unlock-list { margin: 0; padding-left: 18px; line-height: 2; }
+.unlock-list .mat-list { display: inline-flex; vertical-align: middle; }
+.unlock-sum { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; }
+.unlock-sum summary { cursor: pointer; }
+.ul-table { border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+.ul-table th, .ul-table td { padding: 3px 10px; text-align: center; border-bottom: 1px solid var(--line); }
+.ul-table th:first-child { text-align: left; }
+.ul-go { padding: 1px 10px; min-width: 44px; }
+@media (max-width: 600px) { .ul-table th, .ul-table td { padding: 3px 5px; } .ul-go { min-width: 34px; padding: 1px 4px; } }

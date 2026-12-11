@@ -56,7 +56,7 @@ with sync_playwright() as p:
 
     go(pg, "#o=eSoulSummoner")
     d = pg.inner_text("#bk-detail")
-    check(pg.is_visible("#tab-bk") and "읽으면 얻는 몬스터" in d and "이벤트로만" in d, "#o= summon book")
+    check(pg.is_visible("#tab-bk") and "읽으면 얻는 몬스터" in d and "이벤트에서 얻기" in d, "#o= summon book")
 
     # 장비
     go(pg, "#c=eq")
@@ -91,7 +91,7 @@ with sync_playwright() as p:
     check(imgs.count() >= 70, "event thumbs: %d" % imgs.count())
     pg.click("#ev-list .ev-row >> nth=0")
     check(pg.locator("#ev-detail img.ev-img").count() == 1, "event detail image")
-    pg.wait_for_function("[...document.querySelectorAll('#ev-list img')].slice(0,10).every(i => i.complete)", timeout=10000)
+    pg.wait_for_function("[...document.querySelectorAll('#ev-list img')].slice(0,10).every(i => i.complete && i.naturalWidth > 0)", timeout=10000)
     ok = pg.evaluate("[...document.querySelectorAll('#ev-list img')].slice(0,10).every(i => i.complete && i.naturalWidth > 0)")
     check(ok, "event images load")
     pg.screenshot(path=os.path.join(out, "b3-event.png"))

@@ -176,10 +176,10 @@ function renderQuick() {
 function renderDex() {
   renderQuick();
   const list = FAC.filter((f) => (dex.hidden || f.showDic) && (dex.type === "전체" || f.type === dex.type) && (!dex.recipeOnly || f.recipe.length)
-    && (!dex.favOnly || isFav(f.key)) && matches(f, dex.q)).sort(byGradeName);
+    && (!dex.favOnly || isFav(f.key)) && matches(f, dex.q) && unlockPass("dex", f, dex.unlock)).sort(byGradeName);
   $("#dex-count").textContent = `${list.length}개`;
   $("#dex-grid").innerHTML = list.map((f) => `<div class="card${f.key === dex.sel ? " active" : ""}" data-key="${f.key}" title="${esc(f.name)}">
-      <span class="gr">${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
+      <span class="gr">${lockMark("dex", f)}${f.grade}등급${f.recipe.length ? ' · <span class="rc">조합</span>' : ""}</span>
       <button type="button" class="star${isFav(f.key) ? " on" : ""}" data-star="${f.key}" aria-label="즐겨찾기" aria-pressed="${isFav(f.key)}">${isFav(f.key) ? "★" : "☆"}</button>
       <img src="${f.icon}" alt="" loading="lazy"><div class="nm">${esc(f.name)}</div></div>`).join("")
     || `<p class="muted">${dex.favOnly && !prefs.favs.length ? "즐겨찾기한 시설이 없습니다." : "검색 결과가 없습니다."}</p>`;
@@ -201,7 +201,7 @@ function showDetail(key, scroll, panel) {
       <div class="dex-ctl"><button type="button" class="fav-btn dex-fav-btn"></button></div></div></div>
     <div class="desc">${renderDesc(f.desc)}</div>
     ${howToGet(ROOM_GET[key], f.name)}
-    ${shopFor("dex", key)}
+    ${unlockHtml("dex", f)}
     ${recipeSections(key)}
     ${relatedEvents("room:" + key, "이 시설이 나오는 이벤트")}
     <p style="margin-top:18px"><button type="button" class="dex-to-sim">배치판에 놓기</button></p>`;
@@ -346,10 +346,10 @@ function monMatches(m, q) {
 }
 function renderMonList() {
   const list = MONS.filter((m) => (mon.hidden || m.showDic) && (mon.kind === "전체" || m.kind === mon.kind)
-    && (!mon.kw || m.keywords.includes(mon.kw)) && monMatches(m, mon.q)).sort(byGradeName);
+    && (!mon.kw || m.keywords.includes(mon.kw)) && monMatches(m, mon.q) && unlockPass("mon", m, mon.unlock)).sort(byGradeName);
   $("#mon-count").textContent = `${list.length}마리`;
   $("#mon-grid").innerHTML = list.map((m) => `<div class="card mcard${m.id === mon.sel ? " active" : ""}" data-mon="${m.id}" title="${esc(m.name)}">
-      <span class="gr">${m.grade}등급</span>
+      <span class="gr">${lockMark("mon", m)}${m.grade}등급</span>
       <img src="${m.icon}" alt="" loading="lazy"><div class="nm">${esc(m.name)}</div>
       <div class="kws">${m.keywords.map((k) => esc(KW[k] ? KW[k].name : k)).join(" · ")}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -363,6 +363,7 @@ function showMon(id, scroll, panel) {
   if (!m.showDic) b.push('<span class="badge">도감 비표시</span>');
   if (!m.equip) b.push('<span class="badge">장비 장착 불가</span>');
   let h = `<div class="head"><img class="mon-img" src="${m.icon}" alt=""><div><h2>${esc(m.name)}</h2><div class="badges">${b.join("")}</div></div></div>
+    ${unlockHtml("mon", m)}
     ${howToGet(m.get, m.name)}
     <h3>능력치 <span class="muted small">1레벨 기준, 레벨당 증가량</span></h3>
     <table class="stats"><tr><th>생명력</th><td>${statStr(m.hp)}</td></tr><tr><th>공격력</th><td>${statStr(m.atk)}</td></tr><tr><th>방어력</th><td>${statStr(m.def)}</td></tr></table>`;
@@ -383,7 +384,6 @@ function showMon(id, scroll, panel) {
   if (m.recipe.length) h += `<h3>합성 재료</h3><div class="recipe">${m.recipe.map((r) => monChip(r)).join('<span class="op">+</span>')}</div>`;
   const used = MADE_FROM[id] || [];
   if (used.length) h += `<h3>이 몬스터로 합성하는 몬스터 (${used.length})</h3><div class="mat-list">${used.map((u) => monChip(u)).join("")}</div>`;
-  h += shopFor("mon", id);
   if (GEM_OF[id]) h += `<h3>이 몬스터의 보옥 <span class="muted small">암상인의 의식에서 이 몬스터를 장비로 바꾼 것</span></h3><div class="mat-list">${equipChip(GEM_OF[id])}</div>`;
   else h += `<h3>보옥</h3><p class="muted small">보옥으로 만들 수 없는 몬스터예요.</p>`;
   const books = BOOKS.filter((x) => x.mon === id);
@@ -601,7 +601,7 @@ function flagBadges(e) {
   return e.flags.map((f) => `<span class="badge${f === "마계" ? " warn" : ""}">${f}</span>`).join("");
 }
 function renderEvList() {
-  const list = EVENTS.filter((e) => (evs.flag === "전체" || (evs.flag === "연작" ? isSeries(e) : e.flags.includes(evs.flag))) && evMatches(e, evs.q));
+  const list = EVENTS.filter((e) => (evs.flag === "전체" || (evs.flag === "연작" ? isSeries(e) : e.flags.includes(evs.flag))) && evMatches(e, evs.q) && unlockPass("ev", e, evs.unlock));
   $("#ev-count").textContent = `${list.length}개`;
   // 연작(~ N장)은 한 묶음으로
   const groups = [];
@@ -612,7 +612,7 @@ function renderEvList() {
   $("#ev-list").innerHTML = groups.map((g) => {
     const one = g.items.length === 1 && !isSeries(g.items[0]);
     const rows = g.items.map((e) => `<div class="ev-row${e.key === evs.sel ? " active" : ""}" data-ev="${e.key}">
-        ${e.img ? `<img class="ev-thumb" src="${e.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
+        ${e.img ? `<img class="ev-thumb" src="${e.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${lockMark("ev", e)}${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
         ${e.terms.length ? `<span class="ev-terms">조건: ${esc(e.terms.map(plain).join(", "))}</span>` : ""}</div>`).join("");
     return one ? rows : `<div class="ev-group"><div class="ev-group-title">${esc(g.series)}</div>${rows}</div>`;
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -647,7 +647,7 @@ function showEvent(key, scroll, panel) {
   const chapters = isSeries(ev) ? EVENTS.filter((e) => e.series === ev.series) : [];
   let h = `<div class="head ev-head">${ev.img ? `<img class="ev-img" src="${ev.img}" alt="">` : ""}<div><h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div></div></div>`;
   if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
-  h += shopFor("ev", key, "마계 상점에서 해금 (해금해야 나오는 이벤트)");
+  h += unlockHtml("ev", ev);
   h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
   h += `<h3>진행</h3>${nodeHtml(ev, key, new Set(), 0)}`;
   const el = panel || $("#ev-detail");
@@ -697,7 +697,7 @@ function mwMatches(m, q) {
   return [...m.powers, ...m.traits, ...m.beyond.flat()].some((x) => (x.name + x.desc).replace(/\s+/g, "").includes(nq));
 }
 function renderMwList() {
-  const list = MAWANGS.filter((m) => mwMatches(m, mwv.q));
+  const list = MAWANGS.filter((m) => mwMatches(m, mwv.q) && unlockPass("mw", m, mwv.unlock));
   $("#mw-count").textContent = `${list.length}명`;
   $("#mw-grid").innerHTML = list.map((m) => `<div class="card mcard${m.id === mwv.sel ? " active" : ""}" data-mw-card="${m.id}" title="${esc(m.name)}">
       <span class="gr">${esc(m.race)}</span><img src="${m.icon}" alt="" loading="lazy"><div class="nm">${esc(m.name)}</div>
@@ -758,11 +758,11 @@ function relicMatches(r, q) {
   return matches(r, q) || r.desc.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
 }
 function renderRelicList() {
-  const list = RELICS.filter((r) => (rel.hidden || r.showDic) && (rel.kind === "전체" || relicKind(r) === rel.kind) && relicMatches(r, rel.q))
+  const list = RELICS.filter((r) => (rel.hidden || r.showDic) && (rel.kind === "전체" || relicKind(r) === rel.kind) && relicMatches(r, rel.q) && unlockPass("relic", r, rel.unlock))
     .sort((a, b) => !matches(a, rel.q) - !matches(b, rel.q) || byGradeName(a, b));
   $("#relic-count").textContent = `${list.length}개`;
   $("#relic-grid").innerHTML = list.map((r) => `<div class="card${r.key === rel.sel ? " active" : ""}" data-relic-card="${r.key}" title="${esc(r.name)}">
-      <span class="gr">${r.grade}등급</span><img src="${r.icon}" alt="" loading="lazy"><div class="nm">${esc(r.name)}</div>
+      <span class="gr">${lockMark("relic", r)}${r.grade}등급</span><img src="${r.icon}" alt="" loading="lazy"><div class="nm">${esc(r.name)}</div>
       ${relicSub(r) ? `<div class="kws">${esc(relicSub(r))}</div>` : ""}</div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
 }
 function showRelic(key, scroll, panel) {
@@ -779,7 +779,7 @@ function showRelic(key, scroll, panel) {
   el.innerHTML = `<div class="head"><img src="${r.icon}" alt=""><div><h2>${esc(r.name)}</h2><div class="badges">${b.join("")}</div></div></div>
     <div class="desc">${renderDesc(r.desc).replace(/「([^」]+)」/g, '<b class="ref">$1</b>')}</div>
     ${owner ? `<h3>전용 마왕</h3><div class="mat-list">${mwChip(owner.id)}</div>` : ""}
-    ${shopFor("relic", key)}
+    ${unlockHtml("relic", r)}
     ${relatedEvents("relic:" + key, "이 유물이 나오는 이벤트")}`;
   document.querySelectorAll("#relic-grid .card").forEach((c) => c.classList.toggle("active", c.dataset.relicCard === key));
   syncHash();
@@ -980,18 +980,13 @@ function bookMatches(b, q) {
 }
 const plainDesc = (t) => t.replace(/[〔〕]/g, "");
 const gradeText = (b) => (b.grades.length > 1 ? `${b.grades[0]}~${b.grades[b.grades.length - 1]}등급` : `${b.grades[0]}등급`);
-function bookUnlock(b) {
-  if (!b.lock) return "";
-  if (b.store) return b.grades.length > 1 ? `마계 상점에서 등급마다 따로 해금 (${b.store}단계)` : "마계 상점에서 해금";
-  return "이벤트로만 얻음";
-}
 function renderBookList() {
   const order = { 시리즈: 0, "한 권": 1, 소환서: 2, "효과 책": 3 };
-  const list = BOOKS.filter((b) => (bkv.kind === "전체" || b.kind === bkv.kind) && bookMatches(b, bkv.q))
+  const list = BOOKS.filter((b) => (bkv.kind === "전체" || b.kind === bkv.kind) && bookMatches(b, bkv.q) && unlockPass("bk", b, bkv.unlock))
     .sort((a, b) => !matches(a, bkv.q) - !matches(b, bkv.q) || order[a.kind] - order[b.kind] || a.series.localeCompare(b.series, "ko") || a.vol - b.vol || a.name.localeCompare(b.name, "ko"));
   $("#bk-count").textContent = `${list.length}권`;
   $("#bk-grid").innerHTML = list.map((b) => `<div class="card${b.key === bkv.sel ? " active" : ""}" data-book-card="${b.key}" title="${esc(b.name)}">
-      <span class="gr">${gradeText(b)}</span><img src="${b.icon}" alt="" loading="lazy"><div class="nm">${esc(b.name)}</div>
+      <span class="gr">${lockMark("bk", b)}${gradeText(b)}</span><img src="${b.icon}" alt="" loading="lazy"><div class="nm">${esc(b.name)}</div>
       <div class="kws">${esc(b.kind)}${b.lock ? " · 해금" : ""}</div></div>`).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
 }
 function showBook(key, scroll, panel) {
@@ -1010,7 +1005,8 @@ function showBook(key, scroll, panel) {
     h += `<h3>시리즈 (${vols.length}권) <span class="muted small">앞 권을 읽어야 다음 권이 나와요</span></h3>
       <div class="mat-list">${vols.map((x) => (x.key === key ? bookChip(x.key).replace('class="chipf"', 'class="chipf on"') : bookChip(x.key))).join('<span class="op">›</span>')}</div>`;
   }
-  if (b.lock) h += SHOP_BY["bk:" + key] ? shopFor("bk", key, b.grades.length > 1 ? "마계 상점에서 해금 (등급마다 따로)" : "마계 상점에서 해금") : `<h3>해금</h3><p>${bookUnlock(b)}</p>`;
+  h += unlockHtml("bk", b);
+  if (b.lock && b.grades.length > 1 && b.store) h += `<p class="muted small">효과 책은 등급마다 따로 해금해요 (앞 단계를 먼저).</p>`;
   h += relatedEvents("book:" + key, "이 책이 나오는 이벤트");
   const el = panel || $("#bk-detail");
   el.innerHTML = h;
@@ -1049,11 +1045,11 @@ function equipMatches(x, q) {
 }
 function renderEquipList() {
   const order = { "일반 장비": 0, 키워드: 1, "키워드 보석": 1, 보옥: 2 };
-  const list = EQUIPS.filter((x) => (eqv.kind === "전체" || x.kind === eqv.kind) && equipMatches(x, eqv.q))
+  const list = EQUIPS.filter((x) => (eqv.kind === "전체" || x.kind === eqv.kind) && equipMatches(x, eqv.q) && unlockPass("eq", x, eqv.unlock))
     .sort((a, b) => !matches(a, eqv.q) - !matches(b, eqv.q) || order[a.kind] - order[b.kind] || byGradeName(a, b));
   $("#eq-count").textContent = `${list.length}개`;
   $("#eq-grid").innerHTML = list.map((x) => `<div class="card${x.kind === "일반 장비" ? "" : " mcard"}${x.id === eqv.sel ? " active" : ""}" data-equip-card="${x.id}" title="${esc(x.name)}">
-      <span class="gr">${x.grade}등급</span><img src="${eqIcon(x)}" alt="" loading="lazy"><div class="nm">${esc(x.name)}</div>
+      <span class="gr">${lockMark("eq", x)}${x.grade}등급</span><img src="${eqIcon(x)}" alt="" loading="lazy"><div class="nm">${esc(x.name)}</div>
       <div class="kws">${esc(x.kind === "키워드 보석" ? "키워드 보석" : statLine(x).replace(/생명력/, "생").replace(/공격력/, "공").replace(/방어력/, "방"))}</div></div>`).join("")
     || '<p class="muted">검색 결과가 없습니다.</p>';
 }
@@ -1072,7 +1068,7 @@ function showEquip(id, scroll, panel) {
     ${x.skill.dmg ? `<div class="muted small">피해 수치: 기본 ${+x.skill.dmg[0].toFixed(2)} · 공격력 계수 ×${+x.skill.dmg[1].toFixed(2)}</div>` : ""}</div>`;
   if (x.mon && MO[x.mon]) h += `<h3>원래 몬스터</h3><div class="mat-list">${monChip(x.mon)}</div>`;
   if (x.kw && KW[x.kw]) h += `<h3>붙는 키워드</h3><div class="mat-list kw-list">${kwBtn(x.kw)}</div>`;
-  h += shopFor("eq", id);
+  h += unlockHtml("eq", x);
   h += relatedEvents("equip:" + id, "이 장비가 나오는 이벤트");
   const el = panel || $("#eq-detail");
   el.innerHTML = h;
@@ -1198,6 +1194,125 @@ function initShop(data) {
   $("#shop-list").addEventListener("click", (e) => { const r = e.target.closest("[data-shop-row]"); if (r) showShop(r.dataset.shopRow, true); });
   $("#shop-detail").addEventListener("click", shopDetailClick);
   renderShopList();
+}
+
+/* ================= 해금 정리 (잠긴 것이 어디서 풀리는지) ================= */
+/* 마계 상점 팩 + 그 밖의 길(이벤트, 포로 고문, 도전모드, 앞 장, 합성…)을 한 곳에서 계산 */
+const UL = {
+  mon: { name: "몬스터", list: () => MONS.filter((m) => m.showDic), st: () => mon, render: () => renderMonList() },
+  dex: { name: "시설", list: () => FAC.filter((f) => f.showDic), st: () => dex, render: () => renderDex() },
+  relic: { name: "유물", list: () => RELICS.filter((r) => r.showDic), st: () => rel, render: () => renderRelicList() },
+  eq: { name: "장비", list: () => EQUIPS, st: () => eqv, render: () => renderEquipList() },
+  bk: { name: "서적", list: () => BOOKS, st: () => bkv, render: () => renderBookList() },
+  ev: { name: "이벤트", list: () => EVENTS.filter((e) => !e.flags.includes("로그라이크")), st: () => evs, render: () => renderEvList() },
+  mw: { name: "마왕", list: () => MAWANGS, st: () => mwv, render: () => renderMwList() },
+};
+const ulId = (kind, x) => (["mon", "mw", "eq"].includes(kind) ? x.id : x.key);
+function prevChapter(e) {
+  if (!isSeries(e)) return null;
+  const ch = EVENTS.filter((x) => x.series === e.series && isSeries(x));
+  const i = ch.indexOf(e);
+  return i > 0 ? ch[i - 1] : null;
+}
+const ulMemo = {};
+function unlockOf(kind, x) {
+  const id = ulId(kind, x);
+  const mk = kind + ":" + id;
+  if (ulMemo[mk]) return ulMemo[mk];
+  // 상점 항목: 건축가 카드(시설을 골드로 사게 해 줌)·각성·환생 특성 등은 '해금'이 아니라서 뺀다
+  const UNLOCK_KIND = { mon: ["몬스터"], dex: ["시설"], relic: ["유물"], eq: ["장비"], bk: ["서적"], ev: ["이벤트"], mw: ["마왕"] }[kind];
+  const items = (SHOP_BY[mk] || []).filter((k) => UNLOCK_KIND.includes(shopIt(k).kind));
+  const u = { items, packs: [...new Set(items.map((k) => shopIt(k).pack))], event: false, other: [] };
+  if (kind === "mon") {
+    u.lock = x.lock;
+    u.event = !!(x.get && x.get.length);
+    if (HEROES.some((h) => h.fallen === x.id)) u.other.push("포로를 고문해서 타락시키면 얻어요");
+    if (x.lock && x.recipe.length) u.other.push("해금한 뒤 합성으로 만들어요");
+  } else if (kind === "dex") {
+    u.lock = x.lock;
+    u.event = !!(ROOM_GET[x.key] && ROOM_GET[x.key].length);
+  } else if (kind === "relic") {
+    u.lock = x.lock;
+    u.event = !!REFS["relic:" + x.key];
+    if (x.mawang) u.other.push(`${x.mawang} 전용 유물`);
+  } else if (kind === "eq") {
+    u.lock = x.lock || !!x.chal;
+    u.event = !!REFS["equip:" + x.id];
+    for (const c of x.chal || []) u.other.push(`도전모드 「${c.name}」 ${c.diff} 보상`);
+    if (x.kind === "보옥") u.other.push("암상인의 의식에서 몬스터를 보옥으로 바꿔서");
+  } else if (kind === "bk") {
+    u.lock = x.lock;
+    u.event = !!REFS["book:" + x.key];
+  } else if (kind === "ev") {
+    const prev = prevChapter(x);
+    u.lock = items.length > 0 || !!prev;
+    if (prev) u.other.push(`앞 장 ${evChip(prev.key)}을(를) 마치면 열려요`);
+  } else if (kind === "mw") {
+    u.lock = !x.unlock.startsWith("처음부터");
+    for (const c of x.challenge.filter((c) => c.what === "마왕")) u.other.push(`도전모드 「${esc(c.name)}」 ${esc(c.diff)} 보상`);
+    if (x.unlock.startsWith("스토리")) u.other.push("스토리 진행으로 해금");
+  }
+  if (u.lock && !u.packs.length && !u.event && !u.other.length) u.other.push("게임 데이터에서 해금 경로를 찾지 못했어요");
+  return (ulMemo[mk] = u);
+}
+/* 상세 화면의 '해금 방법' */
+function unlockHtml(kind, x) {
+  const u = unlockOf(kind, x);
+  if (!u.lock && !u.other.length) return `<h3>해금</h3><p class="muted small">처음부터 열려 있어요.</p>`;
+  const rows = [];
+  if (u.items.length) rows.push(`마계 상점: <span class="mat-list">${u.items.map(shopChip).join("")}</span>`);
+  if (u.event) rows.push(`이벤트에서 얻기 <span class="muted small">(아래 획득 방법·관련 이벤트)</span>`);
+  rows.push(...u.other);
+  return `<h3>해금 방법</h3><ul class="unlock-list">${rows.map((r) => `<li>${r}</li>`).join("")}</ul>`;
+}
+/* 목록의 '해금' 필터: "" 전체, open 처음부터, shop 마계 상점, pack:키 그 팩, event 이벤트, other 그 밖의 잠김 */
+function unlockPass(kind, x, v) {
+  if (!v) return true;
+  const u = unlockOf(kind, x);
+  if (v === "open") return !u.lock;
+  if (v === "shop") return u.packs.length > 0;
+  if (v.startsWith("pack:")) return u.packs.includes(v.slice(5));
+  if (v === "event") return u.event;
+  if (v === "other") return u.lock && !u.packs.length && !u.event;
+  return true;
+}
+const lockMark = (kind, x) => (unlockOf(kind, x).lock ? "🔒 " : "");
+function initUnlockFilters() {
+  // 목록은 마계 상점 데이터보다 먼저 그려지므로, 여기서 계산을 비우고 다시 그린다
+  for (const k in ulMemo) delete ulMemo[k];
+  const opts = `<option value="">전체</option><option value="open">처음부터 열림</option><option value="shop">마계 상점 (모든 팩)</option>`
+    + SHOP.packs.map((p) => `<option value="pack:${p.key}">└ ${esc(p.name)}</option>`).join("")
+    + `<option value="event">이벤트로 얻음</option><option value="other">그 밖의 방법 (고문·도전모드·앞 장 등)</option>`;
+  for (const kind of Object.keys(UL)) {
+    const tab = $("#tab-" + kind);
+    const count = tab && tab.querySelector(".filters .count");
+    if (!count) continue;
+    count.insertAdjacentHTML("beforebegin", `<label>해금 <select class="unlock-sel" data-k="${kind}">${opts}</select></label>`);
+    tab.querySelector(".unlock-sel").addEventListener("change", (e) => { UL[kind].st().unlock = e.target.value; UL[kind].render(); });
+  }
+  for (const c of Object.values(UL)) c.render();
+}
+/* 마계 상점 화면 위의 정리표: 도감 종류 × 해금 방법 개수 (누르면 그 목록으로) */
+function renderUnlockSummary() {
+  const cols = [["", "전체"], ["open", "처음부터"], ["shop", "마계 상점"], ["event", "이벤트"], ["other", "그 밖의 방법"]];
+  const rows = Object.entries(UL).map(([kind, c]) => {
+    const list = c.list();
+    return `<tr><th>${c.name}</th>${cols.map(([v]) => { const n = list.filter((x) => unlockPass(kind, x, v)).length;
+      return `<td>${n ? `<button type="button" class="ul-go" data-k="${kind}" data-v="${v}">${n}</button>` : '<span class="muted">0</span>'}</td>`; }).join("")}</tr>`;
+  }).join("");
+  $("#unlock-sum").innerHTML = `<summary><b>잠긴 것 정리</b> <span class="muted small">도감별로 어떻게 해금되는지 (숫자를 누르면 그 목록으로)</span></summary>
+    <table class="ul-table"><tr><th></th>${cols.map(([, n]) => `<th>${n}</th>`).join("")}</tr>${rows}</table>
+    <p class="muted small">한 항목이 마계 상점과 이벤트 둘 다로 풀리면 두 칸에 모두 세요. 도감 비표시 항목과 로그라이크 이벤트는 뺐어요.</p>`;
+}
+function goUnlock(kind, v) {
+  const st = UL[kind].st();
+  st.unlock = v;
+  const sel = document.querySelector(`.unlock-sel[data-k="${kind}"]`);
+  if (sel) sel.value = v;
+  if (kind === "eq") { eqv.kind = "전체"; $("#eq-kinds").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.type === "전체")); }
+  UL[kind].render();
+  showTab(kind);
+  window.scrollTo(0, 0);
 }
 
 /* ================= 도감 (첫 화면: 분류 + 통합 검색) ================= */
@@ -2164,7 +2279,10 @@ function initSim() {
   initBooks();
   initEquips();
   initShop(shop);
+  initUnlockFilters();
   initBook();
+  renderUnlockSummary();
+  $("#unlock-sum").addEventListener("click", (e) => { const b = e.target.closest(".ul-go"); if (b) goUnlock(b.dataset.k, b.dataset.v); });
   if (hash.startsWith("f=") && F[canon(hash.slice(2))]) { tab = "dex"; showDetail(canon(hash.slice(2))); }
   if (hash.startsWith("m=") && MO[hash.slice(2)]) { tab = "mon"; showMon(Number(hash.slice(2))); }
   if (hash.startsWith("e=") && EV[hash.slice(2)]) { tab = "ev"; showEvent(hash.slice(2)); }

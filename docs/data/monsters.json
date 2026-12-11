@@ -34,6 +34,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_001.png"
   },
@@ -71,6 +72,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_002.png"
   },
@@ -104,6 +106,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_003.png"
   },
@@ -141,6 +144,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_004.png"
   },
@@ -178,6 +182,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_005.png"
   },
@@ -211,6 +216,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_006.png"
   },
@@ -248,6 +254,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_007.png"
   },
@@ -285,6 +292,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_008.png"
   },
@@ -322,6 +330,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_009.png"
   },
@@ -355,6 +364,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_010.png"
   },
@@ -388,6 +398,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_011.png"
   },
@@ -425,6 +436,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_012.png"
   },
@@ -458,6 +470,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_013.png",
    "get": [
@@ -513,6 +526,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_014.png"
   },
@@ -546,6 +560,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_015.png"
   },
@@ -583,6 +598,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_016.png"
   },
@@ -620,6 +636,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_017.png"
   },
@@ -653,6 +670,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_018.png"
   },
@@ -686,6 +704,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_019.png"
   },
@@ -719,6 +738,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_020.png"
   },
@@ -752,6 +772,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": false,
    "icon": "img/monsters/Mon_021.png"
   },
@@ -789,6 +810,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_022.png"
   },
@@ -822,6 +844,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_023.png"
   },
@@ -858,6 +881,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_024.png"
   },
@@ -894,6 +918,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_025.png"
   },
@@ -931,6 +956,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_026.png"
   },
@@ -971,6 +997,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_027.png"
   },
@@ -1007,6 +1034,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_028.png"
   },
@@ -1048,6 +1076,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_029.png"
   },
@@ -1084,6 +1113,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_030.png"
   },
@@ -1124,6 +1154,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_031.png"
   },
@@ -1161,6 +1192,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_032.png"
   },
@@ -1201,6 +1233,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_033.png"
   },
@@ -1237,6 +1270,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_034.png"
   },
@@ -1273,6 +1307,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_035.png"
   },
@@ -1313,6 +1348,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_036.png"
   },
@@ -1346,6 +1382,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_037.png",
    "get": [
@@ -1395,6 +1432,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_038.png",
    "get": [
@@ -1463,6 +1501,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_039.png",
    "get": [
@@ -1518,6 +1557,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_040.png",
    "get": [
@@ -1567,6 +1607,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_041.png",
    "get": [
@@ -1618,6 +1659,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_042.png",
    "get": [
@@ -1667,6 +1709,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_043.png",
    "get": [
@@ -1723,6 +1766,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_044.png"
   },
@@ -1764,6 +1808,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_045.png"
   },
@@ -1805,6 +1850,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_046.png"
   },
@@ -1850,6 +1896,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_047.png"
   },
@@ -1891,6 +1938,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_048.png"
   },
@@ -1936,6 +1984,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_049.png"
   },
@@ -1977,6 +2026,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_050.png"
   },
@@ -2022,6 +2072,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_051.png"
   },
@@ -2063,6 +2114,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_052.png"
   },
@@ -2112,6 +2164,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_053.png"
   },
@@ -2153,6 +2206,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_054.png"
   },
@@ -2194,6 +2248,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_055.png"
   },
@@ -2239,6 +2294,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_056.png"
   },
@@ -2280,6 +2336,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_057.png"
   },
@@ -2321,6 +2378,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_058.png"
   },
@@ -2366,6 +2424,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_059.png"
   },
@@ -2407,6 +2466,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_060.png"
   },
@@ -2448,6 +2508,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_061.png"
   },
@@ -2489,6 +2550,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_062.png"
   },
@@ -2530,6 +2592,7 @@
    ],
    "event": false,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_063.png"
   },
@@ -2563,6 +2626,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_064.png"
   },
@@ -2600,6 +2664,7 @@
    ],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_065.png"
   },
@@ -2633,6 +2698,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_101.png"
   },
@@ -2666,6 +2732,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_102.png"
   },
@@ -2699,6 +2766,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_103.png"
   },
@@ -2732,6 +2800,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_104.png"
   },
@@ -2765,6 +2834,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_105.png"
   },
@@ -2798,6 +2868,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_106.png"
   },
@@ -2831,6 +2902,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_107.png"
   },
@@ -2864,6 +2936,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_108.png"
   },
@@ -2897,6 +2970,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_109.png"
   },
@@ -2930,6 +3004,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_110.png"
   },
@@ -2963,6 +3038,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_111.png"
   },
@@ -2996,6 +3072,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_112.png"
   },
@@ -3029,6 +3106,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_113.png"
   },
@@ -3062,6 +3140,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_114.png"
   },
@@ -3095,6 +3174,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_115.png"
   },
@@ -3128,6 +3208,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_116.png"
   },
@@ -3161,6 +3242,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_117.png"
   },
@@ -3198,6 +3280,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_118.png"
   },
@@ -3231,6 +3314,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_119.png"
   },
@@ -3264,6 +3348,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_120.png"
   },
@@ -3297,6 +3382,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_121.png"
   },
@@ -3334,6 +3420,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_122.png"
   },
@@ -3371,6 +3458,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_123.png"
   },
@@ -3404,6 +3492,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_124.png"
   },
@@ -3437,6 +3526,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_125.png"
   },
@@ -3470,6 +3560,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_126.png"
   },
@@ -3507,6 +3598,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_127.png"
   },
@@ -3544,6 +3636,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_128.png"
   },
@@ -3577,6 +3670,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_129.png"
   },
@@ -3614,6 +3708,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_130.png"
   },
@@ -3651,6 +3746,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_131.png"
   },
@@ -3688,6 +3784,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_132.png"
   },
@@ -3725,6 +3822,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_134.png"
   },
@@ -3762,6 +3860,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_135.png"
   },
@@ -3799,6 +3898,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_136.png"
   },
@@ -3836,6 +3936,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_137.png"
   },
@@ -3869,6 +3970,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_138.png"
   },
@@ -3906,6 +4008,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_139.png"
   },
@@ -3939,6 +4042,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_140.png"
   },
@@ -3972,6 +4076,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_141.png"
   },
@@ -4005,6 +4110,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_142.png"
   },
@@ -4038,6 +4144,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_143.png"
   },
@@ -4071,6 +4178,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_144.png"
   },
@@ -4104,6 +4212,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_145.png"
   },
@@ -4137,6 +4246,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_146.png"
   },
@@ -4174,6 +4284,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_147.png"
   },
@@ -4207,6 +4318,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_148.png",
    "get": [
@@ -4256,6 +4368,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_149.png",
    "get": [
@@ -4305,6 +4418,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_150.png",
    "get": [
@@ -4354,6 +4468,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_151.png",
    "get": [
@@ -4403,6 +4518,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_152.png",
    "get": [
@@ -4460,6 +4576,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_153.png",
    "get": [
@@ -4517,6 +4634,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_154.png",
    "get": [
@@ -4578,6 +4696,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_155.png",
    "get": [
@@ -4639,6 +4758,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_156.png",
    "get": [
@@ -4700,6 +4820,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_157.png",
    "get": [
@@ -4761,6 +4882,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_158.png",
    "get": [
@@ -4822,6 +4944,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_159.png",
    "get": [
@@ -4887,6 +5010,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_160.png",
    "get": [
@@ -4952,6 +5076,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_161.png",
    "get": [
@@ -5017,6 +5142,7 @@
    ],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_162.png",
    "get": [
@@ -5082,6 +5208,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_163.png",
    "get": [
@@ -5151,6 +5278,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_164.png",
    "get": [
@@ -5224,6 +5352,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_165.png",
    "get": [
@@ -5297,6 +5426,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_166.png",
    "get": [
@@ -5370,6 +5500,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/Mon_167.png",
    "get": [
@@ -5423,6 +5554,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_168.png"
   },
@@ -5456,6 +5588,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": false,
    "showDic": true,
    "icon": "img/monsters/Mon_169.png"
   },
@@ -5493,6 +5626,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_001.png"
   },
@@ -5526,6 +5660,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_002.png"
   },
@@ -5563,6 +5698,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_003.png"
   },
@@ -5596,6 +5732,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_004.png"
   },
@@ -5629,6 +5766,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_005.png"
   },
@@ -5662,6 +5800,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_006.png"
   },
@@ -5695,6 +5834,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_007.png"
   },
@@ -5728,6 +5868,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_008.png"
   },
@@ -5761,6 +5902,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_009.png"
   },
@@ -5794,6 +5936,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_010.png"
   },
@@ -5827,6 +5970,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_011.png"
   },
@@ -5860,6 +6004,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_012.png"
   },
@@ -5893,6 +6038,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_013.png"
   },
@@ -5926,6 +6072,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_014.png"
   },
@@ -5959,6 +6106,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_015.png"
   },
@@ -5992,6 +6140,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_016.png"
   },
@@ -6029,6 +6178,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_017.png"
   },
@@ -6062,6 +6212,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_018.png"
   },
@@ -6095,6 +6246,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_019.png"
   },
@@ -6128,6 +6280,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_020.png"
   },
@@ -6161,6 +6314,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_021.png"
   },
@@ -6194,6 +6348,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_022.png"
   },
@@ -6231,6 +6386,7 @@
    "recipe": [],
    "event": true,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_023.png"
   },
@@ -6264,6 +6420,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_024.png"
   },
@@ -6297,6 +6454,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_025.png"
   },
@@ -6330,6 +6488,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_026.png"
   },
@@ -6363,6 +6522,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_027.png"
   },
@@ -6396,6 +6556,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_028.png"
   },
@@ -6429,6 +6590,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_029.png"
   },
@@ -6462,6 +6624,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_030.png"
   },
@@ -6495,6 +6658,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_031.png"
   },
@@ -6528,6 +6692,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_032.png"
   },
@@ -6561,6 +6726,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_033.png"
   },
@@ -6598,6 +6764,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_034.png"
   },
@@ -6631,6 +6798,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_035.png"
   },
@@ -6664,6 +6832,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_036.png"
   },
@@ -6701,6 +6870,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_101.png"
   },
@@ -6734,6 +6904,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_102.png"
   },
@@ -6771,6 +6942,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_103.png"
   },
@@ -6804,6 +6976,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_104.png"
   },
@@ -6837,6 +7010,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_105.png"
   },
@@ -6870,6 +7044,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_106.png"
   },
@@ -6903,6 +7078,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_107.png"
   },
@@ -6936,6 +7112,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_108.png"
   },
@@ -6969,6 +7146,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_109.png"
   },
@@ -7002,6 +7180,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_110.png"
   },
@@ -7035,6 +7214,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_111.png"
   },
@@ -7068,6 +7248,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_112.png"
   },
@@ -7101,6 +7282,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_113.png"
   },
@@ -7134,6 +7316,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_114.png"
   },
@@ -7167,6 +7350,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_115.png"
   },
@@ -7200,6 +7384,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_116.png"
   },
@@ -7233,6 +7418,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_117.png"
   },
@@ -7266,6 +7452,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_118.png"
   },
@@ -7299,6 +7486,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_119.png"
   },
@@ -7332,6 +7520,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_120.png"
   },
@@ -7365,6 +7554,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_121.png"
   },
@@ -7398,6 +7588,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_122.png"
   },
@@ -7435,6 +7626,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_123.png"
   },
@@ -7468,6 +7660,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_124.png"
   },
@@ -7501,6 +7694,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_125.png"
   },
@@ -7534,6 +7728,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_201.png"
   },
@@ -7567,6 +7762,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_202.png"
   },
@@ -7600,6 +7796,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_203.png"
   },
@@ -7633,6 +7830,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_204.png"
   },
@@ -7666,6 +7864,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_205.png"
   },
@@ -7699,6 +7898,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_206.png"
   },
@@ -7732,6 +7932,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_207.png"
   },
@@ -7765,6 +7966,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_208.png"
   },
@@ -7798,6 +8000,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_209.png"
   },
@@ -7831,6 +8034,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_210.png"
   },
@@ -7868,6 +8072,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_211.png"
   },
@@ -7901,6 +8106,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_212.png"
   },
@@ -7934,6 +8140,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_213.png"
   },
@@ -7967,6 +8174,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_214.png"
   },
@@ -8000,6 +8208,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_216.png"
   },
@@ -8033,6 +8242,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_217.png"
   },
@@ -8066,6 +8276,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_218.png"
   },
@@ -8099,6 +8310,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_219.png"
   },
@@ -8132,6 +8344,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_220.png"
   },
@@ -8165,6 +8378,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_221.png"
   },
@@ -8198,6 +8412,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_222.png"
   },
@@ -8231,6 +8446,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_223.png"
   },
@@ -8264,6 +8480,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_224.png"
   },
@@ -8301,6 +8518,7 @@
    "recipe": [],
    "event": false,
    "equip": true,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_225.png"
   },
@@ -8350,6 +8568,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_301.png"
   },
@@ -8399,6 +8618,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_302.png"
   },
@@ -8448,6 +8668,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_303.png"
   },
@@ -8497,6 +8718,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_304.png"
   },
@@ -8546,6 +8768,7 @@
    "recipe": [],
    "event": true,
    "equip": false,
+   "lock": true,
    "showDic": true,
    "icon": "img/monsters/FH_305.png"
   }

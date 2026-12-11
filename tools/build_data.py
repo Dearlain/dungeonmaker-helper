@@ -66,6 +66,7 @@ for r in rooms:
         "event": r["Event"],
         "story": r["Story"],
         "showDic": r["ShowDic"],
+        "lock": r["Lock"],  # 처음에는 잠겨 있음 (마계 상점·이벤트로 해금)
         "icon": icon,
     })
 

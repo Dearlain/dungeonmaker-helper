@@ -151,6 +151,7 @@ def build(WORK, SITE, facility_keys):
             "recipe": [] if u["Recipe"] in ("-", "", "0") else [int(x) for x in u["Recipe"].split(",")],
             "event": u["Event"],
             "equip": u["BeEquip"],  # 장비를 낄 수 있는지
+            "lock": u["Lock"],  # 처음에는 잠겨 있음
             "showDic": u["ShowDic"],
             "icon": icon,
         })
@@ -947,6 +948,17 @@ def build(WORK, SITE, facility_keys):
     for it in shop_items.values():  # 앞 단계가 다른 팩에만 있으면 버린다
         if it.get("pre") and it["pre"] not in shop_items:
             del it["pre"]
+    # 도전모드 보상: 장비(eEquipment,id)와 마계 상점 항목(eRebirthStoreItem,key ×Cnt)
+    DIFF_COL = (("RewardEasy", "쉬움"), ("RewardNormal", "보통"), ("RewardHard", "어려움"), ("RewardLegend", "전설"))
+    eq_by_id = {e["id"]: e for e in equips}
+    for c in T("ChallengeBattle")["Sheet1"]:
+        for col, diff in DIFF_COL:
+            kind, _, v = c[col].partition(",")
+            where = {"name": chal_ko.get(c["Key"], c["Key"]), "diff": diff}
+            if kind == "eEquipment" and v.isdigit() and int(v) in eq_by_id:
+                eq_by_id[int(v)].setdefault("chal", []).append(where)
+            elif kind == "eRebirthStoreItem" and v in shop_items:
+                shop_items[v].setdefault("chal", []).append(dict(where, n=c[col + "Cnt"]))
     shop = {"packs": shop_packs, "items": shop_items}
 
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
