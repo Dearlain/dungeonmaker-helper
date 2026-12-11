@@ -1,0 +1,5189 @@
+[
+ {
+  "id": 1,
+  "name": "粗末な短剣",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_04.png"
+ },
+ {
+  "id": 2,
+  "name": "丈夫な短剣",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_02.png"
+ },
+ {
+  "id": 3,
+  "name": "強力な短剣",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_03.png"
+ },
+ {
+  "id": 4,
+  "name": "粗末な長剣",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_08.png"
+ },
+ {
+  "id": 5,
+  "name": "丈夫な長剣",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_01.png"
+ },
+ {
+  "id": 6,
+  "name": "強力な長剣",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/sharp_blade_t.png"
+ },
+ {
+  "id": 7,
+  "name": "軽い長剣",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 48.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_02.png"
+ },
+ {
+  "id": 8,
+  "name": "活力の剣",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 10.0,
+  "atk": 40.0,
+  "def": 4.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_06.png"
+ },
+ {
+  "id": 9,
+  "name": "魔法の剣",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 50.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_03.png"
+ },
+ {
+  "id": 10,
+  "name": "司令官の剣",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 42.0,
+  "def": 8.0,
+  "skill": {
+   "name": "士気の雄叫び",
+   "desc": "部屋内の敵全員に〔衰弱〕を3与えます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_07.png"
+ },
+ {
+  "id": 11,
+  "name": "粗末な革鎧",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 60.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_12.png"
+ },
+ {
+  "id": 12,
+  "name": "丈夫な革鎧",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_14.png"
+ },
+ {
+  "id": 13,
+  "name": "強力な革鎧",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 160.0,
+  "atk": 0.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_10.png"
+ },
+ {
+  "id": 14,
+  "name": "粗末な金属鎧",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_5.png"
+ },
+ {
+  "id": 15,
+  "name": "丈夫な金属鎧",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_20.png"
+ },
+ {
+  "id": 16,
+  "name": "強力な金属鎧",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 180.0,
+  "atk": 0.0,
+  "def": 12.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_4.png"
+ },
+ {
+  "id": 17,
+  "name": "軽い革鎧",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 240.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_13.png"
+ },
+ {
+  "id": 18,
+  "name": "吸血の鎧",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 280.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": {
+   "name": "吸血",
+   "desc": "〔吸血〕を9（レベルごとに+1）獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_8.png"
+ },
+ {
+  "id": 19,
+  "name": "魔法の鎧",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 360.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_9.png"
+ },
+ {
+  "id": 20,
+  "name": "粗末な円盾",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_01.png"
+ },
+ {
+  "id": 21,
+  "name": "丈夫な円盾",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 18.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_03.png"
+ },
+ {
+  "id": 22,
+  "name": "強力な円盾",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 27.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_04.png"
+ },
+ {
+  "id": 23,
+  "name": "粗末な長盾",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 4.0,
+  "def": 15.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_02.png"
+ },
+ {
+  "id": 24,
+  "name": "丈夫な長盾",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 21.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_06.png"
+ },
+ {
+  "id": 25,
+  "name": "強力な長盾",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 30.0,
+  "atk": 0.0,
+  "def": 30.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_08.png"
+ },
+ {
+  "id": 26,
+  "name": "不死鳥の盾",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 40.0,
+  "skill": {
+   "name": "火の吐息",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+1.5）与えます。",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_07.png"
+ },
+ {
+  "id": 27,
+  "name": "スパイクシールド",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_03.png"
+ },
+ {
+  "id": 28,
+  "name": "挑発の盾",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 45.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": {
+   "name": "挑発",
+   "desc": "〔挑発〕を10獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_05.png"
+ },
+ {
+  "id": 29,
+  "name": "魔法の盾",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 40.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_01.png"
+ },
+ {
+  "id": 30,
+  "name": "混乱の杖",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 100.0,
+  "atk": 36.0,
+  "def": 5.0,
+  "skill": {
+   "name": "混乱の杖",
+   "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔混乱〕を3付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqConfuseStaff.png"
+ },
+ {
+  "id": 31,
+  "name": "呪われた杖",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 180.0,
+  "atk": 28.0,
+  "def": 4.0,
+  "skill": {
+   "name": "呪われた杖",
+   "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を3付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCurseStaff.png"
+ },
+ {
+  "id": 32,
+  "name": "支配者の杖",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 260.0,
+  "atk": 20.0,
+  "def": 4.0,
+  "skill": {
+   "name": "支配者の杖",
+   "desc": "敵にダメージを与えるか敵にダメージを受けるたびに〔服従〕を 10 獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerStaff.png"
+ },
+ {
+  "id": 33,
+  "name": "トゲトゲ手袋",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 26.0,
+  "def": 36.0,
+  "skill": {
+   "name": "トゲトゲ手袋",
+   "desc": "ダメージを受けるたび、〔トゲ〕を10（レベルごとに+0.2）獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSpikeGlove.png"
+ },
+ {
+  "id": 34,
+  "name": "闇の手袋",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 22.0,
+  "def": 42.0,
+  "skill": {
+   "name": "闇の手袋",
+   "desc": "ダメージを与えると、対象に〔死体爆発〕を18（レベルごとに+1）付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkGlove.png"
+ },
+ {
+  "id": 35,
+  "name": "支配者の手袋",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 18.0,
+  "def": 48.0,
+  "skill": {
+   "name": "支配者の手袋",
+   "desc": "敵からダメージを受けた時またはダメージを与えるたびに〔快楽〕を20（レベルごとに+2）獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerGlove.png"
+ },
+ {
+  "id": 36,
+  "name": "太陽追跡者",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 6.0,
+  "skill": {
+   "name": "太陽追跡者",
+   "desc": "敵退治時、ダンジョン内の味方全員に 〔集中〕を10付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunSeeker.png"
+ },
+ {
+  "id": 37,
+  "name": "闇の追跡者",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 80.0,
+  "def": 2.0,
+  "skill": {
+   "name": "闇の追跡者",
+   "desc": "〔恐怖〕状態の敵を攻撃すると〔集中〕を10獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkSeeker.png"
+ },
+ {
+  "id": 38,
+  "name": "大地の守護者",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 60.0,
+  "def": 12.0,
+  "skill": {
+   "name": "大地の守護者",
+   "desc": "敵を攻撃するたび、〔吸収〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqEarthGuardian.png"
+ },
+ {
+  "id": 39,
+  "name": "暗闇の斧",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 52.0,
+  "def": 24.0,
+  "skill": {
+   "name": "暗闇の斧",
+   "desc": "ダメージを与えると、対象に〔火傷〕を22（レベルごとに+1）付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBlackAxe.png"
+ },
+ {
+  "id": 40,
+  "name": "極寒の斧",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 44.0,
+  "def": 28.0,
+  "skill": {
+   "name": "極寒の斧",
+   "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔鈍化〕を5付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFrostAxe.png"
+ },
+ {
+  "id": 41,
+  "name": "堕落の斧",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 32.0,
+  "skill": {
+   "name": "堕落の斧",
+   "desc": "戦闘開始時、〔不死〕を100獲得します。2回攻撃するたび、〔不死〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFallenAxe.png"
+ },
+ {
+  "id": 42,
+  "name": "深淵の槌",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 220.0,
+  "atk": 39.0,
+  "def": 0.0,
+  "skill": {
+   "name": "深淵の槌",
+   "desc": "部屋に入場した敵に〔暗闇〕を5付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAbyssHammer.png"
+ },
+ {
+  "id": 43,
+  "name": "魅惑の槌",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 31.0,
+  "def": 0.0,
+  "skill": {
+   "name": "魅惑の槌",
+   "desc": "ダメージを与えると、対象に50%の確率で〔魅了〕を1付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCharmHammer.png"
+ },
+ {
+  "id": 44,
+  "name": "骨の槌",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 20.0,
+  "def": 0.0,
+  "skill": {
+   "name": "骨の槌",
+   "desc": "敵退治時、ダンジョン内の味方全員に〔シールド〕を3付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBoneHammer.png"
+ },
+ {
+  "id": 45,
+  "name": "結晶の槌",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 35.0,
+  "def": 0.0,
+  "skill": {
+   "name": "結晶の槌",
+   "desc": "戦闘開始時に〔吸収〕を100獲得します。3回攻撃するたび、隣接した部屋内の味方全員に〔吸収〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCrystalHammer.png"
+ },
+ {
+  "id": 46,
+  "name": "火山破壊者",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 88.0,
+  "def": 0.0,
+  "skill": {
+   "name": "火山破壊者",
+   "desc": "〔火傷〕状態の敵を攻撃すると、対象に付与された〔火傷〕数値の50%分周りにダメージを与えます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVolcano.png",
+  "chal": [
+   {
+    "name": "メトロノーム",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "name": "猛毒胞子",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 120.0,
+  "atk": 47.0,
+  "def": 12.0,
+  "skill": {
+   "name": "猛毒胞子",
+   "desc": "〔中毒〕状態の敵を攻撃すると、対象に付与された〔中毒〕数値の50%分周りにダメージを与えます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVenom.png",
+  "chal": [
+   {
+    "name": "貧困な間借人",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "name": "死の掌中",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 54.0,
+  "def": 18.0,
+  "skill": {
+   "name": "死の掌中",
+   "desc": "敵を攻撃する時、対象に付与された〔死体爆発〕と〔中毒〕を発動させます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDeathGrip.png",
+  "chal": [
+   {
+    "name": "壊れた幻想",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "name": "雪崩れ",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 110.0,
+  "atk": 66.0,
+  "def": 0.0,
+  "skill": {
+   "name": "雪崩れ",
+   "desc": "ダメージを与えると、対象に〔鈍化〕と〔凍傷〕を3付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAvalanche.png",
+  "chal": [
+   {
+    "name": "見えない運命",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "name": "ルーン斧",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 8.0,
+  "skill": {
+   "name": "ルーン斧",
+   "desc": "〔無効〕状態の敵に〔無効〕数値1に当たり20%の追加ダメージを与え、また〔無効〕数値を8減少させます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRuneAxe.png",
+  "chal": [
+   {
+    "name": "大地震",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "name": "光の矢",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "光の矢",
+   "desc": "〔暗闇〕状態の敵に500%のダメージを与え、〔暗闇〕数値を1減少させます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBowofLight.png",
+  "chal": [
+   {
+    "name": "メトロノーム",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "name": "懲罰の掌中",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "懲罰の掌中",
+   "desc": "敵攻撃時、自分の現在HPの24%分追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqLightGrip.png",
+  "chal": [
+   {
+    "name": "貧困な間借人",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "name": "太陽のオーブ",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 280.0,
+  "atk": 46.0,
+  "def": 0.0,
+  "skill": {
+   "name": "太陽のオーブ",
+   "desc": "ダメージを与えると、対象に〔火傷〕と〔感電〕を60（レベルごとに+0.5）付与します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunScepter.png",
+  "chal": [
+   {
+    "name": "見えない運命",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "name": "死者の剣",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 100.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": {
+   "name": "死者の剣",
+   "desc": "〔不死〕状態の敵に100%の追加ダメージを与え、対象の〔不死〕を1減少させます。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqUndeadSword.png"
+ },
+ {
+  "id": 56,
+  "name": "遺伝子分析機器",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqGeneAnalyzer.png"
+ },
+ {
+  "id": 57,
+  "name": "没落した魔界の剣",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "没落した魔界の剣",
+   "desc": "戦闘能力が100%増加し、女神に与えるダメージが1000%増加します。"
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": false,
+  "icon": "img/equips/eEq_57.png"
+ },
+ {
+  "id": 100,
+  "name": "堕落",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "堕落",
+   "desc": "装着した味方にキーワードを付与します。(堕落)"
+  },
+  "kw": "eFallen",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 101,
+  "name": "憤怒",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "憤怒",
+   "desc": "装着した味方にキーワードを付与します。(憤怒)"
+  },
+  "kw": "eRage",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 102,
+  "name": "不死",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "不死",
+   "desc": "装着した味方にキーワードを付与します。(不死)"
+  },
+  "kw": "eUndead",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 103,
+  "name": "火炎",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "火炎",
+   "desc": "装着した味方にキーワードを付与します。(火炎)"
+  },
+  "kw": "eFlame",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 104,
+  "name": "猛毒",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "猛毒",
+   "desc": "装着した味方にキーワードを付与します。(猛毒)"
+  },
+  "kw": "eVenom",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 105,
+  "name": "野獣",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "野獣",
+   "desc": "装着した味方にキーワードを付与します。(野獣)"
+  },
+  "kw": "eBeast",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 106,
+  "name": "剣使い",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "剣使い",
+   "desc": "装着した味方にキーワードを付与します。(剣使い)"
+  },
+  "kw": "eSwordman",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 107,
+  "name": "飽食者",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "飽食者",
+   "desc": "装着した味方にキーワードを付与します。(飽食者)"
+  },
+  "kw": "ePredator",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 108,
+  "name": "先鋒隊",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "先鋒隊",
+   "desc": "装着した味方にキーワードを付与します。(先鋒隊)"
+  },
+  "kw": "eVanguard",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 109,
+  "name": "暗殺者",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "暗殺者",
+   "desc": "装着した味方にキーワードを付与します。(暗殺者)"
+  },
+  "kw": "eAssasin",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 110,
+  "name": "魔導士",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "魔導士",
+   "desc": "装着した味方にキーワードを付与します。(魔導士)"
+  },
+  "kw": "eMagician",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 111,
+  "name": "精霊",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "精霊",
+   "desc": "装着した味方にキーワードを付与します。(精霊)"
+  },
+  "kw": "eElemental",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 112,
+  "name": "妖術師",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "妖術師",
+   "desc": "装着した味方にキーワードを付与します。(妖術師)"
+  },
+  "kw": "eSocerer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 113,
+  "name": "ファイター",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "ファイター",
+   "desc": "装着した味方にキーワードを付与します。(ファイター)"
+  },
+  "kw": "eBrawler",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 114,
+  "name": "治癒師",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "治癒師",
+   "desc": "装着した味方にキーワードを付与します。(治癒師)"
+  },
+  "kw": "eHealer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 115,
+  "name": "バーサーカー",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "バーサーカー",
+   "desc": "装着した味方にキーワードを付与します。(バーサーカー)"
+  },
+  "kw": "eBerserker",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 116,
+  "name": "ハンター",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "ハンター",
+   "desc": "装着した味方にキーワードを付与します。(ハンター)"
+  },
+  "kw": "eHunter",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 117,
+  "name": "樹液",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "樹液",
+   "desc": "装着した味方にキーワードを付与します。(樹液)"
+  },
+  "kw": "eSlime",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 118,
+  "name": "悪魔",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "悪魔",
+   "desc": "装着した味方にキーワードを付与します。(悪魔)"
+  },
+  "kw": "eDemon",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 1001,
+  "name": "ミノタウルス少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "圧倒",
+   "desc": "敵に{DMG}のダメージを与え、〔衰弱〕を3与えます。",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 1,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov001.png"
+ },
+ {
+  "id": 1002,
+  "name": "オーク少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "粉砕",
+   "desc": "敵に{DMG}のダメージを与えます。〔鎧〕に400%のダメージを与えます。",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 2,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov002.png"
+ },
+ {
+  "id": 1003,
+  "name": "ゴブリン少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 80.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "トリック",
+   "desc": "〔混乱〕または〔気絶〕状態の敵に2倍のダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 3,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov003.png"
+ },
+ {
+  "id": 1004,
+  "name": "エント少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 8.0,
+  "skill": {
+   "name": "蔓の罠",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔束縛〕を1与えます。",
+   "dmg": [
+    18.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 4,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov004.png"
+ },
+ {
+  "id": 1005,
+  "name": "ニンフ少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "甦る命",
+   "desc": "味方に{HEAL}のHPを回復させ、〔甦り〕を12（レベルごとに+2）与えます。",
+   "dmg": [
+    0.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 5,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov005.png"
+ },
+ {
+  "id": 1006,
+  "name": "インプ少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 75.0,
+  "atk": 17.0,
+  "def": 8.75,
+  "skill": {
+   "name": "大混乱",
+   "desc": "部屋内の敵全員に〔混乱〕を3与えます。"
+  },
+  "kw": null,
+  "mon": 6,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov006.png"
+ },
+ {
+  "id": 1007,
+  "name": "ヘルハウンド少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 85.0,
+  "atk": 16.0,
+  "def": 6.5,
+  "skill": {
+   "name": "地獄の火爪",
+   "desc": "敵に{DMG}のダメージを与えます。対象が〔火傷〕状態の場合、4回繰り返します。",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 7,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov007.png"
+ },
+ {
+  "id": 1008,
+  "name": "サラマンダー少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 95.0,
+  "atk": 16.0,
+  "def": 6.75,
+  "skill": {
+   "name": "燃える剣",
+   "desc": "敵に{DMG}のダメージを与え、対象の〔火傷〕数値分の追加ダメージを与えます。",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 8,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov008.png"
+ },
+ {
+  "id": 1009,
+  "name": "ナイトメア少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 8.5,
+  "skill": {
+   "name": "悪夢の槍",
+   "desc": "敵に{DMG}のダメージを与え、対象が〔恐怖〕状態の時は〔気絶〕を1与えます。",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 9,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov009.png"
+ },
+ {
+  "id": 1010,
+  "name": "スライム少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 6.5,
+  "skill": {
+   "name": "治癒の波動",
+   "desc": "攻撃された時、部屋内の味方全員に〔甦り〕を2（レベルごとに+0.25）与えます。"
+  },
+  "kw": null,
+  "mon": 10,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov010.png"
+ },
+ {
+  "id": 1011,
+  "name": "リザードマン少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 6.5,
+  "skill": {
+   "name": "浄化の波",
+   "desc": "味方のデバフをすべて取り除きます。"
+  },
+  "kw": null,
+  "mon": 11,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov011.png"
+ },
+ {
+  "id": 1012,
+  "name": "サキュバス少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 120.0,
+  "atk": 23.0,
+  "def": 9.0,
+  "skill": {
+   "name": "愛の鞭",
+   "desc": "敵に{DMG}のダメージを与え、〔魅了〕を1与えます。",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 12,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov012.png"
+ },
+ {
+  "id": 1013,
+  "name": "ダークナイト少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 9.0,
+  "skill": {
+   "name": "呪われた剣",
+   "desc": "攻撃するたび、対象のデバフ1つにつき、15%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 13,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov013.png"
+ },
+ {
+  "id": 1014,
+  "name": "不死鳥少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 190.0,
+  "atk": 28.0,
+  "def": 12.0,
+  "skill": {
+   "name": "消えない火",
+   "desc": "死亡時、部屋内の敵全員に{DMG}のダメージを与え、HPが満タンになった状態で復活します。この効果は、各戦闘で1回のみ発動されます。",
+   "dmg": [
+    999.0,
+    99.0
+   ]
+  },
+  "kw": null,
+  "mon": 14,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov014.png"
+ },
+ {
+  "id": 1015,
+  "name": "メドゥーサ少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 170.0,
+  "atk": 29.0,
+  "def": 14.0,
+  "skill": {
+   "name": "石化の呪い",
+   "desc": "部屋内の敵全員に〔気絶〕 1、〔脆弱〕 3を与えます。"
+  },
+  "kw": null,
+  "mon": 15,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov015.png"
+ },
+ {
+  "id": 1016,
+  "name": "イフリート少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 140.0,
+  "atk": 31.0,
+  "def": 11.5,
+  "skill": {
+   "name": "火の化身",
+   "desc": "攻撃者に{DMG}のダメージを与え、〔火傷〕を6（レベルごとに+0.35）与えます。",
+   "dmg": [
+    7.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 16,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov016.png"
+ },
+ {
+  "id": 1017,
+  "name": "ナーガ少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 110.0,
+  "atk": 23.0,
+  "def": 11.0,
+  "skill": {
+   "name": "剣の舞",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与えます。4回繰り返します。",
+   "dmg": [
+    9.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 17,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov017.png"
+ },
+ {
+  "id": 1018,
+  "name": "リーパー少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 150.0,
+  "atk": 30.0,
+  "def": 14.0,
+  "skill": {
+   "name": "死霊の叫び",
+   "desc": "部屋内の敵全員に〔脆弱〕 3、〔衰弱〕 3、〔恐怖〕 3を与えます。"
+  },
+  "kw": null,
+  "mon": 18,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov018.png"
+ },
+ {
+  "id": 1019,
+  "name": "グール少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 11.5,
+  "skill": {
+   "name": "猛毒爪",
+   "desc": "対象にダメージを与えるたび、〔中毒〕 15（レベルごとに+0.75）を付与します。"
+  },
+  "kw": null,
+  "mon": 19,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov019.png"
+ },
+ {
+  "id": 1020,
+  "name": "ガーゴイル少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "大魔法地帯",
+   "desc": "部屋内の味方全員に〔シールド〕 2、〔無効〕 2を与えます。"
+  },
+  "kw": null,
+  "mon": 20,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov020.png"
+ },
+ {
+  "id": 1021,
+  "name": "ガーゴイル少女の宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "大魔法地帯",
+   "desc": "部屋内の味方全員に〔シールド〕 2、〔無効〕 2を与えます。"
+  },
+  "kw": null,
+  "mon": 21,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov021.png"
+ },
+ {
+  "id": 1022,
+  "name": "リッチ少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 130.0,
+  "atk": 30.0,
+  "def": 13.0,
+  "skill": {
+   "name": "死体爆発",
+   "desc": "敵に{DMG}のダメージを与え、〔死体爆発〕を10（レベルごとに+1）与えます。",
+   "dmg": [
+    20.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 22,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov022.png"
+ },
+ {
+  "id": 1023,
+  "name": "ヴァンパイア少女の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "吸血のオーラ",
+   "desc": "敵攻撃時、部屋内にいる味方全員に〔吸血〕を6（レベルごとに+0.3）与えます。"
+  },
+  "kw": null,
+  "mon": 23,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov023.png"
+ },
+ {
+  "id": 1024,
+  "name": "テティスの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 360.0,
+  "atk": 36.0,
+  "def": 28.0,
+  "skill": {
+   "name": "深海の呪い",
+   "desc": "ダンジョンに入場した勇士に〔放心〕を3付与します。また、〔鈍化〕または〔放心〕状態の敵から与えられるダメージが50%減少します。"
+  },
+  "kw": null,
+  "mon": 24,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov024.png"
+ },
+ {
+  "id": 1025,
+  "name": "アラクネの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 42.0,
+  "def": 26.0,
+  "skill": {
+   "name": "クモ糸",
+   "desc": "部屋に入場した勇士に〔脆弱〕と〔鈍化〕を15付与します。また、〔鈍化〕状態の敵に与えるダメージが100%増加します。"
+  },
+  "kw": null,
+  "mon": 25,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov025.png"
+ },
+ {
+  "id": 1026,
+  "name": "クレオパトラの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 340.0,
+  "atk": 32.0,
+  "def": 34.0,
+  "skill": {
+   "name": "致命的な魅力",
+   "desc": "ダンジョンに入場した勇士に〔魅了〕を2付与します。また、〔魅了〕状態の敵に与えるダメージが100%増加します。"
+  },
+  "kw": null,
+  "mon": 26,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov026.png"
+ },
+ {
+  "id": 1027,
+  "name": "スパルナの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 48.0,
+  "def": 22.0,
+  "skill": {
+   "name": "火炎の嵐",
+   "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+2）与えます。また、〔火傷〕状態の敵による被ダメージが30%減少します。",
+   "dmg": [
+    48.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 27,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov027.png"
+ },
+ {
+  "id": 1028,
+  "name": "フェアリーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 38.0,
+  "def": 30.0,
+  "skill": {
+   "name": "癒しの風",
+   "desc": "ダンジョン内の味方全員に12（レベルごとに+1）の〔甦り〕と2の〔シールド〕を付与します。"
+  },
+  "kw": null,
+  "mon": 28,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov028.png"
+ },
+ {
+  "id": 1029,
+  "name": "ホワイトファングの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 330.0,
+  "atk": 43.0,
+  "def": 24.0,
+  "skill": {
+   "name": "雪崩れ",
+   "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔鈍化〕を3与えます。〔鈍化〕状態の敵には、さらに〔気絶〕を1付与します。",
+   "dmg": [
+    54.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 29,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov029.png"
+ },
+ {
+  "id": 1030,
+  "name": "シヴァの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 350.0,
+  "atk": 36.0,
+  "def": 29.0,
+  "skill": {
+   "name": "凍てつく寒気",
+   "desc": "部屋に入場した勇士に〔気絶〕を2付与します。また、自分を攻撃した敵に〔気絶〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 30,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov030.png"
+ },
+ {
+  "id": 1031,
+  "name": "セフィロトの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 29.0,
+  "def": 31.0,
+  "skill": {
+   "name": "深き根元",
+   "desc": "戦闘中の敵全員に{DMG}のダメージを与え、〔束縛〕を1与えます。また、自分を攻撃した敵に〔束縛〕を1付与します。",
+   "dmg": [
+    22.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 31,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov031.png"
+ },
+ {
+  "id": 1032,
+  "name": "バフォメットの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 310.0,
+  "atk": 41.0,
+  "def": 28.0,
+  "skill": {
+   "name": "黒い帳",
+   "desc": "ダンジョンに入場した勇士に〔混乱〕を5付与します。また、〔混乱〕状態の敵に与えるダメージが100%増加します。"
+  },
+  "kw": null,
+  "mon": 32,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov032.png"
+ },
+ {
+  "id": 1033,
+  "name": "デスナイトの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 370.0,
+  "atk": 38.0,
+  "def": 25.0,
+  "skill": {
+   "name": "死の刃",
+   "desc": "対象に{DMG}のダメージを与えて自分に付与された〔不死〕1につき15%の追加ダメージを与えます。この攻撃で敵を倒すと、ダンジョン内の魔物全員に〔不死〕を3付与します。",
+   "dmg": [
+    60.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 33,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov033.png"
+ },
+ {
+  "id": 1034,
+  "name": "レッドワイバーンの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 290.0,
+  "atk": 48.0,
+  "def": 23.0,
+  "skill": {
+   "name": "炎の強襲",
+   "desc": "ダンジョンに入場した勇士に〔火傷〕を20（レベルごとに+1）付与します。また、〔火傷〕状態の敵を攻撃すると〔加速〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 34,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov034.png"
+ },
+ {
+  "id": 1035,
+  "name": "ドライニードの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 390.0,
+  "atk": 34.0,
+  "def": 27.0,
+  "skill": {
+   "name": "癒しの雨",
+   "desc": "部屋内の魔物全員のHPを最大値まで回復させ、〔吸収〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 35,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov035.png"
+ },
+ {
+  "id": 1036,
+  "name": "ボーンドラゴンの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 33.0,
+  "def": 29.0,
+  "skill": {
+   "name": "腐敗の吐息",
+   "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔衰弱〕と〔脆弱〕を5与えます。",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 36,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov036.png"
+ },
+ {
+  "id": 1037,
+  "name": "イグニスの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 171.0,
+  "def": 88.0,
+  "skill": {
+   "name": "火山の憤怒",
+   "desc": "ダンジョン内の味方全員に〔集中〕、〔加速〕、〔憎悪〕を2ずつ付与します。また攻撃者には〔気絶〕 2と〔火傷〕 {VATK}を付与します。"
+  },
+  "kw": null,
+  "mon": 37,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov037.png"
+ },
+ {
+  "id": 1038,
+  "name": "クロウの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 186.0,
+  "def": 76.0,
+  "skill": {
+   "name": "怒りの霊",
+   "desc": "祭壇の効果で霊を獲得するたびにダンジョン内の魔物全員に〔憎悪〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 38,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov038.png"
+ },
+ {
+  "id": 1039,
+  "name": "龍宮巫女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 192.0,
+  "def": 77.0,
+  "skill": {
+   "name": "深海の招待",
+   "desc": "ダンジョン内の敵全員に{DMG}のダメージを与えて〔鈍化〕 3、〔放心〕 2、〔過重〕 1を付与します。",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 39,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov039.png"
+ },
+ {
+  "id": 1040,
+  "name": "霊の収穫者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 860.0,
+  "atk": 161.0,
+  "def": 73.0,
+  "skill": {
+   "name": "霊付与",
+   "desc": "祭壇の効果で霊を獲得するたびにダンジョン内のすべての罠に〔憎悪〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 40,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov040.png"
+ },
+ {
+  "id": 1041,
+  "name": "蒼空の伝令の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 168.0,
+  "def": 82.0,
+  "skill": {
+   "name": "雷",
+   "desc": "ダンジョン内の敵全員に24（レベルごとに+2）の〔感電〕と2の〔充電〕を付与し、35%の確率で〔気絶〕を追加1付与します。"
+  },
+  "kw": null,
+  "mon": 41,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov041.png"
+ },
+ {
+  "id": 1042,
+  "name": "古代ドルイドの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 159.0,
+  "def": 81.0,
+  "skill": {
+   "name": "古代の妙薬",
+   "desc": "ダンジョン内の魔物全員に最大HPの12% + なくしたHPの100%分〔甦り〕、〔鎧〕、〔激怒〕を付与します。"
+  },
+  "kw": null,
+  "mon": 42,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov042.png"
+ },
+ {
+  "id": 1043,
+  "name": "次元少女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 167.0,
+  "def": 79.0,
+  "skill": {
+   "name": "超次元起動",
+   "desc": "行動するたびに〔回避〕を1獲得します。また、攻撃が外れたり吸収されなくなります。"
+  },
+  "kw": null,
+  "mon": 43,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov043.png"
+ },
+ {
+  "id": 1064,
+  "name": "ウィスプ少女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 200.0,
+  "atk": 40.0,
+  "def": 20.0,
+  "skill": {
+   "name": "超伝導の精霊",
+   "desc": "被ダメージを受けると、ダンジョン内の敵全員に6（レベルごとに+0.6）の〔感電〕と1の〔充電〕を付与します。被ダメージが60%減少します。"
+  },
+  "kw": null,
+  "mon": 64,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov064.png"
+ },
+ {
+  "id": 1065,
+  "name": "キリンの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 1000.0,
+  "atk": 200.0,
+  "def": 100.0,
+  "skill": {
+   "name": "雷の審判",
+   "desc": "ダンジョン内の敵全員に10の〔漏電〕を付与し、すぐに〔漏電〕を発動させます。"
+  },
+  "kw": null,
+  "mon": 65,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov065.png"
+ },
+ {
+  "id": 1101,
+  "name": "スライムの宝玉",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 5.0,
+  "def": 2.0,
+  "skill": {
+   "name": "甦り",
+   "desc": "被ダメージ時、自分に〔甦り〕を3（レベルごとに+0.5）与えます。"
+  },
+  "kw": null,
+  "mon": 101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov101.png"
+ },
+ {
+  "id": 1102,
+  "name": "ダークスライムの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 11.0,
+  "def": 4.0,
+  "skill": {
+   "name": "毒性粘液",
+   "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔中毒〕を4（レベルごとに+0.3）付与します。"
+  },
+  "kw": null,
+  "mon": 102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov102.png"
+ },
+ {
+  "id": 1103,
+  "name": "キングスライムの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "超自然的な甦り",
+   "desc": "被ダメージ時、自分に〔甦り〕を8（レベルごとに+0.8）与えます。"
+  },
+  "kw": null,
+  "mon": 103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov103.png"
+ },
+ {
+  "id": 1104,
+  "name": "インプの宝玉",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 1.5,
+  "skill": {
+   "name": "狡猾な囁き",
+   "desc": "敵に〔混乱〕を3与えます。"
+  },
+  "kw": null,
+  "mon": 104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov104.png"
+ },
+ {
+  "id": 1105,
+  "name": "ゴブリンの宝玉",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 4.0,
+  "def": 1.0,
+  "skill": {
+   "name": "戦利品収集",
+   "desc": "敵を倒すと50%の確率で1ゴールドを獲得します。"
+  },
+  "kw": null,
+  "mon": 105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov105.png"
+ },
+ {
+  "id": 1106,
+  "name": "スケルトンの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "スケルトン",
+   "desc": "〔中毒〕を無効化します。戦闘開始時、〔不死〕を3獲得します。"
+  },
+  "kw": null,
+  "mon": 106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov106.png"
+ },
+ {
+  "id": 1107,
+  "name": "スケルトンナイトの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "死亡兵法",
+   "desc": "3回攻撃するたび、〔不死〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov107.png"
+ },
+ {
+  "id": 1108,
+  "name": "ゾンビの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.0,
+  "skill": {
+   "name": "粘り強い生命力",
+   "desc": "被ダメージ時、〔鎧〕を3（レベルごとに+0.5）獲得します。"
+  },
+  "kw": null,
+  "mon": 108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov108.png"
+ },
+ {
+  "id": 1109,
+  "name": "マーミーの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 9.0,
+  "skill": {
+   "name": "ミイラの呪い",
+   "desc": "部屋内の敵全員に〔衰弱〕を5与えます。"
+  },
+  "kw": null,
+  "mon": 109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov109.png"
+ },
+ {
+  "id": 1110,
+  "name": "サラマンダーの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 3.5,
+  "skill": {
+   "name": "焼けた皮",
+   "desc": "自分に付与される〔火傷〕を〔激怒〕に変えます。また、〔火傷〕状態の敵による被ダメージが50%減少します。"
+  },
+  "kw": null,
+  "mon": 110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov110.png"
+ },
+ {
+  "id": 1111,
+  "name": "リザードマンの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 95.0,
+  "atk": 9.0,
+  "def": 3.75,
+  "skill": {
+   "name": "剣と盾",
+   "desc": "攻撃するたび、〔鎧〕を3（レベルごとに+0.75）獲得します。"
+  },
+  "kw": null,
+  "mon": 111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov111.png"
+ },
+ {
+  "id": 1112,
+  "name": "ハーピーの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.5,
+  "skill": {
+   "name": "飛行",
+   "desc": "〔回避〕を3獲得します。"
+  },
+  "kw": null,
+  "mon": 112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov112.png"
+ },
+ {
+  "id": 1113,
+  "name": "オークの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 85.0,
+  "atk": 10.0,
+  "def": 3.75,
+  "skill": {
+   "name": "凶暴化",
+   "desc": "戦闘開始時、〔狂奔〕を50獲得します。"
+  },
+  "kw": null,
+  "mon": 113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov113.png"
+ },
+ {
+  "id": 1114,
+  "name": "ハイオークの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 6.0,
+  "skill": {
+   "name": "戦闘の雄叫び",
+   "desc": "部屋内の味方全員に〔激怒〕を6（レベルごとに+1）与えます。"
+  },
+  "kw": null,
+  "mon": 114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov114.png"
+ },
+ {
+  "id": 1115,
+  "name": "ヘルハウンドの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "地獄の火",
+   "desc": "ダメージを与えると、対象に〔火傷〕を12（レベルごとに+1）与えます。"
+  },
+  "kw": null,
+  "mon": 115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov115.png"
+ },
+ {
+  "id": 1116,
+  "name": "ケルベロスの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 5.5,
+  "skill": {
+   "name": "三頭",
+   "desc": "すべての攻撃が追加で2体の敵を攻撃するようになります。攻撃力が33%減少します。"
+  },
+  "kw": null,
+  "mon": 116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov116.png"
+ },
+ {
+  "id": 1117,
+  "name": "ガーゴイルの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.5,
+  "skill": {
+   "name": "保護のルーン",
+   "desc": "自分に〔シールド〕 3、〔無効〕 3を付与します。"
+  },
+  "kw": null,
+  "mon": 117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov117.png"
+ },
+ {
+  "id": 1118,
+  "name": "ダイヤウルフの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 5.5,
+  "skill": {
+   "name": "飽食",
+   "desc": "敵に{DMG}のダメージを与え、〔脆弱〕を3与えます。",
+   "dmg": [
+    19.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov118.png"
+ },
+ {
+  "id": 1119,
+  "name": "ウェアウルフの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "血の狩り",
+   "desc": "隣接した部屋内の味方全員に〔加速〕 2、〔集中〕 2を与えます。"
+  },
+  "kw": null,
+  "mon": 119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov119.png"
+ },
+ {
+  "id": 1120,
+  "name": "ゴーレムの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "石の肌",
+   "desc": "〔防御力〕が5（レベルごとに+0.25）増加します。"
+  },
+  "kw": null,
+  "mon": 120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov120.png"
+ },
+ {
+  "id": 1121,
+  "name": "アイスゴーレムの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 12.5,
+  "skill": {
+   "name": "氷の鎧",
+   "desc": "〔防御力〕が5（レベルごとに+0.25）増加します。攻撃者に〔鈍化〕を1与えます。"
+  },
+  "kw": null,
+  "mon": 121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov121.png"
+ },
+ {
+  "id": 1122,
+  "name": "バットの宝玉",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 2.0,
+  "skill": {
+   "name": "超音波",
+   "desc": "敵に{DMG}のダメージを与え、〔硬直〕を1与えます。",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov122.png"
+ },
+ {
+  "id": 1123,
+  "name": "サハギンの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 60.0,
+  "atk": 11.0,
+  "def": 4.5,
+  "skill": {
+   "name": "深海の槍",
+   "desc": "敵に{DMG}のダメージを与えます。対象が〔衰弱〕状態の時は、2倍のダメージを与えます。",
+   "dmg": [
+    24.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov123.png"
+ },
+ {
+  "id": 1124,
+  "name": "ナイトメアの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "恐怖の存在",
+   "desc": "部屋に入場した敵に〔恐怖〕を3与えます。"
+  },
+  "kw": null,
+  "mon": 124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov124.png"
+ },
+ {
+  "id": 1125,
+  "name": "ミノタウルスの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 5.5,
+  "skill": {
+   "name": "強い力",
+   "desc": "〔激怒〕の効果が2倍適用されます。"
+  },
+  "kw": null,
+  "mon": 125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov125.png"
+ },
+ {
+  "id": 1126,
+  "name": "ミノタウルスキングの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 170.0,
+  "atk": 20.0,
+  "def": 7.5,
+  "skill": {
+   "name": "圧倒的な力",
+   "desc": "戦闘開始時、〔激怒〕を5（レベルごとに+0.5）獲得します。〔激怒〕の効果が2倍適用されます。"
+  },
+  "kw": null,
+  "mon": 126,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov126.png"
+ },
+ {
+  "id": 1127,
+  "name": "オーガの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 150.0,
+  "atk": 13.0,
+  "def": 5.0,
+  "skill": {
+   "name": "振り回し攻撃",
+   "desc": "敵に{DMG}のダメージを与えます。3回繰り返します。",
+   "dmg": [
+    16.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 127,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov127.png"
+ },
+ {
+  "id": 1128,
+  "name": "サイクロプスの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 190.0,
+  "atk": 19.0,
+  "def": 8.0,
+  "skill": {
+   "name": "ショックウェーブ",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔脆弱〕を3与えます。",
+   "dmg": [
+    14.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 128,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov128.png"
+ },
+ {
+  "id": 1129,
+  "name": "リッチの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 100.0,
+  "atk": 24.0,
+  "def": 8.0,
+  "skill": {
+   "name": "死体収穫",
+   "desc": "部屋で敵または味方が倒れるたび、〔不死〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 129,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov129.png"
+ },
+ {
+  "id": 1130,
+  "name": "リーパーの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "魂の収穫",
+   "desc": "敵に{DMG}のダメージを与えます。この攻撃で敵が倒れると、部屋内の味方全員のHPを{VATK}回復します。",
+   "dmg": [
+    32.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 130,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov130.png"
+ },
+ {
+  "id": 1131,
+  "name": "エントの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 210.0,
+  "atk": 18.0,
+  "def": 11.0,
+  "skill": {
+   "name": "蔓の罠",
+   "desc": "敵に{DMG}のダメージを与え、〔束縛〕を1与えます。",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 131,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov131.png"
+ },
+ {
+  "id": 1132,
+  "name": "不死鳥の宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 9.0,
+  "skill": {
+   "name": "火の吐息",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+1.5）与えます。",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 132,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov132.png"
+ },
+ {
+  "id": 1135,
+  "name": "デュラハンの宝玉",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 110.0,
+  "atk": 8.0,
+  "def": 3.5,
+  "skill": {
+   "name": "箱隠れ",
+   "desc": "〔防御〕を5獲得し、HPを{HEAL}回復します。",
+   "dmg": [
+    0.0,
+    10.0
+   ]
+  },
+  "kw": null,
+  "mon": 134,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov135.png"
+ },
+ {
+  "id": 1136,
+  "name": "ミミックの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 20.0,
+  "def": 9.0,
+  "skill": {
+   "name": "地獄火の串",
+   "desc": "対象に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+1.5）付与します。",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 135,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov136.png"
+ },
+ {
+  "id": 1137,
+  "name": "地獄火インプの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 150.0,
+  "atk": 26.0,
+  "def": 12.0,
+  "skill": {
+   "name": "地獄火の吐息",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔火傷〕を18（レベルごとに+0.75）与えます。",
+   "dmg": [
+    19.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 136,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov137.png"
+ },
+ {
+  "id": 1138,
+  "name": "ファイアウルフの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 220.0,
+  "atk": 32.0,
+  "def": 18.0,
+  "skill": {
+   "name": "溶岩肌",
+   "desc": "被ダメージが40%減少します。また、攻撃者に〔火傷〕を8（レベルごとに+0.4）付与します。"
+  },
+  "kw": null,
+  "mon": 137,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov138.png"
+ },
+ {
+  "id": 1139,
+  "name": "ラバーゴーレムの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 16.0,
+  "def": 12.0,
+  "skill": {
+   "name": "腐敗の爪",
+   "desc": "対象に{DMG}のダメージを与え、〔恐怖〕と〔衰弱〕を4与えます。",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 138,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov139.png"
+ },
+ {
+  "id": 1140,
+  "name": "スカルハウンドの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 22.0,
+  "def": 15.0,
+  "skill": {
+   "name": "恐怖の記憶",
+   "desc": "部屋内の敵全員に〔恐怖〕を10与えます。また、〔恐怖〕状態の敵に与えるダメージが50%増加します。"
+  },
+  "kw": null,
+  "mon": 139,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov140.png"
+ },
+ {
+  "id": 1141,
+  "name": "シャドーメアの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 260.0,
+  "atk": 24.0,
+  "def": 22.0,
+  "skill": {
+   "name": "不死の存在",
+   "desc": "戦闘開始時、〔不死〕を5獲得します。また、〔恐怖〕状態の敵による被ダメージが75%減少します。"
+  },
+  "kw": null,
+  "mon": 140,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov141.png"
+ },
+ {
+  "id": 1142,
+  "name": "古代ミイラの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 20.0,
+  "def": 17.0,
+  "skill": {
+   "name": "偶像崇拝",
+   "desc": "被ダメージが33%減少し、回復の効果が100%増加します。"
+  },
+  "kw": null,
+  "mon": 141,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov142.png"
+ },
+ {
+  "id": 1143,
+  "name": "狂信者の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 180.0,
+  "atk": 37.0,
+  "def": 17.0,
+  "skill": {
+   "name": "自然の妙薬",
+   "desc": "部屋内の味方全員に〔甦り〕 36（レベルごとに+1.8）、〔シールド〕 2を与えます。"
+  },
+  "kw": null,
+  "mon": 142,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov143.png"
+ },
+ {
+  "id": 1144,
+  "name": "ドルイドの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 15.0,
+  "def": 12.0,
+  "skill": {
+   "name": "獲物発見",
+   "desc": "部屋内の味方全員に〔集中〕を5与えます。"
+  },
+  "kw": null,
+  "mon": 143,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov144.png"
+ },
+ {
+  "id": 1145,
+  "name": "ハニービーの宝玉",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 14.0,
+  "def": 16.0,
+  "skill": {
+   "name": "誘惑の歌",
+   "desc": "部屋内の敵全員に〔魅了〕を3与えます。"
+  },
+  "kw": null,
+  "mon": 144,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov145.png"
+ },
+ {
+  "id": 1146,
+  "name": "セイレンの宝玉",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 200.0,
+  "atk": 16.0,
+  "def": 17.0,
+  "skill": {
+   "name": "水の形",
+   "desc": "攻撃者に〔鈍化〕を2与えます。また、〔鈍化〕状態の敵による被ダメージが60%減少します。"
+  },
+  "kw": null,
+  "mon": 145,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov146.png"
+ },
+ {
+  "id": 1147,
+  "name": "ウォーターゴーレムの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 210.0,
+  "atk": 24.0,
+  "def": 27.0,
+  "skill": {
+   "name": "冷気の吐息",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、3の〔鈍化〕と1の〔気絶〕を与えます。",
+   "dmg": [
+    16.0,
+    1.2
+   ]
+  },
+  "kw": null,
+  "mon": 146,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov147.png"
+ },
+ {
+  "id": 1168,
+  "name": "ライトニングドレイクの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 335.0,
+  "atk": 32.8,
+  "def": 34.4,
+  "skill": {
+   "name": "閃光",
+   "desc": "ダンジョン内の敵全員に60（レベルごとに+1.5）の〔感電〕と3の〔充電〕を付与します。"
+  },
+  "kw": null,
+  "mon": 168,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov168.png"
+ },
+ {
+  "id": 1169,
+  "name": "ライトニングウルフの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 160.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "稲妻の如く",
+   "desc": "〔感電〕状態の敵にダメージを与えるたびに〔迅速〕を2獲得します。行動速度が200%増加します。"
+  },
+  "kw": null,
+  "mon": 169,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov169.png"
+ },
+ {
+  "id": 2001,
+  "name": "堕落した魔導士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "堕落した魔導士",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔堕落〕を5付与します。",
+   "dmg": [
+    28.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20001,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov001.png"
+ },
+ {
+  "id": 2002,
+  "name": "堕落した聖職者の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 356.0,
+  "atk": 55.5,
+  "def": 37.8,
+  "skill": {
+   "name": "堕落した聖職者",
+   "desc": "ダンジョン内の魔物全員に〔不死〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20002,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov002.png"
+ },
+ {
+  "id": 2003,
+  "name": "堕落した射手の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 40.0,
+  "def": 44.0,
+  "skill": {
+   "name": "堕落した射手",
+   "desc": "部屋内の敵全員に{DMG}を与え、与えたダメージの300%分〔中毒〕と〔死体爆発〕を付与します。",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 20003,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov003.png"
+ },
+ {
+  "id": 2004,
+  "name": "堕落した剣士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 376.0,
+  "atk": 53.0,
+  "def": 38.8,
+  "skill": {
+   "name": "堕落した剣士",
+   "desc": "〔火傷〕、〔中毒〕を無効化し、被ダメージが50%減少します。"
+  },
+  "kw": null,
+  "mon": 20004,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov004.png"
+ },
+ {
+  "id": 2005,
+  "name": "堕落した守備兵の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 364.0,
+  "atk": 54.5,
+  "def": 38.2,
+  "skill": {
+   "name": "堕落した守備兵",
+   "desc": "ダンジョンに入場した敵に〔放心〕を3付与します。〔放心〕状態の敵に400%の追加ダメージを与えた後に〔堕落〕を5付与し、さらに〔放心〕を1減少させます。"
+  },
+  "kw": null,
+  "mon": 20005,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov005.png"
+ },
+ {
+  "id": 2006,
+  "name": "堕落したバーサーカーの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "堕落したバーサーカー",
+   "desc": "敵にダメージを与えるか敵にダメージを受けるたびに〔憎悪〕を3、〔堕落〕を1獲得します。"
+  },
+  "kw": null,
+  "mon": 20006,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov006.png"
+ },
+ {
+  "id": 2007,
+  "name": "堕落した暗殺者の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 308.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "堕落した暗殺者",
+   "desc": "敵攻撃時、12（レベルごとに+1）の〔吸血〕と〔激怒〕を獲得します。"
+  },
+  "kw": null,
+  "mon": 20007,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov007.png"
+ },
+ {
+  "id": 2008,
+  "name": "堕落したくノ一の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 232.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "堕落したくノ一",
+   "desc": "ダンジョン内で敵が倒れた時、〔憎悪〕を2獲得してなくしたHPを50%回復します。"
+  },
+  "kw": null,
+  "mon": 20008,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov008.png"
+ },
+ {
+  "id": 2009,
+  "name": "堕落した農夫の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 336.0,
+  "atk": 58.0,
+  "def": 36.8,
+  "skill": {
+   "name": "堕落した農夫",
+   "desc": "〔HP〕、〔攻撃力〕、〔防御力〕が30%増加します。"
+  },
+  "kw": null,
+  "mon": 20009,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov009.png"
+ },
+ {
+  "id": 2010,
+  "name": "堕落した冒険家の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "堕落した冒険家",
+   "desc": "〔吸収〕が発動するたび、最大HPの50%分〔鎧〕を獲得します。戦闘開始時、〔吸収〕を10獲得します。"
+  },
+  "kw": null,
+  "mon": 20010,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov010.png"
+ },
+ {
+  "id": 2011,
+  "name": "堕落した村人の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 340.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "堕落した村人",
+   "desc": "敵攻撃時、敵に付与された〔鈍化〕1につき1%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20011,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov011.png"
+ },
+ {
+  "id": 2012,
+  "name": "堕落した吟遊詩人の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 320.0,
+  "atk": 60.0,
+  "def": 36.0,
+  "skill": {
+   "name": "堕落した吟遊詩人",
+   "desc": "隣接した部屋内の敵全員に〔魅了〕を2、〔堕落〕を3付与します。"
+  },
+  "kw": null,
+  "mon": 20012,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov012.png"
+ },
+ {
+  "id": 2013,
+  "name": "堕落した修道士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 37.5,
+  "def": 45.0,
+  "skill": {
+   "name": "堕落した修道士",
+   "desc": "2回目の攻撃ごとに〔集中〕、〔回避〕、〔憎悪〕を3獲得します。"
+  },
+  "kw": null,
+  "mon": 20013,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov013.png"
+ },
+ {
+  "id": 2014,
+  "name": "堕落した騎士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 444.0,
+  "atk": 44.5,
+  "def": 42.2,
+  "skill": {
+   "name": "堕落した騎士",
+   "desc": "敵にダメージを与えるか敵にダメージを受けるたび、〔堕落〕を1、〔呪い〕を3付与します。"
+  },
+  "kw": null,
+  "mon": 20014,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov014.png"
+ },
+ {
+  "id": 2015,
+  "name": "堕落した近衛隊の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "堕落した近衛隊",
+   "desc": "〔堕落〕状態の敵に与えるダメージが120%増加します。また、〔堕落〕状態の敵による被ダメージが60%減少します。"
+  },
+  "kw": null,
+  "mon": 20015,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov015.png"
+ },
+ {
+  "id": 2016,
+  "name": "堕落した聖騎士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 348.0,
+  "atk": 56.5,
+  "def": 37.4,
+  "skill": {
+   "name": "堕落した聖騎士",
+   "desc": "敵攻撃時、隣接した部屋の敵全員に〔堕落〕を1付与します。敵を攻撃するとき、〔堕落〕の効果を2倍適用します。"
+  },
+  "kw": null,
+  "mon": 20016,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov016.png"
+ },
+ {
+  "id": 2017,
+  "name": "堕落した天使の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落した天使",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。対象の持つ〔集中〕を〔衰弱〕に、〔防御〕を〔脆弱〕に変えます。",
+   "dmg": [
+    36.0,
+    0.75
+   ]
+  },
+  "kw": null,
+  "mon": 20017,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov017.png"
+ },
+ {
+  "id": 2018,
+  "name": "堕落したシェフの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 710.0,
+  "atk": 50.0,
+  "def": 29.0,
+  "skill": {
+   "name": "堕落したシェフ",
+   "desc": "隣接した部屋内の味方全員になくしたHP分の〔甦り〕を付与し、〔狂奔〕を5付与します。"
+  },
+  "kw": null,
+  "mon": 20018,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov018.png"
+ },
+ {
+  "id": 2019,
+  "name": "堕落した錬金術師の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 460.0,
+  "atk": 77.0,
+  "def": 27.0,
+  "skill": {
+   "name": "堕落した錬金術師",
+   "desc": "すべての罠の攻撃力を15%増加させます。また、戦闘開始時にダンジョンに配置された罠の数分〔憎悪〕を獲得します。"
+  },
+  "kw": null,
+  "mon": 20019,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov019.png"
+ },
+ {
+  "id": 2020,
+  "name": "堕落したガンナーの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 512.0,
+  "atk": 64.0,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落したガンナー",
+   "desc": "通常攻撃時の攻撃回数が1~3回追加されます。"
+  },
+  "kw": null,
+  "mon": 20020,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov020.png"
+ },
+ {
+  "id": 2021,
+  "name": "堕落した降霊術士の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 410.0,
+  "atk": 89.0,
+  "def": 21.0,
+  "skill": {
+   "name": "堕落した降霊術士",
+   "desc": "ダンジョンに入場する勇士に〔恐怖〕と〔堕落〕を5付与します。また、〔恐怖〕状態の敵に150%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20021,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov021.png"
+ },
+ {
+  "id": 2022,
+  "name": "堕落したバルキリーの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "堕落したバルキリー",
+   "desc": "罠を踏んだ敵に〔堕落〕を2付与します。また、敵が戦闘部屋に入場すると〔憎悪〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 20022,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov022.png"
+ },
+ {
+  "id": 2023,
+  "name": "堕落したドラゴンハンターの宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 1000.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "堕落したドラゴンハンター",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔堕落〕を10付与します。このスキルで敵を倒すと、ダンジョン内の魔物全員に〔迅速〕を2付与します。",
+   "dmg": [
+    60.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 20023,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov023.png"
+ },
+ {
+  "id": 2024,
+  "name": "堕落した武闘家の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 580.0,
+  "atk": 77.0,
+  "def": 20.0,
+  "skill": {
+   "name": "堕落した武闘家",
+   "desc": "敵にダメージを与える時、35%の確率で〔硬直〕を1付与します。4回目の攻撃ごとに〔集中〕、〔加速〕、〔回避〕、〔鏡〕を1獲得します。"
+  },
+  "kw": null,
+  "mon": 20024,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov024.png"
+ },
+ {
+  "id": 2025,
+  "name": "堕落した巫女の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 91.0,
+  "def": 16.0,
+  "skill": {
+   "name": "堕落した巫女",
+   "desc": "敵にダメージを与えるたびに〔呪い〕と〔堕落〕を3付与します。対象に付与された〔呪い〕 1につき、3%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20025,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov025.png"
+ },
+ {
+  "id": 2026,
+  "name": "堕落した執行者の宝玉",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "堕落した執行者",
+   "desc": "隣接した罠に〔集中〕 5、〔憎悪〕 1を付与します。また、自分の攻撃が絶対に命中するようになります。"
+  },
+  "kw": null,
+  "mon": 20026,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov026.png"
+ },
+ {
+  "id": 2027,
+  "name": "堕落したブードゥー術師の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "呪われし霊",
+   "desc": "通常攻撃が現在の部屋内の敵全員を対象にするようになります。〔無効〕状態の敵にダメージを与えるたびに〔無効〕を3減少させ、同じ数値分の〔呪い〕と〔恐怖〕を付与します。"
+  },
+  "kw": null,
+  "mon": 20027,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov027.png"
+ },
+ {
+  "id": 2028,
+  "name": "堕落した庭師の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "黒い毒",
+   "desc": "ダンジョン内の敵全員に200（レベルごとに+10）の〔中毒〕と3の〔胞子〕を付与します。〔中毒〕状態の敵を攻撃すると、対象の〔中毒〕所持分の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20028,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov028.png"
+ },
+ {
+  "id": 2029,
+  "name": "堕落した爆発電車の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "爆発する拳",
+   "desc": "敵にダメージを与えるたびに60（レベルごとに+3）の〔火傷〕と1の〔生きる爆弾〕を付与します。自分に付与される〔火傷〕を〔激怒〕に変換します。"
+  },
+  "kw": null,
+  "mon": 20029,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov029.png"
+ },
+ {
+  "id": 2030,
+  "name": "堕落した稲妻召喚士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "連鎖稲妻",
+   "desc": "ダンジョン内の敵全員に150（レベルごとに+5）の〔感電〕と3の〔漏電〕を付与します。"
+  },
+  "kw": null,
+  "mon": 20030,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov030.png"
+ },
+ {
+  "id": 2031,
+  "name": "堕落した冷気召喚士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "黒い氷",
+   "desc": "敵にダメージを与えるたびに〔過重〕を3付与します。対象の持つ〔過重〕1につき5%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20031,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov031.png"
+ },
+ {
+  "id": 2032,
+  "name": "堕落したID: ピンキーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "堕落の手",
+   "desc": "常に〔弾力〕と〔反動〕効果を受けます。ダメージを受けるたび、〔集中〕を5獲得します。"
+  },
+  "kw": null,
+  "mon": 20032,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov032.png"
+ },
+ {
+  "id": 2033,
+  "name": "堕落したID: 体育少女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "血染めの剣",
+   "desc": "敵を攻撃する時、吸収無視ダメージを与えます。自分の〔吸血〕効果が2倍に増加します。"
+  },
+  "kw": null,
+  "mon": 20033,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov033.png"
+ },
+ {
+  "id": 2034,
+  "name": "堕落したID: 女子高校の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "呪い放出",
+   "desc": "ダンジョン内の敵全員にに{DMG}のダメージを与え、〔呪い〕を10与えます。自分に与えられる〔呪い〕が〔集中〕に変わります。",
+   "dmg": [
+    666.0,
+    1.66
+   ]
+  },
+  "kw": null,
+  "mon": 20034,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov034.png"
+ },
+ {
+  "id": 2035,
+  "name": "堕落したID: ほしうさぎの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "深淵の身振り",
+   "desc": "ダメージを受けるたび、隣接する見方全員に〔回避〕と〔狂奔〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20035,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov035.png"
+ },
+ {
+  "id": 2036,
+  "name": "堕落したID: lIlllllIIIの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "堕落の鋏",
+   "desc": "敵を攻撃する時、自分に付与されたデバフの半分を取り除きます。また、同じ数値分の〔激怒〕または〔集中〕を獲得します。常に〔幻影〕効果を受けます。"
+  },
+  "kw": null,
+  "mon": 20036,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov036.png"
+ },
+ {
+  "id": 2101,
+  "name": "堕落した精鋭魔導士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落した精鋭魔導士",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔不死〕を3減少させます。〔不死〕状態の敵には200%の追加ダメージを与えます。",
+   "dmg": [
+    48.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov101.png"
+ },
+ {
+  "id": 2102,
+  "name": "堕落した精鋭聖職者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "堕落した精鋭聖職者",
+   "desc": "ダンジョン内の魔物全員に8（レベルごとに+0.8）の〔吸血〕と2の〔血の渴望〕を付与します。〔狂奔〕状態の味方には追加で〔激怒〕を8（レベルごとに+0.8）付与します。"
+  },
+  "kw": null,
+  "mon": 20102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov102.png"
+ },
+ {
+  "id": 2103,
+  "name": "堕落した精鋭射手の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "堕落した精鋭射手",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔死体爆発〕を10（レベルごとに+1）付与します。",
+   "dmg": [
+    60.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov103.png"
+ },
+ {
+  "id": 2104,
+  "name": "堕落した精鋭剣士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "堕落した精鋭剣士",
+   "desc": "敵にダメージを受けた時や敵からダメージを与えるたび、12（レベルごとに+1）の〔火傷〕と〔死体爆発〕を付与します。"
+  },
+  "kw": null,
+  "mon": 20104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov104.png"
+ },
+ {
+  "id": 2105,
+  "name": "堕落した精鋭守備兵の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "堕落した精鋭守備兵",
+   "desc": "敵攻撃時、対象に{VATK}の〔火傷〕を付与します。また自分は同じ数値分の〔激怒〕を獲得します。"
+  },
+  "kw": null,
+  "mon": 20105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov105.png"
+ },
+ {
+  "id": 2106,
+  "name": "堕落した精鋭バーサーカーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "堕落した精鋭バーサーカー",
+   "desc": "敵にダメージを受けた時や敵からダメージを与えるたび、〔激怒〕を8（レベルごとに+0.4）獲得します。また、〔激怒〕の効果が100%増加します。"
+  },
+  "kw": null,
+  "mon": 20106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov106.png"
+ },
+ {
+  "id": 2107,
+  "name": "堕落した精鋭暗殺者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "堕落した精鋭暗殺者",
+   "desc": "戦闘開始時、〔憎悪〕を30獲得します。敵攻撃時、自分に付与された〔憎悪〕1につき1%の確率で2倍のダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov107.png"
+ },
+ {
+  "id": 2108,
+  "name": "堕落した精鋭くノ一の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "堕落した精鋭くノ一",
+   "desc": "敵にダメージを与えると、対象が持つ〔防御〕や〔集中〕を5分〔堕落〕に変えます。"
+  },
+  "kw": null,
+  "mon": 20108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov108.png"
+ },
+ {
+  "id": 2109,
+  "name": "堕落した精鋭農夫の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "堕落した精鋭農夫",
+   "desc": "敵にダメージを与えるたび、〔脆弱〕を3、〔堕落〕を2付与します。"
+  },
+  "kw": null,
+  "mon": 20109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov109.png"
+ },
+ {
+  "id": 2110,
+  "name": "堕落した精鋭冒険家の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "堕落した精鋭冒険家",
+   "desc": "ダンジョン内の勇士全員から〔罠回避〕を取り除き、〔放心〕を3付与します。"
+  },
+  "kw": null,
+  "mon": 20110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov110.png"
+ },
+ {
+  "id": 2111,
+  "name": "堕落した精鋭村人の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "堕落した精鋭村人",
+   "desc": "ダンジョンに入場する勇士に〔衰弱〕を4付与します。また、敵にダメージを与えるたびに〔衰弱〕と〔脆弱〕を4付与します。"
+  },
+  "kw": null,
+  "mon": 20111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov111.png"
+ },
+ {
+  "id": 2112,
+  "name": "堕落した精鋭吟遊詩人の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "堕落した精鋭吟遊詩人",
+   "desc": "隣接した部屋内の味方全員に〔快楽〕 12（レベルごとに+1）、〔恍惚〕 1を付与します。敵攻撃時、所持中の〔快楽〕分の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov112.png"
+ },
+ {
+  "id": 2113,
+  "name": "堕落した精鋭修道士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "堕落した精鋭修道士",
+   "desc": "自分に付与される〔暗闇〕と〔混乱〕が〔憎悪〕に変わります。また、通常攻撃が2人の敵を追加で攻撃します。"
+  },
+  "kw": null,
+  "mon": 20113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov113.png"
+ },
+ {
+  "id": 2114,
+  "name": "堕落した精鋭騎士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "堕落した精鋭騎士",
+   "desc": "〔不死〕が発動されるたび、自分の最大HPの50%分〔鎧〕を獲得します敵攻撃時、自分に付与された〔鎧〕の25%分追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov114.png"
+ },
+ {
+  "id": 2115,
+  "name": "堕落した精鋭近衛隊の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 532.0,
+  "atk": 61.0,
+  "def": 35.6,
+  "skill": {
+   "name": "堕落した精鋭近衛隊",
+   "desc": "2回目の攻撃ごとに〔不死〕を1獲得します。〔不死〕が発動されるたびに〔憎悪〕を3獲得します。"
+  },
+  "kw": null,
+  "mon": 20115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov115.png"
+ },
+ {
+  "id": 2116,
+  "name": "堕落した精鋭聖騎士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "堕落した精鋭聖騎士",
+   "desc": "敵を攻撃すると、敵に付与された〔脆弱〕を〔堕落〕に変えて〔脆弱〕を5付与します。"
+  },
+  "kw": null,
+  "mon": 20116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov116.png"
+ },
+ {
+  "id": 2117,
+  "name": "堕落した精鋭天使の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "堕落した精鋭天使",
+   "desc": "10回目の攻撃ごとに魔物全員に〔不死〕と〔不死の怒り〕を1付与します。倒れるとき、勇士全員に〔堕落〕を10付与します。"
+  },
+  "kw": null,
+  "mon": 20117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov117.png"
+ },
+ {
+  "id": 2118,
+  "name": "堕落した料理長の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 810.0,
+  "atk": 55.0,
+  "def": 34.0,
+  "skill": {
+   "name": "堕落した料理長",
+   "desc": "部屋内の味方からランダムなデバフを1つ取り除き、〔狂奔〕を10付与します。"
+  },
+  "kw": null,
+  "mon": 20118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov118.png"
+ },
+ {
+  "id": 2119,
+  "name": "堕落した元素術士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 82.0,
+  "def": 32.0,
+  "skill": {
+   "name": "堕落した元素術士",
+   "desc": "すべての罠が敵に与えるダメージの10%分、〔中毒〕を付与します。罠を踏んだ敵には2%の確率で〔胞子〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov119.png"
+ },
+ {
+  "id": 2120,
+  "name": "堕落したヘビーガンナーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 69.0,
+  "def": 40.0,
+  "skill": {
+   "name": "堕落したヘビーガンナー",
+   "desc": "通常攻撃時、部屋内の敵全員を攻撃します。〔集中〕状態の時には隣接した部屋内の敵全員を攻撃します。攻撃力が33%減少します。"
+  },
+  "kw": null,
+  "mon": 20120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov120.png"
+ },
+ {
+  "id": 2121,
+  "name": "堕落したネクロマンサーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 94.0,
+  "def": 26.0,
+  "skill": {
+   "name": "堕落したネクロマンサー",
+   "desc": "敵攻撃時、〔不死〕を消費して500%の追加ダメージを与えます。ダンジョンで誰かが死亡した場合、〔不死〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 20121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov121.png"
+ },
+ {
+  "id": 2122,
+  "name": "堕落したセラフィムの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 80.0,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落したセラフィム",
+   "desc": "敵退治時、魔物全員に〔憎悪〕 1、〔不死〕 1を付与します。(自分には2倍付与)"
+  },
+  "kw": null,
+  "mon": 20122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov122.png"
+ },
+ {
+  "id": 2123,
+  "name": "堕落した阿修羅の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 82.0,
+  "def": 25.0,
+  "skill": {
+   "name": "堕落した阿修羅",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔硬直〕を3付与します。部屋内の敵に〔硬直〕を1付与します。自分の戦闘能力が25%増加します。",
+   "dmg": [
+    48.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov123.png"
+ },
+ {
+  "id": 2124,
+  "name": "堕落した神託の巫女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 96.0,
+  "def": 21.0,
+  "skill": {
+   "name": "堕落した神託の巫女",
+   "desc": "罠が敵を退治した時、50%の確率で霊1を獲得します。罠にかかった敵に〔呪い〕、〔衰弱〕、〔脆弱〕を2付与します。"
+  },
+  "kw": null,
+  "mon": 20124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov124.png"
+ },
+ {
+  "id": 2125,
+  "name": "堕落した異端審問官の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 640.0,
+  "atk": 72.0,
+  "def": 39.0,
+  "skill": {
+   "name": "堕落した異端審判官",
+   "desc": "攻撃が必ず命中します。自分の行動速度が50%減少しますが、攻撃回数が4増加します。"
+  },
+  "kw": null,
+  "mon": 20125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov125.png"
+ },
+ {
+  "id": 2201,
+  "name": "堕落した魔道学者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落した魔道学者",
+   "desc": "ダンジョン内の味方全員に30（レベルごとに+2）の〔甦り〕と1の〔不死〕を付与します。戦闘開始時、〔不死〕を10獲得します。"
+  },
+  "kw": null,
+  "mon": 20201,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov201.png"
+ },
+ {
+  "id": 2202,
+  "name": "堕落した修道院長の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "堕落した修道院長",
+   "desc": "戦闘開始時、〔無効〕を5獲得します。6回目の攻撃ごとに魔物全員に〔無効〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20202,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov202.png"
+ },
+ {
+  "id": 2203,
+  "name": "堕落した海賊の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "堕落した海賊",
+   "desc": "3回目の攻撃が700%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20203,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov203.png"
+ },
+ {
+  "id": 2204,
+  "name": "堕落した騎士隊長の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "堕落した騎士隊長",
+   "desc": "敵にダメージを与えると〔脆弱〕を5付与します。また、敵に付与された〔脆弱〕1につき2.5%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20204,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov204.png"
+ },
+ {
+  "id": 2205,
+  "name": "堕落した槍騎士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "堕落した槍騎士",
+   "desc": "敵攻撃時、自分の現在HPの30%分追加ダメージを与えます。また、敵を倒すたびに〔憎悪〕を1獲得します。"
+  },
+  "kw": null,
+  "mon": 20205,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov205.png"
+ },
+ {
+  "id": 2206,
+  "name": "堕落した野蛮戦士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "堕落した野蛮戦士",
+   "desc": "4回目の攻撃ごとに〔激怒〕を36（レベルごとに+3）、〔非情〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 20206,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov206.png"
+ },
+ {
+  "id": 2207,
+  "name": "堕落した王弑逆者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "堕落した王弑逆者",
+   "desc": "今回の戦闘で初めて会った敵を攻撃すると1200%の追加ダメージを与え、〔憎悪〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 20207,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov207.png"
+ },
+ {
+  "id": 2208,
+  "name": "堕落した放浪武士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "堕落した放浪武士",
+   "desc": "敵攻撃時、20%の確率で500%の追加ダメージを与えます。追加ダメージは自分に付与された〔不死〕1につき5%ずつ増加します。"
+  },
+  "kw": null,
+  "mon": 20208,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov208.png"
+ },
+ {
+  "id": 2209,
+  "name": "堕落した鍛冶屋の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "堕落した鍛冶屋",
+   "desc": "敵にダメージを与えるたびに〔堕落〕を2、〔呪い〕を2付与します。また、〔鎧〕状態の敵に与えるダメージが対象に付与された〔堕落〕 1につき2%増加します。"
+  },
+  "kw": null,
+  "mon": 20209,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov209.png"
+ },
+ {
+  "id": 2210,
+  "name": "堕落したエスキモーの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "堕落したエスキモー",
+   "desc": "自分に付与される〔鈍化〕を〔憎悪〕に変えます。また、〔鈍化〕状態の敵にダメージを与えるたびに〔憎悪〕を2獲得します。"
+  },
+  "kw": null,
+  "mon": 20210,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov210.png"
+ },
+ {
+  "id": 2211,
+  "name": "堕落したメイドの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "堕落したメイド",
+   "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。ダメージを与えた敵1体につき、1つのランダムなデバフを取り除きます。",
+   "dmg": [
+    36.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20211,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov211.png"
+ },
+ {
+  "id": 2212,
+  "name": "堕落した蛇術師の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "堕落した蛇術師",
+   "desc": "隣接した部屋内の敵全員に〔中毒〕を40（レベルごとに+1）、〔凝固〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20212,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov212.png"
+ },
+ {
+  "id": 2213,
+  "name": "堕落した舞姫の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "堕落した舞姫",
+   "desc": "ダメージを受けるたび、〔回避〕を1獲得します。〔回避〕が発動されるたびに〔憎悪〕を1獲得します。"
+  },
+  "kw": null,
+  "mon": 20213,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov213.png"
+ },
+ {
+  "id": 2214,
+  "name": "堕落した魔剣士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "堕落した魔剣士",
+   "desc": "ダンジョンに入場する勇士に〔呪い〕を3付与します。敵攻撃時、対象に付与された〔呪い〕数値分の〔憎悪〕を獲得し、対象に付与された〔呪い〕効果を取り除きます。"
+  },
+  "kw": null,
+  "mon": 20214,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov214.png"
+ },
+ {
+  "id": 2216,
+  "name": "堕落した高位聖騎士の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "堕落した高位聖騎士",
+   "desc": "部屋に勇士が入場すると、なくしたHPの60%分HPを回復して〔激怒〕、〔甦り〕を獲得します。HPが200%増加します。"
+  },
+  "kw": null,
+  "mon": 20216,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov216.png"
+ },
+ {
+  "id": 2217,
+  "name": "堕落した大天使の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "堕落した大天使",
+   "desc": "ダメージを受けると、攻撃力の100%分〔激怒〕を獲得します。また、死亡時は魔物全員に〔憎悪〕を25付与します。"
+  },
+  "kw": null,
+  "mon": 20217,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov217.png"
+ },
+ {
+  "id": 2218,
+  "name": "堕落した料理王の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 910.0,
+  "atk": 65.0,
+  "def": 44.0,
+  "skill": {
+   "name": "堕落した料理王",
+   "desc": "隣接した部屋内の魔物全員になくしたHPの150%分の〔甦り〕と〔激怒〕を付与し、〔狂奔〕と〔吸収〕を追加で3付与します。"
+  },
+  "kw": null,
+  "mon": 20218,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov218.png"
+ },
+ {
+  "id": 2219,
+  "name": "堕落した宝石術師の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 660.0,
+  "atk": 92.0,
+  "def": 42.0,
+  "skill": {
+   "name": "堕落した宝石術師",
+   "desc": "敵攻撃時、6（レベルごとに+0.25）の〔火傷〕、〔感電〕、〔中毒〕、〔死体爆発〕を付与します。"
+  },
+  "kw": null,
+  "mon": 20219,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov219.png"
+ },
+ {
+  "id": 2220,
+  "name": "堕落した戦術兵器の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 710.0,
+  "atk": 79.0,
+  "def": 50.0,
+  "skill": {
+   "name": "堕落した戦術兵器",
+   "desc": "通常攻撃が現在の部屋内にいる敵全員を対象にします。また、攻撃によるダメージが吸収されません。行動速度が25%減少します。"
+  },
+  "kw": null,
+  "mon": 20220,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov220.png"
+ },
+ {
+  "id": 2221,
+  "name": "堕落した死の魔女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 104.0,
+  "def": 36.0,
+  "skill": {
+   "name": "堕落した死の魔女",
+   "desc": "自分に〔不死〕が付与されるとき、〔憎悪〕と〔不死の怒り〕を1獲得します。10回攻撃時、隣接した部屋内の魔物全員に〔不死〕を3付与します。"
+  },
+  "kw": null,
+  "mon": 20221,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov221.png"
+ },
+ {
+  "id": 2222,
+  "name": "堕落したアテネの宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 90.0,
+  "def": 45.0,
+  "skill": {
+   "name": "堕落したアテネ",
+   "desc": "ダンジョンに入場する敵に〔服従〕と〔堕落〕を3付与します。〔服従〕状態の敵を攻撃すると、敵に付与された〔服従〕 1につき15%の追加ダメージを与えます。"
+  },
+  "kw": null,
+  "mon": 20222,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov222.png"
+ },
+ {
+  "id": 2223,
+  "name": "堕落した少龍の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 780.0,
+  "atk": 92.0,
+  "def": 35.0,
+  "skill": {
+   "name": "堕落した小龍",
+   "desc": "攻撃者に〔硬直〕を1付与します。また、敵にダメージを与えるか敵からダメージを受けるたびに〔回避〕を1獲得します。自分の戦闘能力が50%増加します。"
+  },
+  "kw": null,
+  "mon": 20223,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov223.png"
+ },
+ {
+  "id": 2224,
+  "name": "堕落した皇女の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 106.0,
+  "def": 31.0,
+  "skill": {
+   "name": "堕落した皇女",
+   "desc": "戦闘開始時、魔物全員に〔無効〕と〔シールド〕を3付与します。10回攻撃するたび、魔物全員に〔無効〕と〔シールド〕を1付与します。"
+  },
+  "kw": null,
+  "mon": 20224,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov224.png"
+ },
+ {
+  "id": 2225,
+  "name": "堕落した神の代行者の宝玉",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 82.0,
+  "def": 49.0,
+  "skill": {
+   "name": "堕落した神の代行者",
+   "desc": "部屋内の敵全員に{DMG}のダメージを与えます。この攻撃は回避や吸収の対象になりません。この攻撃で敵を倒すと、ダンジョン内の魔物全員に〔憎悪〕を3付与します。",
+   "dmg": [
+    350.0,
+    3.5
+   ]
+  },
+  "kw": null,
+  "mon": 20225,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov225.png"
+ }
+]

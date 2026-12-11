@@ -1,0 +1,2354 @@
+[
+ {
+  "key": "eMWImperial1",
+  "name": "魔王の軍勢 1巻",
+  "series": "魔王の軍勢",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔物がレベルアップする時、低確率で〔攻撃力〕が大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMWImperial2",
+  "name": "魔王の軍勢 2巻",
+  "series": "魔王の軍勢",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eMWImperial1",
+  "desc": "魔物がレベルアップする時、低確率で〔攻撃力〕がより大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eMWImperial3",
+  "name": "魔王の軍勢 3巻",
+  "series": "魔王の軍勢",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eMWImperial2",
+  "desc": "魔物がレベルアップする時、超低確率で〔攻撃力〕が大幅に増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDungeonDefence1",
+  "name": "ダンジョンの正しい守り方 1巻",
+  "series": "ダンジョンの正しい守り方",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔物がレベルアップする時、低確率で〔防御力〕が大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDungeonDefence2",
+  "name": "ダンジョンの正しい守り方 2巻",
+  "series": "ダンジョンの正しい守り方",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDungeonDefence1",
+  "desc": "魔物がレベルアップする時、低確率で〔防御力〕がより大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDungeonDefence3",
+  "name": "ダンジョンの正しい守り方 3巻",
+  "series": "ダンジョンの正しい守り方",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDungeonDefence2",
+  "desc": "魔物がレベルアップする時、超低確率で 〔防御力〕が大幅に増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalTraining1",
+  "name": "生存訓練 1巻",
+  "series": "生存訓練",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔物がレベルアップする時、低確率で〔HP〕が大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalTraining2",
+  "name": "生存訓練 2巻",
+  "series": "生存訓練",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalTraining1",
+  "desc": "魔物がレベルアップする時、低確率で〔HP〕がより大きく増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalTraining3",
+  "name": "生存訓練 3巻",
+  "series": "生存訓練",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalTraining2",
+  "desc": "魔物がレベルアップする時、超低確率で〔HP〕が大幅に増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary1",
+  "name": "生存日記 1巻",
+  "series": "生存日記",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔王の〔HP〕が100増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalDiary2",
+  "name": "生存日記 2巻",
+  "series": "生存日記",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalDiary1",
+  "desc": "魔王の〔HP〕が200増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalDiary3",
+  "name": "生存日記 3巻",
+  "series": "生存日記",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalDiary2",
+  "desc": "魔王の〔HP〕が300増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary4",
+  "name": "生存日記 4巻",
+  "series": "生存日記",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eSurvivalDiary3",
+  "desc": "魔王の〔HP〕が400増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eSurvivalDiary5",
+  "name": "生存日記 5巻",
+  "series": "生存日記",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eSurvivalDiary4",
+  "desc": "魔王の〔HP〕が500増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eAtkIsBestDef1",
+  "name": "攻撃こそが最善の防御である 1巻",
+  "series": "攻撃こそが最善の防御である",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔王の〔攻撃力〕が20増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eAtkIsBestDef2",
+  "name": "攻撃こそが最善の防御である 2巻",
+  "series": "攻撃こそが最善の防御である",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eAtkIsBestDef1",
+  "desc": "魔王の〔攻撃力〕が30増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eAtkIsBestDef3",
+  "name": "攻撃こそが最善の防御である 3巻",
+  "series": "攻撃こそが最善の防御である",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eAtkIsBestDef2",
+  "desc": "魔王の〔攻撃力〕が40増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eAtkIsBestDef4",
+  "name": "攻撃こそが最善の防御である 4巻",
+  "series": "攻撃こそが最善の防御である",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eAtkIsBestDef3",
+  "desc": "魔王の〔攻撃力〕が50増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eAtkIsBestDef5",
+  "name": "攻撃こそが最善の防御である 5巻",
+  "series": "攻撃こそが最善の防御である",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eAtkIsBestDef4",
+  "desc": "魔王の〔攻撃力〕が60増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eDefIsBestAtk1",
+  "name": "防御こそが最善の攻撃である 1巻",
+  "series": "防御こそが最善の攻撃である",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔王の〔防御力〕が12増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDefIsBestAtk2",
+  "name": "防御こそが最善の攻撃である 2巻",
+  "series": "防御こそが最善の攻撃である",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDefIsBestAtk1",
+  "desc": "魔王の〔防御力〕が18増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDefIsBestAtk3",
+  "name": "防御こそが最善の攻撃である 3巻",
+  "series": "防御こそが最善の攻撃である",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDefIsBestAtk2",
+  "desc": "魔王の〔防御力〕が24増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDefIsBestAtk4",
+  "name": "防御こそが最善の攻撃である 4巻",
+  "series": "防御こそが最善の攻撃である",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eDefIsBestAtk3",
+  "desc": "魔王の〔防御力〕が30増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eDefIsBestAtk5",
+  "name": "防御こそが最善の攻撃である 5巻",
+  "series": "防御こそが最善の攻撃である",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eDefIsBestAtk4",
+  "desc": "魔王の〔防御力〕が36増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eChemiBioWeapon1",
+  "name": "生化学武器 1巻",
+  "series": "生化学武器",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "勇士たちの〔HP〕が5%減少します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eChemiBioWeapon2",
+  "name": "生化学武器 2巻",
+  "series": "生化学武器",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eChemiBioWeapon1",
+  "desc": "勇士たちの〔攻撃力〕が5%減少します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eChemiBioWeapon3",
+  "name": "生化学武器 3巻",
+  "series": "生化学武器",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eChemiBioWeapon2",
+  "desc": "勇士たちの〔HP〕が10%減少します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eChemiBioWeapon4",
+  "name": "生化学武器 4巻",
+  "series": "生化学武器",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eChemiBioWeapon3",
+  "desc": "勇士たちの〔攻撃力〕が10%減少します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich1",
+  "name": "金持ちになる方法 1巻",
+  "series": "金持ちになる方法",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "毎日10ゴールドを獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eWayRich2",
+  "name": "金持ちになる方法 2巻",
+  "series": "金持ちになる方法",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eWayRich1",
+  "desc": "毎日10ゴールドを獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eWayRich3",
+  "name": "金持ちになる方法 3巻",
+  "series": "金持ちになる方法",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eWayRich2",
+  "desc": "毎日10ゴールドを獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eWayRich4",
+  "name": "金持ちになる方法 4巻",
+  "series": "金持ちになる方法",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eWayRich3",
+  "desc": "毎日10ゴールドを獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich5",
+  "name": "金持ちになる方法 5巻",
+  "series": "金持ちになる方法",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eWayRich4",
+  "desc": "毎日20ゴールドを獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eLifeGoliath",
+  "name": "ゴリアテの生涯",
+  "series": "ゴリアテの生涯",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "巨大化された魔物の攻撃力が40%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge1",
+  "name": "怨恨と復讐 1巻",
+  "series": "怨恨と復讐",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "魔物が倒れるたび、他のすべての魔物に〔憎悪〕を1付与します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge2",
+  "name": "怨恨と復讐 2巻",
+  "series": "怨恨と復讐",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eHatredRevenge1",
+  "desc": "魔物が倒れるたび、魔王に〔憎悪〕を1付与します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion1",
+  "name": "宣伝の神様 1巻",
+  "series": "宣伝の神様",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "ダンジョンに入場する勇士の数が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGodPromotion2",
+  "name": "宣伝の神様 2巻",
+  "series": "宣伝の神様",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eGodPromotion1",
+  "desc": "ダンジョンに入場する勇士の数が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion3",
+  "name": "宣伝の神様 3巻",
+  "series": "宣伝の神様",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eGodPromotion2",
+  "desc": "ダンジョンに入場する勇士の数が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eGodPromotion4",
+  "name": "宣伝の神様 4巻",
+  "series": "宣伝の神様",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eGodPromotion3",
+  "desc": "ダンジョンに入場する勇士の数が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eGodPromotion5",
+  "name": "宣伝の神様 5巻",
+  "series": "宣伝の神様",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eGodPromotion4",
+  "desc": "ダンジョンに入場する勇士の数が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "ePrincipleOfElectricity",
+  "name": "電気の原理",
+  "series": "電気の原理",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔感電〕による追加ダメージ量が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMakingPoison",
+  "name": "毒の製造法",
+  "series": "毒の製造法",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔中毒〕のダメージ量が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMurderWeapon",
+  "name": "殺人兵器",
+  "series": "殺人兵器",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "勇士を倒した魔物が〔憎悪〕を1獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRageKing",
+  "name": "王の憤怒",
+  "series": "王の憤怒",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "権能によるダメージを受けた勇士が〔堕落〕を1獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGuiltyFeeling",
+  "name": "罪悪感",
+  "series": "罪悪感",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "魔物を倒した勇士に〔堕落〕を25付与します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan1",
+  "name": "マナの理解 1巻",
+  "series": "マナの理解",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "マナの再生速度が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan2",
+  "name": "マナの理解 2巻",
+  "series": "マナの理解",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eManaUnderstan1",
+  "desc": "マナの再生速度が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eManaUnderstan3",
+  "name": "マナの理解 3巻",
+  "series": "マナの理解",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eManaUnderstan2",
+  "desc": "マナの再生速度が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDistriRevolution",
+  "name": "流通革命：戦利品の反撃",
+  "series": "流通革命：戦利品の反撃",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "戦闘で獲得するゴールドが10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRealization",
+  "name": "悟り",
+  "series": "悟り",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "戦闘で魔王が獲得する経験値が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArtOfWar",
+  "name": "孫子兵法",
+  "series": "孫子兵法",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "戦闘で魔物が獲得する経験値が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArchitecture",
+  "name": "建築学概論",
+  "series": "建築学概論",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "戦闘で施設が獲得する経験値が10%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDeadManCity",
+  "name": "死霊の町",
+  "series": "死霊の町",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔死体爆発〕によるダメージを受けた敵に〔堕落〕を5付与します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eImmortal",
+  "name": "不滅者",
+  "series": "不滅者",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔不死〕の発動時、〔憎悪〕を5獲得します。",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapBurn",
+  "name": "罠とは何か 1巻",
+  "series": "罠とは何か",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "罠が敵に付与する〔火傷〕数値が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapShock",
+  "name": "罠とは何か 2巻",
+  "series": "罠とは何か",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eTrapBurn",
+  "desc": "罠が敵に付与する〔感電〕数値が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eTrapPoison",
+  "name": "罠とは何か 3巻",
+  "series": "罠とは何か",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eTrapShock",
+  "desc": "罠が敵に付与する〔中毒〕数値が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eTrapSlow",
+  "name": "罠とは何か 4巻",
+  "series": "罠とは何か",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eTrapPoison",
+  "desc": "罠が敵に付与する〔鈍化〕数値が20%増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eFireSong",
+  "name": "火のうた",
+  "series": "火のうた",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "罠が敵に付与する〔火傷〕数値分、ダメージ量が増加します。",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSoulSummoner",
+  "name": "霊の宿る召喚書",
+  "series": "霊の宿る召喚書",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "本に封印された強力な存在を下僕として動かすことができます。",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 38,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eUnknownCryptogram",
+  "name": "未解読の暗号文",
+  "series": "未解読の暗号文",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "本に封印された強力な存在を下僕として動かすことができます。",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 43,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eVolcanoSummonor",
+  "name": "火山召喚書",
+  "series": "火山召喚書",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "本に封印された強力な存在を下僕として動かすことができます。",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 37,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eLightningGlyph",
+  "name": "雷文様召喚書",
+  "series": "雷文様召喚書",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "本に封印された強力な存在を下僕として動かすことができます。",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 41,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerHaste",
+  "name": "加速 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔加速〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertHaste",
+  "name": "加速 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔加速〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSlow",
+  "name": "鈍化 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔鈍化〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertSlow",
+  "name": "鈍化 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔鈍化〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFocus",
+  "name": "集中 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔集中〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFocus",
+  "name": "集中 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔集中〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyFocus",
+  "name": "集中 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方全員が、各自が所持中の〔集中〕 1につき攻撃力が1増加します。",
+  "lock": true,
+  "store": 5,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertArmor",
+  "name": "鎧 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔鎧〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerWeak",
+  "name": "衰弱 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔衰弱〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertWeak",
+  "name": "衰弱 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔衰弱〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyWeak",
+  "name": "衰弱 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔衰弱〕状態の敵は〔激怒〕の効果が15%減少します。",
+  "lock": true,
+  "store": 5,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVulnerable",
+  "name": "脆弱 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔脆弱〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVulnerable",
+  "name": "脆弱 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔脆弱〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVulnerable",
+  "name": "脆弱 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔脆弱〕状態の敵は〔鎧〕の消費量が20%増加します。",
+  "lock": true,
+  "store": 5,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerDaze",
+  "name": "放心 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔放心〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eDaze",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBlock",
+  "name": "防御 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔防御〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBlock",
+  "name": "防御 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔防御〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyBlock",
+  "name": "防御 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方全員が、各自が所持中の〔防御〕 1につき防御力が1増加します。",
+  "lock": true,
+  "store": 5,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFeeble",
+  "name": "虚弱 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔虚弱〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFeeble",
+  "name": "虚弱 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔虚弱〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRegen",
+  "name": "甦り ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔甦り〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRegen",
+  "name": "甦り ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔甦り〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerThorns",
+  "name": "トゲ ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔トゲ〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertThorns",
+  "name": "トゲ ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔トゲ〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerObey",
+  "name": "服従 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔服従〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eObey",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFrostbite",
+  "name": "凍傷 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔凍傷〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFrostbite",
+  "name": "凍傷 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔凍傷〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBloodlust",
+  "name": "血の渴望 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔血の渴望〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBloodlust",
+  "name": "血の渴望 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔血の渴望〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRebound",
+  "name": "反動 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔反動〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRebound",
+  "name": "反動 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔反動〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerImmortalRage",
+  "name": "不死の怒り ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔不死の怒り〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertImmortalRage",
+  "name": "不死の怒り ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔不死の怒り〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLeakage",
+  "name": "漏電 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔漏電〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eLeakage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSpore",
+  "name": "胞子 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔胞子〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eSpore",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerPleasure",
+  "name": "快楽 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔快楽〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPleasure",
+  "name": "快楽 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔快楽〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerGrudge",
+  "name": "怨恨 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔怨恨〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyGrudge",
+  "name": "怨恨 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔怨恨〕の〔快楽〕獲得量が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBerserk",
+  "name": "狂奔 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔狂奔〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eBerserk",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVamp",
+  "name": "吸血 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔吸血〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVamp",
+  "name": "吸血 ~ 応用",
+  "series": "応用",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔吸血〕のHP回復量が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVamp",
+  "name": "吸血 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔吸血〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerCorpsebomb",
+  "name": "死体爆発 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔死体爆発〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eCorpsebomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLivingBomb",
+  "name": "生きる爆弾 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵が受ける〔生きる爆弾〕の基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eLivingBomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRage",
+  "name": "激怒 ~ 入門",
+  "series": "入門",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔激怒〕基本効果が10% / 15% / 25%増加します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRage",
+  "name": "激怒 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔激怒〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertShock",
+  "name": "感電 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔感電〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eShock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPoison",
+  "name": "中毒 ~ 実践",
+  "series": "実践",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔中毒〕消費量が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "ePoison",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiMirror",
+  "name": "鏡の破片緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔鏡の破片〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiMirror",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiShield",
+  "name": "心の壁",
+  "series": "心の壁",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔油断〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiShield",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiEvade",
+  "name": "軽い足捌き",
+  "series": "軽い足捌き",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔回避耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEvade",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiUndead",
+  "name": "実践降霊術",
+  "series": "実践降霊術",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔再生された肉体〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiUndead",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiArmor",
+  "name": "新素材鎧",
+  "series": "新素材鎧",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔鎧の破片〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiImmune",
+  "name": "免疫体系の改善",
+  "series": "免疫体系の改善",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔無効耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiImmune",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRegen",
+  "name": "完璧な再生",
+  "series": "完璧な再生",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔再生された肌〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRevenge",
+  "name": "復讐の刃",
+  "series": "復讐の刃",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "味方の〔沈着〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRevenge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCurse",
+  "name": "呪い耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔呪い耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCurse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiConfuse",
+  "name": "混乱耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔混乱耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiConfuse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStun",
+  "name": "気絶耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔気絶耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStun",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiFear",
+  "name": "恐怖耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔恐怖耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiFear",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiEntangle",
+  "name": "束縛耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔束縛耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEntangle",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCharm",
+  "name": "魅惑耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔魅惑耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCharm",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiBlind",
+  "name": "暗闇耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔暗闇耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiBlind",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStiff",
+  "name": "硬直耐性緩和",
+  "series": "[BUFF]緩和",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "敵の〔硬直耐性〕効果が10% / 15% / 25%減少します。",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStiff",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMagicUnderstan",
+  "name": "魔法の理解",
+  "series": "魔法の理解",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "最大マナが1 / 2 / 4増加します。",
+  "lock": true,
+  "store": 5,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ }
+]

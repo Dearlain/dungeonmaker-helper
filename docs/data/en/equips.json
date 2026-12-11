@@ -1,0 +1,5189 @@
+[
+ {
+  "id": 1,
+  "name": "Poor Dagger",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_04.png"
+ },
+ {
+  "id": 2,
+  "name": "Sturdy Dagger",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_02.png"
+ },
+ {
+  "id": 3,
+  "name": "Strong Dagger",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/kn_t_03.png"
+ },
+ {
+  "id": 4,
+  "name": "Poor Sword",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_08.png"
+ },
+ {
+  "id": 5,
+  "name": "Sturdy Sword",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_01.png"
+ },
+ {
+  "id": 6,
+  "name": "Strong Sword",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 24.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/sharp_blade_t.png"
+ },
+ {
+  "id": 7,
+  "name": "Light Sword",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 48.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_02.png"
+ },
+ {
+  "id": 8,
+  "name": "Sword of Vitality",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 10.0,
+  "atk": 40.0,
+  "def": 4.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_06.png"
+ },
+ {
+  "id": 9,
+  "name": "Magic Sword",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 50.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_03.png"
+ },
+ {
+  "id": 10,
+  "name": "Commander's Sword",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 42.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Battlecry",
+   "desc": "Apply 3 〔Weak〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/swords_t_07.png"
+ },
+ {
+  "id": 11,
+  "name": "Poor Leather Armor",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 60.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_12.png"
+ },
+ {
+  "id": 12,
+  "name": "Sturdy Leather Armor",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_14.png"
+ },
+ {
+  "id": 13,
+  "name": "Strong Leather Armor",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 160.0,
+  "atk": 0.0,
+  "def": 3.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_10.png"
+ },
+ {
+  "id": 14,
+  "name": "Poor Metal Armor",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_5.png"
+ },
+ {
+  "id": 15,
+  "name": "Sturdy Metal Armor",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_20.png"
+ },
+ {
+  "id": 16,
+  "name": "Strong Metal Armor",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 180.0,
+  "atk": 0.0,
+  "def": 12.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_4.png"
+ },
+ {
+  "id": 17,
+  "name": "Light Leather Armor",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 240.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_13.png"
+ },
+ {
+  "id": 18,
+  "name": "Bloodstained Armor",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 280.0,
+  "atk": 0.0,
+  "def": 6.0,
+  "skill": {
+   "name": "Vampire",
+   "desc": "Gain 9 (+1 per level) 〔Vampire〕."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_8.png"
+ },
+ {
+  "id": 19,
+  "name": "Magical Armor",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 360.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/armor_9.png"
+ },
+ {
+  "id": 20,
+  "name": "Poor Round Shield",
+  "kind": "일반 장비",
+  "grade": 0,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 9.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_01.png"
+ },
+ {
+  "id": 21,
+  "name": "Sturdy Round Shield",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 18.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_03.png"
+ },
+ {
+  "id": 22,
+  "name": "Strong Round Shield",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 27.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_04.png"
+ },
+ {
+  "id": 23,
+  "name": "Poor Long Shield",
+  "kind": "일반 장비",
+  "grade": 1,
+  "hp": 0.0,
+  "atk": 4.0,
+  "def": 15.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_02.png"
+ },
+ {
+  "id": 24,
+  "name": "Sturdy Long Shield",
+  "kind": "일반 장비",
+  "grade": 2,
+  "hp": 0.0,
+  "atk": 12.0,
+  "def": 21.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_06.png"
+ },
+ {
+  "id": 25,
+  "name": "Strong Long Shield",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 30.0,
+  "atk": 0.0,
+  "def": 30.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_08.png"
+ },
+ {
+  "id": 26,
+  "name": "Phoenix's Shield",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 40.0,
+  "skill": {
+   "name": "Breath of Fire",
+   "desc": "Inflict {DMG} damage and 36 (+1.5 per level) 〔Burn〕 to all enemies in the room.",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_07.png"
+ },
+ {
+  "id": 27,
+  "name": "Spike Shield",
+  "kind": "일반 장비",
+  "grade": 3,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_03.png"
+ },
+ {
+  "id": 28,
+  "name": "Warmonger Shield",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 45.0,
+  "atk": 0.0,
+  "def": 36.0,
+  "skill": {
+   "name": "Taunt",
+   "desc": "Gain 10 〔Taunt〕."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shield_t_05.png"
+ },
+ {
+  "id": 29,
+  "name": "Magic Shield",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 0.0,
+  "atk": 8.0,
+  "def": 40.0,
+  "skill": {
+   "name": "무작위",
+   "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/shl_t_01.png"
+ },
+ {
+  "id": 30,
+  "name": "Confusion Staff",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 100.0,
+  "atk": 36.0,
+  "def": 5.0,
+  "skill": {
+   "name": "Confusion Staff",
+   "desc": "Apply 3 〔Haze〕 to enemies that have attacked you or received damage from you."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqConfuseStaff.png"
+ },
+ {
+  "id": 31,
+  "name": "Cursed Staff",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 180.0,
+  "atk": 28.0,
+  "def": 4.0,
+  "skill": {
+   "name": "Cursed Staff",
+   "desc": "Apply 3 〔Curse〕 to enemies that have attacked you or received damage from you."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCurseStaff.png"
+ },
+ {
+  "id": 32,
+  "name": "Ruler's Staff",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 260.0,
+  "atk": 20.0,
+  "def": 4.0,
+  "skill": {
+   "name": "Ruler's Staff",
+   "desc": "Apply 10 〔Obey〕 to enemies entering the room."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerStaff.png"
+ },
+ {
+  "id": 33,
+  "name": "Thorn Gloves",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 26.0,
+  "def": 36.0,
+  "skill": {
+   "name": "Thorn Gloves",
+   "desc": "Gain 10 (+0.2 per level) 〔Thorn〕 for every damage received."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSpikeGlove.png"
+ },
+ {
+  "id": 34,
+  "name": "Shadow Gloves",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 22.0,
+  "def": 42.0,
+  "skill": {
+   "name": "Shadow Gloves",
+   "desc": "Apply 18 (+1 per level) 〔Corpse Explosion〕 to target upon inflicting damage."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkGlove.png"
+ },
+ {
+  "id": 35,
+  "name": "Ruler's Gloves",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 18.0,
+  "def": 48.0,
+  "skill": {
+   "name": "Ruler's Gloves",
+   "desc": "Gain 20 (+2 per level) 〔Pleasure〕 every time dealing or receiving damage."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRulerGlove.png"
+ },
+ {
+  "id": 36,
+  "name": "Sun Seeker",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 6.0,
+  "skill": {
+   "name": "Sun Seeker",
+   "desc": "Apply 10 〔Focus〕 to all allies in the dungeon upon killing an enemy."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunSeeker.png"
+ },
+ {
+  "id": 37,
+  "name": "Shadow Seeker",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 80.0,
+  "def": 2.0,
+  "skill": {
+   "name": "Shadow Seeker",
+   "desc": "Gain 10 〔Focus〕 from attacking enemies in 〔Panic〕 state."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDarkSeeker.png"
+ },
+ {
+  "id": 38,
+  "name": "Earth Guardian",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 60.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Earth Guardian",
+   "desc": "Gain 2 〔Absorption〕 every time you attack enemies."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqEarthGuardian.png"
+ },
+ {
+  "id": 39,
+  "name": "Black Axe",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 52.0,
+  "def": 24.0,
+  "skill": {
+   "name": "Black Axe",
+   "desc": "Apply 22 (+1 per level) 〔Burn〕 to target upon inflicting damage."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBlackAxe.png"
+ },
+ {
+  "id": 40,
+  "name": "Frost Axe",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 44.0,
+  "def": 28.0,
+  "skill": {
+   "name": "Frost Axe",
+   "desc": "Apply 5 〔Slow〕 to enemies that have attacked you or received damage from you."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFrostAxe.png"
+ },
+ {
+  "id": 41,
+  "name": "Fallen Axe",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 36.0,
+  "def": 32.0,
+  "skill": {
+   "name": "Fallen Axe",
+   "desc": "Gain 100 〔Immortality〕 at the beginning of battle. Gain 2 〔Immortality〕 for every 2 attacks."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqFallenAxe.png"
+ },
+ {
+  "id": 42,
+  "name": "Abyssal Hammer",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 220.0,
+  "atk": 39.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Abyssal Hammer",
+   "desc": "Apply 5 〔Blind〕 to enemies entering the room."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAbyssHammer.png"
+ },
+ {
+  "id": 43,
+  "name": "Enticing Hammer",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 31.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Enticing Hammer",
+   "desc": "Apply 1 〔Charm〕 to the target at 50% chance upon inflicting damage."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCharmHammer.png"
+ },
+ {
+  "id": 44,
+  "name": "Bone Hammer",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 20.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Bone Hammer",
+   "desc": "Apply 3 〔Shield〕 to all allies in the dungeon upon killing an enemy."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBoneHammer.png"
+ },
+ {
+  "id": 45,
+  "name": "Crystal Hammer",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 35.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Crystal Hammer",
+   "desc": "Gain 100 〔Absorption〕 at the beginning of battle. Apply 2 〔Absorption〕 to all allies in adjacent rooms for every 3 attacks."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqCrystalHammer.png"
+ },
+ {
+  "id": 46,
+  "name": "Volcano Destroyer",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 88.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Volcano Destroyer",
+   "desc": "Attacking an enemy under the effect of 〔Burn〕 causes damage to nearby targets as much as 50% of 〔Burn〕 applied to an enemy."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVolcano.png",
+  "chal": [
+   {
+    "name": "Metronome",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Venom spore",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 120.0,
+  "atk": 47.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Venom spore",
+   "desc": "Attacking an enemy under the effect of 〔Poison〕 causes damage to nearby targets as much as 50% of 〔Poison〕 applied to an enemy."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqVenom.png",
+  "chal": [
+   {
+    "name": "A Poor Tenant",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Death's Reach",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 54.0,
+  "def": 18.0,
+  "skill": {
+   "name": "Death's Reach",
+   "desc": "Triggers 〔Corpse Explosion〕 and 〔Poison〕 applied to target at the time of attack."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqDeathGrip.png",
+  "chal": [
+   {
+    "name": "Broken Illusion",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Avalanche",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 110.0,
+  "atk": 66.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Avalanche",
+   "desc": "When inflicting damage, Apply 3 〔Slow〕 and 〔Frostbite〕 to target."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqAvalanche.png",
+  "chal": [
+   {
+    "name": "Fate Unknown",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Runic Ax",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 72.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Runic Ax",
+   "desc": "Apply 20% additional damage for every 〔Immune〕 to enemy under 〔Immune〕 effect, and decrease their 〔Immune〕 stat by 8."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqRuneAxe.png",
+  "chal": [
+   {
+    "name": "Big Earthquake",
+    "diff": "보통"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Bow of Light",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "Bow of Light",
+   "desc": "Apply 500% damage to enemies under 〔Blind〕 effect and decrease their 〔Blind〕 stat by 1."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqBowofLight.png",
+  "chal": [
+   {
+    "name": "Metronome",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Punishing Hands",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Punishing Hands",
+   "desc": "When attacking enemy, Apply additional damage as much as 24% of your current LIFE."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqLightGrip.png",
+  "chal": [
+   {
+    "name": "A Poor Tenant",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Solar Scepter",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 280.0,
+  "atk": 46.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Solar Scepter",
+   "desc": "When inflicting damage, Apply 60 (+0.5 per level) 〔Burn〕 and 〔Shock〕 to target."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": false,
+  "showDic": true,
+  "icon": "img/equips/eEqSunScepter.png",
+  "chal": [
+   {
+    "name": "Fate Unknown",
+    "diff": "어려움"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Dead Man's Sword",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 100.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": {
+   "name": "Dead Man's Sword",
+   "desc": "Apply 100% additional damage to enemy under 〔Immortality〕 effect, and decrease their 〔Immortality〕 stat by 1."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqUndeadSword.png"
+ },
+ {
+  "id": 56,
+  "name": "DNA Analyzer",
+  "kind": "일반 장비",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 20.0,
+  "def": 10.0,
+  "skill": null,
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": true,
+  "icon": "img/equips/eEqGeneAnalyzer.png"
+ },
+ {
+  "id": 57,
+  "name": "Ruined Abyssal Sword",
+  "kind": "일반 장비",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Ruined Abyssal Sword",
+   "desc": "Combat ability increases by 100%. Inflicts 1000% extra damage to the goddess. Goddess can be captured when defeated."
+  },
+  "kw": null,
+  "mon": null,
+  "lock": true,
+  "store": false,
+  "event": true,
+  "showDic": false,
+  "icon": "img/equips/eEq_57.png"
+ },
+ {
+  "id": 100,
+  "name": "Corruption",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Corruption",
+   "desc": "Apply keyword to equipped allies. (Corruption)"
+  },
+  "kw": "eFallen",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 101,
+  "name": "Wrath",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Wrath",
+   "desc": "Apply keyword to equipped allies. (Wrath)"
+  },
+  "kw": "eRage",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 102,
+  "name": "Immortality",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Immortality",
+   "desc": "Apply keyword to equipped allies. (Immortality)"
+  },
+  "kw": "eUndead",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 103,
+  "name": "Flame",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Flame",
+   "desc": "Apply keyword to equipped allies. (Flame)"
+  },
+  "kw": "eFlame",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 104,
+  "name": "Deadly Poison",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Deadly Poison",
+   "desc": "Apply keyword to equipped allies. (Deadly Poison)"
+  },
+  "kw": "eVenom",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 105,
+  "name": "Beast",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Beast",
+   "desc": "Apply keyword to equipped allies. (Beast)"
+  },
+  "kw": "eBeast",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 106,
+  "name": "Bladesman",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Bladesman",
+   "desc": "Apply keyword to equipped allies. (Bladesman)"
+  },
+  "kw": "eSwordman",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 107,
+  "name": "Predator",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Predator",
+   "desc": "Apply keyword to equipped allies. (Predator)"
+  },
+  "kw": "ePredator",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 108,
+  "name": "Vanguard",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Vanguard",
+   "desc": "Apply keyword to equipped allies. (Vanguard)"
+  },
+  "kw": "eVanguard",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 109,
+  "name": "Assassin",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Assassin",
+   "desc": "Apply keyword to equipped allies. (Assassin)"
+  },
+  "kw": "eAssasin",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 110,
+  "name": "Wizard",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Wizard",
+   "desc": "Apply keyword to equipped allies. (Wizard)"
+  },
+  "kw": "eMagician",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 111,
+  "name": "Spirit",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Spirit",
+   "desc": "Apply keyword to equipped allies. (Spirit)"
+  },
+  "kw": "eElemental",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 112,
+  "name": "Sorcerer",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Sorcerer",
+   "desc": "Apply keyword to equipped allies. (Sorcerer)"
+  },
+  "kw": "eSocerer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 113,
+  "name": "Brawler",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Brawler",
+   "desc": "Apply keyword to equipped allies. (Brawler)"
+  },
+  "kw": "eBrawler",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 114,
+  "name": "Healer",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Healer",
+   "desc": "Apply keyword to equipped allies. (Healer)"
+  },
+  "kw": "eHealer",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 115,
+  "name": "Berserker",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Berserker",
+   "desc": "Apply keyword to equipped allies. (Berserker)"
+  },
+  "kw": "eBerserker",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 116,
+  "name": "Hunter",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Hunter",
+   "desc": "Apply keyword to equipped allies. (Hunter)"
+  },
+  "kw": "eHunter",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 117,
+  "name": "Sap",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Sap",
+   "desc": "Apply keyword to equipped allies. (Sap)"
+  },
+  "kw": "eSlime",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 118,
+  "name": "Demon",
+  "kind": "키워드 보석",
+  "grade": 5,
+  "hp": 0.0,
+  "atk": 0.0,
+  "def": 0.0,
+  "skill": {
+   "name": "Demon",
+   "desc": "Apply keyword to equipped allies. (Demon)"
+  },
+  "kw": "eDemon",
+  "mon": null,
+  "lock": true,
+  "store": true,
+  "event": false,
+  "showDic": false,
+  "icon": null
+ },
+ {
+  "id": 1001,
+  "name": "The orb of Minotaur Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "Overwhelm",
+   "desc": "Inflict {DMG} damage and Apply 3 〔Weak〕 to an enemy.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 1,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov001.png"
+ },
+ {
+  "id": 1002,
+  "name": "The orb of Orc Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Smash",
+   "desc": "Inflict {DMG} damage to the enemy. Inflict 400% on 〔Armor〕.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 2,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov002.png"
+ },
+ {
+  "id": 1003,
+  "name": "The orb of Goblin Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 80.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Trickery",
+   "desc": "Inflict double damage to enemy under the effect of 〔Haze〕 or 〔Stun〕."
+  },
+  "kw": null,
+  "mon": 3,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov003.png"
+ },
+ {
+  "id": 1004,
+  "name": "The orb of Ent Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Vine Lasso",
+   "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to all enemies in the room.",
+   "dmg": [
+    18.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 4,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov004.png"
+ },
+ {
+  "id": 1005,
+  "name": "The orb of Nymph Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 90.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Life Bloomer",
+   "desc": "Restore LIFE by {HEAL} and Apply 12 (+2 per level) 〔Regeneration〕 to an ally.",
+   "dmg": [
+    0.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 5,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov005.png"
+ },
+ {
+  "id": 1006,
+  "name": "The orb of Imp Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 75.0,
+  "atk": 17.0,
+  "def": 8.75,
+  "skill": {
+   "name": "Havoc",
+   "desc": "Apply 3 〔Haze〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": 6,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov006.png"
+ },
+ {
+  "id": 1007,
+  "name": "The orb of Hell Hound Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 85.0,
+  "atk": 16.0,
+  "def": 6.5,
+  "skill": {
+   "name": "Hellfire Claws",
+   "desc": "Inflict {DMG} damage to an enemy. If the target is under the effect of 〔Burn〕, repeat 4 times.",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 7,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov007.png"
+ },
+ {
+  "id": 1008,
+  "name": "The orb of Salamander Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 95.0,
+  "atk": 16.0,
+  "def": 6.75,
+  "skill": {
+   "name": "Burning Sword",
+   "desc": "Inflict {DMG} damage, and then inflict additional damage as much as enemy's 〔Burn〕.",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 8,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov008.png"
+ },
+ {
+  "id": 1009,
+  "name": "The orb of Nightmare Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 8.5,
+  "skill": {
+   "name": "Nightmare Spear",
+   "desc": "Inflict {DMG} damage. Inflict 1 〔Stun〕 if the enemy has the 〔Panic〕 status.",
+   "dmg": [
+    24.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 9,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov009.png"
+ },
+ {
+  "id": 1010,
+  "name": "The orb of Slime Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 6.5,
+  "skill": {
+   "name": "Healing Wave",
+   "desc": "Apply 2 (+0.25 per level) 〔Regeneration〕 to all allies in the room when being attacked."
+  },
+  "kw": null,
+  "mon": 10,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov010.png"
+ },
+ {
+  "id": 1011,
+  "name": "The orb of Lizardman Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 6.5,
+  "skill": {
+   "name": "Cleansing Wave",
+   "desc": "Remove all debuffs of one ally's."
+  },
+  "kw": null,
+  "mon": 11,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov011.png"
+ },
+ {
+  "id": 1012,
+  "name": "The orb of Succubus Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 120.0,
+  "atk": 23.0,
+  "def": 9.0,
+  "skill": {
+   "name": "Love Whiplash",
+   "desc": "Inflict {DMG} damage and 1 〔Charm〕 to an enemy.",
+   "dmg": [
+    21.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 12,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov012.png"
+ },
+ {
+  "id": 1013,
+  "name": "The orb of Black Knight Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 9.0,
+  "skill": {
+   "name": "Deadman Sword",
+   "desc": "For each attack, deal 15% additional damage for each unique debuff on the enemy."
+  },
+  "kw": null,
+  "mon": 13,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov013.png"
+ },
+ {
+  "id": 1014,
+  "name": "The orb of Phoenix Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 190.0,
+  "atk": 28.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Reviving Flame",
+   "desc": "At the time of death, inflict {DMG} to all enemies in the room and revive with full LIFE. This effect is only activated once per battle.",
+   "dmg": [
+    999.0,
+    99.0
+   ]
+  },
+  "kw": null,
+  "mon": 14,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov014.png"
+ },
+ {
+  "id": 1015,
+  "name": "The orb of Medusa Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 170.0,
+  "atk": 29.0,
+  "def": 14.0,
+  "skill": {
+   "name": "Petrifying Curse",
+   "desc": "Apply 1 〔Stun〕, 3 〔Vulnerable〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": 15,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov015.png"
+ },
+ {
+  "id": 1016,
+  "name": "The orb of Ifrit Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 140.0,
+  "atk": 31.0,
+  "def": 11.5,
+  "skill": {
+   "name": "Fire Dance",
+   "desc": "Inflict {DMG} damage and Apply 6 (+0.35 per level) 〔Burn〕 to the attacker.",
+   "dmg": [
+    7.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 16,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov016.png"
+ },
+ {
+  "id": 1017,
+  "name": "The orb of Naga Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 110.0,
+  "atk": 23.0,
+  "def": 11.0,
+  "skill": {
+   "name": "Sword Dance",
+   "desc": "Inflict {DMG} damage to all enemies in the room 4 times.",
+   "dmg": [
+    9.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 17,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov017.png"
+ },
+ {
+  "id": 1018,
+  "name": "The orb of Reaper Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 150.0,
+  "atk": 30.0,
+  "def": 14.0,
+  "skill": {
+   "name": "Shrieking Soul",
+   "desc": "Apply 3 〔Vulnerable〕, 3 〔Weak〕, 3 〔Panic〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": 18,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov018.png"
+ },
+ {
+  "id": 1019,
+  "name": "The orb of Ghoul Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 22.0,
+  "def": 11.5,
+  "skill": {
+   "name": "Toxic Claws",
+   "desc": "Inflict 15 (+0.75 per level) 〔Poison〕 each time you inflict damage."
+  },
+  "kw": null,
+  "mon": 19,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov019.png"
+ },
+ {
+  "id": 1020,
+  "name": "The orb of Gargoyle Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Magic Zone",
+   "desc": "Apply 2 〔Shield〕, 2 〔Immune〕 to all allies in the room."
+  },
+  "kw": null,
+  "mon": 20,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov020.png"
+ },
+ {
+  "id": 1021,
+  "name": "The orb of Gargoyle Girl",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Magic Zone",
+   "desc": "Apply 2 〔Shield〕, 2 〔Immune〕 to all allies in the room."
+  },
+  "kw": null,
+  "mon": 21,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov021.png"
+ },
+ {
+  "id": 1022,
+  "name": "The orb of Lich Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 130.0,
+  "atk": 30.0,
+  "def": 13.0,
+  "skill": {
+   "name": "Corpse Explosion",
+   "desc": "Inflict {DMG} damage and Apply 10 (+1 per level) 〔Corpse Explosion〕 to an enemy.",
+   "dmg": [
+    20.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 22,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov022.png"
+ },
+ {
+  "id": 1023,
+  "name": "The orb of Vampire Girl",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "Scarlet Aurora",
+   "desc": "Apply 6 (+0.3 per level) 〔Vampire〕 to all allies in the room when attacking enemy."
+  },
+  "kw": null,
+  "mon": 23,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov023.png"
+ },
+ {
+  "id": 1024,
+  "name": "The orb of Thetis",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 360.0,
+  "atk": 36.0,
+  "def": 28.0,
+  "skill": {
+   "name": "Abysmal Curse",
+   "desc": "Apply 3 〔Dull〕 to heroes entering the dungeon. Also, damage received from enemies under the effect of 〔Slow〕 or 〔Dull〕 will decrease by 50%."
+  },
+  "kw": null,
+  "mon": 24,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov024.png"
+ },
+ {
+  "id": 1025,
+  "name": "The orb of Arachne",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 42.0,
+  "def": 26.0,
+  "skill": {
+   "name": "Spider Web",
+   "desc": "Apply 15 〔Vulnerable〕 and 〔Slow〕 to heroes entering the room. Also, damage inflicted to enemies under the effect of 〔Slow〕 increases by 100%."
+  },
+  "kw": null,
+  "mon": 25,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov025.png"
+ },
+ {
+  "id": 1026,
+  "name": "The orb of Cleopatra",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 340.0,
+  "atk": 32.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Femme Fatale",
+   "desc": "Apply 2 〔Charm〕 to heroes that entered the dungeon. Also, inflict 100% more damage to enemies under the effect of 〔Charm〕."
+  },
+  "kw": null,
+  "mon": 26,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov026.png"
+ },
+ {
+  "id": 1027,
+  "name": "The orb of Suparna",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 300.0,
+  "atk": 48.0,
+  "def": 22.0,
+  "skill": {
+   "name": "Fire Storm",
+   "desc": "Inflict {DMG} damage and Apply 36 (+2 per level) 〔Burn〕 to all enemies in the dungeon. Also, damage received from enemies under the effect of 〔Burn〕 is reduced by 30%.",
+   "dmg": [
+    48.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 27,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov027.png"
+ },
+ {
+  "id": 1028,
+  "name": "The orb of Fairy",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 320.0,
+  "atk": 38.0,
+  "def": 30.0,
+  "skill": {
+   "name": "Healing Wind",
+   "desc": "Apply 12 (+1 per level) 〔Regeneration〕 and 2 〔Shield〕 to all allies in the dungeon."
+  },
+  "kw": null,
+  "mon": 28,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov028.png"
+ },
+ {
+  "id": 1029,
+  "name": "The orb of White Fang",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 330.0,
+  "atk": 43.0,
+  "def": 24.0,
+  "skill": {
+   "name": "Avalanche",
+   "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 to all enemies in the dungeon. Apply extra 1 〔Stun〕 to enemies under the effect of 〔Slow〕.",
+   "dmg": [
+    54.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 29,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov029.png"
+ },
+ {
+  "id": 1030,
+  "name": "The orb of Shiva",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 350.0,
+  "atk": 36.0,
+  "def": 29.0,
+  "skill": {
+   "name": "Poignant Chill",
+   "desc": "Apply 2 〔Stun〕 to heroes entering the room. Also, Apply 1 〔Stun〕 to attacking enemies."
+  },
+  "kw": null,
+  "mon": 30,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov030.png"
+ },
+ {
+  "id": 1031,
+  "name": "The orb of Sephiroth",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 400.0,
+  "atk": 29.0,
+  "def": 31.0,
+  "skill": {
+   "name": "Deep Roots",
+   "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to all enemies in combat. Also, Apply 1 〔Chained〕 to attacking enemies.",
+   "dmg": [
+    22.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 31,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov031.png"
+ },
+ {
+  "id": 1032,
+  "name": "The orb of Baphomet",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 310.0,
+  "atk": 41.0,
+  "def": 28.0,
+  "skill": {
+   "name": "Black Curtain",
+   "desc": "Apply 5 〔Haze〕 to heroes entering the dungeon. Also, damage infliceted to enemies under the effect of 〔Haze〕 is increased by 100%."
+  },
+  "kw": null,
+  "mon": 32,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov032.png"
+ },
+ {
+  "id": 1033,
+  "name": "The orb of Death Knight",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 370.0,
+  "atk": 38.0,
+  "def": 25.0,
+  "skill": {
+   "name": "Blade of Death",
+   "desc": "Inflict {DMG} damage to target, and Apply extra 15% damage per number of 〔Immortality〕 applied to self. Apply 3 〔Immortality〕 to all monsters if this kills an enemy.",
+   "dmg": [
+    60.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 33,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov033.png"
+ },
+ {
+  "id": 1034,
+  "name": "The orb of Red Wyvern",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 290.0,
+  "atk": 48.0,
+  "def": 23.0,
+  "skill": {
+   "name": "Flame Blitz",
+   "desc": "Apply 20 (+1 per level) 〔Burn〕 to heroes entering the dungeon. Also, Gain 2 〔Acceleration〕 from attacking enemies under the effect of 〔Burn〕."
+  },
+  "kw": null,
+  "mon": 34,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov034.png"
+ },
+ {
+  "id": 1035,
+  "name": "The orb of Dryanid",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 390.0,
+  "atk": 34.0,
+  "def": 27.0,
+  "skill": {
+   "name": "Healing Rain",
+   "desc": "Fully restore LIFE of all monsters in the room and Apply 1 〔Absorption〕."
+  },
+  "kw": null,
+  "mon": 35,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov035.png"
+ },
+ {
+  "id": 1036,
+  "name": "The orb of Bone Dragon",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 380.0,
+  "atk": 33.0,
+  "def": 29.0,
+  "skill": {
+   "name": "Bad Breath",
+   "desc": "Inflict {DMG} damage and Apply 5 〔Weak〕 and 〔Vulnerable〕 to all enemies in the dungeon.",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 36,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov036.png"
+ },
+ {
+  "id": 1037,
+  "name": "The orb of Ignis",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 171.0,
+  "def": 88.0,
+  "skill": {
+   "name": "Volcanic Rage",
+   "desc": "Apply 2 〔Focus〕, 〔Acceleration〕, and 〔Hatred〕 to all allies in the dungeon. Also, Apply 2 〔Stun〕 and {VATK} 〔Burn〕 to the attacker."
+  },
+  "kw": null,
+  "mon": 37,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov037.png"
+ },
+ {
+  "id": 1038,
+  "name": "The orb of Crow",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 186.0,
+  "def": 76.0,
+  "skill": {
+   "name": "Enraged Soul",
+   "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all monsters in the dungeon."
+  },
+  "kw": null,
+  "mon": 38,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov038.png"
+ },
+ {
+  "id": 1039,
+  "name": "The orb of Dragon Miko",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 192.0,
+  "def": 77.0,
+  "skill": {
+   "name": "Deep Sea Invitation",
+   "desc": "Inflict {DMG} damage, Apply 3 〔Slow〕, 2 〔Dull〕, and 1 〔Overweight〕 to all enemies in the dungeon.",
+   "dmg": [
+    60.0,
+    0.8
+   ]
+  },
+  "kw": null,
+  "mon": 39,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov039.png"
+ },
+ {
+  "id": 1040,
+  "name": "The orb of Soul Harvester",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 860.0,
+  "atk": 161.0,
+  "def": 73.0,
+  "skill": {
+   "name": "Soul Grant",
+   "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all traps in the dungeon."
+  },
+  "kw": null,
+  "mon": 40,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov040.png"
+ },
+ {
+  "id": 1041,
+  "name": "The orb of Messenger of the Sky",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 168.0,
+  "def": 82.0,
+  "skill": {
+   "name": "Thunder",
+   "desc": "Apply 24 (+2 per level) 〔Shock〕 and 2 〔Recharge〕 to all enemies in the dungeon, and 1 〔Stun〕 at 35% chance."
+  },
+  "kw": null,
+  "mon": 41,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov041.png"
+ },
+ {
+  "id": 1042,
+  "name": "The orb of Ancient Druid",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 159.0,
+  "def": 81.0,
+  "skill": {
+   "name": "Ancient Potion",
+   "desc": "Apply 12% of max LIFE + 〔Regeneration〕, 〔Armor〕, 〔Fury〕 as much of 100% of LIFE lost to all monsters in the dungeon."
+  },
+  "kw": null,
+  "mon": 42,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov042.png"
+ },
+ {
+  "id": 1043,
+  "name": "The orb of Dimension Girl",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 167.0,
+  "def": 79.0,
+  "skill": {
+   "name": "Super-Dimensional Maneuver",
+   "desc": "Gain 1 〔Dodge〕 for every action. Also, the monster's attack won't be missed or absorbed."
+  },
+  "kw": null,
+  "mon": 43,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov043.png"
+ },
+ {
+  "id": 1064,
+  "name": "The orb of Wisp Girl",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 200.0,
+  "atk": 40.0,
+  "def": 20.0,
+  "skill": {
+   "name": "Superconductive Spirit",
+   "desc": "Apply 6 (+0.6 per level) 〔Shock〕 and 1 〔Recharge〕 to all enemies in the dungeon when hit. Damage received is decreased by 60%."
+  },
+  "kw": null,
+  "mon": 64,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov064.png"
+ },
+ {
+  "id": 1065,
+  "name": "The orb of Kirin",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 1000.0,
+  "atk": 200.0,
+  "def": 100.0,
+  "skill": {
+   "name": "Thunderous Judgment",
+   "desc": "Apply 10 〔Electrical Short〕 to all enemies in the dungeon, and 〔Electrical Short〕 is triggered immediately."
+  },
+  "kw": null,
+  "mon": 65,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov065.png"
+ },
+ {
+  "id": 1101,
+  "name": "The orb of Slime",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 5.0,
+  "def": 2.0,
+  "skill": {
+   "name": "Regeneration",
+   "desc": "Gain 3 (+0.5 per level) 〔Regeneration〕 when attacked."
+  },
+  "kw": null,
+  "mon": 101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov101.png"
+ },
+ {
+  "id": 1102,
+  "name": "The orb of Dark Slime",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 11.0,
+  "def": 4.0,
+  "skill": {
+   "name": "Toxic Mucus",
+   "desc": "Apply 4 (+0.3 per level) 〔Poison〕 to enemies that have attacked you or received damage from you."
+  },
+  "kw": null,
+  "mon": 102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov102.png"
+ },
+ {
+  "id": 1103,
+  "name": "The orb of King Slime",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Ultraregeneration",
+   "desc": "Gain 8 (+0.8 per level) 〔Regeneration〕 when attacked."
+  },
+  "kw": null,
+  "mon": 103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov103.png"
+ },
+ {
+  "id": 1104,
+  "name": "The orb of Imp",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 1.5,
+  "skill": {
+   "name": "Cunning Whisper",
+   "desc": "Apply 3 〔Haze〕 to an enemy."
+  },
+  "kw": null,
+  "mon": 104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov104.png"
+ },
+ {
+  "id": 1105,
+  "name": "The orb of Goblin",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 50.0,
+  "atk": 4.0,
+  "def": 1.0,
+  "skill": {
+   "name": "Loot Collection",
+   "desc": "50% chance to Gain 1 Gold when killing an enemy."
+  },
+  "kw": null,
+  "mon": 105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov105.png"
+ },
+ {
+  "id": 1106,
+  "name": "The orb of Skull",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "Skull",
+   "desc": "Become immune to 〔Poison〕. Gain 3 〔Immortality〕 at the start of the battle."
+  },
+  "kw": null,
+  "mon": 106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov106.png"
+ },
+ {
+  "id": 1107,
+  "name": "The orb of Skull Knight",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 6.0,
+  "skill": {
+   "name": "Art of Death",
+   "desc": "Gain 2 〔Immortality〕 for every 3 attacks."
+  },
+  "kw": null,
+  "mon": 107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov107.png"
+ },
+ {
+  "id": 1108,
+  "name": "The orb of Zombie",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.0,
+  "skill": {
+   "name": "Barely Alive",
+   "desc": "Gain 3 (+0.5 per level) 〔Armor〕 for every damage received."
+  },
+  "kw": null,
+  "mon": 108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov108.png"
+ },
+ {
+  "id": 1109,
+  "name": "The orb of Mummy",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 15.0,
+  "def": 9.0,
+  "skill": {
+   "name": "Mummy's Curse",
+   "desc": "Apply 5 〔Weak〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": 109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov109.png"
+ },
+ {
+  "id": 1110,
+  "name": "The orb of Salamander",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 3.5,
+  "skill": {
+   "name": "Charred Leather",
+   "desc": "Convert 〔Burn〕 applied to you to 〔Fury〕. Also, damage received from enemies under the effect of 〔Burn〕 is reduced by 50%."
+  },
+  "kw": null,
+  "mon": 110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov110.png"
+ },
+ {
+  "id": 1111,
+  "name": "The orb of Lizardman",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 95.0,
+  "atk": 9.0,
+  "def": 3.75,
+  "skill": {
+   "name": "Sword n' Shield",
+   "desc": "Gain 3 (+0.75 per level) 〔Armor〕 for every attack."
+  },
+  "kw": null,
+  "mon": 111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov111.png"
+ },
+ {
+  "id": 1112,
+  "name": "The orb of Harpy",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 70.0,
+  "atk": 10.0,
+  "def": 4.5,
+  "skill": {
+   "name": "Flight",
+   "desc": "Gain 3 〔Dodge〕."
+  },
+  "kw": null,
+  "mon": 112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov112.png"
+ },
+ {
+  "id": 1113,
+  "name": "The orb of Orc",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 85.0,
+  "atk": 10.0,
+  "def": 3.75,
+  "skill": {
+   "name": "Berserk",
+   "desc": "Gain 50 〔Rampage〕 at the start of the battle."
+  },
+  "kw": null,
+  "mon": 113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov113.png"
+ },
+ {
+  "id": 1114,
+  "name": "The orb of High Orc",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 6.0,
+  "skill": {
+   "name": "War Cry",
+   "desc": "Apply 6 (+1 per level) 〔Fury〕 to all allies in the room."
+  },
+  "kw": null,
+  "mon": 114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov114.png"
+ },
+ {
+  "id": 1115,
+  "name": "The orb of Hell Hound",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 80.0,
+  "atk": 10.0,
+  "def": 4.0,
+  "skill": {
+   "name": "Hellfire",
+   "desc": "When inflicting damage, apply 12 (+1 per level) 〔Burn〕 to target."
+  },
+  "kw": null,
+  "mon": 115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov115.png"
+ },
+ {
+  "id": 1116,
+  "name": "The orb of Cerberus",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 5.5,
+  "skill": {
+   "name": "Triple Heads",
+   "desc": "Attacks target 2 more enemies. ATK decreases by 33%."
+  },
+  "kw": null,
+  "mon": 116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov116.png"
+ },
+ {
+  "id": 1117,
+  "name": "The orb of Gargoyle",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 90.0,
+  "atk": 9.0,
+  "def": 5.5,
+  "skill": {
+   "name": "Rune Protection",
+   "desc": "Gain 3 〔Shield〕, 3 〔Immune〕"
+  },
+  "kw": null,
+  "mon": 117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov117.png"
+ },
+ {
+  "id": 1118,
+  "name": "The orb of Dire Wolf",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 5.5,
+  "skill": {
+   "name": "Predation",
+   "desc": "Inflict {DMG} damage and apply 3 〔Vulnerable〕 to an enemy.",
+   "dmg": [
+    19.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov118.png"
+ },
+ {
+  "id": 1119,
+  "name": "The orb of Werewolf",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 140.0,
+  "atk": 17.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Blood Hunting",
+   "desc": "All allies in adjacent rooms gain 2 〔Acceleration〕, 2 〔Focus〕."
+  },
+  "kw": null,
+  "mon": 119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov119.png"
+ },
+ {
+  "id": 1120,
+  "name": "The orb of Golem",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 14.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Stone Skin",
+   "desc": "〔DEF〕 increases by 5 (+0.25 per level)."
+  },
+  "kw": null,
+  "mon": 120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov120.png"
+ },
+ {
+  "id": 1121,
+  "name": "The orb of Ice Golem",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 12.5,
+  "skill": {
+   "name": "Ice Armor",
+   "desc": "〔DEF〕 increases by 5 (+0.25 per level). Apply 1 〔Slow〕 to attackers."
+  },
+  "kw": null,
+  "mon": 121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov121.png"
+ },
+ {
+  "id": 1122,
+  "name": "The orb of Bat",
+  "kind": "보옥",
+  "grade": 0,
+  "hp": 40.0,
+  "atk": 6.0,
+  "def": 2.0,
+  "skill": {
+   "name": "Ultrasonic Wave",
+   "desc": "Inflict {DMG} damage and apply 1 〔Rigidity〕 to an enemy.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov122.png"
+ },
+ {
+  "id": 1123,
+  "name": "The orb of Sahuagin",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 60.0,
+  "atk": 11.0,
+  "def": 4.5,
+  "skill": {
+   "name": "Deep Sea Spear",
+   "desc": "Inflict {DMG} damage to an enemy. If the target is under the effect of 〔Weak〕, deal double damage.",
+   "dmg": [
+    24.0,
+    4.0
+   ]
+  },
+  "kw": null,
+  "mon": 123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov123.png"
+ },
+ {
+  "id": 1124,
+  "name": "The orb of Nightmare",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 16.0,
+  "def": 7.0,
+  "skill": {
+   "name": "Fear Alive",
+   "desc": "Apply 3 〔Panic〕 to enemies entering the room."
+  },
+  "kw": null,
+  "mon": 124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov124.png"
+ },
+ {
+  "id": 1125,
+  "name": "The orb of Minotaur",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 15.0,
+  "def": 5.5,
+  "skill": {
+   "name": "Power",
+   "desc": "Doubles the effect of 〔Fury〕."
+  },
+  "kw": null,
+  "mon": 125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov125.png"
+ },
+ {
+  "id": 1126,
+  "name": "The orb of Minotaur King",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 170.0,
+  "atk": 20.0,
+  "def": 7.5,
+  "skill": {
+   "name": "Crushing Power",
+   "desc": "Gain 5 (+0.5 per level) 〔Fury〕 at the start of the battle. Double the effect of 〔Fury〕."
+  },
+  "kw": null,
+  "mon": 126,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov126.png"
+ },
+ {
+  "id": 1127,
+  "name": "The orb of Ogre",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 150.0,
+  "atk": 13.0,
+  "def": 5.0,
+  "skill": {
+   "name": "Swing",
+   "desc": "Inflict {DMG} damage to an enemy. Repeat 3 times.",
+   "dmg": [
+    16.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 127,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov127.png"
+ },
+ {
+  "id": 1128,
+  "name": "The orb of Cyclops",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 190.0,
+  "atk": 19.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Shockwave",
+   "desc": "Inflict {DMG} damage and Apply 3 〔Vulnerable〕 to all enemies in the room.",
+   "dmg": [
+    14.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 128,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov128.png"
+ },
+ {
+  "id": 1129,
+  "name": "The orb of Lich",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 100.0,
+  "atk": 24.0,
+  "def": 8.0,
+  "skill": {
+   "name": "Corpse Harvest",
+   "desc": "Gain 2 〔Immortality〕 every time a unit dies in this room."
+  },
+  "kw": null,
+  "mon": 129,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov129.png"
+ },
+ {
+  "id": 1130,
+  "name": "The orb of Reaper",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 130.0,
+  "atk": 22.0,
+  "def": 10.5,
+  "skill": {
+   "name": "Soul Harvest",
+   "desc": "Inflict {DMG} damage to an enemy. If this skill kills the enemy, recover all allies' LIFE by {VATK}.",
+   "dmg": [
+    32.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 130,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov130.png"
+ },
+ {
+  "id": 1131,
+  "name": "The orb of Ent",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 210.0,
+  "atk": 18.0,
+  "def": 11.0,
+  "skill": {
+   "name": "Vine Lasso",
+   "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to an enemy.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 131,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov131.png"
+ },
+ {
+  "id": 1132,
+  "name": "The orb of Phoenix",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 21.0,
+  "def": 9.0,
+  "skill": {
+   "name": "Breath of Fire",
+   "desc": "Inflict {DMG} damage and 36 (+1.5 per level) 〔Burn〕 to all enemies in the room.",
+   "dmg": [
+    24.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 132,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov132.png"
+ },
+ {
+  "id": 1135,
+  "name": "The orb of Dullahan",
+  "kind": "보옥",
+  "grade": 1,
+  "hp": 110.0,
+  "atk": 8.0,
+  "def": 3.5,
+  "skill": {
+   "name": "Boxed Fear",
+   "desc": "Gain 5 〔Defense〕 and restore LIFE by {HEAL}.",
+   "dmg": [
+    0.0,
+    10.0
+   ]
+  },
+  "kw": null,
+  "mon": 134,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov135.png"
+ },
+ {
+  "id": 1136,
+  "name": "The orb of Mimic",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 110.0,
+  "atk": 20.0,
+  "def": 9.0,
+  "skill": {
+   "name": "Hellfire Skewer",
+   "desc": "Inflict {DMG} damage and Apply 36 (+1.5 per level) 〔Burn〕 to target.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 135,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov136.png"
+ },
+ {
+  "id": 1137,
+  "name": "The orb of Hellfire Imp",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 150.0,
+  "atk": 26.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Hellfire Breath",
+   "desc": "Inflict {DMG} damage and 18 (+0.75 per level) 〔Burn〕 to all enemies in the room.",
+   "dmg": [
+    19.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 136,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov137.png"
+ },
+ {
+  "id": 1138,
+  "name": "The orb of Fire Wolf",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 220.0,
+  "atk": 32.0,
+  "def": 18.0,
+  "skill": {
+   "name": "Lava Skin",
+   "desc": "Damage received is reduced by 40%. Also, Apply 8 (+0.4 per level) 〔Burn〕 to the attacker."
+  },
+  "kw": null,
+  "mon": 137,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov138.png"
+ },
+ {
+  "id": 1139,
+  "name": "The orb of Lava Golem",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 120.0,
+  "atk": 16.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Rotten Claw",
+   "desc": "Inflict {DMG} damage and Apply 4 〔Weak〕 to target.",
+   "dmg": [
+    12.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 138,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov139.png"
+ },
+ {
+  "id": 1140,
+  "name": "The orb of Skull Hound",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 22.0,
+  "def": 15.0,
+  "skill": {
+   "name": "Fear Mark",
+   "desc": "Inflict 10 〔Panic〕 to all enemies in the room. Deal 50% more damage to enemies with 〔Panic〕."
+  },
+  "kw": null,
+  "mon": 139,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov140.png"
+ },
+ {
+  "id": 1141,
+  "name": "The orb of Shadowmere",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 260.0,
+  "atk": 24.0,
+  "def": 22.0,
+  "skill": {
+   "name": "Immortal Being",
+   "desc": "Gain 5 〔Immortality〕 at the beginning of battle. Also, damage received from enemies under the effect of 〔Panic〕 decreases by 75%."
+  },
+  "kw": null,
+  "mon": 140,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov141.png"
+ },
+ {
+  "id": 1142,
+  "name": "The orb of Ancient Mummy",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 160.0,
+  "atk": 20.0,
+  "def": 17.0,
+  "skill": {
+   "name": "Idolatry",
+   "desc": "Damage received decreases by 33%, and healing effect received increases by 100%."
+  },
+  "kw": null,
+  "mon": 141,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov142.png"
+ },
+ {
+  "id": 1143,
+  "name": "The orb of Zealot",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 180.0,
+  "atk": 37.0,
+  "def": 17.0,
+  "skill": {
+   "name": "Natural Potion",
+   "desc": "Apply 36 (+1.8 per level) 〔Regeneration〕, 2 〔Shield〕 to all allies in the room."
+  },
+  "kw": null,
+  "mon": 142,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov143.png"
+ },
+ {
+  "id": 1144,
+  "name": "The orb of Druid",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 130.0,
+  "atk": 15.0,
+  "def": 12.0,
+  "skill": {
+   "name": "Prey Sighted",
+   "desc": "Apply 5 〔Focus〕 to all allies in the room."
+  },
+  "kw": null,
+  "mon": 143,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov144.png"
+ },
+ {
+  "id": 1145,
+  "name": "The orb of Honeybee",
+  "kind": "보옥",
+  "grade": 2,
+  "hp": 100.0,
+  "atk": 14.0,
+  "def": 16.0,
+  "skill": {
+   "name": "Siren Song",
+   "desc": "Apply 3 〔Charm〕 to all enemies in the room."
+  },
+  "kw": null,
+  "mon": 144,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov145.png"
+ },
+ {
+  "id": 1146,
+  "name": "The orb of Siren",
+  "kind": "보옥",
+  "grade": 3,
+  "hp": 200.0,
+  "atk": 16.0,
+  "def": 17.0,
+  "skill": {
+   "name": "Form of Water",
+   "desc": "Apply 2 〔Slow〕 to the attacker. Also, damage received from enemies under 〔Slow〕 effect is reduced by 60%."
+  },
+  "kw": null,
+  "mon": 145,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov146.png"
+ },
+ {
+  "id": 1147,
+  "name": "The orb of Water Golem",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 210.0,
+  "atk": 24.0,
+  "def": 27.0,
+  "skill": {
+   "name": "Chilly Breath",
+   "desc": "Inflict {DMG} damage, Apply 3 〔Slow〕, and 1 〔Stun〕 to all enemies in the room.",
+   "dmg": [
+    16.0,
+    1.2
+   ]
+  },
+  "kw": null,
+  "mon": 146,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov147.png"
+ },
+ {
+  "id": 1168,
+  "name": "The orb of Lightning Drake",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 335.0,
+  "atk": 32.8,
+  "def": 34.4,
+  "skill": {
+   "name": "Flash",
+   "desc": "Apply 60 (+1.5 per level) 〔Shock〕 and 3 〔Recharge〕 to all enemies in the dungeon."
+  },
+  "kw": null,
+  "mon": 168,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov168.png"
+ },
+ {
+  "id": 1169,
+  "name": "The orb of Lightning Wolf",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 160.0,
+  "atk": 56.0,
+  "def": 16.0,
+  "skill": {
+   "name": "Lightning Reflex",
+   "desc": "Every time enemies inflicted with 〔Shock〕 receive damage, they receive 2 〔Quick〕. Increases DEX by 200%."
+  },
+  "kw": null,
+  "mon": 169,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/ov169.png"
+ },
+ {
+  "id": 2001,
+  "name": "The orb of Corrupted Wizard",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "C. Wizard",
+   "desc": "Inflict {DMG} damage and Apply 5 〔Corruption〕 to all enemies in adjacent rooms.",
+   "dmg": [
+    28.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20001,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov001.png"
+ },
+ {
+  "id": 2002,
+  "name": "The orb of Corrupted Priest",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 356.0,
+  "atk": 55.5,
+  "def": 37.8,
+  "skill": {
+   "name": "C. Priest",
+   "desc": "Apply 1 〔Immortality〕 to all monsters in the dungeon."
+  },
+  "kw": null,
+  "mon": 20002,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov002.png"
+ },
+ {
+  "id": 2003,
+  "name": "The orb of Corrupted Archer",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 40.0,
+  "def": 44.0,
+  "skill": {
+   "name": "C. Archer",
+   "desc": "Inflict {DMG} damage to all enemies in the room, and Apply 〔Poison〕 and 〔Corpse Explosion〕 as much as 300% of the ATK.",
+   "dmg": [
+    36.0,
+    3.0
+   ]
+  },
+  "kw": null,
+  "mon": 20003,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov003.png"
+ },
+ {
+  "id": 2004,
+  "name": "The orb of Corrupted Swordsman",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 376.0,
+  "atk": 53.0,
+  "def": 38.8,
+  "skill": {
+   "name": "C. Swordsman",
+   "desc": "Become immune to 〔Burn〕, 〔Poison〕, and receive 50% less damage."
+  },
+  "kw": null,
+  "mon": 20004,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov004.png"
+ },
+ {
+  "id": 2005,
+  "name": "The orb of Corrupted Guard",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 364.0,
+  "atk": 54.5,
+  "def": 38.2,
+  "skill": {
+   "name": "C. Guard",
+   "desc": "Apply 3 〔Dull〕 to enemies entering the dungeon. Inflict 400% extra damage to enemies under the effect of 〔Dull〕, apply 5 〔Corruption〕 and reduce 〔Dull〕 by 1."
+  },
+  "kw": null,
+  "mon": 20005,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov005.png"
+ },
+ {
+  "id": 2006,
+  "name": "The orb of Corrupted Berserker",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "C. Berserker",
+   "desc": "Gain 3 〔Hatred〕 and 1 〔Corruption〕 every time dealing or receiving damage."
+  },
+  "kw": null,
+  "mon": 20006,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov006.png"
+ },
+ {
+  "id": 2007,
+  "name": "The orb of Corrupted Assassin",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 308.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "C. Assassin",
+   "desc": "Gain 12 (+1 per level) 〔Vampire〕 and 〔Fury〕 when attacking an enemy."
+  },
+  "kw": null,
+  "mon": 20007,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov007.png"
+ },
+ {
+  "id": 2008,
+  "name": "The orb of Corrupted Rogue",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 232.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "C. Rogue",
+   "desc": "If an enemy dies in the dungeon, Gain 2 〔Hatred〕 and recover 50% of LIFE lost."
+  },
+  "kw": null,
+  "mon": 20008,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov008.png"
+ },
+ {
+  "id": 2009,
+  "name": "The orb of Corrupted Farmer",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 336.0,
+  "atk": 58.0,
+  "def": 36.8,
+  "skill": {
+   "name": "C. Farmer",
+   "desc": "〔LIFE〕, 〔ATK〕, 〔DEF〕 are increased by 30%."
+  },
+  "kw": null,
+  "mon": 20009,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov009.png"
+ },
+ {
+  "id": 2010,
+  "name": "The orb of Corrupted Adventurer",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 332.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "C. Adventurer",
+   "desc": "Whenever 〔Absorption〕 is activated, Gain 〔Armor〕 as much as 50% maximum LIFE. Gain 10 〔Absorption〕 at the beginning of battle."
+  },
+  "kw": null,
+  "mon": 20010,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov010.png"
+ },
+ {
+  "id": 2011,
+  "name": "The orb of Corrupted Villager",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 340.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "C. Villager",
+   "desc": "Every time the enemy attacks, inflict extra damage equal to 1% of attack damage per 〔Slow〕 of the enemy."
+  },
+  "kw": null,
+  "mon": 20011,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov011.png"
+ },
+ {
+  "id": 2012,
+  "name": "The orb of Corrupted Bard",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 320.0,
+  "atk": 60.0,
+  "def": 36.0,
+  "skill": {
+   "name": "C. Bard",
+   "desc": "Apply 2 〔Charm〕, 3 〔Corruption〕 to all enemies in adjacent rooms."
+  },
+  "kw": null,
+  "mon": 20012,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov012.png"
+ },
+ {
+  "id": 2013,
+  "name": "The orb of Corrupted Monk",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 37.5,
+  "def": 45.0,
+  "skill": {
+   "name": "C. Monk",
+   "desc": "On every 2th attack, Gain 3 〔Focus〕, 〔Dodge〕, and 〔Hatred〕."
+  },
+  "kw": null,
+  "mon": 20013,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov013.png"
+ },
+ {
+  "id": 2014,
+  "name": "The orb of Corrupted Knight",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 444.0,
+  "atk": 44.5,
+  "def": 42.2,
+  "skill": {
+   "name": "C. Knight",
+   "desc": "Apply enemy 1 〔Corruption〕 and 3 〔Curse〕 every time you inflict or receive damage."
+  },
+  "kw": null,
+  "mon": 20014,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov014.png"
+ },
+ {
+  "id": 2015,
+  "name": "The orb of Corrupted Royal Guard",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 352.0,
+  "atk": 56.0,
+  "def": 37.6,
+  "skill": {
+   "name": "C. Royal Guard",
+   "desc": "Damage inflicted to enemies under the effect of 〔Corruption〕 increases by 120%. Also, damage received from enemies under the effect of 〔Corruption〕 is reduced by 60%."
+  },
+  "kw": null,
+  "mon": 20015,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov015.png"
+ },
+ {
+  "id": 2016,
+  "name": "The orb of Corrupted Paladin",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 348.0,
+  "atk": 56.5,
+  "def": 37.4,
+  "skill": {
+   "name": "C. Paladin",
+   "desc": "Apply 1 〔Corruption〕 to all enemies in adjacent rooms when dealing damage to an enemy. When attacking an enemy, double the effect of 〔Corruption〕."
+  },
+  "kw": null,
+  "mon": 20016,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov016.png"
+ },
+ {
+  "id": 2017,
+  "name": "The orb of Corrupted Angel",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 500.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Angel",
+   "desc": "Deal {DMG} damage to all enemies in adjacent rooms and switch the targets' 〔Focus〕 to 〔Weak〕, and 〔Defense〕 to 〔Vulnerable〕.",
+   "dmg": [
+    36.0,
+    0.75
+   ]
+  },
+  "kw": null,
+  "mon": 20017,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov017.png"
+ },
+ {
+  "id": 2018,
+  "name": "The orb of Corrupted Cook",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 710.0,
+  "atk": 50.0,
+  "def": 29.0,
+  "skill": {
+   "name": "C. Cook",
+   "desc": "Apply 〔Regeneration〕 as much as own LIFE lost, as well as 5 〔Rampage〕 to all allies in adjacent rooms."
+  },
+  "kw": null,
+  "mon": 20018,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov018.png"
+ },
+ {
+  "id": 2019,
+  "name": "The orb of Corrupted Alchemist",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 460.0,
+  "atk": 77.0,
+  "def": 27.0,
+  "skill": {
+   "name": "C. Alchemist",
+   "desc": "Boosts ATK of all traps by 15%. Also, Gain 〔Hatred〕 as much as number of traps placed in the dungeon at the beginning of the battle."
+  },
+  "kw": null,
+  "mon": 20019,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov019.png"
+ },
+ {
+  "id": 2020,
+  "name": "The orb of Corrupted Gunner",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 512.0,
+  "atk": 64.0,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Gunner",
+   "desc": "The number of normal attacks is increased by 1-3 times."
+  },
+  "kw": null,
+  "mon": 20020,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov020.png"
+ },
+ {
+  "id": 2021,
+  "name": "The orb of Corrupted Voodoo Magician",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 410.0,
+  "atk": 89.0,
+  "def": 21.0,
+  "skill": {
+   "name": "C. Voodoo Magician",
+   "desc": "Apply 5 〔Panic〕 and 〔Corruption〕 to heroes entering the dungeon. Also, inflict 150% extra damage to enemies under the effect of 〔Panic〕."
+  },
+  "kw": null,
+  "mon": 20021,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov021.png"
+ },
+ {
+  "id": 2022,
+  "name": "The orb of Corrupted Valkyrie",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "C. Valkyrie",
+   "desc": "Apply 2 〔Corruption〕 to enemies that stepped on traps. Also, Gain 2 〔Hatred〕 when an enemy enters the battle room."
+  },
+  "kw": null,
+  "mon": 20022,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov022.png"
+ },
+ {
+  "id": 2023,
+  "name": "The orb of Corrupted Dragon Slayer",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 1000.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "C. Dragon Slayer",
+   "desc": "Inflict {DMG} damage and Apply 10 〔Corruption〕 to all enemies in adjacent rooms. Apply 2 〔Quick〕 to all monsters in the dungeon upon killing an enemy with this skill.",
+   "dmg": [
+    60.0,
+    1.5
+   ]
+  },
+  "kw": null,
+  "mon": 20023,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov023.png"
+ },
+ {
+  "id": 2024,
+  "name": "The orb of Corrupted Martial Artist",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 580.0,
+  "atk": 77.0,
+  "def": 20.0,
+  "skill": {
+   "name": "C. Martial Artist",
+   "desc": "Apply 1 〔Rigidity〕 at 35% chance when inflicting damage to an enemy. For every 4th attack, Gain 1 〔Focus〕, 〔Acceleration〕, 〔Dodge〕, and 〔Mirror〕."
+  },
+  "kw": null,
+  "mon": 20024,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov024.png"
+ },
+ {
+  "id": 2025,
+  "name": "The orb of Corrupted Miko",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 480.0,
+  "atk": 91.0,
+  "def": 16.0,
+  "skill": {
+   "name": "C. Miko",
+   "desc": "Apply 3 〔Curse〕 and 〔Corruption〕 whenever damage is done to an enemy. Inflict extra damage as much as 3% per 〔Curse〕 applied to the enemy."
+  },
+  "kw": null,
+  "mon": 20025,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov025.png"
+ },
+ {
+  "id": 2026,
+  "name": "The orb of Corrupted Executor",
+  "kind": "보옥",
+  "grade": 4,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "C. Executioner",
+   "desc": "Apply 5 〔Focus〕 and 1 〔Hatred〕 to adjacent traps. Also, monster's attack will never miss."
+  },
+  "kw": null,
+  "mon": 20026,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov026.png"
+ },
+ {
+  "id": 2027,
+  "name": "The orb of Corrupted Voodoo Doctor",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Cursed Soul",
+   "desc": "Normal attack targets all enemies in the current room. Each time you damage an enemy in 〔Immune〕 state, decrease 〔Immune〕 by 3 and applies 〔Curse〕 and 〔Panic〕 of equal amount."
+  },
+  "kw": null,
+  "mon": 20027,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov027.png"
+ },
+ {
+  "id": 2028,
+  "name": "The orb of Corrupted Gardener",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Black Poison",
+   "desc": "Applies 200 (+10 per level) 〔Poison〕 and 3 〔Spore〕 to all enemies in the dungeon. Attacking an enemy in 〔Poison〕 state will deal extra damage equal to 〔Poison〕 possessed by the target."
+  },
+  "kw": null,
+  "mon": 20028,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov028.png"
+ },
+ {
+  "id": 2029,
+  "name": "The orb of Corrupted Explosion Tank",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Explosive Fist",
+   "desc": "Each time you damage the enemy, applies 60 (+3 per level) 〔Burn〕 and 1 〔Living Bomb〕. Changes 〔Burn〕 applied to self to 〔Fury〕."
+  },
+  "kw": null,
+  "mon": 20029,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov029.png"
+ },
+ {
+  "id": 2030,
+  "name": "The orb of Corrupted Lightning Summoner",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Chain Lightning",
+   "desc": "Applies 150 (+5 per level) 〔Shock〕 and 3 〔Electrical Short〕 to all enemies in the dungeon."
+  },
+  "kw": null,
+  "mon": 20030,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov030.png"
+ },
+ {
+  "id": 2031,
+  "name": "The orb of Corrupted Frost Summoner",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 540.0,
+  "atk": 67.0,
+  "def": 34.0,
+  "skill": {
+   "name": "Black Ice",
+   "desc": "Each time you damage the enemy, applies 3 〔Overweight〕. Deals 5% extra damage per 〔Overweight〕 possessed by target."
+  },
+  "kw": null,
+  "mon": 20031,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov031.png"
+ },
+ {
+  "id": 2032,
+  "name": "The orb of Corrupted ID: Pinky",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "Tainted Grasp",
+   "desc": "Always affected by 〔Elasticity〕 and 〔Rebound〕. Gains 5 〔Focus〕 with each damage taken."
+  },
+  "kw": null,
+  "mon": 20032,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov032.png"
+ },
+ {
+  "id": 2033,
+  "name": "The orb of Corrupted ID: Exercise Girl",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "Bloodied Sword",
+   "desc": "Inflicts damage that ignores absorption when attacking an enemy. Own 〔Vampire〕 effect is doubled."
+  },
+  "kw": null,
+  "mon": 20033,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov033.png"
+ },
+ {
+  "id": 2034,
+  "name": "The orb of Corrupted ID: High School Girl",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "Release Curse",
+   "desc": "Inflicts {DMG} damage to all enemies in the room, and gives 10 〔Curse〕. Own 〔Curse〕 is changed to 〔Focus〕.",
+   "dmg": [
+    666.0,
+    1.66
+   ]
+  },
+  "kw": null,
+  "mon": 20034,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov034.png"
+ },
+ {
+  "id": 2035,
+  "name": "The orb of Corrupted ID: Star Bunny",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "Abyssal Dance",
+   "desc": "Gives 1 〔Dodge〕 and 〔Rampage〕 to all adjacent allies with each damage taken."
+  },
+  "kw": null,
+  "mon": 20035,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov035.png"
+ },
+ {
+  "id": 2036,
+  "name": "The orb of Corrupted ID: lIlllllIII",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 100.0,
+  "def": 50.0,
+  "skill": {
+   "name": "Tainted Scissors",
+   "desc": "Removes half of the debuffs on self and gains 〔Fury〕 or 〔Focus〕 of equal amount when attacking an enemy. Always affected by 〔Phantom〕."
+  },
+  "kw": null,
+  "mon": 20036,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov036.png"
+ },
+ {
+  "id": 2101,
+  "name": "The orb of Corrupted Elite Wizard",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Elite Wizard",
+   "desc": "Inflict {DMG} damage to all enemies in adjacent rooms and take away their 〔Immortality〕 by 3. Inflict 200% extra damage to enemies under the effect of 〔Immortality〕.",
+   "dmg": [
+    48.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20101,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov101.png"
+ },
+ {
+  "id": 2102,
+  "name": "The orb of Corrupted Elite Priest",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "C. Elite Priest",
+   "desc": "Apply 8 (+0.8 per level) 〔Vampire〕 and 2 〔Bloodlust〕 to all monsters in the dungeon. Apply extra 8 (+0.8 per level) 〔Fury〕 to allies under the effect of 〔Rampage〕."
+  },
+  "kw": null,
+  "mon": 20102,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov102.png"
+ },
+ {
+  "id": 2103,
+  "name": "The orb of Corrupted Elite Archer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "C. Elite Archer",
+   "desc": "Inflict {DMG} damage and Apply 10 (+1 per level) 〔Corpse Explosion〕 to all enemies in adjacent rooms.",
+   "dmg": [
+    60.0,
+    1.0
+   ]
+  },
+  "kw": null,
+  "mon": 20103,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov103.png"
+ },
+ {
+  "id": 2104,
+  "name": "The orb of Corrupted Elite Swordsman",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "C. Elite Swordsman",
+   "desc": "Apply 12 (+1 per level) 〔Burn〕 and 〔Corpse Explosion〕 to enemy whenever you inflict or receive damage."
+  },
+  "kw": null,
+  "mon": 20104,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov104.png"
+ },
+ {
+  "id": 2105,
+  "name": "The orb of Corrupted Elite Guard",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "C. Elite Guard",
+   "desc": "When attacking an enemy, Apply them {VATK} 〔Burn〕, and Gain the same amount of 〔Fury〕."
+  },
+  "kw": null,
+  "mon": 20105,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov105.png"
+ },
+ {
+  "id": 2106,
+  "name": "The orb of Corrupted Elite Berserker",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "C. Elite Berserker",
+   "desc": "Gain 8 (+0.4 per level) 〔Fury〕 every time dealing or receiving damage. Also, effect of 〔Fury〕 will be increased by 100%."
+  },
+  "kw": null,
+  "mon": 20106,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov106.png"
+ },
+ {
+  "id": 2107,
+  "name": "The orb of Corrupted Elite Assassin",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "C. Elite Assassin",
+   "desc": "Gain 30 〔Hatred〕 at the beginning of battle. When attacking enemy, inflict double the damage at 1% chance per 1 〔Hatred〕."
+  },
+  "kw": null,
+  "mon": 20107,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov107.png"
+ },
+ {
+  "id": 2108,
+  "name": "The orb of Corrupted Elite Rogue",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "C. Elite Rogue",
+   "desc": "When inflicting damage on the enemy, convert 〔Defense〕 and 〔Focus〕 of the target to 〔Corruption〕 as much as 5."
+  },
+  "kw": null,
+  "mon": 20108,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov108.png"
+ },
+ {
+  "id": 2109,
+  "name": "The orb of Corrupted Elite Farmer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "C. Elite Farmer",
+   "desc": "Whenever inflicting damage on the enemy, Apply 3 〔Vulnerable〕 and 2 〔Corruption〕."
+  },
+  "kw": null,
+  "mon": 20109,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov109.png"
+ },
+ {
+  "id": 2110,
+  "name": "The orb of Corrupted Elite Adventurer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "C. Elite Adventurer",
+   "desc": "Remove 〔Dodge Trap〕 from all heroes in the dungeon, and Apply 3 〔Dull〕."
+  },
+  "kw": null,
+  "mon": 20110,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov110.png"
+ },
+ {
+  "id": 2111,
+  "name": "The orb of Corrupted Elite Villager",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "C. Elite Villager",
+   "desc": "Apply 4 〔Weak〕 to heroes entering the dungeon. Also, Apply 4 〔Vulnerable〕 and 〔Weak〕 whenever damage is done to an enemy."
+  },
+  "kw": null,
+  "mon": 20111,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov111.png"
+ },
+ {
+  "id": 2112,
+  "name": "The orb of Corrupted Elite Bard",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "C. Elite Bard",
+   "desc": "Apply 12 (+1 per level) 〔Pleasure〕 and 1 〔Ecstasy〕 to all allies in adjacent rooms. Inflict extra damage as much as 〔Pleasure〕 owned when attacking the enemy."
+  },
+  "kw": null,
+  "mon": 20112,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov112.png"
+ },
+ {
+  "id": 2113,
+  "name": "The orb of Corrupted Elite Monk",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "C. Elite Monk",
+   "desc": "〔Blind〕 and 〔Haze〕 you receive will be switched to 〔Hatred〕. Normal attacks will target 2 more enemies."
+  },
+  "kw": null,
+  "mon": 20113,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov113.png"
+ },
+ {
+  "id": 2114,
+  "name": "The orb of Corrupted Elite Knight",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "C. Elite Knight",
+   "desc": "Gain 〔Armor〕 as much as 50% of maximum LIFE whenever 〔Immortality〕 is triggered. When attacking enemy, Apply additional damage as much as 25% of 〔Armor〕 applied to self."
+  },
+  "kw": null,
+  "mon": 20114,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov114.png"
+ },
+ {
+  "id": 2115,
+  "name": "The orb of Corrupted Elite Royal Guard",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 532.0,
+  "atk": 61.0,
+  "def": 35.6,
+  "skill": {
+   "name": "C. Elite Royal Guard",
+   "desc": "For every 2th attack, Gain 1 〔Immortality〕. Gain 3 〔Hatred〕 when 〔Immortality〕 is triggered."
+  },
+  "kw": null,
+  "mon": 20115,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov115.png"
+ },
+ {
+  "id": 2116,
+  "name": "The orb of Corrupted Elite Paladin",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "C. Elite Paladin",
+   "desc": "When attacking an enemy, convert 〔Vulnerable〕 applied to the enemy to 〔Corruption〕 and Apply 5 〔Vulnerable〕."
+  },
+  "kw": null,
+  "mon": 20116,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov116.png"
+ },
+ {
+  "id": 2117,
+  "name": "The orb of Corrupted Elite Angel",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "C. Elite Angel",
+   "desc": "On every 10th attack, Apply 1 〔Immortality〕 and 〔Immortal Rage〕 to all monsters. At the time of death, Apply 10 〔Corruption〕 to all heroes."
+  },
+  "kw": null,
+  "mon": 20117,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov117.png"
+ },
+ {
+  "id": 2118,
+  "name": "The orb of Corrupted Chef",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 810.0,
+  "atk": 55.0,
+  "def": 34.0,
+  "skill": {
+   "name": "C. Chef",
+   "desc": "Removes 1 random debuff from the allies in the room and Apply them 10 〔Rampage〕."
+  },
+  "kw": null,
+  "mon": 20118,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov118.png"
+ },
+ {
+  "id": 2119,
+  "name": "The orb of Corrupted Elementalist",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 82.0,
+  "def": 32.0,
+  "skill": {
+   "name": "C. Elementalist",
+   "desc": "Apply 〔Poison〕 as much as 10% of the damage inflicted to the enemy by all traps. Apply 1 〔Spore〕 to enemies that stepped on the trap at 2% chance."
+  },
+  "kw": null,
+  "mon": 20119,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov119.png"
+ },
+ {
+  "id": 2120,
+  "name": "The orb of Corrupted Heavy Gunner",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 69.0,
+  "def": 40.0,
+  "skill": {
+   "name": "C. Heavy Gunner",
+   "desc": "Attack all enemies in the room during normal attacks. Attack all enemies in adjacent rooms if under the effect of 〔Focus〕. ATK is reduced by 33%."
+  },
+  "kw": null,
+  "mon": 20120,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov120.png"
+ },
+ {
+  "id": 2121,
+  "name": "The orb of Corrupted Necromancer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 510.0,
+  "atk": 94.0,
+  "def": 26.0,
+  "skill": {
+   "name": "C. Necromancer",
+   "desc": "Inflict 500% extra damage at the cost of 〔Immortality〕 when attacking enemy. Gain 2 〔Immortality〕 if someone dies in the dungeon."
+  },
+  "kw": null,
+  "mon": 20121,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov121.png"
+ },
+ {
+  "id": 2122,
+  "name": "The orb of Corrupted Seraph",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 700.0,
+  "atk": 80.0,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Seraph",
+   "desc": "Apply 1 〔Hatred〕 and 1 〔Immortality〕 to all monsters upon killing an enemy. Apply double the amount to self."
+  },
+  "kw": null,
+  "mon": 20122,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov122.png"
+ },
+ {
+  "id": 2123,
+  "name": "The orb of Corrupted Asura",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 82.0,
+  "def": 25.0,
+  "skill": {
+   "name": "C. Asura",
+   "desc": "Inflict {DMG} damage and Apply 3 〔Rigidity〕 to all enemies in the room. Apply 1 〔Rigidity〕 to enemies entering the room. Monster's combat ability is increased by 25%.",
+   "dmg": [
+    48.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20123,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov123.png"
+ },
+ {
+  "id": 2124,
+  "name": "The orb of Corrupted Miko of Oracle",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 580.0,
+  "atk": 96.0,
+  "def": 21.0,
+  "skill": {
+   "name": "C. Miko of Oracle",
+   "desc": "When a trap kills an enemy, acquire 1 Soul at 50% chance. Apply 2 〔Curse〕, 〔Weak〕, and 〔Vulnerable〕 to enemies who steps on traps."
+  },
+  "kw": null,
+  "mon": 20124,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov124.png"
+ },
+ {
+  "id": 2125,
+  "name": "The orb of Corrupted Inquisitor",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 640.0,
+  "atk": 72.0,
+  "def": 39.0,
+  "skill": {
+   "name": "C. Inquisitor",
+   "desc": "Attacks will never miss. DEX is decreased by 50%, but attack count is increased by 4."
+  },
+  "kw": null,
+  "mon": 20125,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov125.png"
+ },
+ {
+  "id": 2201,
+  "name": "The orb of Corrupted Mana Scientist",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 520.0,
+  "atk": 62.5,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Mana Scientist",
+   "desc": "Apply 30 (+2 per level) 〔Regeneration〕 and 1 〔Immortality〕 to all allies in the dungeon. Gain 10 〔Immortality〕 at the beginning of battle."
+  },
+  "kw": null,
+  "mon": 20201,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov201.png"
+ },
+ {
+  "id": 2202,
+  "name": "The orb of Corrupted Reverend Mother",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "C. Reverend Mother",
+   "desc": "Gain 5 〔Immune〕 at the beginning of battle. For every 6th attack, Apply 1 〔Immune〕 to all monsters."
+  },
+  "kw": null,
+  "mon": 20202,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov202.png"
+ },
+ {
+  "id": 2203,
+  "name": "The orb of Corrupted Pirate",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 496.0,
+  "atk": 65.5,
+  "def": 33.8,
+  "skill": {
+   "name": "C. Pirate",
+   "desc": "Every 3th attack inflicts extra 700% damage."
+  },
+  "kw": null,
+  "mon": 20203,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov203.png"
+ },
+ {
+  "id": 2204,
+  "name": "The orb of Corrupted Knight Captain",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 508.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "C. Knight Captain",
+   "desc": "When inflicting damage to the enemy, Apply 5 〔Vulnerable〕. Also, inflict extra damage as much as 2.5% per 〔Vulnerable〕 of the enemy."
+  },
+  "kw": null,
+  "mon": 20204,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov204.png"
+ },
+ {
+  "id": 2205,
+  "name": "The orb of Corrupted Lancer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 544.0,
+  "atk": 59.5,
+  "def": 36.2,
+  "skill": {
+   "name": "C. Lancer",
+   "desc": "When attacking enemy, Apply additional damage as much as 30% of your current LIFE. Also, Gain 1 〔Hatred〕 every time you kill an enemy."
+  },
+  "kw": null,
+  "mon": 20205,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov205.png"
+ },
+ {
+  "id": 2206,
+  "name": "The orb of Corrupted Barbarian Warrior",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 560.0,
+  "atk": 57.5,
+  "def": 37.0,
+  "skill": {
+   "name": "C. Barbarian Warrior",
+   "desc": "For every 4th attack, Gain 36 (+3 per level) 〔Fury〕 and 2 〔Merciless〕."
+  },
+  "kw": null,
+  "mon": 20206,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov206.png"
+ },
+ {
+  "id": 2207,
+  "name": "The orb of Corrupted King Murderer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 604.0,
+  "atk": 52.0,
+  "def": 39.2,
+  "skill": {
+   "name": "C. King Murderer",
+   "desc": "If you attack the first enemy you encounter in this battle, inflict extra 1200% damage and acquire 2 〔Hatred〕."
+  },
+  "kw": null,
+  "mon": 20207,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov207.png"
+ },
+ {
+  "id": 2208,
+  "name": "The orb of Corrupted Vagabond",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 308.0,
+  "atk": 64.0,
+  "def": 34.4,
+  "skill": {
+   "name": "C. Vagabond",
+   "desc": "When attacking an enemy, Apply 500% extra damage at 20% chance. Additional damage will be increased by 5% per 〔Immortality〕 granted to you."
+  },
+  "kw": null,
+  "mon": 20208,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov208.png"
+ },
+ {
+  "id": 2209,
+  "name": "The orb of Corrupted Blacksmith",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 480.0,
+  "atk": 67.5,
+  "def": 33.0,
+  "skill": {
+   "name": "C. Blacksmith",
+   "desc": "Apply enemy 2 〔Corruption〕 and 2 〔Curse〕 every time you inflict damage. Also, damage inflicted on an enemy in 〔Armor〕 status increases by  2% per 〔Corruption〕 granted to an enemy."
+  },
+  "kw": null,
+  "mon": 20209,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov209.png"
+ },
+ {
+  "id": 2210,
+  "name": "The orb of Corrupted Inuit",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 528.0,
+  "atk": 61.5,
+  "def": 35.4,
+  "skill": {
+   "name": "C. Inuit",
+   "desc": "Convert 〔Slow〕 applied to you to 〔Hatred〕. Also, Gain 2 〔Hatred〕 every time you inflict damage to enemies under the effect of 〔Slow〕."
+  },
+  "kw": null,
+  "mon": 20210,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov210.png"
+ },
+ {
+  "id": 2211,
+  "name": "The orb of Corrupted Maid",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 612.0,
+  "atk": 51.0,
+  "def": 39.6,
+  "skill": {
+   "name": "C. Maid",
+   "desc": "Inflicts {DMG} damage to all enemies in the room. Removes 1 random debuff per enemy damaged.",
+   "dmg": [
+    36.0,
+    2.0
+   ]
+  },
+  "kw": null,
+  "mon": 20211,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov211.png"
+ },
+ {
+  "id": 2212,
+  "name": "The orb of Corrupted Snake Tamer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 552.0,
+  "atk": 58.5,
+  "def": 36.6,
+  "skill": {
+   "name": "C. Snake Tamer",
+   "desc": "Apply 40 (+1 per level) 〔Poison〕, 1 〔Coagulation〕 to all enemies in adjacent rooms."
+  },
+  "kw": null,
+  "mon": 20212,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov212.png"
+ },
+ {
+  "id": 2213,
+  "name": "The orb of Corrupted Dancer",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 452.0,
+  "atk": 71.0,
+  "def": 31.6,
+  "skill": {
+   "name": "C. Dancer",
+   "desc": "Gain 1 〔Dodge〕 for every damage received. Gain 1 〔Hatred〕 when 〔Dodge〕 is triggered."
+  },
+  "kw": null,
+  "mon": 20213,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov213.png"
+ },
+ {
+  "id": 2214,
+  "name": "The orb of Corrupted Magic Swordsman",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 488.0,
+  "atk": 66.5,
+  "def": 33.4,
+  "skill": {
+   "name": "C. Magic Swordman",
+   "desc": "Apply 3 〔Curse〕 to heroes entering the dungeon. When attacking an enemy, obtain 〔Hatred〕 as much as 〔Curse〕 of the target and then remove target's 〔Curse〕 effect."
+  },
+  "kw": null,
+  "mon": 20214,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov214.png"
+ },
+ {
+  "id": 2216,
+  "name": "The orb of Corrupted Higher Paladin",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 620.0,
+  "atk": 50.0,
+  "def": 40.0,
+  "skill": {
+   "name": "C. Higher Paladin",
+   "desc": "When a hero enters the room, recover as much as 60% of lost LIFE and Gain 〔Fury〕 and 〔Regeneration〕. LIFE is increased by 200%."
+  },
+  "kw": null,
+  "mon": 20216,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov216.png"
+ },
+ {
+  "id": 2217,
+  "name": "The orb of Corrupted Archangel",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 600.0,
+  "atk": 75.0,
+  "def": 30.0,
+  "skill": {
+   "name": "C. Archangel",
+   "desc": "When receiving damage, Gain 〔Fury〕 as much as 100% of the ATK. Also, Apply 25 〔Hatred〕 to all monsters at the time of death."
+  },
+  "kw": null,
+  "mon": 20217,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov217.png"
+ },
+ {
+  "id": 2218,
+  "name": "The orb of Corrupted Coo-King",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 910.0,
+  "atk": 65.0,
+  "def": 44.0,
+  "skill": {
+   "name": "C. Coo-King",
+   "desc": "Apply 〔Regeneration〕 and 〔Fury〕 as much as 150% of LIFE lost to all monsters in adjacent rooms and also give 3 〔Rampage〕 and 〔Absorption〕."
+  },
+  "kw": null,
+  "mon": 20218,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov218.png"
+ },
+ {
+  "id": 2219,
+  "name": "The orb of Corrupted Jeweler",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 660.0,
+  "atk": 92.0,
+  "def": 42.0,
+  "skill": {
+   "name": "C. Jeweler",
+   "desc": "6 (+0.25 per level) 〔Burn〕, 〔Shock〕, 〔Poison〕, 〔Corpse Explosion〕 is applied when attacking the enemy."
+  },
+  "kw": null,
+  "mon": 20219,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov219.png"
+ },
+ {
+  "id": 2220,
+  "name": "The orb of Corrupted Tactical Weapon",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 710.0,
+  "atk": 79.0,
+  "def": 50.0,
+  "skill": {
+   "name": "C. Weapon",
+   "desc": "Normal attacks target all enemies in the room. Also, damage from the attacks will not be absorbed. DEX is decreased by 25%."
+  },
+  "kw": null,
+  "mon": 20220,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov220.png"
+ },
+ {
+  "id": 2221,
+  "name": "The orb of Corrupted Witch of Death",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 610.0,
+  "atk": 104.0,
+  "def": 36.0,
+  "skill": {
+   "name": "C. Witch",
+   "desc": "Upon granting 〔Immortality〕, Gain 1 〔Hatred〕 and 〔Immortal Rage〕. On every 10th attack, Apply 3 〔Immortality〕 to all monsters in adjacent rooms."
+  },
+  "kw": null,
+  "mon": 20221,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov221.png"
+ },
+ {
+  "id": 2222,
+  "name": "The orb of Corrupted Athena",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 800.0,
+  "atk": 90.0,
+  "def": 45.0,
+  "skill": {
+   "name": "C. Athena",
+   "desc": "Apply 3 〔Obey〕 and 〔Corruption〕 to enemies entering the dungeon. Inflict 15% extra damage per 〔Obey〕 given to enemy when attacking an enemy under effect of 〔Obey〕."
+  },
+  "kw": null,
+  "mon": 20222,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov222.png"
+ },
+ {
+  "id": 2223,
+  "name": "The orb of Corrupted Little Dragon",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 780.0,
+  "atk": 92.0,
+  "def": 35.0,
+  "skill": {
+   "name": "C. Dragon",
+   "desc": "Apply 1 〔Rigidity〕 to the attacker. Also, Gain 1 〔Dodge〕 every time dealing or receiving damage from enemy. Monster's combat ability is increased by 50%."
+  },
+  "kw": null,
+  "mon": 20223,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov223.png"
+ },
+ {
+  "id": 2224,
+  "name": "The orb of Corrupted Empress",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 680.0,
+  "atk": 106.0,
+  "def": 31.0,
+  "skill": {
+   "name": "C. Empress",
+   "desc": "Apply 3 〔Immune〕 and 〔Shield〕 to all monsters at the beginning of the battle. On every 10th attack, Apply 1 〔Immune〕 and 〔Shield〕 to all monsters."
+  },
+  "kw": null,
+  "mon": 20224,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov224.png"
+ },
+ {
+  "id": 2225,
+  "name": "The orb of Corrupted Godspeaker",
+  "kind": "보옥",
+  "grade": 5,
+  "hp": 740.0,
+  "atk": 82.0,
+  "def": 49.0,
+  "skill": {
+   "name": "C. Godspeaker",
+   "desc": "Inflict {DMG} damage to all enemies in the room. This attack cannot be missed or absorbed. Apply 3 〔Hatred〕 to all monsters in the dungeon upon killing an enemy with this attack.",
+   "dmg": [
+    350.0,
+    3.5
+   ]
+  },
+  "kw": null,
+  "mon": 20225,
+  "lock": false,
+  "store": false,
+  "event": false,
+  "showDic": false,
+  "icon": "img/equips/fov225.png"
+ }
+]

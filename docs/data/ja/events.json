@@ -1,0 +1,6039 @@
+[
+ {
+  "key": "eAmber",
+  "name": "琥珀石",
+  "series": "琥珀石",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAmber": {
+    "text": "ギリギリにつるされた琥珀石を見つけました。中には、正体不明の生命体が眠っています。",
+    "choices": [
+     {
+      "label": "掘り出す",
+      "cond": [],
+      "eff": [
+       "호박석 획득"
+      ],
+      "next": [
+       "eAmberMining"
+      ]
+     },
+     {
+      "label": "起す",
+      "cond": [],
+      "eff": [
+       "몬스터 획득"
+      ],
+      "next": [
+       "eAmberAwaken"
+      ]
+     }
+    ]
+   },
+   "eAmberMining": {
+    "text": "あなたは琥珀石を見つけては、ダンジョンへと戻りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAmberAwaken": {
+    "text": "琥珀石内から魔物が飛び出し、味方として合流しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAmber.png"
+ },
+ {
+  "key": "eGremlin",
+  "name": "謎の妖怪",
+  "series": "謎の妖怪",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGremlin": {
+    "text": "ダンジョン下の洞窟から妖怪が現れ、あなたに謎を出しました。",
+    "choices": [
+     {
+      "label": "壊す",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 파괴 (선택)"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "変換",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 변환"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "改造",
+      "cond": [
+       "개조하지 않은 시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 개조"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     }
+    ]
+   },
+   "eGremlinLeave": {
+    "text": "何も言わず、妖怪は消えました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGremlin.png"
+ },
+ {
+  "key": "eMonsterGate",
+  "name": "謎の次元門",
+  "series": "謎の次元門",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eMonsterGate": {
+    "text": "地下を徘徊していると、光を発する次元門が見つかりました。その時、次元門の妖精が現れ、次元門についてこう話しました。「この中に、膨大な力が宿っている！」",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 승급"
+      ],
+      "next": [
+       "eMonsterGateUse",
+       "eMonsterGateLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateUse": {
+    "text": "次元門を通った魔物は、前とは全く違うオーラを纏って戻りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateLost": {
+    "text": "次元門はすぐに閉ざされ、妖精の姿もいつの間にか消えていました……次元門に入った魔物も、もうこっちに戻ることができません…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eMonsterGate.png"
+ },
+ {
+  "key": "eEggDealer",
+  "name": "卵収集家",
+  "series": "卵収集家",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eEggDealer": {
+    "text": "卵コレクターが訪ねてきました。「この中に最高の魔物が眠っているのですよ？いかがです…？」",
+    "choices": [
+     {
+      "label": "ひとつ買う",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "희귀 몬스터 획득 (2)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "ふたつ買う",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000",
+       "희귀 몬스터 획득 (5)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eEggDealerBuy": {
+    "text": "卵コレクターは満足げに帰りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eEggDealer.png"
+ },
+ {
+  "key": "eBlacksmith",
+  "name": "捨てられた製錬所",
+  "series": "捨てられた製錬所",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBlacksmith": {
+    "text": "捨てられた精錬所を見つけました。その真ん中には、不思議な力が宿る金敷がありました。",
+    "choices": [
+     {
+      "label": "金敷を使う",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "모든 몬스터에게 장비",
+       "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+      ],
+      "next": [
+       "eBlacksmithShrine"
+      ]
+     },
+     {
+      "label": "装備を持って帰る",
+      "cond": [],
+      "eff": [
+       "장비 1개 획득"
+      ],
+      "next": []
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithShrine": {
+    "text": "金敷に触れた瞬間、一気に大量の武具が飛び出しました！武具は一瞬で大きな神檀の姿になり、その力を発しはじめます……",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithEquip": {
+    "text": "装備を一つだけ手にし、金敷のある場所を離れました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBlacksmith.png"
+ },
+ {
+  "key": "eMysteryEgg",
+  "name": "不思議な卵",
+  "series": "不思議な卵",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eMysteryEgg": {
+    "text": "正体不明の卵を見つけました。",
+    "choices": [
+     {
+      "label": "料理する",
+      "cond": [],
+      "eff": [
+       "몬스터 생명력 +10%"
+      ],
+      "next": [
+       "eMysteryEggFry"
+      ]
+     },
+     {
+      "label": "持っていく",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eDragonEgg}} 획득"
+      ],
+      "next": [
+       "eMysteryEggHatch"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggFry": {
+    "text": "巨大な卵を料理し、みんなと食べた。元気になった気がする。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggHatch": {
+    "text": "あなたは卵が割れないよう気を付けながら、卵を魔王の部屋に持っていきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eMysteryEgg.png"
+ },
+ {
+  "key": "eHammer",
+  "name": "不思議な槌",
+  "series": "不思議な槌",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eHammer": {
+    "text": "力がほぼ残っていない魔法のハンマーを見つけました。ハンマーを見た瞬間、あと1回ぐらいしか使えないと思えてきました。",
+    "choices": [
+     {
+      "label": "使用する",
+      "cond": [],
+      "eff": [
+       "시설 1개 승급"
+      ],
+      "next": [
+       "eHammerUse",
+       "eHammerLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerUse": {
+    "text": "ハンマーを振り回すと、強い光が周りを包み込みました。光が消えると…施設がさらに強力になっていました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerLost": {
+    "text": "ハンマーを振り回すと、強い光が周りを包み込みました。光が消えると…施設が消えてしまいました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHammer.png"
+ },
+ {
+  "key": "eBladeTrap",
+  "name": "刃の罠",
+  "series": "刃の罠",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBladeTrap": {
+    "text": "ダンジョンの地下を探索していると、空き地で回転刃を見つけました。この回転刃は、何度も壁にぶつかりながらも絶対に回転を止めません。",
+    "choices": [
+     {
+      "label": "つかめる",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%",
+       "유물 {{relic:eTrapCriticalChance}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquire"
+      ]
+     },
+     {
+      "label": "部下を寄こす",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eTrapCriticalChance}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquireMon"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquire": {
+    "text": "回転刃があなたに向かって飛んでくる時…！なんとか、手で受け止めることができました。傷を負いましたが、刃に守られていた宝物を入手できました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquireMon": {
+    "text": "代わりに前に出た魔物のおかげで刃は止まりましたが、魔物はその場で息を絶えました…宝箱を持って、その場を離れます。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeGetRelicFail": {
+    "text": "刃を無事つかみ止めることが出来たと思いきや、回転が思った以上に強く、手の力が抜けてしまいました。刃のせいで、手には深い傷ができました。",
+    "choices": [
+     {
+      "label": "再挑戦",
+      "cond": [],
+      "eff": [
+       "이벤트 {{event:eBladeTrap}} 다시 발생"
+      ],
+      "next": [
+       "eBladeTrap"
+      ]
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBladeTrap.png"
+ },
+ {
+  "key": "eDream",
+  "name": "夢",
+  "series": "夢",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eDream": {
+    "text": "居眠り中、不思議な夢を見ました。深い霧の中、何かを見つけるためにさまよい続けています。何を探しているのでしょう……",
+    "choices": [
+     {
+      "label": "施設",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "魔物",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "捕虜",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     }
+    ]
+   },
+   "eDreamAfter": {
+    "text": "やがて、霧の中でそれを見つけた時、あなたは目を覚めました。そして、目を覚めたあなたの目の前にあるのは…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDream.png"
+ },
+ {
+  "key": "eBloodPortal",
+  "name": "血色の次元門",
+  "series": "血色の次元門",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBloodPortal": {
+    "text": "血の次元門がありました。祭物を準備すると、相応する報酬を手に入れることができます。",
+    "choices": [
+     {
+      "label": "犠牲",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −40%",
+       "몬스터 생명력 +20%"
+      ],
+      "next": [
+       "eBloodPortalPray"
+      ]
+     },
+     {
+      "label": "様子を見る",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "마왕 레벨 +10"
+      ],
+      "next": [
+       "eBloodPortalStay"
+      ]
+     }
+    ]
+   },
+   "eBloodPortalPray": {
+    "text": "あなたの血が流れると、次元門が歪み始めます。やがて、ダンジョン全体に血の祝福の悲鳴が響き渡ります。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloodPortalStay": {
+    "text": "魔物が次元門に入ると、強大な力があなたの体に吸収されます…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBloodPortal.png"
+ },
+ {
+  "key": "eGiologist",
+  "name": "地理学者",
+  "series": "地理学者",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGiologist": {
+    "text": "ある老人があなたのダンジョンを訪ねてきました。道に迷ってしまったと話す老人は、ダンジョンについて説明してくれないかと聞いています。",
+    "choices": [
+     {
+      "label": "嘘をつく",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeroMoreRoam}} 획득"
+      ],
+      "next": [
+       "eGiologistSimple"
+      ]
+     },
+     {
+      "label": "構図を詳しく教える",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeroDontRoam}} 획득"
+      ],
+      "next": [
+       "eGiologistDetail"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistSimple": {
+    "text": "あなたはダンジョンの構図を教えず、適当に話を終わらせました。老人はあなたの話を聞き、簡単な地図を描いては渡してくれました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistDetail": {
+    "text": "あなたはダンジョンの構図を詳しく教えました。老人はダンジョン内部の地図を細かく描き、それを渡してくれました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGiologist.png"
+ },
+ {
+  "key": "eLostSword",
+  "name": "失われた剣",
+  "series": "失われた剣",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eLostSword": {
+    "text": "あなたは失われた伝説の剣を見つけました。長い間、ずっと放置されていた力を甦らせるには犠牲が必要になります…",
+    "choices": [
+     {
+      "label": "装備する",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −70%",
+       "유물 {{relic:eMWVampGiveHate}} 획득"
+      ],
+      "next": [
+       "eLostSwordGet"
+      ]
+     },
+     {
+      "label": "溶かす",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eHateOnMonsterDead}} 획득"
+      ],
+      "next": [
+       "eLostSwordSmelt"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordGet": {
+    "text": "あなたは自分で剣を手にとりました。剣を手にした瞬間、体中の生気が吸い取られる気がします…あなたが気を失う直前、剣が光を発しました。なんとか命が助かったようです。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordSmelt": {
+    "text": "あなたは剣のために魔物を一体捧げることにしました。すぐに力を取り戻した剣を、あなたはしっかりと握りしめました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLostSword.png"
+ },
+ {
+  "key": "eTrade",
+  "name": "遺物商人",
+  "series": "遺物商人",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eTrade": {
+    "text": "ダンジョンの前に怪しい行商人が現れ、取引を提案します。「珍しい物が入っておるぞ」と、中身が分からない袋を出しながら、ゴールドを要求してきました。",
+    "choices": [
+     {
+      "label": "取引する",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 유물 구매",
+       "무작위 유물 획득"
+      ],
+      "next": [
+       "eTradeEnd"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTradeEnd": {
+    "text": "行商人は、満足げな表情を浮かべ、その場を去りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrade.png"
+ },
+ {
+  "key": "eSpider",
+  "name": "エメラルドクモ",
+  "series": "エメラルドクモ",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eSpider": {
+    "text": "致命的な毒を持ったクモが、とても珍しい宝物の前を守っています。",
+    "choices": [
+     {
+      "label": "攻撃する",
+      "cond": [],
+      "eff": [
+       "마왕 최대 생명력 −50",
+       "유물 {{relic:eEmerald}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "祭物を準備する",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eEmerald}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSpiderKill": {
+    "text": "クモを退治し、宝物を手に入れましたが……大きな代価を払いました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSpider.png"
+ },
+ {
+  "key": "eNatureGift",
+  "name": "自然の化身",
+  "series": "自然の化身",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eNatureGift": {
+    "text": "大地が鳴り響き、自然の化身が姿を現しました。彼は言ういけにえを捧げた見返りに自然のお土産を与えるだろうと述べました。",
+    "choices": [
+     {
+      "label": "祭物を準備する",
+      "cond": [
+       "유물 1개 이상"
+      ],
+      "eff": [
+       "유물 1개 파괴",
+       "몬스터 방어력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "祭物を準備する",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 1마리 잃음",
+       "몬스터 공격력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "祭物を準備する",
+      "cond": [],
+      "eff": [
+       "무작위 시설 1개 파괴",
+       "몬스터 생명력 +30%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     }
+    ]
+   },
+   "eNatureGiftGet": {
+    "text": "自然の化身が優しい笑顔で祝福を与えます。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureGiftLeave": {
+    "text": "",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureGift.png"
+ },
+ {
+  "key": "eFallenShrine",
+  "name": "捨てられた神檀",
+  "series": "捨てられた神檀",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eFallenShrine": {
+    "text": "捨てられた神檀を見つけました。大きな爆音とともに、強い力を発し続けています……落ち着かせないと、こっちにも影響が及ぼす恐れがあります。",
+    "choices": [
+     {
+      "label": "祈る",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "祈る",
+      "cond": [],
+      "eff": [
+       "무작위 성소 효과"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "祭物を準備する",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eFallenShrineOffer"
+      ]
+     }
+    ]
+   },
+   "eFallenShrineActivate": {
+    "text": "神檀の前に立つと、神檀が光に包まれては消えてしまいました。消えた神檀は、ダンジョンのある部屋でまた光り続けています。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenShrineOffer": {
+    "text": "貢ぎ物を差し出すと、神檀が静かになります……あなたは、静かになった神檀を後にしました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenShrine.png"
+ },
+ {
+  "key": "eRoamingGiant",
+  "name": "巨大怪獣",
+  "series": "巨大怪獣",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eRoamingGiant": {
+    "text": "外をうろついていた巨大怪獣が、ダンジョンを見つけては侵入しようとしています。この巨大怪獣を止めないと、ダンジョンが大きな被害を受けるでしょう。",
+    "choices": [
+     {
+      "label": "倒す",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "마왕 생명력 −40%",
+       "모든 몬스터 강화"
+      ],
+      "next": [
+       "eRoamingGiantKill"
+      ]
+     },
+     {
+      "label": "様子を見る",
+      "cond": [],
+      "eff": [
+       "시설 3개 봉인"
+      ],
+      "next": [
+       "eRoamingGiantStay"
+      ]
+     }
+    ]
+   },
+   "eRoamingGiantKill": {
+    "text": "あなたと部下たちは全力で巨大怪獣に立ち向かい、なんとか倒すことができました。傷を負いましたが、この経験で部下たちがより強力になりました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRoamingGiantStay": {
+    "text": "巨大怪獣は、暴れながらダンジョンの一部を壊し始めました…一定時間の間、一部のエリアを使用できなくなります。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRoamingGiant.png"
+ },
+ {
+  "key": "eSlimeRace",
+  "name": "スライムレース",
+  "series": "スライムレース",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eSlimeRace": {
+    "text": "ダンジョンの前に、1枚のチラシが落ちています。チラシには「スライムレース！」と書いてあります。チラシに書かれたレース場に行ってみると、何匹かのスライムのうち、優勝者を当てる賭け事が始まっていました。",
+    "choices": [
+     {
+      "label": "参加する",
+      "cond": [
+       "골드 50 이상"
+      ],
+      "eff": [
+       "참가비 골드 −50"
+      ],
+      "next": [
+       "eSlimeRaceAccept"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSlimeRaceLeave"
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceAccept": {
+    "text": "参加したいと声をかけると、レースに参加するスライムたちを見せてきます。どのスライムにかけますか？",
+    "choices": [
+     {
+      "label": "緑スライム",
+      "cond": [],
+      "eff": [
+       "우승 시 큰 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "青スライム",
+      "cond": [],
+      "eff": [
+       "우승 시 작은 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceWin": {
+    "text": "あなたのスライムがレースで優勝しました！巨額の報酬が与えられました！",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLose": {
+    "text": "あなたのスライムがレースで負けてしまいました…何にも獲得できませんでした。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLeave": {
+    "text": "レース場を離れ、ダンジョンに戻りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSlimeRace.png"
+ },
+ {
+  "key": "eTrapMaster",
+  "name": "彷徨う悪魔",
+  "series": "彷徨う悪魔",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eTrapMaster": {
+    "text": "世の中をさまよい続けていた、ある悪魔がダンジョンを訪ねてきました。「人間を騙したことなら、数えきれないほどだ」と話す悪魔は、それを利用して「ダンジョンの罠を改造してやる」と提案します。",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "모든 함정 강화"
+      ],
+      "next": [
+       "eTrapMasterAccept"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapMasterRefuse"
+      ]
+     }
+    ]
+   },
+   "eTrapMasterAccept": {
+    "text": "報酬を渡すと、悪魔は急いでダンジョンを周り、罠を改造していきます。悪魔の手が届いた罠がすべて昇格されました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapMasterRefuse": {
+    "text": "悪魔は不機嫌な表情を浮かべ、すぐにダンジョンを出ていきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapMaster.png"
+ },
+ {
+  "key": "eDeathKnight",
+  "name": "騎士の墓",
+  "series": "騎士の墓",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDeathKnight": {
+    "text": "古代勇士の墓を見つけました。",
+    "choices": [
+     {
+      "label": "暴く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −5%"
+      ],
+      "next": [
+       "eDeathKnightDig"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig": {
+    "text": "墓を暴いてみましたが、まだ何にも見つかりません…古代の墓から差した光のせいで、負傷してしまいました…",
+    "choices": [
+     {
+      "label": "さらに暴く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDeathKnightDig2"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig2": {
+    "text": "墓を暴いていくと、勇士の眠る棺が出てきました。魔王の血の使って、勇士を復活させることができます。",
+    "choices": [
+     {
+      "label": "甦らせる",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%",
+       "몬스터 {{mon:13}} 획득"
+      ],
+      "next": [
+       "eDeathKnightRevive"
+      ]
+     },
+     {
+      "label": "燃やす",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "장비 {{equip:54}} 획득"
+      ],
+      "next": [
+       "eDeathKnightSword"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightRevive": {
+    "text": "勇士の体に血を流すと、勇士の体が少しずつ動き出します…勇士は、あなたに服従する部下として甦りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightLeave": {
+    "text": "勇士の墓を離れ、ダンジョンに戻りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightSword": {
+    "text": "あなたは勇士の死体を燃やしました。死体が燃え切った場所に、勇士の剣が落ちています。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDeathKnight.png"
+ },
+ {
+  "key": "eRemodelingEntrance",
+  "name": "次元門召喚士",
+  "series": "次元門召喚士",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eRemodelingEntrance": {
+    "text": "ある次元門召喚士があなたのダンジョンを訪ね、「入り口を改造されてはどうでしょう」と聞いています。",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{relic:eBigDimensionDoor}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "受け入れる",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{relic:eSmallDimensionDoor}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eRemodelingLeave"
+      ]
+     }
+    ]
+   },
+   "eRemodelingSuccess": {
+    "text": "ダンジョンの入り口の改造に成功しました。ゴールドを手にした召喚士はすぐに姿を消しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRemodelingLeave": {
+    "text": "その気はないと答えると、召喚士は首を横に振ってはダンジョンを離れます。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRemodelingEntrance.png"
+ },
+ {
+  "key": "eTrapResearcher",
+  "name": "キューブ研究～1章～",
+  "series": "キューブ研究",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCrudeCube}} 없음",
+   "유물 {{relic:eUpgradeCube}} 없음",
+   "유물 {{relic:eShiningCube}} 없음",
+   "유물 {{relic:eDarkCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher": {
+    "text": "罠研究者は「私に投資していただければ、古代の魔界キューブで罠を強化させてあげましょう」と提案しています。",
+    "choices": [
+     {
+      "label": "巨額投資",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "少額投資",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcherSuccess": {
+    "text": "あなたからゴールドを受け取った罠研究者は、研究を始めるために出発しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherFail": {
+    "text": "あなたからゴールドを受け取った罠研究者は、研究を始めるために出発しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherLeave": {
+    "text": "その気はないと答えると、召喚士は「ふむ、そうですか…」と言ってダンジョンを離れていきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcherSub1",
+  "name": "キューブ研究～1-1章～",
+  "series": "キューブ研究",
+  "ch": "1-1章",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「少額投資」 선택 (실패)",
+   "유물 {{relic:eCrudeCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcherSub1": {
+    "text": "罠研究者が浮かない顔でまたあなたに訪ねてきました。\n前回の罠を強化するための研究が失敗したので、もう少しの追加投資が必要だと言っています。",
+    "choices": [
+     {
+      "label": "巨額投資",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "少額投資",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher2",
+  "name": "キューブ研究～2章～",
+  "series": "キューブ研究",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「巨額投資」 선택 (성공)",
+   "유물 {{relic:eCrudeCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher2": {
+    "text": "前回投資していた罠研究者が戻ってきました。あなたの投資金で魔界キューブが完成されたと言い、完成品を渡してくれます。",
+    "choices": [
+     {
+      "label": "完成されたキューブを受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCrudeCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher2UpgradeCube"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2UpgradeCube": {
+    "text": "妙なオーラをまとうキューブを受け取ると、罠研究者は「もう少しの資金があれば、さらに強力なものも作れると思いますが」と提案してきます。",
+    "choices": [
+     {
+      "label": "巨額投資",
+      "cond": [
+       "골드 2500 이상"
+      ],
+      "eff": [
+       "골드 −2500"
+      ],
+      "next": [
+       "eTrapResearcher2Invest"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2Leave": {
+    "text": "あなたが「いらない」と完成された魔界キューブの受け取りを拒むと、罠研究者は何か言いたそうな顔のままダンジョンを離れました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher2Invest": {
+    "text": "罠研究者は「今回も任せてください」と大きな声で言い放っては研究のために出発しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher3",
+  "name": "キューブ研究～3章～",
+  "series": "キューブ研究",
+  "ch": "3章",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher2}}에서 「巨額投資」 선택",
+   "유물 {{relic:eCrudeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher3": {
+    "text": "罠研究者が強いオーラを発する魔界キューブと一緒に戻ってきました。",
+    "choices": [
+     {
+      "label": "完成されたキューブを受け取る",
+      "cond": [
+       "유물 {{relic:eCrudeCube}} 보유"
+      ],
+      "eff": [
+       "유물 {{relic:eCrudeCube}} 잃음",
+       "유물 {{relic:eUpgradeCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher3UpgradeCube"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3UpgradeCube": {
+    "text": "魔界キューブを見つめていると、罠研究者は時間と資金がもう少しあればより強力なものが作れると言い、さらなる追加投資を求めてきます。",
+    "choices": [
+     {
+      "label": "霊注入",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eTrapResearcher3Invest"
+      ]
+     },
+     {
+      "label": "研究者を祭物にする",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Kill"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3Leave": {
+    "text": "追加投資を断ると、罠研究者は苦い顔で立ち去りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Invest": {
+    "text": "罠研究者はにやっと笑い、また戻ってくるまで楽しみに待っていてほしいと言いながら帰りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Kill": {
+    "text": "その瞬間、キューブから黒い煙が舞い上がり、一瞬で罠研究者を吸収し不安定な状態になりました！キューブを見たあなたはもう少し待ってみようと考えました…",
+    "choices": [
+     {
+      "label": "もう少し待ってみる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher4",
+  "name": "キューブ研究～4章～",
+  "series": "キューブ研究",
+  "ch": "4章",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「霊注入」 선택",
+   "유물 {{relic:eUpgradeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4": {
+    "text": "光を発しているキューブを手にし、罠研究者が戻ってきました。今回の研究も非常に成功的だったと言い、彼はキューブを渡してきます。",
+    "choices": [
+     {
+      "label": "完成されたキューブを受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음",
+       "유물 {{relic:eShiningCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Success"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Success": {
+    "text": "罠研究者は「魔界キューブに対するすべての研究が終わりました」と言い、笑顔で立ち去りました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Leave": {
+    "text": "罠研究者は未練がましい顔をしたまま、キューブを手にしたまま立ち去りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher4Sub1",
+  "name": "キューブ研究～4-1章～",
+  "series": "キューブ研究",
+  "ch": "4-1章",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「研究者を祭物にする」 선택",
+   "유물 {{relic:eUpgradeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4Sub1": {
+    "text": "ゆらゆらと不安定に動いていたキューブから急に強い光が発し、そこから黒い帳が広がり始めます！",
+    "choices": [
+     {
+      "label": "キューブを触る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1ShowCube"
+      ]
+     },
+     {
+      "label": "捨てておく",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1ShowCube": {
+    "text": "あなたがキューブに触れた瞬間、大きな爆発が起きました！しばらくすると、煙の中から陰気をまとうキューブの姿が見えてきます…",
+    "choices": [
+     {
+      "label": "完成されたキューブを受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음",
+       "유물 {{relic:eDarkCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1Finish"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1AbandonCube": {
+    "text": "何か嫌な予感がしたあなたは、キューブを持ち帰らずにその場を離れることにします。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1Finish": {
+    "text": "陰気をまとうキューブが気に入ったわけではないですが、罠研究者がいなくなった以上は研究を続けることもできません…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher4Sub1.png"
+ },
+ {
+  "key": "eGeneResearch",
+  "name": "遺伝子研究～1章～",
+  "series": "遺伝子研究",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eIncompleteGene}} 없음"
+  ],
+  "nodes": {
+   "eGeneResearch": {
+    "text": "ある捨てられた遺伝子研究所…そこであなたはある幽霊に出会いました。幽霊はあなたに「遺伝子研究に協力してほしい」とお願いしています。",
+    "choices": [
+     {
+      "label": "助ける",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eIncompleteGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearchGetTool"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearchLeave"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchGetTool": {
+    "text": "未完成の遺伝子を受け取ったあなたに、幽霊はもう一つの物を渡しながら「未完成の遺伝子を改良するには、これを装着したまま勇士の遺伝子を分析する必要があるんだ！」と言っています。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "장비 {{equip:56}} 획득"
+      ],
+      "next": [
+       "eGeneResearchSeeYouNext"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchLeave": {
+    "text": "きっぱり断ると、幽霊は残念そうな顔で姿を消しました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGeneResearchSeeYouNext": {
+    "text": "幽霊は「遺伝子が完成されたらまた来るね」と言い、姿をけしました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGeneResearch.png"
+ },
+ {
+  "key": "eGeneResearch2",
+  "name": "遺伝子研究～2章～",
+  "series": "遺伝子研究",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCompleteGene}} 보유"
+  ],
+  "nodes": {
+   "eGeneResearch2": {
+    "text": "あなたが完成した遺伝子を見た幽霊は、とても楽しそうな顔であなたの周りをくるくると回りながら話してきます。「素敵な研究結果だね！ありがとう！お礼として最後の古代の遺伝子をあげるよ！」",
+    "choices": [
+     {
+      "label": "支配者",
+      "cond": [
+       "유물 {{relic:eRulerGene}} 없음"
+      ],
+      "eff": [
+       "유물 {{relic:eCompleteGene}} 잃음",
+       "유물 {{relic:eRulerGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "守護者",
+      "cond": [
+       "유물 {{relic:eTutelarGene}} 없음"
+      ],
+      "eff": [
+       "유물 {{relic:eCompleteGene}} 잃음",
+       "유물 {{relic:eTutelarGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     }
+    ]
+   },
+   "eGeneResearch2Thanks": {
+    "text": "満足した顔の幽霊は感謝の言葉を残しては姿を消しました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGeneResearch.png"
+ },
+ {
+  "key": "eAncientMonk",
+  "name": "古代の修道士",
+  "series": "古代の修道士",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientMonk": {
+    "text": "あなたは地下深い場所で修練をしている修道士を見つけました。あなたのことに気づき、振り向いた修道士は「よかったら一緒に苦行の修行をしてみないか？」と聞いてきます。",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkGetMark"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     },
+     {
+      "label": "攻撃する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkFight"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkGetMark": {
+    "text": "修行をするには先に必ず烙印を押す必要があると言い、修道士があなたに近づいてきます…",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAsceticMark}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkUserLeave": {
+    "text": "「だったら仕方ない」と首を振る修道士の姿を後に、あなたはダンジョンへと戻ります。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkFight": {
+    "text": "これまでの経験からあなたは修道士を攻撃することにしました。あなたの攻撃！しかし先制攻撃を軽く避けられてしまいました。厳しい戦いになってしまいそう…！",
+    "choices": [
+     {
+      "label": "戦う",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −75%",
+       "마왕 레벨 +50"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "部下を寄こす",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음",
+       "몬스터 레벨 +10"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "降伏する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAsceticMark}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkCarveMark": {
+    "text": "烙印を押した修道士は悠々とその場を立ち去りました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkManyDamage": {
+    "text": "長い戦闘を続けた結果、なんとか修道士を倒すことができましたがこっちも深刻なダメージを受けてしまいました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientMonk.png"
+ },
+ {
+  "key": "eWatchMaster",
+  "name": "時計職人～1章～",
+  "series": "時計職人",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic12}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster": {
+    "text": "体中に時計を付けている時計職人があなたのもとを訪ねてきました。「君、加速ポーションを持っていないかい？私ならその効果をさらに高めることができる」",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic12}} 잃음",
+       "유물 {{relic:eAccelerationWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMasterGivePotion"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMasterLeave"
+      ]
+     }
+    ]
+   },
+   "eWatchMasterGivePotion": {
+    "text": "加速ポーションを渡すと、職人は体中の時計から小さい時計を取り出してはポーションをかけていきます。そして「では、また今度」と言いダンジョンを離れます…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMasterLeave": {
+    "text": "「ふむ、そうか」と言い残した時計職人が立ち去っていきます…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eWatchMaster2",
+  "name": "時計職人～2章～",
+  "series": "時計職人",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eAccelerationWatch}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster2": {
+    "text": "加速時計を作ってくれた時計職人がまたあなたのもとを訪ねてきました。前回作ってくれた時計を見せてほしいと言っています。",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAccelerationWatch}} 잃음"
+      ],
+      "next": [
+       "eWatchMaster2Invest"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Invest": {
+    "text": "「うむ、良品に仕上がったか。もう少し改良するとさらに強力になれると思うが…」 少し物足りないという顔で時計を見ていた職人は、霊があればそれを素材に使いたいと言っています。",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eWatchMaster2Upgrade"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAccelerationWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Fail": {
+    "text": "時計職人は残念そうな顔で「そうか…」と言い放ち、ダンジョンを離れていきました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster2Upgrade": {
+    "text": "何かぶつぶつと独り言を言い続けながら、職人は時計に霊を吹き込んでいます。しばらくすると、闇のオーラをまとう新しい時計があなたに渡されました…！",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCursedWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Leave": {
+    "text": "「さあ。私の時計だ、大事に使ってくれ」 時計職人は体中の時計をチャラチャラとならしながらまた立ち去っていきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eWatchMaster3",
+  "name": "時計職人～3章～",
+  "series": "時計職人",
+  "ch": "3章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCursedWatch}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster3": {
+    "text": "またあなたの前に現れた時計職人は、勇士たちを使って時間についての研究をしたいからこのダンジョンで働かせてほしいと頼んできました。「そうさせてくれればあなたのために働こう」",
+    "choices": [
+     {
+      "label": "採用する",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eInfiniteWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster3Hire"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster3Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster3Hire": {
+    "text": "感謝の言葉を言い、時計職人があなたが指定した場所に陣を取ります。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster3Leave": {
+    "text": "「君、後で後悔したって無駄だからな」 そう言い話した時計職人がダンジョンを後にします。もう時計職人が訪ねてくることはないでしょう…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eShadeGoddess",
+  "name": "影の女神～1章～",
+  "series": "影の女神",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic7}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess": {
+    "text": "あなたは古い遺跡地を発見しました。そこには青い光を発するある装置があります。真ん中の穴にはルーンを入れることができそうです。",
+    "choices": [
+     {
+      "label": "ルーンを入れる",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic7}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddessShowGoddess"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLeave"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessShowGoddess": {
+    "text": "ルーンを装置に入れた瞬間、周りが暗くなり影の女神が登場しました。女神は「私を覚醒させた物よ、影への忠誠を誓え」と言ってきます…",
+    "choices": [
+     {
+      "label": "忠誠する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShadowMark}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLastPropose"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessGetMark": {
+    "text": "「影のしもべ」になり女神への忠誠を決めたあなた。女神は影の位相を高めるよう命じ、その姿を消しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLeave": {
+    "text": "正体不明の装置に不安を感じたあなたは、すぐに遺跡を立ち去ることにしました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLastPropose": {
+    "text": "影の女神の顔から微笑みが消えていきます… 「最後のチャンスを与えよう、私に忠誠しない者を生かしておくつもりはない」",
+    "choices": [
+     {
+      "label": "忠誠する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShadowMark}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −100000%"
+      ],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eShadeGoddess.png"
+ },
+ {
+  "key": "eShadeGoddess2",
+  "name": "影の女神～2章～",
+  "series": "影の女神",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eShiningShadowMark}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess2": {
+    "text": "あなたが寝ている間、影の女神が姿を現しました。「影の烙印の力が充満している…私に烙印を見せたまえ」",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShiningShadowMark}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddess2Blessing"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Blessing": {
+    "text": "光る影の烙印に満ちる力に満足した女神があなたを祝福してくれます。",
+    "choices": [
+     {
+      "label": "満月",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFullMoonNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "半月",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHalfMoonNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "三日月",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCrescentNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Loyal": {
+    "text": "祝福を与えた女神はあなたに永遠なる忠誠を誓うよう言いました。 「あなたのしもべなるもの、永遠の忠誠を誓います」 しばらくして顔を上げると、女神の姿は消えていました…",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eShadeGoddess2.png"
+ },
+ {
+  "key": "eSwampMonster",
+  "name": "沼モンスター～1章～",
+  "series": "沼モンスター",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic13}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster": {
+    "text": "ダンジョンを視察していたあなたは、いつからか足元がねばついていることに気づきました… ねばねばとした跡を追ってみると、ダンジョン内に小さな沼モンスターが歩き回っています。",
+    "choices": [
+     {
+      "label": "つかむ",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic13}} 잃음"
+      ],
+      "next": [
+       "eSwampMonsterGet"
+      ]
+     },
+     {
+      "label": "様子を見る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonsterNotGet"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterGet": {
+    "text": "持っていた網を沼モンスターに投げました。多少の抵抗はありましたが、なんとか生きたまま捕獲することに成功しました！",
+    "choices": [
+     {
+      "label": "網をあげる",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eStickyNet}} 획득",
+       "유물 {{relic:eLittleSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterRest"
+      ]
+     },
+     {
+      "label": "そのまま燃やす",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eSwampMonsterCurse}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterFire"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterNotGet": {
+    "text": "あなたのことに気づかず、沼モンスターは数時間もダンジョン内を徘徊しては姿を消しました。ねばつく床の掃除はあなたの仕事になりそうです…",
+    "choices": [
+     {
+      "label": "大掃除",
+      "cond": [],
+      "eff": [
+       "모든 시설 레벨 −5"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterRest": {
+    "text": "暴れる沼モンスターを抑えるために力を使いすぎたあなた。疲れてしまったあなたは、網をしっかりとつかんだまま少し休むことにしました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterFire": {
+    "text": "捕獲した沼モンスターをどうするか悩むあなた。その時、ねばねばで汚されたダンジョンの床があなたの目に留まります。「…二度と現れれないようにこのまま燃やしてやる」",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSwampMonster.png"
+ },
+ {
+  "key": "eSwampMonster2",
+  "name": "沼モンスター～2章～",
+  "series": "沼モンスター",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLittleSwampMonster}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster2": {
+    "text": "前回捕獲した沼モンスターが大きくなり過ぎたため、もう網の中に閉じ込めておくことはできません。沼モンスターのための施設を作るか、ダンジョン内で過ごすようにするしかありません。",
+    "choices": [
+     {
+      "label": "施設",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLittleSwampMonster}} 잃음",
+       "시설 {{room:eSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakePlayRoom"
+      ]
+     },
+     {
+      "label": "ダンジョン",
+      "cond": [
+       "골드 1500 이상"
+      ],
+      "eff": [
+       "골드 −1500",
+       "유물 {{relic:eLittleSwampMonster}} 잃음",
+       "유물 {{relic:eWallSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakeBigDungeon"
+      ]
+     },
+     {
+      "label": "そのままにしておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonster2MakeConfine"
+      ]
+     }
+    ]
+   },
+   "eSwampMonster2MakePlayRoom": {
+    "text": "沼モンスターが好きに動ける特別施設を作りました。勇士たちを怯えさせることもできそうです！",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeBigDungeon": {
+    "text": "沼モンスターがダンジョンの通路も通れるように構造を変更しました。ダンジョン床のねばねばで勇士たちを苦しめることもできそうです！",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeConfine": {
+    "text": "大きくなり過ぎた沼モンスターをダンジョンのもっとも深い場所に閉じ込めました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSwampMonster.png"
+ },
+ {
+  "key": "eHolyGrailMaker",
+  "name": "聖杯職人～1章～",
+  "series": "聖杯職人",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eAltarRangeInc}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker": {
+    "text": "鋭い表情の聖杯職人があなたを訪ねてきました。彼は「今持っている霊の杯で聖杯を復元するか、霊の壺を作ることができる」と提案しています。",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAltarRangeInc}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMakerMake"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMakerLeave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerMake": {
+    "text": "聖杯職人に霊の杯を渡すと、しばらくしてから彼は「私が見た限り、これは2つの形に変更できそうだ」と説明してきます。",
+    "choices": [
+     {
+      "label": "聖杯",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBrokenHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMakerContinue"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerLeave": {
+    "text": "眉間にしわを寄せた聖杯職人は、嫌な顔でダンジョンを立ち去りました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMakerContinue": {
+    "text": "聖杯職人は壊れた聖杯を渡し、あなたと握手をしては復元のための作業に入ると言い、すぐにダンジョンを離れます。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker.png"
+ },
+ {
+  "key": "eHolyGrailMaker2",
+  "name": "聖杯職人～2章～",
+  "series": "聖杯職人",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "{{event:eHolyGrailMaker}}에서 「聖杯」 선택",
+   "포로 5명 이상"
+  ],
+  "nodes": {
+   "eHolyGrailMaker2": {
+    "text": "壊れた聖杯を復元するための作業に入っていた聖杯職人があなたのもとに戻ってきました。「復元のための研究をしていたが、聖杯復元のためには祭物が必要らしいな。協力してくれるか？」",
+    "choices": [
+     {
+      "label": "祭物を準備する",
+      "cond": [
+       "포로 5명 이상"
+      ],
+      "eff": [
+       "포로 5명 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "霊を祭物にする",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Restore": {
+    "text": "祭物を捧げると、壊れていた聖杯が一瞬で元の姿に戻りました！",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBrokenHolyGrail}} 잃음",
+       "유물 {{relic:eRestoreHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker2Continue"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Leave": {
+    "text": "「壊れた聖杯じゃ物足りないと思うぞ…？」そうつぶやき、聖杯職人がダンジョンを離れていきます。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker2Continue": {
+    "text": "聖杯職人はにやりと微笑を浮かべ、「では最終儀式に入らせてもらう」と言ってはダンジョンを離れていきました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker2.png"
+ },
+ {
+  "key": "eHolyGrailMaker3",
+  "name": "聖杯職人～3章～",
+  "series": "聖杯職人",
+  "ch": "3章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eRestoreHolyGrail}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker3": {
+    "text": "前回の聖杯職人が最終儀式の準備が整ったからついて来るよう言ってきました。彼と一緒に祭壇に行くと、そこには小さな少女の姿がありました。職人は少女のことを「聖杯のために生まれた自分の娘」と紹介してきます…",
+    "choices": [
+     {
+      "label": "少女を祭物にする",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3C"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3B": {
+    "text": "聖杯の中からあふれ出た黒い液体が少女の上に注がれます。少女の姿は液体の中に溶け込まれていき、聖杯までもその中に飲まれてしまいました。液体は嫌な動きをしながら球体に戻り、やがて聖杯の姿として完成されていきます…",
+    "choices": [
+     {
+      "label": "入手する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBlackHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3J"
+      ]
+     },
+     {
+      "label": "壊す",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3D"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3C": {
+    "text": "聖杯職人は血眼になり、あなたに大声で怒鳴りはじめます。「娘のことは気にするな！今日のために育てた素材に過ぎない！」 そう言い放った職人が少女の首を絞めると、彼女は反抗もせずに気を失ってしまいます。",
+    "choices": [
+     {
+      "label": "少女を祭物にする",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "職人を祭物にする",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3E"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3F"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3D": {
+    "text": "あなたは不安定な状態の聖杯を壊そうとしました。その瞬間、爆音とともに爆発が起きてしまいました！職人は爆発に巻き込まれて命を落とし、聖杯も力をなくしてしまいました…",
+    "choices": [
+     {
+      "label": "少女を起こす",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3E": {
+    "text": "聖杯の液体が職人の頭の上に注がれた瞬間、強い拒否反応とともにすべてが溶け落ちてしまいます。結局、聖杯は完成されずに力を失ってしまいました…",
+    "choices": [
+     {
+      "label": "少女を起こす",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3F": {
+    "text": "あなたが目を離した隙に、聖杯職人が聖杯を奪おうとしました！しかし、その瞬間聖杯の中の液体が職人にかかってしまい、職人の姿が溶け落ちてしまいました… 結局、聖杯は完成されずに力を失ってしまいました。",
+    "choices": [
+     {
+      "label": "少女を起こす",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3G": {
+    "text": "あなたが少女に触れた瞬間、少女の体が宙に浮き、同時に強い光を発し始めました。数分後、光に飲み込まれた少女の姿が消えた場所には壺の形をした新しい聖杯が置かれていました…",
+    "choices": [
+     {
+      "label": "入手する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eSoulPot}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3H"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3H": {
+    "text": "あなたはこんな恐ろしい力を持つ聖杯を誰も使えないよう、ダンジョンの深い場所に封印することにしました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker3J": {
+    "text": "完成された聖杯から強い力を感じます。顔を上げて聖杯職人を見つめると、彼は満足げな表情を浮かべながらその場を立ち去っていきました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker3.png"
+ },
+ {
+  "key": "eAncientFallenAngel",
+  "name": "堕天使～1章～",
+  "series": "堕天使",
+  "ch": "1章",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientFallenAngel": {
+    "text": "あなたはもうすぐ事切れそうな古代の堕天使に出会いました。その場を通り過ぎようとしたあなたに、堕天使は面白い提案をしてきます。「げ、げほっ…そこの君…！私に生きた天使を連れてきてくれ、そうすると…お礼として珍しい宝物をあげよう…」",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelB"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelC"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngelB": {
+    "text": "古代の堕天使は、「頼む」と言い残しては姿を消しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngelC": {
+    "text": "「げほっ、ゲッ…！」苦しそうな顔の堕天使はやがて姿を消しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel2",
+  "name": "堕天使～2章～",
+  "series": "堕天使",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel}}에서 「受け入れる」 선택",
+   "포로 {{name:天使}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel2": {
+    "text": "生きた天使を捕獲したあなたのもとに誰かが訪ねてきました。以前会ったことのある古代の堕天使です。捕獲した天使を見た彼は、嬉しそうな顔で「君、その天使を私にくれないか…？」と聞いてきました。",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "포로 {{name:天使}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel2B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel2C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2B": {
+    "text": "古代の堕天使に捕虜を渡すと、堕天使が一瞬で姿を消してしまいます。しばらくすると、体中に血を浴びた堕天使が「約束通りのお礼だ」と言い、宝物を渡してきました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBlackMask}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel2D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2C": {
+    "text": "がっがりした顔の堕天使は、目の前に天使を何度も見返しては残念そうな顔で立ち去っていきました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel2D": {
+    "text": "古代の堕天使は「今度はもっと強い天使で頼む」と言い放ち、姿を消しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel3",
+  "name": "堕天使～3章～",
+  "series": "堕天使",
+  "ch": "3章",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel2}}에서 「受け取る」 선택",
+   "포로 {{name:精鋭天使}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel3": {
+    "text": "かなり顔色がよくなった古代の堕天使がまたあなたのもとを訪ねてきました。 「君が精鋭天使を捕獲したとの話を聞いたが、その天使を私にくれないか？」",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "포로 {{name:精鋭天使}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel3B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel3C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3B": {
+    "text": "今度も捕虜をどこかに連れて行った堕天使は、体中に血を浴びた状態で戻ってきました。「これが約束のお礼だ、受け取ってくれ」",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFallenController}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel3D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3C": {
+    "text": "「そうか……」 残念そうな顔で堕天使はどこかへと立ち去っていきました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel3D": {
+    "text": "古代の堕天使は「今度はさらに強い天使で頼むよ」と言い放ち、笑顔を浮かべたまま姿を消しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel4",
+  "name": "堕天使～4章～",
+  "series": "堕天使",
+  "ch": "4章",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel3}}에서 「受け取る」 선택",
+   "포로 {{name:大天使}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel4": {
+    "text": "大天使を捕獲しているとの噂を聞いて、古代の堕天使があなたを訪ねてきました。「ああ、今度は大天使か！」",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "포로 {{name:大天使}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel4B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel4C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4B": {
+    "text": "またもや捕虜をどこかに連れて行った古代の堕天使は、羽についた血をふき取りながら戻ってきました。「これで最後だ、さあ。受け取れ」",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFallenSoulMarble}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel4D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4C": {
+    "text": "「ちっ、あれさえあれば完全に回復できるのに…」 そうつぶやきながら、堕天使は姿を消しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel4D": {
+    "text": "「やはり君に声をかけて正解だった。非常に感謝しよう」 そう話した古代の堕天使は笑顔でダンジョンを立ち去りました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAnotherDream",
+  "name": "もう一つの夢",
+  "series": "もう一つの夢",
+  "ch": "",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "제단 보유",
+   "이벤트 {{event:eDream}} 진행"
+  ],
+  "nodes": {
+   "eAnotherDream": {
+    "text": "(ぶつぶつ…) 眠りについたあなたの枕元に誰かの囁き声が聞こえてきます… 「聞こえているかい？ここは夢の入り口だ、入りたければ入場料を払いたまえ」",
+    "choices": [
+     {
+      "label": "受け入れる",
+      "cond": [
+       "영혼 50 이상"
+      ],
+      "eff": [
+       "영혼 −50"
+      ],
+      "next": [
+       "eAnotherDreamB"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAnotherDreamC"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamB": {
+    "text": "入場料を取り出すと、急に体が軽くなりまた違う風景が目の前に広がります。",
+    "choices": [
+     {
+      "label": "施設",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "魔物",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "捕虜",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamC": {
+    "text": "あなたは夢を見れず、眠りから覚めてしまいました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAnotherDreamD": {
+    "text": "欲しい物を選んだあなたは、急に意識が鮮明になることを感じ目を覚めます。目を覚めると、そこには夢で見たものが置かれていました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAnotherDream.png"
+ },
+ {
+  "key": "eSoullackReaper",
+  "name": "力を失った死神",
+  "series": "力を失った死神",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eSoullackReaper": {
+    "text": "恐ろしい見た目とは違って、どこかやつれた顔をした死神があなたを訪ねてきました。「勇士の奴にやられてしまった…どうかそなたの持つ霊を少し分けてほしい。そうしてくれれば、私がこのダンジョンに死の祝福を与えてやろう」",
+    "choices": [
+     {
+      "label": "霊少し",
+      "cond": [
+       "영혼 400 이상"
+      ],
+      "eff": [
+       "영혼 −400",
+       "함정 피해 +25%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "霊多め",
+      "cond": [
+       "영혼 1000 이상"
+      ],
+      "eff": [
+       "영혼 −1000",
+       "함정 피해 +20%",
+       "함정 부가 효과 +20%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoullackReaperC"
+      ]
+     }
+    ]
+   },
+   "eSoullackReaperB": {
+    "text": "霊を手にし、ダンジョンに死の祝福を与えた死神は満足げな顔で立ち去りました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoullackReaperC": {
+    "text": "死神はすぐに怒りに満ちた顔をしましたが、あなたから霊を奪うことができないことを知っているようですぐにダンジョンを立ち去りました。死神のいた場所には死のオーラを発する小さな霊のかけらが落ちていました。",
+    "choices": [
+     {
+      "label": "入手する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eReaperSoulPiece}} 획득"
+      ],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoullackReaper.png"
+ },
+ {
+  "key": "eFallenBlood",
+  "name": "堕落した血",
+  "series": "堕落した血",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "포로 1명 이상"
+  ],
+  "nodes": {
+   "eFallenBlood": {
+    "text": "見たことのない錆びた鉄門を見かけたあなたは、周りを見渡している途中に「研究所」という文字を見つけて門を開けることにしました。研究所を調査していると、「堕落注射器」と書かれた薬品が落ちていることを発見しました。あなたはこれをどこに使えばいいかしばらく考えています…",
+    "choices": [
+     {
+      "label": "卵",
+      "cond": [
+       "유물 {{relic:eDragonEgg}} 보유"
+      ],
+      "eff": [
+       "유물 {{relic:eDragonEgg}} 잃음",
+       "유물 {{relic:eFallenDragonEgg}} 획득"
+      ],
+      "next": [
+       "eFallenBloodB"
+      ]
+     },
+     {
+      "label": "捕虜",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "포로 1명을 타락용사로"
+      ],
+      "next": [
+       "eFallenBloodC"
+      ]
+     },
+     {
+      "label": "そのままにしておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenBloodD"
+      ]
+     }
+    ]
+   },
+   "eFallenBloodB": {
+    "text": "古代の卵に注射を打つと、卵が少し揺れ始めましたがすぐに収まりました。孵化を待ってみましょう…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodC": {
+    "text": "捕虜に注射を打つと、体中が闇のオーラに包まれて堕落勇士に変わりました。堕落勇士があなたに忠誠を誓います。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodD": {
+    "text": "研究所から出たあなたは、二度とここに入れないよう研究所を封印します。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenBlood.png"
+ },
+ {
+  "key": "eAngerEcho",
+  "name": "怒りのこだま～1章～",
+  "series": "怒りのこだま",
+  "ch": "1章",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAngerEcho": {
+    "text": "ダンジョン外郭の巨大な広場、そして中央に置かれた石像。その周りにはお互いを攻撃していたような勇士と魔物の死体が転がっています。あなたはとりあえず中央の石像に近づいてみることにしました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLockAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEchoB"
+      ]
+     },
+     {
+      "label": "壊す",
+      "cond": [],
+      "eff": [
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEchoC"
+      ]
+     }
+    ]
+   },
+   "eAngerEchoB": {
+    "text": "妙なオーラが溢れ出ている石像をダンジョンに持ち帰ることにしました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEchoC": {
+    "text": "破壊された石像の破片から強烈なオーラが感じられます…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eAngerEcho2",
+  "name": "怒りのこだま～2章～",
+  "series": "怒りのこだま",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLockAngerStatue}} 보유",
+   "봉인된 분노 석상 조건 충족"
+  ],
+  "nodes": {
+   "eAngerEcho2": {
+    "text": "あなたが妙なオーラを発する石像を持ち帰ってから、魔物たちが喧嘩をすることが多くなりました。どうも石像から溢れ出るオーラのせいのようです。",
+    "choices": [
+     {
+      "label": "そのままにしておく",
+      "cond": [
+       "몬스터 2마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 2마리 잃음"
+      ],
+      "next": [
+       "eAngerEcho2B",
+       "eAngerEcho2B"
+      ],
+      "prob": [
+       0.1,
+       0.9
+      ]
+     },
+     {
+      "label": "壊す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLockAngerStatue}} 잃음",
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEcho2C"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho2B": {
+    "text": "石像の力がどんどん強くなっているようですが、あなたはとりあえず見守ってみることにしました。魔物たちはさらに頻繁に喧嘩をするようになりました…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho2C": {
+    "text": "遅まきながら石像を壊し事態を収拾しようとしたら、何とかいつも通りのダンジョンに戻すことができました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eAngerEcho3",
+  "name": "怒りのこだま～3章～",
+  "series": "怒りのこだま",
+  "ch": "3章",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLiberatedAngerStatue}} 보유"
+  ],
+  "nodes": {
+   "eAngerEcho3": {
+    "text": "さらに強くなっていく石像のオーラを抑えるために悩んでいたあなたは、石像を勇士の町の置いてくる方法と捕虜を全員石像に捧げる2つの方法を考えました。どっちもできない場合は、石像を壊すしかありません。",
+    "choices": [
+     {
+      "label": "町に潜入",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "유물 {{relic:eRuinedTownPicture}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3B"
+      ]
+     },
+     {
+      "label": "捕虜収容所",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "모든 포로 잃음"
+      ],
+      "next": [
+       "eAngerEcho3C"
+      ]
+     },
+     {
+      "label": "壊す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "몬스터 공격력 +15%"
+      ],
+      "next": [
+       "eAngerEcho3D"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3B": {
+    "text": "勇士の町に石像を置いてきた後、しばらくして再度町に行ってみました。そこにはお互いを殺し合った惨状の跡しかありません…石像のオーラはなんとか収まったようですが、あなたは勇士たちの間で悪名高き魔王となりました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eTemperateAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3C": {
+    "text": "広場に石像と捕虜たちを連れていき、数時間後に行ってみると捕虜たちがお互いを殺し合った惨状の痕跡しか残っていませんでした。石像のオーラもなんとか収まったようです。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eTemperateAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3D": {
+    "text": "あなたは石像を破壊することにしました。一瞬強烈なオーラが爆発したように見えましたが、とりあえずは静かになったようです。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho3E": {
+    "text": "石像はもう妙なオーラを発していません。しかし、いつまた暴れ出すか分からず不安な状態です…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eVisitDragonHunter",
+  "name": "ドラゴンハンターの訪ね",
+  "series": "ドラゴンハンターの訪ね",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eElderDragon}} 보유"
+  ],
+  "nodes": {
+   "eVisitDragonHunter": {
+    "text": "ドラゴンと一緒にダンジョンを守りながら平和な日々を送っていたあなたのもとに、ドラゴンハンターを名乗る者が訪ねてきました。「おお！やはり噂通りの素晴らしいドラゴンだ。そのドラゴンを私にくれ！」",
+    "choices": [
+     {
+      "label": "渡す",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eElderDragon}} 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterB"
+      ]
+     },
+     {
+      "label": "攻撃する",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterC"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eDragonHunterMark}} 획득"
+      ],
+      "next": [
+       "eVisitDragonHunterD"
+      ]
+     }
+    ]
+   },
+   "eVisitDragonHunterB": {
+    "text": "ドラゴンハンターに渡すためにダンジョンにいるドラゴンを呼び出しますと、見慣れない人間を見たドラゴンがドラゴンハンターを攻撃し始めました！その戦闘でドラゴンが死んでしまいました…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterC": {
+    "text": "あなたは部下たちにドラゴンハンターを攻撃するよう命令しました。部下たちとドラゴンハンターの戦闘で多くのダメージを受けましたが、最後までドラゴンを守り抜くことができました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterD": {
+    "text": "ドラゴンハンターはあなたに警告の言葉を残しては立ち去っていきました。「ふん、今日はこのままで帰らせてもらうがいつか絶対に後悔させてやろう！」",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eVisitDragonHunter.png"
+ },
+ {
+  "key": "ePrisonerDealer",
+  "name": "捕虜商人",
+  "series": "捕虜商人",
+  "ch": "",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "감옥 보유"
+  ],
+  "nodes": {
+   "ePrisonerDealer": {
+    "text": "たまにあなたのことを訪ねてくる捕虜商人が来ました。「今日も捕虜を何人か連れてきたんだが、どうだい？見てみるか？」",
+    "choices": [
+     {
+      "label": "購入する",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 포로 5명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "購入する",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500, 포로 10명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePrisonerDealerC"
+      ]
+     }
+    ]
+   },
+   "ePrisonerDealerB": {
+    "text": "捕虜商人が檻から何人かの捕虜を連れ出し、あなたの監獄へと移動させました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePrisonerDealerC": {
+    "text": "首をかしげながら「ああ、今日の物が気に入らないようだな…？ではまた今度」と言った商人は、捕虜たちを連れてダンジョンを立ち去りました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/ePrisonerDealer.png"
+ },
+ {
+  "key": "eSoulFountain",
+  "name": "霊の泉",
+  "series": "霊の泉",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상"
+  ],
+  "nodes": {
+   "eSoulFountain": {
+    "text": "ダンジョンの外郭を視察していたあなたは、噂でしか聞いたことのない霊の泉を発見しました。噂では、この泉に霊や捕虜を入れると何かが起きると言われています。",
+    "choices": [
+     {
+      "label": "捕虜",
+      "cond": [
+       "포로 10명 이상"
+      ],
+      "eff": [
+       "포로 10명 잃음",
+       "몬스터 {{mon:38}} 획득"
+      ],
+      "next": [
+       "eSoulFountainB"
+      ]
+     },
+     {
+      "label": "霊",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "책 {{book:eSoulSummoner}} 획득"
+      ],
+      "next": [
+       "eSoulFountainC"
+      ]
+     },
+     {
+      "label": "収穫",
+      "cond": [],
+      "eff": [
+       "영혼 +100"
+      ],
+      "next": [
+       "eSoulFountainD"
+      ]
+     }
+    ]
+   },
+   "eSoulFountainB": {
+    "text": "あなたが捧げた祭物で泉に眠っていた生命体が覚醒したようです！目を覚めた生命体があなたに忠誠を誓いました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainC": {
+    "text": "泉に霊を流し入れると、泉の中央に封印されていた本が一冊浮かび上がりました。本を手にしたあなたは泉を後にします。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainD": {
+    "text": "泉が乾き切ってしまいました。もう霊の泉では何も起きそうにありません。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoulFountain.png"
+ },
+ {
+  "key": "eRescueGirl",
+  "name": "レスキュー信号",
+  "series": "レスキュー信号",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "시설 {{room:eOpertaion}} 보유"
+  ],
+  "nodes": {
+   "eRescueGirl": {
+    "text": "魔王の部屋内から妙な音が聞こえてきます。部屋内を調査してみたら、ほぼ壊れた状態で薄い信号を送る機器を見つけました。聞いた限りでは信号の正体を把握することができません。",
+    "choices": [
+     {
+      "label": "信号受信",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eOpertaion}} 잃음",
+       "책 {{book:eUnknownCryptogram}} 획득"
+      ],
+      "next": [
+       "eRescueGirlB"
+      ]
+     },
+     {
+      "label": "分解",
+      "cond": [],
+      "eff": [
+       "골드 +500"
+      ],
+      "next": [
+       "eRescueGirlC"
+      ]
+     }
+    ]
+   },
+   "eRescueGirlB": {
+    "text": "耳を傾けて信号のことを受信してみると、不明の暗号で構成されているようです。ですがもう少し分析してみると解読できそうな気がします…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRescueGirlC": {
+    "text": "機器を分解したあなたは使えそうな金属をすべて商人に売ることにしました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRescueGirl.png"
+ },
+ {
+  "key": "eInviteDeepSea",
+  "name": "深海への招待",
+  "series": "深海への招待",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eInviteDeepSea": {
+    "text": "ダンジョンの深い場所で洞窟を見つけました。入り口付近は水の中に浸かれており、水深もかなり深そうです。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaB"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eInviteDeepSeaC"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaB": {
+    "text": "洞窟の中をずっと入ってきましたが、まだ何も見えません。",
+    "choices": [
+     {
+      "label": "より深く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%"
+      ],
+      "next": [
+       "eInviteDeepSeaD"
+      ]
+     },
+     {
+      "label": "脱出",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaC": {
+    "text": "どうも深入りしないほうがいい気がしたあなたは、洞窟を離れることにします。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaD": {
+    "text": "洞窟の中の水の向こう側で微かな光が見えてくるようです…",
+    "choices": [
+     {
+      "label": "より深く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −25%"
+      ],
+      "next": [
+       "eInviteDeepSeaF"
+      ]
+     },
+     {
+      "label": "脱出",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −35%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaE": {
+    "text": "息が詰まり、危ないところでしたが何とか脱出に成功しました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaF": {
+    "text": "もう少しで光に近づけそうな気がして無理をしたようです。どんどん気が遠くなっていきます……",
+    "choices": [
+     {
+      "label": "より深く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eInviteDeepSeaG"
+      ]
+     },
+     {
+      "label": "脱出",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaG": {
+    "text": "なんとか光を発する場所にまで到達することができました！目を開けるとそこには巨大な竜宮があり、誰かの声が聞こえてきます。「ここまで来てくれたお客さんは久しぶりだ！ふふ、客にはおもてなしが必要だろう、さあ。ついて来たまえ」",
+    "choices": [
+     {
+      "label": "竜宮の助け",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:39}} 획득",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaH"
+      ]
+     },
+     {
+      "label": "宝物",
+      "cond": [],
+      "eff": [
+       "골드 +1500",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaI"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaH": {
+    "text": "龍王は、これからダンジョンを守るために大きな力になるだろうと言い、強そうな戦士を紹介してくれました。あなたは戦士のおかげで無事ダンジョンに戻ることができました！",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaI": {
+    "text": "竜宮からたくさんの金貨を受け取り、ダンジョンに戻ってきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eInviteDeepSea.png"
+ },
+ {
+  "key": "eTreeGranches",
+  "name": "世界樹の枝",
+  "series": "世界樹の枝",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:143}} 보유"
+  ],
+  "nodes": {
+   "eTreeGranches": {
+    "text": "長い間捨てられていた廃墟から緑の光を発する木の枝を見つけました。普通のものとは違い、妙なオーラをまとっています。",
+    "choices": [
+     {
+      "label": "ダンジョンに植える",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eWorldSeedling}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesB"
+      ]
+     },
+     {
+      "label": "使用する",
+      "cond": [
+       "몬스터 {{mon:143}} 보유"
+      ],
+      "eff": [
+       "몬스터 {{mon:143}} 잃음",
+       "몬스터 {{mon:42}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesC"
+      ]
+     },
+     {
+      "label": "食べる",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 20% 회복"
+      ],
+      "next": [
+       "eTreeGranchesD"
+      ]
+     }
+    ]
+   },
+   "eTreeGranchesB": {
+    "text": "あなたはこの枝がいつか力を取り戻してくれることを願い、ダンジョンに植えることにしました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesC": {
+    "text": "枝に残る小さな力を吸収できそうな部下にそれを渡すと、部下は何かを悟ったようで強い姿に変身しました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesD": {
+    "text": "あなたが苗木を噛んだ瞬間、思わず「最悪な味…」とつぶやいてしまいました。あなたはそれを噛まずに飲み込むことにしました…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTreeGranches.png"
+ },
+ {
+  "key": "eVolcanoHeart",
+  "name": "火山の心臓部",
+  "series": "火山の心臓部",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eVolcanoHeart": {
+    "text": "熱気にあふれた洞窟を見つけました。あふれ出る熱気の中に入ってみると、そこには強く閉ざされた大きな門がありました。",
+    "choices": [
+     {
+      "label": "扉を開く",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartB"
+      ]
+     },
+     {
+      "label": "戻る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartC"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartB": {
+    "text": "大きな門を全身で押し開けると、中の広い空間の真ん中にある本が置かれていました。その瞬間、ある装置が作動したようで地震とともにマグマが流れ始めます！あなたに向かってマグマが流れてきているため、すぐに脱出しなければなりません。",
+    "choices": [
+     {
+      "label": "本を取りに行く",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%",
+       "책 {{book:eVolcanoSummonor}} 획득"
+      ],
+      "next": [
+       "eVolcanoHeartD"
+      ]
+     },
+     {
+      "label": "扉を閉じる",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eVolcanoHeartE"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartC": {
+    "text": "あなたは熱気に満ちた洞窟を立ち去りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartD": {
+    "text": "体中が燃えてしまいそうな熱気を我慢しながらなんとか本を持ち帰ることができました。あなたが門を出た直後、巨大な爆発音が聞こえました。ダンジョンが被害を受けているかもしれません…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartE": {
+    "text": "熱い熱気の溢れ出る門をなんとか閉じることができたため、大きな被害はありませんでした。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eVolcanoHeart.png"
+ },
+ {
+  "key": "eSoulGap",
+  "name": "霊が漏れ出るヒビ",
+  "series": "霊が漏れ出るヒビ",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상",
+   "포로 {{name:降霊術士}} 보유"
+  ],
+  "nodes": {
+   "eSoulGap": {
+    "text": "あなたはダンジョンの壁からヒビを見つけました。壁に近づいてみると、そこから紫色の微かな光…霊が漏れ出ていました。",
+    "choices": [
+     {
+      "label": "吸収する",
+      "cond": [],
+      "eff": [
+       "영혼 획득 (×1)"
+      ],
+      "next": [
+       "eSoulGapB"
+      ]
+     },
+     {
+      "label": "祭物を準備する",
+      "cond": [
+       "포로 {{name:降霊術士}} 보유"
+      ],
+      "eff": [
+       "포로 {{name:降霊術士}} 잃음",
+       "몬스터 {{mon:40}} 획득"
+      ],
+      "next": [
+       "eSoulGapC"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoulGapD"
+      ]
+     }
+    ]
+   },
+   "eSoulGapB": {
+    "text": "漏れ出る霊を吸収し、祭壇が満タンになりました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapC": {
+    "text": "祭物にした捕虜が強烈に反応し、まったく違う生命体になってしまいました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapD": {
+    "text": "大したことではないと思ったあなたは、壁をそのままにしておきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoulGap.png"
+ },
+ {
+  "key": "eDangerDimensionDoor",
+  "name": "危険な次元門",
+  "series": "危険な次元門",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDangerDimensionDoor": {
+    "text": "急に激しく揺れ出すダンジョンに驚いたあなたが部屋から出ると、そこには不安定な次元門がありました。近づいてよく見てみると、次元門の向こう側に強い力を発する祭壇が見えています。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "label": "そのままにしておく",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorD"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorB": {
+    "text": "広い雪原に到着したあなた。生きている生命体の姿は見当たりません。この広き空間には次元門しか存在しません。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorF"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorC": {
+    "text": "視野全体が真っ黒な深海に到着しました。ここで光と呼べるものは、巨大な岩礁の横にある次元門のみ。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorG"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorD": {
+    "text": "不安定そうな姿を見て不安になったあなたは、次元門をそのままにしておきました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDangerDimensionDoorE": {
+    "text": "激しい爆風と雷の鳴る山の頂上についたあなた。そこにある祭壇の上には、ある本が一冊置かれています。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "책 {{book:eLightningGlyph}} 획득"
+      ],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     },
+     {
+      "label": "戻る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorF": {
+    "text": "砂風吹く砂漠に到着しました。ここにもやはり何もありませんでした。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorG": {
+    "text": "熱い熱気のせいで汗が止まらない燃える大地に到着しました。流れる汗を拭きながら歩き回ってみましたが、何も見当たりません。",
+    "choices": [
+     {
+      "label": "入る",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorE"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorH": {
+    "text": "あなたは何度も不思議な世界へと移動していましたが、幸いにも無事ダンジョンへ戻ってくることができました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDangerDimensionDoor.png"
+ },
+ {
+  "key": "eFireContract1A",
+  "name": "火の契約～1章～",
+  "series": "火の契約",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "{{event:eWaterContract1A}}에서 「契約する」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「契約する」 선택 안 함"
+  ],
+  "nodes": {
+   "eFireContract1A": {
+    "text": "激しい火の壁に包まれてしまったあなた。とても暖かく、居心地の良い火の中はまるで夢のよう。ありえない現実に混乱していると、どこからか声が聞こえてきました。「そなた、火の力が欲しいか？」",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1C"
+      ]
+     }
+    ]
+   },
+   "eFireContract1B": {
+    "text": "あなたを包んでいた火が激しく揺れてはじめ、やがて手のひらの上にそっと降りてきます。それはまるで小さな魔物のような姿をしています。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:151}} 획득",
+       "몬스터 {{mon:156}} 레시피 획득",
+       "몬스터 {{mon:161}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract1C": {
+    "text": "あなたを包んでいた火が徐々に弱まり、あなたの儀式も徐々に薄くなっていきます。また眠りにつくようです…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFireContract1A.png"
+ },
+ {
+  "key": "eFireContract2A",
+  "name": "火の契約～2章～",
+  "series": "火の契約",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:161}} 보유",
+   "시설 {{room:eFireStorm}} 보유"
+  ],
+  "nodes": {
+   "eFireContract2A": {
+    "text": "ダンジョンを包んでいる火の力が徐々に強くなっています。強烈な炎の力を感じた瞬間、火の君主を召喚できるようになったことを分かりました。ダンジョン全体を火の力で満たす儀式が必要です。",
+    "choices": [
+     {
+      "label": "召喚する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:161}} 잃음",
+       "시설 {{room:eFireStorm}} 잃음"
+      ],
+      "next": [
+       "eFireContract2B"
+      ]
+     },
+     {
+      "label": "止める",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract2C"
+      ]
+     }
+    ]
+   },
+   "eFireContract2B": {
+    "text": "火の爆風と「堕落した火の大精霊」の炎にダンジョンが包み込まれました。強い火に全身を包まれ、もう耐えられないと思った瞬間、目の前にある巨大な火の力を持つ存在に気づきました。",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:166}} 획득"
+      ],
+      "next": [
+       "eFireContract2D"
+      ]
+     }
+    ]
+   },
+   "eFireContract2C": {
+    "text": "強くなっていた火の力が収まっていくことを感じたあなたは、もう二度と強力な火の存在を召喚することができないということに気づきました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract2D": {
+    "text": "「決められた儀式に従い我を召喚した存在よ、永遠なる火になりそなたを守ろう」 光の君主はあなたを守る守護者になりました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFireContract1A.png"
+ },
+ {
+  "key": "eWaterContract1A",
+  "name": "水の契約～1章～",
+  "series": "水の契約",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「契約する」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「契約する」 선택 안 함"
+  ],
+  "nodes": {
+   "eWaterContract1A": {
+    "text": "うたた寝をしたと思った瞬間、あなたは自分が水の中に沈まれていることに気づきます。夢の中の世界だと分かっているあなたは気持ちよく水に揺れていました。その時、誰かの声が聞こえてきます… 「水の力、お渡ししましょうか？」",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract1B": {
+    "text": "ゆらゆらと体を揺らしていた水面が少し低くなると、あなたの肩の上に小さな存在が降りてきました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:150}} 획득",
+       "몬스터 {{mon:155}} 레시피 획득",
+       "몬스터 {{mon:160}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract1C": {
+    "text": "静かに流れていた水が急激な渦巻きに変わると、あなたは吐き出されるように水の外に投げられてしまいました。夢から覚めると、嫌な夢のせいで気分が悪くなってしまいました…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWaterContract1A.png"
+ },
+ {
+  "key": "eWaterContract2A",
+  "name": "水の契約～2章～",
+  "series": "水の契約",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:160}} 보유",
+   "시설 {{room:eFrostStorm}} 보유"
+  ],
+  "nodes": {
+   "eWaterContract2A": {
+    "text": "ダンジョンを包んでいる水のオーラが強くなっていきます。その力を感じたあなたは、水の君主があなたのよびだしを待っていることに気づきます。ダンジョン全体を水の力で満たす儀式が必要です。",
+    "choices": [
+     {
+      "label": "召喚する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:160}} 잃음",
+       "시설 {{room:eFrostStorm}} 잃음"
+      ],
+      "next": [
+       "eWaterContract2B"
+      ]
+     },
+     {
+      "label": "止める",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract2C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2B": {
+    "text": "ダンジョン全体が水に包まれています。ダンジョン内を流れていた水の流れが一カ所に集中された瞬間、あなたの目の前に水の君主が姿を現しました。",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:165}} 획득"
+      ],
+      "next": [
+       "eWaterContract2D"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2C": {
+    "text": "水の君主の存在が徐々に遠くなっていきます…もう二度と会うことはできません。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract2D": {
+    "text": "「我が存在を呼び出した偉大なる者よ、そなたを守るために全てを捧げよう」 水の君主はあなたの隣に立っています。まるで最初からそこにいたように。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWaterContract1A.png"
+ },
+ {
+  "key": "eNatureContract1A",
+  "name": "自然の契約～1章～",
+  "series": "自然の契約",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「契約する」 선택 안 함",
+   "{{event:eWaterContract1A}}에서 「契約する」 선택 안 함"
+  ],
+  "nodes": {
+   "eNatureContract1A": {
+    "text": "広い草原の真ん中にある森の中で休んでいるあなたは、久しぶりに暖かい日差しを浴びながらくつろいでいました。その時、森のどこかで柔らかい声が聞こえてきます… 「自然の力が必要ですか？」",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract1B": {
+    "text": "草と木の間から感じられる気持ちの良い風…つぶっていた目を開けると、そこには小さな魔物が立っていました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:149}} 획득",
+       "몬스터 {{mon:154}} 레시피 획득",
+       "몬스터 {{mon:159}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract1C": {
+    "text": "急に空が曇りはじめ、真っ黒な雨雲がやってきました。木が倒れてしまいそうな嵐に驚いたあなたが跳ね起きると、幸いにもそれが夢だったことに気づきます。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureContract1A.png"
+ },
+ {
+  "key": "eNatureContract2A",
+  "name": "自然の契約～2章～",
+  "series": "自然の契約",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:159}} 보유",
+   "시설 {{room:eTreeofLife}} 보유"
+  ],
+  "nodes": {
+   "eNatureContract2A": {
+    "text": "ダンジョンが自然の恵みに包まれています。溢れる自然の力の中で自然の君主の存在に気づきました。ダンジョン全体を自然の力で満たす儀式が必要です。",
+    "choices": [
+     {
+      "label": "召喚する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:159}} 잃음",
+       "시설 {{room:eTreeofLife}} 잃음"
+      ],
+      "next": [
+       "eNatureContract2B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract2C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2B": {
+    "text": "爆音とともにダンジョンのあっちこっちから根っこや蔓が生え始めました！このままではダンジョンが崩壊してしまう…不安になった瞬間、根っこの中から強力な自然の力を持つ存在のことに気づきます。",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:164}} 획득"
+      ],
+      "next": [
+       "eNatureContract2D"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2C": {
+    "text": "魔王のダンジョンに自然の力が満ちるって？ありえない…！そう思っていると、徐々に自然の力が遠くなっていきます。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract2D": {
+    "text": "「そなたの存在こそが我が存在意義である。あなたを守り抜こう」 ダンジョン全体に自然の力が満ちていることが感じられます…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureContract1A.png"
+ },
+ {
+  "key": "eLightContract1A",
+  "name": "光の契約～1章～",
+  "series": "光の契約",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "{{event:eDarkContract1A}}에서 「契約する」 선택 안 함"
+  ],
+  "nodes": {
+   "eLightContract1A": {
+    "text": "あなたを包む暖かい光…夢の中だと知っていても醒めたくありません。ぬくもりと光の中で甘い声が聞こえてきます。「そなたに光の力を捧げよう」",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1C"
+      ]
+     }
+    ]
+   },
+   "eLightContract1B": {
+    "text": "目の前の光が消えたことに気づいた瞬間、あなたの手のひらで転がっている存在と目が合いました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:152}} 획득",
+       "몬스터 {{mon:157}} 레시피 획득",
+       "몬스터 {{mon:162}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract1C": {
+    "text": "光が消えている…そう思った瞬間、目が覚めました。「あ、夢だったか」",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLightContract1A.png"
+ },
+ {
+  "key": "eLightContract2A",
+  "name": "光の契約～2章～",
+  "series": "光の契約",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:162}} 보유",
+   "시설 {{room:ePrism}} 보유"
+  ],
+  "nodes": {
+   "eLightContract2A": {
+    "text": "ダンジョン全体を照らす光の力がどんどん強くなっていきます。光の力でなんでもできそうな気がします。ダンジョン全体を光の力で満たす儀式が必要です。",
+    "choices": [
+     {
+      "label": "召喚する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:162}} 잃음",
+       "시설 {{room:ePrism}} 잃음"
+      ],
+      "next": [
+       "eLightContract2B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract2C"
+      ]
+     }
+    ]
+   },
+   "eLightContract2B": {
+    "text": "目を開けられないほど強い光がダンジョン全体に広がります。光の真ん中である存在があなたを見つめています…",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:167}} 획득"
+      ],
+      "next": [
+       "eLightContract2D"
+      ]
+     }
+    ]
+   },
+   "eLightContract2C": {
+    "text": "光の力で満たされたダンジョンに不安を感じたあなたは、光の力を減らそうとします。光の君主の声が遠くなっていきます…",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract2D": {
+    "text": "「そなたの行く道を照らす守護者としてそなたを守ろう。光の加護をそなたに」 光の君主があなたに忠誠を誓います。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLightContract1A.png"
+ },
+ {
+  "key": "eDarkContract1A",
+  "name": "闇の契約～1章～",
+  "series": "闇の契約",
+  "ch": "1章",
+  "flags": [],
+  "terms": [
+   "{{event:eLightContract1A}}에서 「契約する」 선택 안 함"
+  ],
+  "nodes": {
+   "eDarkContract1A": {
+    "text": "目をつぶったと思って目を開けると、なぜかそこは何も見えない暗闇の中でした。何も見えない暗闇の中である存在の声だけが聞こえてきます。「闇の力に守られたいか？」",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract1B": {
+    "text": "闇の中であなたの隣に立つ小さな存在を感じられます。闇が消えると、そこには小さな闇の存在が立っていました。",
+    "choices": [
+     {
+      "label": "受け取る",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:148}} 획득",
+       "몬스터 {{mon:153}} 레시피 획득",
+       "몬스터 {{mon:158}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract1C": {
+    "text": "闇の世界を割れてしまうよう、天井に亀裂が入り光が漏れてきます。その眩しさにあなたは眠りから覚めてしまいました。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDarkContract1A.png"
+ },
+ {
+  "key": "eDarkContract2A",
+  "name": "闇の契約～2章～",
+  "series": "闇の契約",
+  "ch": "2章",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:158}} 보유",
+   "시설 {{room:eGraveyard}} 보유"
+  ],
+  "nodes": {
+   "eDarkContract2A": {
+    "text": "ダンジョン全体を満たしている闇の力を好きに操ることができると思った瞬間、強き暗闇から生まれた存在があなたに近づいていることに気づきました。存在を覚醒させるには、ダンジョン全体を闇の力で満たす儀式が必要です。",
+    "choices": [
+     {
+      "label": "召喚する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:158}} 잃음",
+       "시설 {{room:eGraveyard}} 잃음"
+      ],
+      "next": [
+       "eDarkContract2B"
+      ]
+     },
+     {
+      "label": "断る",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract2C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2B": {
+    "text": "黒い霧がダンジョンを満たし始めると、暗闇のせいで一歩も進むことができません。闇の中から生まれた存在のことをより近く感じられます。",
+    "choices": [
+     {
+      "label": "契約する",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:163}} 획득"
+      ],
+      "next": [
+       "eDarkContract2D"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2C": {
+    "text": "闇の力が徐々に薄くなっていきます。ダンジョンを包んでいた黒い霧も消えていきます。闇の君主の存在も感じられません。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract2D": {
+    "text": "「闇の力がそなたの味方になり、この闇が消え去るまでそなたを守り抜こう」 闇の君主があなたを守っています。",
+    "choices": [
+     {
+      "label": "イベントを終える",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDarkContract1A.png"
+ },
+ {
+  "key": "eOldLibrary",
+  "name": "古代の図書館",
+  "series": "古代の図書館",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "얻을 수 있는 책이 남아 있음"
+  ],
+  "nodes": {
+   "eOldLibrary": {
+    "text": "「あなたは、ダンジョンの探索中にはじめて見る不思議な扉を見つけました。その扉を開けると、そこにあるのは本であふれる巨大な空間。」",
+    "choices": [
+     {
+      "label": "持っていく",
+      "cond": [],
+      "eff": [
+       "책 선택 획득 (5)"
+      ],
+      "next": [
+       "eOldLibraryA"
+      ]
+     },
+     {
+      "label": "読む",
+      "cond": [
+       "읽을 수 있는 책이 있음"
+      ],
+      "eff": [
+       "모든 책 완독"
+      ],
+      "next": [
+       "eOldLibraryB"
+      ]
+     },
+     {
+      "label": "休む",
+      "cond": [],
+      "eff": [
+       "마왕 휴식 (15%)"
+      ],
+      "next": [
+       "eOldLibraryC"
+      ]
+     }
+    ]
+   },
+   "eOldLibraryA": {
+    "text": "「あなたは、興味が湧いた本を手にして図書館を後にしました。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryB": {
+    "text": "「あなたは、持ち歩いていた本を読むことにしました。不思議なことに、なぜかいつもの倍ぐらいの速度で本を読み終えることができました。あなたは満足して、その図書館を後にしました。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryC": {
+    "text": "「あなたは山積みの本の上で深い眠りにつきました。…どれぐらいの時間が経ったかは分かりませんが、目が覚めると、なぜか全身に力があふれてきました」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eOldLibrary.png"
+ },
+ {
+  "key": "eHiddenDark",
+  "name": "闇の向こうへ～1章～",
+  "series": "闇の向こうへ",
+  "ch": "1章",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 10000 이상"
+  ],
+  "nodes": {
+   "eHiddenDark": {
+    "text": "「あなたは、ダンジョンの深い場所から脈打っている魔界のオーラを感じました。」",
+    "choices": [
+     {
+      "label": "持っていく",
+      "cond": [],
+      "eff": [
+       "영혼 −10000",
+       "시설 {{room:eHazyHellstone}} 획득"
+      ],
+      "next": [
+       "eHiddenDarkA"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHiddenDarkB"
+      ]
+     }
+    ]
+   },
+   "eHiddenDarkA": {
+    "text": "「魔界のオーラが宿る魔界の心臓を見つけました。非常に強力なそのオーラは、世の中の勇士たちをここに引き寄せます……」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHiddenDarkB": {
+    "text": "「あなたは、他日を期しつつ、魔界のオーラを後にしてダンジョンに戻ることにしました」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHiddenDark.png"
+ },
+ {
+  "key": "eBloomDark",
+  "name": "闇の向こうへ～2章～",
+  "series": "闇の向こうへ",
+  "ch": "2章",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 25000 이상",
+   "시설 {{room:eHazyHellstone}} 보유"
+  ],
+  "nodes": {
+   "eBloomDark": {
+    "text": "「魔界の欠片に宿る力が強力なオーラを発しています。あなたが望むなら、この欠片の中に秘められた力を引き出すこともできそうです。」",
+    "choices": [
+     {
+      "label": "解放",
+      "cond": [],
+      "eff": [
+       "영혼 −25000",
+       "시설 {{room:eHazyHellstone}} 잃음",
+       "시설 {{room:eHellStone}} 획득"
+      ],
+      "next": [
+       "eBloomDarkA"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eBloomDarkB"
+      ]
+     }
+    ]
+   },
+   "eBloomDarkA": {
+    "text": "「魔界のオーラが宿る魔界の心臓を見つけました。非常に強力なそのオーラは、世の中の勇士たちをここに引き寄せます……」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloomDarkB": {
+    "text": "「あなたはこの力を封印することにしました。魔界の欠片が発していたオーラは徐々に弱まり、やがていつもの姿に戻ります」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBloomDark.png"
+ },
+ {
+  "key": "ePassDark",
+  "name": "闇の向こうへ～3章～",
+  "series": "闇の向こうへ",
+  "ch": "3章",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 50000 이상",
+   "시설 {{room:eHellStone}} 보유"
+  ],
+  "nodes": {
+   "ePassDark": {
+    "text": "「魔界の結晶の中で、力の竜巻が起きているようです。今力を注入すると、魔界の結晶に刻まれた秘密を明かすことができそうです」",
+    "choices": [
+     {
+      "label": "注入",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "시설 {{room:eHellGate}} 레시피 획득"
+      ],
+      "next": [
+       "ePassDarkA"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePassDarkB"
+      ]
+     }
+    ]
+   },
+   "ePassDarkA": {
+    "text": "「魔界の結晶から、古代の知識が溢れてきます。そしてあなたは気付きました。自分が何をするべきかを。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePassDarkB": {
+    "text": "「魔界の結晶は、徐々に光を失い普通の結晶の姿に戻りました。もしかすると、もう二度と手に入らない機会だったかもしれません」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/ePassDark.png"
+ },
+ {
+  "key": "eFallenGoddess1",
+  "name": "女神の堕落～1章～",
+  "series": "女神の堕落",
+  "ch": "1章",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "100일 이상 생존"
+  ],
+  "nodes": {
+   "eFallenGoddess1": {
+    "text": "「あなたは、ダンジョンのある場所で、闇の霧に隠されたある物を見つけました。その正体不明な物は、まるで光を恐れるように黒い霧を吹き出し続けていました。",
+    "choices": [
+     {
+      "label": "持っていく",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeartofHell}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess1A"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess1B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess1A": {
+    "text": "「魔界のオーラが宿る魔界の心臓を見つけました。あなたが魔界の心臓を手にしたその瞬間、どこから入ってきたか分からない微かな光が心臓の方を照らします。どうやら誰かがこの心臓を探しているようです。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess1B": {
+    "text": "「あなたは、強いオーラが呼び寄せる不運を避けるために、この場所を離れることにしました」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess1.png"
+ },
+ {
+  "key": "eFallenGoddess2",
+  "name": "女神の堕落～2章～",
+  "series": "女神の堕落",
+  "ch": "2章",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "유물 {{relic:eHeartofHell}} 보유",
+   "유물 {{relic:eHeartofHell}} 획득 후 100일 경과"
+  ],
+  "nodes": {
+   "eFallenGoddess2": {
+    "text": "「あなたは、魔界の心臓から溢れ出るオーラに酔ってしまったかのように、再びダンジョンの深い場所に足を運びました。しばらくすると、どうやって来たかも分からない場所に自分がいることに気づきました。あなたの目の前にあるのは、一本の剣。」",
+    "choices": [
+     {
+      "label": "持っていく",
+      "cond": [],
+      "eff": [
+       "장비 {{equip:57}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess2A"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess2B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess2A": {
+    "text": "剣を手にすると、とても強烈なオーラが流れてきます。そのオーラから、光を飲み込もうとする暗い熱望が感じられます…」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess2B": {
+    "text": "「あなたは、まだ自分は運命を受け入れる準備ができていないと思いました。いつか必ず、本当にこの剣が必要な時が来る…そのときのために、あなたは剣をここに残しておきます。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess2.png"
+ },
+ {
+  "key": "eFallenGoddess3",
+  "name": "女神の堕落～3章～",
+  "series": "女神の堕落",
+  "ch": "3章",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 1 이상인 여신 포로",
+   "타락용사 1명 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess3": {
+    "text": "「やっと女神を手に入れたあなたは、この存在そのものを堕落させたいという暗い欲望に満ちています。しかし、直接手を出すことはできないので、誰かを際物にしようと思いました。」",
+    "choices": [
+     {
+      "label": "祭物を準備する",
+      "cond": [],
+      "eff": [
+       "타락용사 1명 잃음"
+      ],
+      "next": [
+       "eFallenGoddess3A"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess3B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess3A": {
+    "text": "「純白の体の上を流れるのは堕落の血。以前は人間の姿であった、何かの肉身とともに…あなたは血に包まれた女神の姿を後にし、その場を離れました。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess3B": {
+    "text": "「あなたは捕らわれた女神を後にし、その場を離れました。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess3.png"
+ },
+ {
+  "key": "eFallenGoddess4",
+  "name": "女神の堕落～4章～",
+  "series": "女神の堕落",
+  "ch": "4章",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 0인 여신 포로",
+   "영혼 50000 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess4": {
+    "text": "「光を失った瞳。もう輝かない羽。…あなたは、いよいよ時が来たことを直感しました。」",
+    "choices": [
+     {
+      "label": "堕落",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "여신 포로를 타락시킴"
+      ],
+      "next": [
+       "eFallenGoddess4A"
+      ]
+     },
+     {
+      "label": "無視する",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess4A": {
+    "text": "「堕落したオーラを集中させます。一滴の闇さえ許されなかったあの存在に、堕落のオーラがしみ込まれていきます。しばらくすると、光に背を向けた強き存在があなたの前に跪き、忠誠を誓います。」",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess4.png"
+ },
+ {
+  "key": "eSingTheWar",
+  "name": "戦争君主の霊",
+  "series": "戦争君主の霊",
+  "ch": "",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "전투 시설 보유"
+  ],
+  "nodes": {
+   "eSingTheWar": {
+    "text": "あなたは、どこからか聞こえてくる戦闘の音にひかれ、音のする方向に足を運びました。足を運んだ場所には、数十本の剣に刺された姿の霊の姿がありました。その霊は「まだ戦争が終わっていないのだ…戦える場所に私を連れていってくれ」と頼んできます。",
+    "choices": [
+     {
+      "label": "教えてあげる",
+      "cond": [
+       "전쟁 군주의 영혼 사용 가능"
+      ],
+      "eff": [
+       "전쟁 군주의 영혼 적용"
+      ],
+      "next": [
+       "eSingTheWarA"
+      ]
+     },
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSingTheWarA": {
+    "text": "あなたが指した場所に霊が宿りました。",
+    "choices": [
+     {
+      "label": "離れる",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSingTheWar.png"
+ }
+]

@@ -1,0 +1,2354 @@
+[
+ {
+  "key": "eMWImperial1",
+  "name": "Dark Lord's Army Vol.1",
+  "series": "Dark Lord's Army",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "When monsters level up, 〔ATK〕 notably increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMWImperial2",
+  "name": "Dark Lord's Army Vol.2",
+  "series": "Dark Lord's Army",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eMWImperial1",
+  "desc": "When monsters level up, 〔ATK〕 greatly increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eMWImperial3",
+  "name": "Dark Lord's Army Vol.3",
+  "series": "Dark Lord's Army",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eMWImperial2",
+  "desc": "When monsters level up, 〔ATK〕 remarkably increases at a very low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDungeonDefence1",
+  "name": "Dungeon Defense Vol.1",
+  "series": "Dungeon Defense",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "When monsters level up, 〔DEF〕 notably increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDungeonDefence2",
+  "name": "Dungeon Defense Vol.2",
+  "series": "Dungeon Defense",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDungeonDefence1",
+  "desc": "When monsters level up, 〔DEF〕 greatly increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDungeonDefence3",
+  "name": "Dungeon Defense Vol.3",
+  "series": "Dungeon Defense",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDungeonDefence2",
+  "desc": "When monsters level up, 〔DEF〕 remarkably increases at a very low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalTraining1",
+  "name": "Survival Training Vol.1",
+  "series": "Survival Training",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "When monsters level up, 〔LIFE〕 notably increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalTraining2",
+  "name": "Survival Training Vol.2",
+  "series": "Survival Training",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalTraining1",
+  "desc": "When monsters level up, 〔LIFE〕 greatly increases at a low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalTraining3",
+  "name": "Survival Training Vol.3",
+  "series": "Survival Training",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalTraining2",
+  "desc": "When monsters level up, 〔LIFE〕 remarkably increases at a very low chance.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary1",
+  "name": "Survival Diary Vol.1",
+  "series": "Survival Diary",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Dark Lord's 〔LIFE〕 increases by 100.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSurvivalDiary2",
+  "name": "Survival Diary Vol.2",
+  "series": "Survival Diary",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eSurvivalDiary1",
+  "desc": "Dark Lord's 〔LIFE〕 increases by 200.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eSurvivalDiary3",
+  "name": "Survival Diary Vol.3",
+  "series": "Survival Diary",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eSurvivalDiary2",
+  "desc": "Dark Lord's 〔LIFE〕 increases by 300.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eSurvivalDiary4",
+  "name": "Survival Diary Vol.4",
+  "series": "Survival Diary",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eSurvivalDiary3",
+  "desc": "Dark Lord's 〔LIFE〕 increases by 400.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eSurvivalDiary5",
+  "name": "Survival Diary Vol.5",
+  "series": "Survival Diary",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eSurvivalDiary4",
+  "desc": "Dark Lord's 〔LIFE〕 increases by 500.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eAtkIsBestDef1",
+  "name": "Attack Is The Best Form Of Defence Vol.1",
+  "series": "Attack Is The Best Form Of Defence",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Dark Lord's 〔ATK〕 increases by 20.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eAtkIsBestDef2",
+  "name": "Attack Is The Best Form Of Defence Vol.2",
+  "series": "Attack Is The Best Form Of Defence",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eAtkIsBestDef1",
+  "desc": "Dark Lord's 〔ATK〕 increases by 30.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eAtkIsBestDef3",
+  "name": "Attack Is The Best Form Of Defence Vol.3",
+  "series": "Attack Is The Best Form Of Defence",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eAtkIsBestDef2",
+  "desc": "Dark Lord's 〔ATK〕 increases by 40.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eAtkIsBestDef4",
+  "name": "Attack Is The Best Form Of Defence Vol.4",
+  "series": "Attack Is The Best Form Of Defence",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eAtkIsBestDef3",
+  "desc": "Dark Lord's 〔ATK〕 increases by 50.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eAtkIsBestDef5",
+  "name": "Attack Is The Best Form Of Defence Vol.5",
+  "series": "Attack Is The Best Form Of Defence",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eAtkIsBestDef4",
+  "desc": "Dark Lord's 〔ATK〕 increases by 60.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eDefIsBestAtk1",
+  "name": "The Best Offense is a Good Defense Vol.1",
+  "series": "The Best Offense is a Good Defense",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Dark Lord's 〔DEF〕 increases by 12.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDefIsBestAtk2",
+  "name": "The Best Offense is a Good Defense Vol.2",
+  "series": "The Best Offense is a Good Defense",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eDefIsBestAtk1",
+  "desc": "Dark Lord's 〔DEF〕 increases by 18.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eDefIsBestAtk3",
+  "name": "The Best Offense is a Good Defense Vol.3",
+  "series": "The Best Offense is a Good Defense",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eDefIsBestAtk2",
+  "desc": "Dark Lord's 〔DEF〕 increases by 24.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDefIsBestAtk4",
+  "name": "The Best Offense is a Good Defense Vol.4",
+  "series": "The Best Offense is a Good Defense",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eDefIsBestAtk3",
+  "desc": "Dark Lord's 〔DEF〕 increases by 30.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eDefIsBestAtk5",
+  "name": "The Best Offense is a Good Defense Vol.5",
+  "series": "The Best Offense is a Good Defense",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eDefIsBestAtk4",
+  "desc": "Dark Lord's 〔DEF〕 increases by 36.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eChemiBioWeapon1",
+  "name": "Biochemical Weapons Vol.1",
+  "series": "Biochemical Weapons",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Heroes' 〔LIFE〕 is reduced by 5%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eChemiBioWeapon2",
+  "name": "Biochemical Weapons Vol.2",
+  "series": "Biochemical Weapons",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eChemiBioWeapon1",
+  "desc": "Heroes' 〔ATK〕 is reduced by 5%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eChemiBioWeapon3",
+  "name": "Biochemical Weapons Vol.3",
+  "series": "Biochemical Weapons",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eChemiBioWeapon2",
+  "desc": "Heroes' 〔LIFE〕 is reduced by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eChemiBioWeapon4",
+  "name": "Biochemical Weapons Vol.4",
+  "series": "Biochemical Weapons",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eChemiBioWeapon3",
+  "desc": "Heroes' 〔ATK〕 is reduced by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich1",
+  "name": "How to be Rich Vol.1",
+  "series": "How to be Rich",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Earn 10 Gold everyday.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eWayRich2",
+  "name": "How to be Rich Vol.2",
+  "series": "How to be Rich",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eWayRich1",
+  "desc": "Earn 10 Gold everyday.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eWayRich3",
+  "name": "How to be Rich Vol.3",
+  "series": "How to be Rich",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eWayRich2",
+  "desc": "Earn 10 Gold everyday.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eWayRich4",
+  "name": "How to be Rich Vol.4",
+  "series": "How to be Rich",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eWayRich3",
+  "desc": "Earn 10 Gold everyday.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eWayRich5",
+  "name": "How to be Rich Vol.5",
+  "series": "How to be Rich",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eWayRich4",
+  "desc": "Earn 20 Gold everyday.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "eLifeGoliath",
+  "name": "Goliath's Life",
+  "series": "Goliath's Life",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Gigantified monsters' ATK is increased by 40%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge1",
+  "name": "Grudge and Revenge Vol.1",
+  "series": "Grudge and Revenge",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Whenever a monster dies, give 1 〔Hatred〕 to all other monsters.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eHatredRevenge2",
+  "name": "Grudge and Revenge Vol.2",
+  "series": "Grudge and Revenge",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eHatredRevenge1",
+  "desc": "Whenever a monster dies, 1 〔Hatred〕 is given to the Dark Lord.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion1",
+  "name": "God of Publicity Vol.1",
+  "series": "God of Publicity",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "The number of heroes entering the dungeon is increased.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGodPromotion2",
+  "name": "God of Publicity Vol.2",
+  "series": "God of Publicity",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eGodPromotion1",
+  "desc": "The number of heroes entering the dungeon is increased.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eGodPromotion3",
+  "name": "God of Publicity Vol.3",
+  "series": "God of Publicity",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eGodPromotion2",
+  "desc": "The number of heroes entering the dungeon is increased.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eGodPromotion4",
+  "name": "God of Publicity Vol.4",
+  "series": "God of Publicity",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eGodPromotion3",
+  "desc": "The number of heroes entering the dungeon is increased.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eGodPromotion5",
+  "name": "God of Publicity Vol.5",
+  "series": "God of Publicity",
+  "kind": "시리즈",
+  "grades": [
+   4
+  ],
+  "vol": 5,
+  "pre": "eGodPromotion4",
+  "desc": "The number of heroes entering the dungeon is increased.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book4.png"
+ },
+ {
+  "key": "ePrincipleOfElectricity",
+  "name": "Principle of Electricity",
+  "series": "Principle of Electricity",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Additional damage caused by 〔Shock〕 increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMakingPoison",
+  "name": "Poison Recipe",
+  "series": "Poison Recipe",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Damage caused by 〔Poison〕 increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMurderWeapon",
+  "name": "The Murder Weapon",
+  "series": "The Murder Weapon",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Monsters that defeated a hero gets 1 〔Hatred〕.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRageKing",
+  "name": "King's Fury",
+  "series": "King's Fury",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Heroes who received damage from Dark Lord's skill gets 1 〔Corruption〕.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eGuiltyFeeling",
+  "name": "Guilt",
+  "series": "Guilt",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Heroes that defeated a monster gets 25 〔Corruption〕.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan1",
+  "name": "Mana 101 Vol.1",
+  "series": "Mana 101",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "Mana regeneration speed increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eManaUnderstan2",
+  "name": "Mana 101 Vol.2",
+  "series": "Mana 101",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eManaUnderstan1",
+  "desc": "Mana regeneration speed increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eManaUnderstan3",
+  "name": "Mana 101 Vol.3",
+  "series": "Mana 101",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eManaUnderstan2",
+  "desc": "Mana regeneration speed increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eDistriRevolution",
+  "name": "Retail Revolution: Loot Rules",
+  "series": "Retail Revolution: Loot Rules",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Gold acquisition through battles increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eRealization",
+  "name": "Enlightenment",
+  "series": "Enlightenment",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Dark Lord's EXP acquisition through battles increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArtOfWar",
+  "name": "The Art of War",
+  "series": "The Art of War",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Monsters' EXP acquisition through battles increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eArchitecture",
+  "name": "Architecture 101",
+  "series": "Architecture 101",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Facilities' EXP acquisition through battles increases by 10%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eDeadManCity",
+  "name": "City of the Dead",
+  "series": "City of the Dead",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Gives 5 〔Corruption〕 to enemies damaged by 〔Corpse Explosion〕.",
+  "lock": false,
+  "store": 0,
+  "buff": "eCorrupt",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eImmortal",
+  "name": "The Immortal",
+  "series": "The Immortal",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "When 〔Immortality〕 is triggered, get 5 〔Hatred〕.",
+  "lock": false,
+  "store": 0,
+  "buff": "eHate",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapBurn",
+  "name": "Trap 101 Vol.1",
+  "series": "Trap 101",
+  "kind": "시리즈",
+  "grades": [
+   0
+  ],
+  "vol": 1,
+  "pre": null,
+  "desc": "〔Burn〕 stat given to the enemy by the trap increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eTrapShock",
+  "name": "Trap 101 Vol.2",
+  "series": "Trap 101",
+  "kind": "시리즈",
+  "grades": [
+   1
+  ],
+  "vol": 2,
+  "pre": "eTrapBurn",
+  "desc": "〔Shock〕 stat given to the enemy by the trap increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book1.png"
+ },
+ {
+  "key": "eTrapPoison",
+  "name": "Trap 101 Vol.3",
+  "series": "Trap 101",
+  "kind": "시리즈",
+  "grades": [
+   2
+  ],
+  "vol": 3,
+  "pre": "eTrapShock",
+  "desc": "〔Poison〕 stat given to the enemy by the trap increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book2.png"
+ },
+ {
+  "key": "eTrapSlow",
+  "name": "Trap 101 Vol.4",
+  "series": "Trap 101",
+  "kind": "시리즈",
+  "grades": [
+   3
+  ],
+  "vol": 4,
+  "pre": "eTrapPoison",
+  "desc": "〔Slow〕 stat given to the enemy by the trap increases by 20%.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book3.png"
+ },
+ {
+  "key": "eFireSong",
+  "name": "A Song of Fire",
+  "series": "A Song of Fire",
+  "kind": "한 권",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "The amount of damage given to the enemy increases as much as 〔Burn〕 stat given to enemy by traps.",
+  "lock": false,
+  "store": 0,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eSoulSummoner",
+  "name": "Summoner's Book of Soul",
+  "series": "Summoner's Book of Soul",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "You can summon the being sealed in the book as your servant.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 38,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eUnknownCryptogram",
+  "name": "Unknown Encryption",
+  "series": "Unknown Encryption",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "You can summon the being sealed in the book as your servant.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 43,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eVolcanoSummonor",
+  "name": "Summoner's Book of Volcano",
+  "series": "Summoner's Book of Volcano",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "You can summon the being sealed in the book as your servant.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 37,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eLightningGlyph",
+  "name": "Summoner's Book of Lightning Glyph",
+  "series": "Summoner's Book of Lightning Glyph",
+  "kind": "소환서",
+  "grades": [
+   0
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "You can summon the being sealed in the book as your servant.",
+  "lock": true,
+  "store": 0,
+  "buff": null,
+  "mon": 41,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerHaste",
+  "name": "Acceleration ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Acceleration〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertHaste",
+  "name": "Acceleration ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Acceleration〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eHaste",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSlow",
+  "name": "Slow ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Slow〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertSlow",
+  "name": "Slow ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Slow〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSlow",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFocus",
+  "name": "Focus ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Focus〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFocus",
+  "name": "Focus ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Focus〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyFocus",
+  "name": "Focus ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "All allies' ATK increases 1 per 〔Focus〕 they possesses.",
+  "lock": true,
+  "store": 5,
+  "buff": "eFocus",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertArmor",
+  "name": "Armor ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Armor〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerWeak",
+  "name": "Weak ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Weak〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertWeak",
+  "name": "Weak ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Weak〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyWeak",
+  "name": "Weak ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Effect of 〔Fury〕 in enemy in 〔Weak〕 state decreases by 15%.",
+  "lock": true,
+  "store": 5,
+  "buff": "eWeak",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVulnerable",
+  "name": "Vulnerable ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Vulnerable〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVulnerable",
+  "name": "Vulnerable ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Vulnerable〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVulnerable",
+  "name": "Vulnerable ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Cost of 〔Armor〕 of enemy in 〔Vulnerable〕 state increases by 20%.",
+  "lock": true,
+  "store": 5,
+  "buff": "eVulnerable",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerDaze",
+  "name": "Dull ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Dull〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eDaze",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBlock",
+  "name": "Defense ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Defense〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBlock",
+  "name": "Defense ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Defense〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyBlock",
+  "name": "Defense ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "All allies' DEF increases 1 per 〔Defense〕 they possesses.",
+  "lock": true,
+  "store": 5,
+  "buff": "eBlock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFeeble",
+  "name": "Fragile ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Fragile〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFeeble",
+  "name": "Fragile ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Fragile〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFeeble",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRegen",
+  "name": "Regeneration ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Regeneration〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRegen",
+  "name": "Regeneration ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Regeneration〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerThorns",
+  "name": "Thorn ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Thorn〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertThorns",
+  "name": "Thorn ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Thorn〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eThorns",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerObey",
+  "name": "Obey ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Obey〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eObey",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerFrostbite",
+  "name": "Frostbite ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Frostbite〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertFrostbite",
+  "name": "Frostbite ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Frostbite〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eFrostbite",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBloodlust",
+  "name": "Bloodlust ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Bloodlust〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertBloodlust",
+  "name": "Bloodlust ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Bloodlust〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBloodlust",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRebound",
+  "name": "Rebound ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Rebound〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRebound",
+  "name": "Rebound ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Rebound〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRebound",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerImmortalRage",
+  "name": "Immortal Rage ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Immortal Rage〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertImmortalRage",
+  "name": "Immortal Rage ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Immortal Rage〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eImmortalRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLeakage",
+  "name": "Electrical Short ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Electrical Short〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eLeakage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerSpore",
+  "name": "Spore ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Spore〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eSpore",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerPleasure",
+  "name": "Pleasure ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Pleasure〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPleasure",
+  "name": "Pleasure ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Pleasure〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePleasure",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerGrudge",
+  "name": "Grudge ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Grudge〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyGrudge",
+  "name": "Grudge ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "〔Pleasure〕 gain of 〔Grudge〕 increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eGrudge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerBerserk",
+  "name": "Rampage ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Rampage〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eBerserk",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerVamp",
+  "name": "Vampire ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Vampire〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eApplyVamp",
+  "name": "Vampire ~ Application",
+  "series": "Application",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "LIFE recovery of 〔Vampire〕 increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertVamp",
+  "name": "Vampire ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Vampire〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eVamp",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerCorpsebomb",
+  "name": "Corpse Explosion ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Corpse Explosion〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eCorpsebomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerLivingBomb",
+  "name": "Living Bomb ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's basic 〔Living Bomb〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eLivingBomb",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eBegginerRage",
+  "name": "Fury ~ Novice",
+  "series": "Novice",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's basic 〔Fury〕 effect increases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertRage",
+  "name": "Fury ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Fury〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eRage",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertShock",
+  "name": "Shock ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Shock〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eShock",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eExpertPoison",
+  "name": "Poison ~ Advanced",
+  "series": "Advanced",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Poison〕 cost decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "ePoison",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiMirror",
+  "name": "Mirror Fragment Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Mirror Fragment〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiMirror",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiShield",
+  "name": "Mind Wall",
+  "series": "Mind Wall",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Inattention〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiShield",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiEvade",
+  "name": "Agile Footwork",
+  "series": "Agile Footwork",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Dodge Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEvade",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiUndead",
+  "name": "Advanced Necromancy",
+  "series": "Advanced Necromancy",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Regenerated Body〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiUndead",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiArmor",
+  "name": "Advanced Armor",
+  "series": "Advanced Armor",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Armor Fragment〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiArmor",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiImmune",
+  "name": "Immune System Improvement",
+  "series": "Immune System Improvement",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Immune Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiImmune",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRegen",
+  "name": "Perfect Regeneration",
+  "series": "Perfect Regeneration",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Regenerated Skin〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRegen",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eEndureAntiRevenge",
+  "name": "Vengeful Blade",
+  "series": "Vengeful Blade",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Ally's 〔Calmness〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiRevenge",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCurse",
+  "name": "Curse Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Curse Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCurse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiConfuse",
+  "name": "Haze Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Haze Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiConfuse",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStun",
+  "name": "Stun Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Stun Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStun",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiFear",
+  "name": "Fear Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Fear Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiFear",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiEntangle",
+  "name": "Chained Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Chained Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiEntangle",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiCharm",
+  "name": "Charm Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Charm Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiCharm",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiBlind",
+  "name": "Blind Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Blind Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiBlind",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eReduceAntiStiff",
+  "name": "Rigidity Resist Alleviate",
+  "series": "[BUFF] Alleviate",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Enemy's 〔Rigidity Resist〕 effect decreases by 10% / 15% / 25%.",
+  "lock": true,
+  "store": 3,
+  "buff": "eAntiStiff",
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ },
+ {
+  "key": "eMagicUnderstan",
+  "name": "Understanding Magic",
+  "series": "Understanding Magic",
+  "kind": "효과 책",
+  "grades": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "vol": 0,
+  "pre": null,
+  "desc": "Maximum Mana increases by 1 / 2 / 4.",
+  "lock": true,
+  "store": 5,
+  "buff": null,
+  "mon": null,
+  "icon": "img/books/Book0.png"
+ }
+]

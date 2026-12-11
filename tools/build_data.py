@@ -11,9 +11,15 @@ SITE = os.path.join(ROOT, "docs")
 
 rooms = json.load(open(os.path.join(WORK, "tables", "RoomKind.json"), encoding="utf-8"))["Sheet1"]
 S = json.load(open(os.path.join(WORK, "tables", "Strings.json"), encoding="utf-8"))
-name_ko = {x["ID"]: x["Kor"] for x in S["ROOM"]}
-desc_ko = {x["ID"]: x["Kor"] for x in S["RUMDSC"]}
-buff_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["BUFF"]}
+# 언어: DMH_LANG=ko(기본)/en/ja. 게임 글은 Strings의 그 언어 칸에서 가져오고(비면 한국어), 결과는 docs/data/<언어>/ 에 쓴다.
+# 사이트가 직접 붙인 이름표(시설 종류 등)는 한국어 그대로 두고, 화면에서 i18n.js가 바꾼다.
+LANG = os.environ.get("DMH_LANG", "ko")
+COL = {"ko": "Kor", "en": "Eng", "ja": "Jpn"}[LANG]
+DATA = os.path.join(SITE, "data") if LANG == "ko" else os.path.join(SITE, "data", LANG)
+tr = lambda x: x.get(COL) or x["Kor"]
+name_ko = {x["ID"]: tr(x) for x in S["ROOM"]}
+desc_ko = {x["ID"]: tr(x) for x in S["RUMDSC"]}
+buff_ko = {x["ID"][1:].upper(): tr(x) for x in S["BUFF"]}
 
 TYPE_KO = {"eFight": "전투", "eTrap": "함정", "eFunction": "기능", "eShrine": "성소"}
 
@@ -84,15 +90,15 @@ out = [f for f in out if not f["story"]]
 sys.stdout.reconfigure(encoding="utf-8")
 print("dropped story facilities:", [f["key"] for f in story])
 
-os.makedirs(os.path.join(SITE, "data"), exist_ok=True)
-json.dump(out, open(os.path.join(SITE, "data", "facilities.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+os.makedirs(DATA, exist_ok=True)
+json.dump(out, open(os.path.join(DATA, "facilities.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---- maps -------------------------------------------------------------
 maps_raw = json.load(open(os.path.join(WORK, "tables", "Map.json"), encoding="utf-8"))["Sheet1"]
-map_name = {x["ID"]: x["Kor"] for x in S["MAP"]}
-map_desc = {x["ID"]: x["Kor"] for x in S["MAPDSC"]}
-effect_ko = {x["ID"]: x["Kor"] for x in S["MAPEFFECT"]}
-buff_by_key = {x["ID"]: x["Kor"] for x in S["BUFF"]}
+map_name = {x["ID"]: tr(x) for x in S["MAP"]}
+map_desc = {x["ID"]: tr(x) for x in S["MAPDSC"]}
+effect_ko = {x["ID"]: tr(x) for x in S["MAPEFFECT"]}
+buff_by_key = {x["ID"]: tr(x) for x in S["BUFF"]}
 
 
 def xy(s):
@@ -145,12 +151,12 @@ normal["name"] = "일반 (3×3)"
 # 키는 eNone5 그대로 (저장된 배치 호환). 실제 크기는 가로 6칸 x 세로 5줄 (사용자 확인)
 normal5 = dict(normal, key="eNone5", name="일반 (6×5)", cells=full_grid(range(6), range(-2, 3)), enter=[2, 0, -2])
 maps.insert(1, normal5)
-json.dump(maps, open(os.path.join(SITE, "data", "maps.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(maps, open(os.path.join(DATA, "maps.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---- monsters & events --------------------------------------------------
 # 몬스터·이벤트는 따로 둔 build_units.py 에서 만든다 (같은 테이블 로더를 쓰지만 시설 데이터와는 독립).
 import build_units  # noqa: E402  (tools/ is on sys.path when run as a script)
-build_units.build(WORK, SITE, {f["key"] for f in out})
+build_units.build(WORK, SITE, {f["key"] for f in out}, COL, DATA)
 
 sys.stdout.reconfigure(encoding="utf-8")
 print("facilities:", len(out), "with recipe:", sum(1 for f in out if f["recipe"]),
@@ -158,3 +164,10 @@ print("facilities:", len(out), "with recipe:", sum(1 for f in out if f["recipe"]
 print("maps:", len(maps))
 for m in maps:
     print(" ", m["name"], len(m["cells"]), m["buff"], m["debuff"])
+
+# 한국어로 만든 뒤 영어·일본어 판도 만든다 (같은 스크립트를 언어만 바꿔 다시 실행)
+if LANG == "ko" and "--ko-only" not in sys.argv:
+    import subprocess
+    for lang in ("en", "ja"):
+        print("==== %s ====" % lang)
+        subprocess.run([sys.executable, os.path.abspath(__file__)], env=dict(os.environ, DMH_LANG=lang, PYTHONIOENCODING="utf-8"), check=True)

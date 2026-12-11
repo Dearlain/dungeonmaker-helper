@@ -1,0 +1,3738 @@
+[
+ {
+  "id": 10001,
+  "name": "魔導士",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "魔法の矢",
+    "desc": "ランダムな敵に{DMG}のダメージを与えます。3回繰り返します。",
+    "dmg": [
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "name": "冷気の矢",
+    "desc": "敵に{DMG}のダメージを与え、〔鈍化〕を2与えます。",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 120,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20001,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_001.png"
+ },
+ {
+  "id": 10002,
+  "name": "聖職者",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "眩しい光",
+    "desc": "部屋内の敵全員に〔暗闇〕を3付与します。"
+   },
+   {
+    "name": "聖なる火",
+    "desc": "対象に{DMG}のダメージを与えて、また対象に付与された〔不死〕効果を取り除きます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 200,
+  "camps": [
+   {
+    "name": "教会",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20002,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_002.png"
+ },
+ {
+  "id": 10003,
+  "name": "射手",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 80,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20003,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_003.png"
+ },
+ {
+  "id": 10004,
+  "name": "剣士",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "盾ガード",
+    "desc": "〔防御〕を5獲得します。"
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 160,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20004,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_004.png"
+ },
+ {
+  "id": 10005,
+  "name": "守備兵",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "防具破壊",
+    "desc": "敵に{DMG}のダメージを与え、〔虚弱〕を3与えます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 180,
+  "camps": [
+   {
+    "name": "教会",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20005,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_005.png"
+ },
+ {
+  "id": 10006,
+  "name": "バーサーカー",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "力比べ",
+    "desc": "敵に{DMG}のダメージを与えます。敵の攻撃力が自分の攻撃力より低い場合、〔衰弱〕を2与えます。",
+    "dmg": [
+     30.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 240,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20006,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_006.png"
+ },
+ {
+  "id": 10007,
+  "name": "暗殺者",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "反射神経",
+    "desc": "3回ダメージを受けると、〔回避〕を1獲得します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "身隠し",
+    "desc": "戦闘開始時、〔身隠し〕を1獲得します。"
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 280,
+  "camps": [
+   {
+    "name": "泥棒の巣窟",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "影の境界",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20007,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_007.png"
+ },
+ {
+  "id": 10008,
+  "name": "くノ一",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "砂飛ばし",
+    "desc": "敵に{DMG}のダメージを与え、〔暗闇〕を1与えます。",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "身隠し",
+    "desc": "戦闘開始時、〔身隠し〕を1獲得します。"
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 60,
+  "camps": [
+   {
+    "name": "泥棒の巣窟",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "影の境界",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20008,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_008.png"
+ },
+ {
+  "id": 10009,
+  "name": "農夫",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 20,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20009,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_009.png"
+ },
+ {
+  "id": 10010,
+  "name": "冒険家",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "危機脱出",
+    "desc": "ダンジョンに入場する時、〔罠回避〕を2獲得します。罠によるダメージが30%減少します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 100,
+  "camps": [
+   {
+    "name": "流れ者",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20010,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_010.png"
+ },
+ {
+  "id": 10011,
+  "name": "村人",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [
+   {
+    "name": "砂飛ばし",
+    "desc": "敵に{DMG}のダメージを与え、〔暗闇〕を1与えます。",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 40,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20011,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_011.png"
+ },
+ {
+  "id": 10012,
+  "name": "吟遊詩人",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "加速",
+    "desc": "味方に〔加速〕を4与えます。"
+   },
+   {
+    "name": "治癒",
+    "desc": "味方のHPを{HEAL}回復します。",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 140,
+  "camps": [
+   {
+    "name": "流れ者",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20012,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_012.png"
+ },
+ {
+  "id": 10013,
+  "name": "修道士",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "暗闇",
+    "desc": "〔暗闇〕と〔恐怖〕を無効化します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 220,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20013,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_013.png"
+ },
+ {
+  "id": 10014,
+  "name": "騎士",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "盾の壁",
+    "desc": "部屋内の味方全員に〔防御〕を3与えます。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 260,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20014,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_014.png"
+ },
+ {
+  "id": 10015,
+  "name": "近衛隊",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "挑発",
+    "desc": "〔挑発〕を10獲得します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 300,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20015,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_015.png"
+ },
+ {
+  "id": 10016,
+  "name": "聖騎士",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "聖戦士",
+    "desc": "戦闘部屋に入場する時、〔憎悪〕 3、〔シールド〕 3を獲得します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 320,
+  "camps": [
+   {
+    "name": "教会",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20016,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_016.png"
+ },
+ {
+  "id": 10017,
+  "name": "天使",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 4,
+  "skills": [
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "神の祝福",
+    "desc": "味方に〔迅速〕 1、〔加速〕 1、〔シールド〕 1、〔集中〕 {BV4}を与えます。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 340,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20017,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_017.png"
+ },
+ {
+  "id": 10018,
+  "name": "シェフ",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 10,
+  "skills": [
+   {
+    "name": "おいしい料理",
+    "desc": "隣接した部屋内の勇士全員がなくしたHPの15%分HPを回復し、〔吸収〕を2獲得します。ダンジョン入場時、〔吸収〕を3獲得します。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 10,
+  "special": null,
+  "boss": null,
+  "escort": 680,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20018,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_018.png"
+ },
+ {
+  "id": 10019,
+  "name": "錬金術師",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 11,
+  "skills": [
+   {
+    "name": "正体不明の薬",
+    "desc": "敵攻撃時、対象がなくしたHP分の〔中毒〕を付与します。また、自分に付与される〔死体爆発〕と〔中毒〕が〔甦り〕に変わります。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 11,
+  "special": null,
+  "boss": null,
+  "escort": 700,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20019,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_019.png"
+ },
+ {
+  "id": 10020,
+  "name": "ガンナー",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 12,
+  "skills": [
+   {
+    "name": "ミニガン",
+    "desc": "行動速度が800%増加しますが、攻撃力が80%減少します。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 12,
+  "special": null,
+  "boss": null,
+  "escort": 720,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20020,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_020.png"
+ },
+ {
+  "id": 10021,
+  "name": "降霊術士",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 13,
+  "skills": [
+   {
+    "name": "死霊術",
+    "desc": "部屋内の敵たちに{DMG}のダメージを与え、対象が持つ〔不死〕を〔脆弱〕に変えます。",
+    "dmg": [
+     120.0,
+     1.5
+    ]
+   },
+   {
+    "name": "死の誓約",
+    "desc": "戦闘開始時、〔不死〕を3獲得します。6回ダメージを受けるたびに〔不死〕を1獲得します。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 13,
+  "special": null,
+  "boss": null,
+  "escort": 740,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "影のギルド",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20021,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_021.png"
+ },
+ {
+  "id": 10022,
+  "name": "バルキリー",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 14,
+  "skills": [
+   {
+    "name": "光の祝福",
+    "desc": "ダンジョン内の勇士全員に〔集中〕、〔加速〕、〔回避〕を3付与します。死亡時、勇士全員に〔憎悪〕を10付与します。"
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 14,
+  "special": null,
+  "boss": null,
+  "escort": 760,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20022,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_022.png"
+ },
+ {
+  "id": 10023,
+  "name": "ドラゴンハンター",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 160,
+  "skills": [
+   {
+    "name": "ドラゴン狩り開始",
+    "desc": "ダンジョン内の味方全員に5の〔憎悪〕と20（レベルごとに+5）の〔激怒〕を付与します。また、100%の防御力貫通効果が付与され、敵にダメージを与えると対象の〔鎧〕を取り除きます。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": true,
+  "goddess": false,
+  "fallen": 20023,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_023.png"
+ },
+ {
+  "id": 10024,
+  "name": "武闘家",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 15,
+  "skills": [
+   {
+    "name": "格闘術",
+    "desc": "敵にダメージを与える時、35%の確率で〔硬直〕を2付与します。4回攻撃するたびに〔集中〕、〔加速〕、〔回避〕、〔鏡〕を1獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 15,
+  "special": null,
+  "boss": null,
+  "escort": 1200,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20024,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_024.png"
+ },
+ {
+  "id": 10025,
+  "name": "巫女",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 16,
+  "skills": [
+   {
+    "name": "破魔の儀式",
+    "desc": "部屋内の敵全員からバフをランダムに取り除き、〔呪い〕を5付与します。また〔混乱〕、〔魅了〕をすべて無効化します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 16,
+  "special": null,
+  "boss": null,
+  "escort": 1220,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20025,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_025.png"
+ },
+ {
+  "id": 10026,
+  "name": "執行者",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 17,
+  "skills": [
+   {
+    "name": "破魔の弾丸",
+    "desc": "敵にダメージを与えるたびに〔呪い〕と〔堕落〕を3付与します。また、HPの低い敵を非常に低い確率で即死させます。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 17,
+  "special": null,
+  "boss": null,
+  "escort": 1240,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20026,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_026.png"
+ },
+ {
+  "id": 10027,
+  "name": "ブードゥー術師",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 38,
+  "skills": [
+   {
+    "name": "光の呪い",
+    "desc": "ダンジョン入場時、敵全員に付与された〔無効〕を〔呪い〕に変換して〔恐怖〕 10を付与します。自分に付与される〔呪い〕や〔恐怖〕が〔迅速〕に変換されます。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "神話",
+  "general": 38,
+  "special": 33,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20027,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_027.png"
+ },
+ {
+  "id": 10028,
+  "name": "庭師",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 39,
+  "skills": [
+   {
+    "name": "毒舞",
+    "desc": "攻撃するたびにダンジョン内の敵全員に60（レベルごとに+3）の〔中毒〕と1の〔胞子〕を付与します。〔中毒〕状態の敵を攻撃すると、対象の〔中毒〕所持分の追加ダメージを与えます。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "神話",
+  "general": 39,
+  "special": 34,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20028,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_028.png"
+ },
+ {
+  "id": 10029,
+  "name": "爆発電車",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 40,
+  "skills": [
+   {
+    "name": "炎拳",
+    "desc": "通常攻撃が現在の部屋内の敵全員を対象にするようになります。敵にダメージを与えるたびに100（レベルごとに+5）の〔火傷〕と1の〔生きる爆弾〕を付与します。自分に付与される〔火傷〕を〔甦り〕に変換します。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "神話",
+  "general": 40,
+  "special": 35,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20029,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_029.png"
+ },
+ {
+  "id": 10030,
+  "name": "稲妻召喚士",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 41,
+  "skills": [
+   {
+    "name": "電気シールド",
+    "desc": "〔感電〕による追加ダメージを受けなくなります。自分がダメージを受けると、自分に付与された〔感電〕の25%分のダメージを隣接した敵全員に与えます。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "神話",
+  "general": 41,
+  "special": 36,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20030,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_030.png"
+ },
+ {
+  "id": 10031,
+  "name": "冷気召喚士",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 42,
+  "skills": [
+   {
+    "name": "氷の調練師",
+    "desc": "敵にダメージを与えるたびに対象の持つ〔加速〕をすべて〔鈍化〕に変換し、〔過重〕を10付与します。また自分に付与される〔鈍化〕、〔凍傷〕、〔過重〕を〔弾力〕に変換します。"
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "神話",
+  "general": 42,
+  "special": 37,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20031,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_031.png"
+ },
+ {
+  "id": 10032,
+  "name": "ID: ピンキー",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "生命の手",
+    "desc": "常に〔弾力〕と〔反動〕効果を受けます。ダメージを受けるたび、〔防御〕を5獲得します。"
+   },
+   {
+    "name": "異世界の勇士",
+    "desc": "戦闘開始時、〔無効〕と〔不死〕を10獲得します。"
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "現実",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20032,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_032.png"
+ },
+ {
+  "id": 10033,
+  "name": "ID: 体育少女",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "無形剣",
+    "desc": "敵を攻撃する時、吸収無視ダメージを与えます。この時、敵の防御力を無視します。敵にダメージを与えるたびに〔憎悪〕を8獲得します。"
+   },
+   {
+    "name": "異世界の勇士",
+    "desc": "戦闘開始時、〔無効〕と〔不死〕を10獲得します。"
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "現実",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20033,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_033.png"
+ },
+ {
+  "id": 10034,
+  "name": "ID: 女子高校",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "呪われし瞳",
+    "desc": "〔呪い〕状態のとき、敵を攻撃するとランダムなバフを1つ取り除ます。また、自分は〔呪い〕を25獲得します。死亡時、ダンジョンにいる敵全員に自分が持つ〔呪い〕を付与します。"
+   },
+   {
+    "name": "異世界の勇士",
+    "desc": "戦闘開始時、〔無効〕と〔不死〕を10獲得します。"
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "現実",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20034,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_034.png"
+ },
+ {
+  "id": 10035,
+  "name": "ID: ほしうさぎ",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "絶対回避",
+    "desc": "0.5秒に1回のダメージしか受けません。ダメージを受けるたび、〔集中〕と〔憎悪〕を4獲得します。"
+   },
+   {
+    "name": "異世界の勇士",
+    "desc": "戦闘開始時、〔無効〕と〔不死〕を10獲得します。"
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "現実",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20035,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_035.png"
+ },
+ {
+  "id": 10036,
+  "name": "ID: lIlllllIII",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "歪曲の鋏",
+    "desc": "敵攻撃時、対象が持つすべてのバフ効果を半分に減少させます。常に〔幻影〕効果を受けます。"
+   },
+   {
+    "name": "異世界の勇士",
+    "desc": "戦闘開始時、〔無効〕と〔不死〕を10獲得します。"
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "現実",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20036,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_036.png"
+ },
+ {
+  "id": 10101,
+  "name": "精鋭魔導士",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "魔力爆発",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "火炎の矢",
+    "desc": "敵に{DMG}のダメージを与え、〔火傷〕を6（レベルごとに+1.2）与えます。",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "大爆発",
+    "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 120,
+  "escort": 460,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20101,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_101.png"
+ },
+ {
+  "id": 10102,
+  "name": "精鋭聖職者",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "聖なる火",
+    "desc": "対象に{DMG}のダメージを与えて、また対象に付与された〔不死〕効果を取り除きます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 200,
+  "escort": 540,
+  "camps": [
+   {
+    "name": "教会",
+    "need": 0,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20102,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_102.png"
+ },
+ {
+  "id": 10103,
+  "name": "精鋭射手",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "挑戦の雄叫び",
+    "desc": "〔挑発〕 5、〔防御〕 5を獲得します。"
+   },
+   {
+    "name": "強打",
+    "desc": "敵に{DMG}のダメージを与え、〔気絶〕を2与えます。",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 80,
+  "escort": 420,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20103,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_103.png"
+ },
+ {
+  "id": 10104,
+  "name": "精鋭剣士",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "武器ガード",
+    "desc": "攻撃する時、〔防御〕を1獲得します。"
+   },
+   {
+    "name": "士気の雄叫び",
+    "desc": "部屋内の敵全員に〔衰弱〕を3与えます。"
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 160,
+  "escort": 500,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20104,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_104.png"
+ },
+ {
+  "id": 10105,
+  "name": "精鋭守備兵",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "突き刺し",
+    "desc": "敵に{DMG}のダメージを与えます。対象の防御力の50%の追加ダメージを与えます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "武装解除",
+    "desc": "敵に〔衰弱〕を5与えます。"
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 180,
+  "escort": 520,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20105,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_105.png"
+ },
+ {
+  "id": 10106,
+  "name": "精鋭バーサーカー",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "不屈の意思",
+    "desc": "〔気絶〕と〔硬直〕を無効化します。"
+   },
+   {
+    "name": "回転斬り",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 240,
+  "escort": 580,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20106,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_106.png"
+ },
+ {
+  "id": 10107,
+  "name": "精鋭暗殺者",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "身隠し",
+    "desc": "戦闘開始時、〔身隠し〕を1獲得します。"
+   },
+   {
+    "name": "煙幕弾",
+    "desc": "部屋内の味方全員に〔回避〕を2与えます。"
+   },
+   {
+    "name": "首絞め",
+    "desc": "敵に{DMG}のダメージを与え、〔恐怖〕を3与えます。",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 280,
+  "escort": 620,
+  "camps": [
+   {
+    "name": "泥棒の巣窟",
+    "need": 3,
+    "boss": true
+   },
+   {
+    "name": "影のギルド",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "影の境界",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20107,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_107.png"
+ },
+ {
+  "id": 10108,
+  "name": "精鋭くノ一",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "直観",
+    "desc": "ダンジョンに入場する時、〔罠回避〕を5獲得します。罠によるダメージが60%減少します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 60,
+  "escort": 400,
+  "camps": [
+   {
+    "name": "泥棒の巣窟",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "影のギルド",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "影の境界",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20108,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_108.png"
+ },
+ {
+  "id": 10109,
+  "name": "精鋭農夫",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "挑戦の雄叫び",
+    "desc": "〔挑発〕 5、〔防御〕 5を獲得します。"
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 20,
+  "escort": 360,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20109,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_109.png"
+ },
+ {
+  "id": 10110,
+  "name": "精鋭冒険家",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "生存本能",
+    "desc": "HPを{HEAL}回復し、すぐに戦闘を離脱します。魔王部屋では効果がありません。",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 100,
+  "escort": 440,
+  "camps": [
+   {
+    "name": "流れ者",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20110,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_110.png"
+ },
+ {
+  "id": 10111,
+  "name": "精鋭村人",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "かく乱",
+    "desc": "範囲攻撃による被ダメージが66%減少します。"
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 40,
+  "escort": 380,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": true
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20111,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_111.png"
+ },
+ {
+  "id": 10112,
+  "name": "精鋭吟遊詩人",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "神の祝福",
+    "desc": "味方に〔迅速〕 1、〔加速〕 1、〔シールド〕 1、〔集中〕 {BV4}を与えます。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 140,
+  "escort": 480,
+  "camps": [
+   {
+    "name": "流れ者",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20112,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_112.png"
+ },
+ {
+  "id": 10113,
+  "name": "精鋭修道士",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "暗闇",
+    "desc": "〔暗闇〕と〔恐怖〕を無効化します。"
+   },
+   {
+    "name": "深眼",
+    "desc": "戦闘開始時、〔集中〕 15、〔防御〕 {SBV2}を獲得します。また、自分の攻撃が絶対に命中するようになります。"
+   },
+   {
+    "name": "予知",
+    "desc": "2回ダメージを受けると、〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 220,
+  "escort": 560,
+  "camps": [
+   {
+    "name": "町",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "影のギルド",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20113,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_113.png"
+ },
+ {
+  "id": 10114,
+  "name": "精鋭騎士",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "伝説の武器",
+    "desc": "戦闘開始時に〔憎悪〕 20を獲得します。また敵を攻撃するたび、〔憎悪〕を1獲得します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 260,
+  "escort": 600,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20114,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_114.png"
+ },
+ {
+  "id": 10115,
+  "name": "精鋭近衛隊",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "聖戦士",
+    "desc": "戦闘部屋に入場する時、〔憎悪〕 3、〔シールド〕 3を獲得します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 300,
+  "escort": null,
+  "camps": [
+   {
+    "name": "都市",
+    "need": 6,
+    "boss": true
+   },
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20115,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_115.png"
+ },
+ {
+  "id": 10116,
+  "name": "精鋭聖騎士",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "聖戦士",
+    "desc": "戦闘部屋に入場する時、〔憎悪〕 3、〔シールド〕 3を獲得します。"
+   },
+   {
+    "name": "女神の加護",
+    "desc": "魔王からの被ダメージが60%減少します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 320,
+  "escort": 640,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": true
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20116,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_116.png"
+ },
+ {
+  "id": 10117,
+  "name": "精鋭天使",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 9,
+  "skills": [
+   {
+    "name": "光の審判",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔暗闇〕を2与えます。",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 340,
+  "escort": 660,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20117,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_117.png"
+ },
+ {
+  "id": 10118,
+  "name": "料理長",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 10,
+  "skills": [
+   {
+    "name": "最後の晩餐",
+    "desc": "ダンジョン内の勇士全員がなくしたHPの10%分HPを回復し、〔吸収〕を1獲得します。ダンジョン入場時、〔吸収〕を5獲得します。"
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 5,
+  "boss": 680,
+  "escort": 1100,
+  "camps": [
+   {
+    "name": "城",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20118,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_118.png"
+ },
+ {
+  "id": 10119,
+  "name": "元素術士",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 11,
+  "skills": [
+   {
+    "name": "害虫駆除",
+    "desc": "戦闘部屋に入場時、部屋内の敵全員に対象の現在HPの20%分〔中毒〕を付与します。また、攻撃者に自分の攻撃力分の〔中毒〕を付与します。"
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 6,
+  "boss": 700,
+  "escort": 1120,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": true
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20119,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_119.png"
+ },
+ {
+  "id": 10120,
+  "name": "ヘビーガンナー",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 12,
+  "skills": [
+   {
+    "name": "バズーカ",
+    "desc": "通常攻撃の対象が隣接した部屋内の敵全員になります。また、攻撃が必ず命中し、〔気絶〕を無効化します。"
+   },
+   {
+    "name": "魔法武器",
+    "desc": "防具貫通力が20%増加します。"
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 7,
+  "boss": 720,
+  "escort": 1140,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20120,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_120.png"
+ },
+ {
+  "id": 10121,
+  "name": "ネクロマンサー",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 13,
+  "skills": [
+   {
+    "name": "静かな死の訪れ",
+    "desc": "隣接した部屋内の敵たちに{DMG}のダメージを与え、対象が持つすべての〔不死〕効果を取り除きます。また、ダメージを与えた敵の数分、自分が〔不死〕を獲得します。",
+    "dmg": [
+     80.0,
+     1.0
+    ]
+   },
+   {
+    "name": "死の誓約",
+    "desc": "戦闘開始時、〔不死〕を3獲得します。6回ダメージを受けるたびに〔不死〕を1獲得します。"
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 8,
+  "boss": 740,
+  "escort": 1160,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20121,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_121.png"
+ },
+ {
+  "id": 10122,
+  "name": "セラフィム",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 14,
+  "skills": [
+   {
+    "name": "神の加護",
+    "desc": "ダンジョン内の勇士全員に〔シールド〕、〔無効〕を3付与します。死亡時、魔物全員に〔堕落〕を20付与します。"
+   },
+   {
+    "name": "信仰心",
+    "desc": "〔魅了〕, 〔恐怖〕, 〔堕落〕を無効化します。"
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 9,
+  "boss": 760,
+  "escort": 1180,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20122,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_122.png"
+ },
+ {
+  "id": 10123,
+  "name": "阿修羅",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 15,
+  "skills": [
+   {
+    "name": "阿修羅破天舞",
+    "desc": "戦闘部屋に入場時、部屋内の敵たちに〔硬直〕を2付与します。自分の戦闘能力が25%増加します。また、2回目の攻撃ごとに〔集中〕、〔加速〕、〔回避〕、〔鏡〕を1獲得します。"
+   },
+   {
+    "name": "伝説の武器",
+    "desc": "戦闘開始時に〔憎悪〕 20を獲得します。また敵を攻撃するたび、〔憎悪〕を1獲得します。"
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 10,
+  "boss": 1200,
+  "escort": 1680,
+  "camps": [
+   {
+    "name": "傭兵ギルド",
+    "need": 15,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20123,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_123.png"
+ },
+ {
+  "id": 10124,
+  "name": "神託の巫女",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 16,
+  "skills": [
+   {
+    "name": "浄化の儀式",
+    "desc": "部屋内の味方全員からデバフを取り除き、〔無効〕を5付与します。また〔混乱〕、〔魅了〕をすべて無効化します。"
+   },
+   {
+    "name": "魔法保護のルーン",
+    "desc": "〔無効〕を5獲得します。"
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 11,
+  "boss": 1220,
+  "escort": 1700,
+  "camps": [
+   {
+    "name": "魔法都市",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "象牙塔",
+    "need": 20,
+    "boss": true
+   },
+   {
+    "name": "不思議な町",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20124,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_124.png"
+ },
+ {
+  "id": 10125,
+  "name": "異端審問官",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 17,
+  "skills": [
+   {
+    "name": "光の懲罰",
+    "desc": "攻撃回数が1増加します。敵にダメージを与えるたびに〔呪い〕と〔堕落〕を3付与します。また、HPの低い敵を非常に低い確率で即死させます。"
+   },
+   {
+    "name": "聖なる武器",
+    "desc": "魔王の部屋に入場時、〔憎悪〕と〔迅速〕を30獲得します。"
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": 12,
+  "boss": 1240,
+  "escort": 1720,
+  "camps": [
+   {
+    "name": "聖域",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20125,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_125.png"
+ },
+ {
+  "id": 10201,
+  "name": "魔道学者",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "生態研究",
+    "desc": "戦闘部屋の入場時、部屋内にいる敵全員の〔甦り〕を自分に移します。"
+   },
+   {
+    "name": "魔力爆発",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "再生する鋼",
+    "desc": "自分に付与される〔甦り〕が、2倍の〔鎧〕に変わります。"
+   },
+   {
+    "name": "魔力の盾",
+    "desc": "味方に〔シールド〕を3与えます。"
+   },
+   {
+    "name": "魔力の壁",
+    "desc": "部屋内の味方全員に〔シールド〕を3与えます。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 460,
+  "escort": 880,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20201,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_201.png"
+ },
+ {
+  "id": 10202,
+  "name": "修道院長",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "鎮静",
+    "desc": "戦闘部屋の入場時、勇士全員に〔無効〕を3付与します。また、ダメージを受けるたびに〔無効〕を1獲得します。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "聖なる火",
+    "desc": "対象に{DMG}のダメージを与えて、また対象に付与された〔不死〕効果を取り除きます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   },
+   {
+    "name": "女神の加護",
+    "desc": "魔王からの被ダメージが60%減少します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 540,
+  "escort": 960,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20202,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_202.png"
+ },
+ {
+  "id": 10203,
+  "name": "海賊",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "ロシアンルーレット",
+    "desc": "7回目の攻撃が1000%のダメージを与えます。"
+   },
+   {
+    "name": "処刑人",
+    "desc": "HPが50%以下の対象に与えるダメージが2倍に増加します。"
+   },
+   {
+    "name": "予知",
+    "desc": "2回ダメージを受けると、〔回避〕を1獲得します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "危機脱出",
+    "desc": "ダンジョンに入場する時、〔罠回避〕を2獲得します。罠によるダメージが30%減少します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 420,
+  "escort": 840,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20203,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_203.png"
+ },
+ {
+  "id": 10204,
+  "name": "騎士隊長",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "守備隊長",
+    "desc": "2回攻撃されるたび、部屋内の味方全員に〔防御〕を3与えます。"
+   },
+   {
+    "name": "先鋒隊",
+    "desc": "戦闘部屋に入場する時、〔挑発〕 3、〔吸収〕 3を獲得します。"
+   },
+   {
+    "name": "武器ガード",
+    "desc": "攻撃する時、〔防御〕を1獲得します。"
+   },
+   {
+    "name": "突撃隊長",
+    "desc": "戦闘部屋に入場する時、部屋内の敵全員に〔気絶〕を2を付与します。"
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 500,
+  "escort": 920,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20204,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_204.png"
+ },
+ {
+  "id": 10205,
+  "name": "槍騎士",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "巨人狩り",
+    "desc": "敵の攻撃時、対象の現在HPの8%分追加ダメージを与えます。"
+   },
+   {
+    "name": "防具破壊",
+    "desc": "敵に{DMG}のダメージを与え、〔虚弱〕を3与えます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "先鋒隊",
+    "desc": "戦闘部屋に入場する時、〔挑発〕 3、〔吸収〕 3を獲得します。"
+   },
+   {
+    "name": "鎖鎧",
+    "desc": "戦闘開始時、最大HPの20%分の〔鎧〕を獲得します。"
+   },
+   {
+    "name": "魔法武器",
+    "desc": "防具貫通力が20%増加します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 520,
+  "escort": 940,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20205,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_205.png"
+ },
+ {
+  "id": 10206,
+  "name": "野蛮戦士",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "戦勢逆転",
+    "desc": "戦闘部屋の入場時、部屋内にいる敵全員の〔激怒〕を自分に移します。"
+   },
+   {
+    "name": "強い力",
+    "desc": "〔激怒〕の効果が2倍適用されます。"
+   },
+   {
+    "name": "司令官",
+    "desc": "部屋内の味方全員に〔激怒〕を20（レベルごとに+1.5）与えます。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "戦闘の激怒",
+    "desc": "敵を攻撃するたびに20（レベルごとに+1）の〔激怒〕を獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 580,
+  "escort": 1000,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20206,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_206.png"
+ },
+ {
+  "id": 10207,
+  "name": "王弑逆者",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "絶滅",
+    "desc": "今回の戦闘で初めて登場した敵を攻撃すると、対象の現在HPの60%分追加ダメージを与えます。"
+   },
+   {
+    "name": "危機脱出",
+    "desc": "ダンジョンに入場する時、〔罠回避〕を2獲得します。罠によるダメージが30%減少します。"
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "身隠し",
+    "desc": "戦闘開始時、〔身隠し〕を1獲得します。"
+   },
+   {
+    "name": "かく乱",
+    "desc": "範囲攻撃による被ダメージが66%減少します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 620,
+  "escort": 1040,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20207,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_207.png"
+ },
+ {
+  "id": 10208,
+  "name": "放浪武士",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "一刀両断",
+    "desc": "敵の攻撃時、20%の確率で対象の現在HPの50%分追加ダメージを与えます。"
+   },
+   {
+    "name": "暗闇",
+    "desc": "〔暗闇〕と〔恐怖〕を無効化します。"
+   },
+   {
+    "name": "回転斬り",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "かく乱",
+    "desc": "範囲攻撃による被ダメージが66%減少します。"
+   },
+   {
+    "name": "予知",
+    "desc": "2回ダメージを受けると、〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 400,
+  "escort": 820,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20208,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_208.png"
+ },
+ {
+  "id": 10209,
+  "name": "鍛冶屋",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "分解の槌",
+    "desc": "対象に付与された〔鎧〕数値分の追加ダメージを与えて〔鎧〕、〔シールド〕、〔防御〕をすべて取り除きます。",
+    "dmg": [
+     10.0,
+     3.0
+    ]
+   },
+   {
+    "name": "武器破壊",
+    "desc": "敵に{DMG}のダメージを与え、〔衰弱〕を3与えます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "防具破壊",
+    "desc": "敵に{DMG}のダメージを与え、〔虚弱〕を3与えます。",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "革鎧",
+    "desc": "戦闘開始時、最大HPの10%分の〔鎧〕を獲得し、また〔回避〕を1獲得します。"
+   },
+   {
+    "name": "不屈の意思",
+    "desc": "〔気絶〕と〔硬直〕を無効化します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 360,
+  "escort": 780,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20209,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_209.png"
+ },
+ {
+  "id": 10210,
+  "name": "エスキモー",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "霧の風",
+    "desc": "〔鈍化〕を完全に無効化します。戦闘部屋の入場時、魔物全員に〔鈍化〕を8付与します。"
+   },
+   {
+    "name": "氷爆風",
+    "desc": "部屋内の敵全員に〔鈍化〕を3与えます。"
+   },
+   {
+    "name": "冷気の矢",
+    "desc": "敵に{DMG}のダメージを与え、〔鈍化〕を2与えます。",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   },
+   {
+    "name": "雪崩れ",
+    "desc": "ダメージを与えると、対象に〔鈍化〕と〔凍傷〕を3付与します。"
+   },
+   {
+    "name": "生存本能",
+    "desc": "HPを{HEAL}回復し、すぐに戦闘を離脱します。魔王部屋では効果がありません。",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 440,
+  "escort": 860,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20210,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_210.png"
+ },
+ {
+  "id": 10211,
+  "name": "メイド",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "大掃除",
+    "desc": "対象に{DMG}のダメージを与え、対象に付与されたバフをランダムに取り除きます。",
+    "dmg": [
+     24.0,
+     3.0
+    ]
+   },
+   {
+    "name": "砂飛ばし",
+    "desc": "敵に{DMG}のダメージを与え、〔暗闇〕を1与えます。",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "砂嵐",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔暗闇〕を2与えます。",
+    "dmg": [
+     16.0,
+     1.5
+    ]
+   },
+   {
+    "name": "広域加速",
+    "desc": "部屋内の味方全員に〔加速〕を2与えます。"
+   },
+   {
+    "name": "武装解除",
+    "desc": "敵に〔衰弱〕を5与えます。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 380,
+  "escort": 800,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20211,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_211.png"
+ },
+ {
+  "id": 10212,
+  "name": "蛇術師",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "蛇毒",
+    "desc": "敵の攻撃時、対象の現在HPの50%分〔中毒〕を付与します。"
+   },
+   {
+    "name": "赤月",
+    "desc": "部屋内の味方全員に〔吸血〕 8（レベルごとに+0.8）、 〔血の渴望〕 2を与えます。"
+   },
+   {
+    "name": "不死の肉体",
+    "desc": "HPが50%以下の時、すべての回復効果が2倍になります。"
+   },
+   {
+    "name": "連斬り",
+    "desc": "敵に{DMG}のダメージを与えます。3回繰り返します。",
+    "dmg": [
+     6.0,
+     3.0
+    ]
+   },
+   {
+    "name": "暗闇",
+    "desc": "〔暗闇〕と〔恐怖〕を無効化します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 480,
+  "escort": 900,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20212,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_212.png"
+ },
+ {
+  "id": 10213,
+  "name": "舞姫",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "究極の舞",
+    "desc": "ダメージを受けるたび、〔回避〕を1獲得します。"
+   },
+   {
+    "name": "直観",
+    "desc": "ダンジョンに入場する時、〔罠回避〕を5獲得します。罠によるダメージが60%減少します。"
+   },
+   {
+    "name": "首絞め",
+    "desc": "敵に{DMG}のダメージを与え、〔恐怖〕を3与えます。",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "強打",
+    "desc": "敵に{DMG}のダメージを与え、〔気絶〕を2与えます。",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "予知",
+    "desc": "2回ダメージを受けると、〔回避〕を1獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 560,
+  "escort": 980,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20213,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_213.png"
+ },
+ {
+  "id": 10214,
+  "name": "魔剣士",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "呪われし存在",
+    "desc": "戦闘部屋の入場時、部屋内の敵全員に〔呪い〕を10付与します。敵にダメージを与えるたび、敵に〔呪い〕を3付与します。"
+   },
+   {
+    "name": "大爆発",
+    "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "魔力の壁",
+    "desc": "部屋内の味方全員に〔シールド〕を3与えます。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   },
+   {
+    "name": "支配者の手袋",
+    "desc": "敵からダメージを受けた時またはダメージを与えるたびに〔快楽〕を20（レベルごとに+2）獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 600,
+  "escort": 1020,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20214,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_214.png"
+ },
+ {
+  "id": 10216,
+  "name": "高位聖騎士",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "救済",
+    "desc": "対象のHPを全回復させ、回復されたHPの100%分〔鎧〕を付与します。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "司令官",
+    "desc": "部屋内の味方全員に〔激怒〕を20（レベルごとに+1.5）与えます。"
+   },
+   {
+    "name": "神の祝福",
+    "desc": "味方に〔迅速〕 1、〔加速〕 1、〔シールド〕 1、〔集中〕 {BV4}を与えます。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   },
+   {
+    "name": "聖戦士",
+    "desc": "戦闘部屋に入場する時、〔憎悪〕 3、〔シールド〕 3を獲得します。"
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 640,
+  "escort": 1060,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20216,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_216.png"
+ },
+ {
+  "id": 10217,
+  "name": "大天使",
+  "kind": "전설 용사",
+  "grade": 6,
+  "order": 19,
+  "skills": [
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "光の審判",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔暗闇〕を2与えます。",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "銀製武器",
+    "desc": "〔不死〕状態の敵に100%の追加ダメージを与え、対象の〔不死〕を1.5減少させます。"
+   },
+   {
+    "name": "光の感応",
+    "desc": "HPが回復されるたび、〔シールド〕を2獲得します。"
+   }
+  ],
+  "mental": 350.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 660,
+  "escort": 1080,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20217,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_217.png"
+ },
+ {
+  "id": 10218,
+  "name": "料理王",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 25,
+  "skills": [
+   {
+    "name": "極限の満腹感",
+    "desc": "戦闘開始時、〔吸収〕を5獲得します。8回攻撃するたび、隣接した部屋内の魔物全員から〔激怒〕、〔加速〕、〔狂奔〕を取り除きます。また〔過重〕を3付与します。"
+   },
+   {
+    "name": "熟練",
+    "desc": "発動型スキルのクールタイムが50%減少します。"
+   },
+   {
+    "name": "弾力の鎧",
+    "desc": "戦闘開始時、〔弾力〕を10獲得します。2回ダメージを受けるたび、〔弾力〕を1獲得します。"
+   },
+   {
+    "name": "無敵シールド",
+    "desc": "味方に〔シールド〕を5与えます。"
+   },
+   {
+    "name": "不死の肉体",
+    "desc": "HPが50%以下の時、すべての回復効果が2倍になります。"
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 25,
+  "special": 20,
+  "boss": 1100,
+  "escort": 1580,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20218,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_218.png"
+ },
+ {
+  "id": 10219,
+  "name": "宝石術師",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 26,
+  "skills": [
+   {
+    "name": "五色の宝石",
+    "desc": "低い確率で自分に付与される〔火傷〕、〔感電〕、〔中毒〕、〔死体爆発〕を〔鎧〕に変えます。敵攻撃時、自分の〔鎧〕の10%分の追加ダメージを与えます。"
+   },
+   {
+    "name": "ルーン監獄",
+    "desc": "敵に〔硬直〕を2与えます。"
+   },
+   {
+    "name": "氷爆風",
+    "desc": "部屋内の敵全員に〔鈍化〕を3与えます。"
+   },
+   {
+    "name": "広域加速",
+    "desc": "部屋内の味方全員に〔加速〕を2与えます。"
+   },
+   {
+    "name": "地震",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔気絶〕を2与えます。",
+    "dmg": [
+     16.0,
+     1.2
+    ]
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 26,
+  "special": 21,
+  "boss": 1120,
+  "escort": 1600,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20219,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_219.png"
+ },
+ {
+  "id": 10220,
+  "name": "戦術兵器",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 27,
+  "skills": [
+   {
+    "name": "殲滅砲",
+    "desc": "現在の部屋と魔王部屋内の魔物全員を攻撃します。攻撃が必ず命中します。",
+    "dmg": [
+     100.0,
+     1.0
+    ]
+   },
+   {
+    "name": "司令官",
+    "desc": "部屋内の味方全員に〔激怒〕を20（レベルごとに+1.5）与えます。"
+   },
+   {
+    "name": "鏡の鎧",
+    "desc": "戦闘開始時、〔鏡〕を3獲得します。8回ダメージを受けるたび、〔鏡〕を1獲得します。"
+   },
+   {
+    "name": "調査兵団",
+    "desc": "罠により死亡すると、勇士全員に〔罠回避〕を1付与します。ほかのキャラにより死亡すると、勇士全員に〔回避〕を2付与します。"
+   },
+   {
+    "name": "板金鎧",
+    "desc": "戦闘開始時、最大HPの30%分の〔鎧〕を獲得しますが、さらに〔鈍化〕も3獲得します。"
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 27,
+  "special": 22,
+  "boss": 1140,
+  "escort": 1620,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20220,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_220.png"
+ },
+ {
+  "id": 10221,
+  "name": "死の魔女",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 28,
+  "skills": [
+   {
+    "name": "死魂の玉",
+    "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、対象が持つ〔不死〕を〔呪い〕に変換します。戦闘開始時、〔不死〕を25獲得します。",
+    "dmg": [
+     200.0,
+     2.0
+    ]
+   },
+   {
+    "name": "死の誓約",
+    "desc": "戦闘開始時、〔不死〕を3獲得します。6回ダメージを受けるたびに〔不死〕を1獲得します。"
+   },
+   {
+    "name": "魔力の盾",
+    "desc": "味方に〔シールド〕を3与えます。"
+   },
+   {
+    "name": "予知",
+    "desc": "2回ダメージを受けると、〔回避〕を1獲得します。"
+   },
+   {
+    "name": "イリュージョン",
+    "desc": "戦闘開始時、〔幻影〕を5獲得します。2回ダメージを受けるたびに〔幻影〕を1獲得します。"
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 28,
+  "special": 23,
+  "boss": 1160,
+  "escort": 1640,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20221,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_221.png"
+ },
+ {
+  "id": 10222,
+  "name": "アテネ",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 29,
+  "skills": [
+   {
+    "name": "女神降臨",
+    "desc": "戦闘部屋に入場時、魔物全員に〔服従〕と〔魅了〕を15付与します。死亡時、勇士全員に〔鏡〕を1付与します。"
+   },
+   {
+    "name": "魔力の壁",
+    "desc": "部屋内の味方全員に〔シールド〕を3与えます。"
+   },
+   {
+    "name": "魔力の盾",
+    "desc": "味方に〔シールド〕を3与えます。"
+   },
+   {
+    "name": "聖戦士",
+    "desc": "戦闘部屋に入場する時、〔憎悪〕 3、〔シールド〕 3を獲得します。"
+   },
+   {
+    "name": "神の祝福",
+    "desc": "味方に〔迅速〕 1、〔加速〕 1、〔シールド〕 1、〔集中〕 {BV4}を与えます。"
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 29,
+  "special": 24,
+  "boss": 1180,
+  "escort": 1660,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20222,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_222.png"
+ },
+ {
+  "id": 10223,
+  "name": "少龍",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 35,
+  "skills": [
+   {
+    "name": "鉄拳",
+    "desc": "攻撃者に〔硬直〕を1付与します。また、敵にダメージを与えた時や敵からダメージを受けるたび、〔回避〕を1獲得します。"
+   },
+   {
+    "name": "武器ガード",
+    "desc": "攻撃する時、〔防御〕を1獲得します。"
+   },
+   {
+    "name": "かく乱",
+    "desc": "範囲攻撃による被ダメージが66%減少します。"
+   },
+   {
+    "name": "鏡の鎧",
+    "desc": "戦闘開始時、〔鏡〕を3獲得します。8回ダメージを受けるたび、〔鏡〕を1獲得します。"
+   },
+   {
+    "name": "戦闘の激怒",
+    "desc": "敵を攻撃するたびに20（レベルごとに+1）の〔激怒〕を獲得します。"
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 35,
+  "special": 30,
+  "boss": 1680,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "公爵の城",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20223,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_223.png"
+ },
+ {
+  "id": 10224,
+  "name": "皇女",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 36,
+  "skills": [
+   {
+    "name": "最後の統治者",
+    "desc": "戦闘部屋に入場時、勇士全員に〔無効〕と〔シールド〕を1付与します。"
+   },
+   {
+    "name": "支配者の杖",
+    "desc": "敵にダメージを与えるか敵にダメージを受けるたびに〔服従〕を 10 獲得します。"
+   },
+   {
+    "name": "大爆発",
+    "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "不屈の意思",
+    "desc": "〔気絶〕と〔硬直〕を無効化します。"
+   },
+   {
+    "name": "守備隊長",
+    "desc": "2回攻撃されるたび、部屋内の味方全員に〔防御〕を3与えます。"
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 36,
+  "special": 31,
+  "boss": 1700,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "王城",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20224,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_224.png"
+ },
+ {
+  "id": 10225,
+  "name": "神の代行者",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 37,
+  "skills": [
+   {
+    "name": "悪の破滅",
+    "desc": "部屋内の敵全員に{DMG}のダメージを与え、低い確率で即死させます。この攻撃は回避や吸収の対象になりません。",
+    "dmg": [
+     350.0,
+     3.5
+    ]
+   },
+   {
+    "name": "聖なる武器",
+    "desc": "魔王の部屋に入場時、〔憎悪〕と〔迅速〕を30獲得します。"
+   },
+   {
+    "name": "浄化の鎧",
+    "desc": "戦闘開始時、〔無効〕を5獲得します。4回ダメージを受けるたびに〔無効〕を1獲得します。"
+   },
+   {
+    "name": "銀製武器",
+    "desc": "〔不死〕状態の敵に100%の追加ダメージを与え、対象の〔不死〕を1.5減少させます。"
+   },
+   {
+    "name": "熟練",
+    "desc": "発動型スキルのクールタイムが50%減少します。"
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": 37,
+  "special": 32,
+  "boss": 1720,
+  "escort": 1740,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20225,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_225.png"
+ },
+ {
+  "id": 10301,
+  "name": "水の女神",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "水の女神",
+    "desc": "ダンジョン入場時、ダンジョンにいる勇士全員が〔鈍化〕、〔凍傷〕を無効化するようになります。また魔物全員がこれ以上〔回避〕を獲得できなくなります。"
+   },
+   {
+    "name": "死の寒波",
+    "desc": "魔物全員が行動するたびに〔過重〕を3獲得します。また行動を終えると所持中の〔過重〕1につき、なくしたHPの1%分HPが減少します。"
+   },
+   {
+    "name": "真実の眼",
+    "desc": "いかなる効果にかかっても味方を攻撃しなくなります。"
+   },
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20301,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_301.png"
+ },
+ {
+  "id": 10302,
+  "name": "火の女神",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "火の女神",
+    "desc": "ダンジョン入場時、ダンジョンにいる勇士全員が〔火傷〕、〔気絶〕を無効化するようになります。また魔物全員がこれ以上〔激怒〕を獲得できなくなります。"
+   },
+   {
+    "name": "火薬の霧",
+    "desc": "魔物全員が行動するたびに自分の攻撃力分の〔火傷〕を獲得します。また、〔火傷〕状態の魔物が攻撃を受けると隣接した部屋内の魔物全員に〔火傷〕数値分のダメージを与えます。"
+   },
+   {
+    "name": "真実の眼",
+    "desc": "いかなる効果にかかっても味方を攻撃しなくなります。"
+   },
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20302,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_302.png"
+ },
+ {
+  "id": 10303,
+  "name": "自然の女神",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "自然の女神",
+    "desc": "ダンジョン入場時、ダンジョンにいる勇士全員が〔中毒〕、〔束縛〕を無効化するようになります。また魔物全員がこれ以上〔甦り〕を獲得できなくなります。"
+   },
+   {
+    "name": "狂乱の毒",
+    "desc": "魔物全員が行動するたびに最大HPの30%分の〔中毒〕を獲得します。また、勇士が〔中毒〕状態の魔物を攻撃すると〔中毒〕数値分の〔激怒〕と〔甦り〕を獲得します。"
+   },
+   {
+    "name": "真実の眼",
+    "desc": "いかなる効果にかかっても味方を攻撃しなくなります。"
+   },
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20303,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_303.png"
+ },
+ {
+  "id": 10304,
+  "name": "闇の女神",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "闇の女神",
+    "desc": "ダンジョン入場時、ダンジョンにいる勇士全員が〔死体爆発〕、〔恐怖〕を無効化するようになります。また魔物全員がこれ以上〔不死〕を獲得できなくなります。"
+   },
+   {
+    "name": "闇の狂気",
+    "desc": "勇士に〔呪い〕や〔恐怖〕が付与されるとき、同じ数値分〔憎悪〕と〔迅速〕を付与します。"
+   },
+   {
+    "name": "真実の眼",
+    "desc": "いかなる効果にかかっても味方を攻撃しなくなります。"
+   },
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20304,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_304.png"
+ },
+ {
+  "id": 10305,
+  "name": "光の女神",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "光の女神",
+    "desc": "ダンジョン入場時、ダンジョンにいる勇士全員が〔感電〕、〔暗闇〕を無効化するようになります。また魔物全員がこれ以上〔集中〕を獲得できなくなります。"
+   },
+   {
+    "name": "光の稲妻",
+    "desc": "〔感電〕状態の敵が攻撃を受けると〔感電〕数値分追加で2回ダメージを与えます。〔暗闇〕状態中はつぃかダメージ回数が5に増加します。"
+   },
+   {
+    "name": "真実の眼",
+    "desc": "いかなる効果にかかっても味方を攻撃しなくなります。"
+   },
+   {
+    "name": "神聖なる存在",
+    "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔呪い〕を10付与します。死亡時、勇士全員のHPを全回復させます。"
+   },
+   {
+    "name": "神聖な光輝",
+    "desc": "部屋内の味方全員のHPを{HEAL}回復し、デバフをすべて取り除きます。",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "伝説",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20305,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_305.png"
+ }
+]

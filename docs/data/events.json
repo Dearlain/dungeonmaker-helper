@@ -3,6 +3,7 @@
   "key": "eAmber",
   "name": "호박석",
   "series": "호박석",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -60,6 +61,7 @@
   "key": "eGremlin",
   "name": "수수께끼 요괴",
   "series": "수수께끼 요괴",
+  "ch": "",
   "flags": [
    "반복",
    "로그라이크"
@@ -125,6 +127,7 @@
   "key": "eMonsterGate",
   "name": "알수없는 차원문",
   "series": "알수없는 차원문",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -184,6 +187,7 @@
   "key": "eEggDealer",
   "name": "알 수집가",
   "series": "알 수집가",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -244,6 +248,7 @@
   "key": "eBlacksmith",
   "name": "버려진 제련소",
   "series": "버려진 제련소",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -310,6 +315,7 @@
   "key": "eMysteryEgg",
   "name": "신비한 알",
   "series": "신비한 알",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -373,6 +379,7 @@
   "key": "eHammer",
   "name": "신비한 망치",
   "series": "신비한 망치",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -428,6 +435,7 @@
   "key": "eBladeTrap",
   "name": "칼날 함정",
   "series": "칼날 함정",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -512,6 +520,7 @@
   "key": "eDream",
   "name": "꿈",
   "series": "꿈",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -572,6 +581,7 @@
   "key": "eBloodPortal",
   "name": "핏빛 차원문",
   "series": "핏빛 차원문",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -635,6 +645,7 @@
   "key": "eGiologist",
   "name": "지리학자",
   "series": "지리학자",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -700,6 +711,7 @@
   "key": "eLostSword",
   "name": "잃어버린 검",
   "series": "잃어버린 검",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -769,6 +781,7 @@
   "key": "eTrade",
   "name": "유물 상인",
   "series": "유물 상인",
+  "ch": "",
   "flags": [
    "반복",
    "로그라이크"
@@ -817,6 +830,7 @@
   "key": "eSpider",
   "name": "에메랄드 거미",
   "series": "에메랄드 거미",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -873,6 +887,7 @@
   "key": "eNatureGift",
   "name": "자연의 화신",
   "series": "자연의 화신",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -947,6 +962,7 @@
   "key": "eFallenShrine",
   "name": "버려진 신단",
   "series": "버려진 신단",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -1017,6 +1033,7 @@
   "key": "eRoamingGiant",
   "name": "거대 괴수",
   "series": "거대 괴수",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -1079,6 +1096,7 @@
   "key": "eSlimeRace",
   "name": "슬라임 경주",
   "series": "슬라임 경주",
+  "ch": "",
   "flags": [
    "반복",
    "로그라이크"
@@ -1185,6 +1203,7 @@
   "key": "eTrapMaster",
   "name": "떠돌이 악마",
   "series": "떠돌이 악마",
+  "ch": "",
   "flags": [
    "로그라이크"
   ],
@@ -1247,6 +1266,7 @@
   "key": "eDeathKnight",
   "name": "기사의 무덤",
   "series": "기사의 무덤",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -1373,6 +1393,7 @@
   "key": "eRemodelingEntrance",
   "name": "차원문 소환사",
   "series": "차원문 소환사",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -1444,6 +1465,7 @@
   "key": "eTrapResearcher",
   "name": "큐브 연구 ~ 1장",
   "series": "큐브 연구",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eCrudeCube}} 없음",
@@ -1534,6 +1556,7 @@
   "key": "eTrapResearcherSub1",
   "name": "큐브 연구 ~ 1-1장",
   "series": "큐브 연구",
+  "ch": "1-1장",
   "flags": [],
   "terms": [
    "{{event:eTrapResearcher}}에서 「소액 투자」 선택 (실패)",
@@ -1589,6 +1612,7 @@
   "key": "eTrapResearcher2",
   "name": "큐브 연구 ~ 2장",
   "series": "큐브 연구",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "{{event:eTrapResearcher}}에서 「거액 투자」 선택 (성공)",
@@ -1672,6 +1696,7 @@
   "key": "eTrapResearcher3",
   "name": "큐브 연구 ~ 3장",
   "series": "큐브 연구",
+  "ch": "3장",
   "flags": [],
   "terms": [
    "{{event:eTrapResearcher2}}에서 「거액 투자」 선택",
@@ -1777,6 +1802,7 @@
   "key": "eTrapResearcher4",
   "name": "큐브 연구 ~ 4장",
   "series": "큐브 연구",
+  "ch": "4장",
   "flags": [],
   "terms": [
    "{{event:eTrapResearcher3}}에서 「영혼 주입」 선택",
@@ -1836,6 +1862,7 @@
   "key": "eTrapResearcher4Sub1",
   "name": "큐브 연구 ~ 4-1장",
   "series": "큐브 연구",
+  "ch": "4-1장",
   "flags": [],
   "terms": [
    "{{event:eTrapResearcher3}}에서 「연구가를 제물로 바친다」 선택",
@@ -1920,6 +1947,7 @@
   "key": "eGeneResearch",
   "name": "유전자 연구 ~ 1장",
   "series": "유전자 연구",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eIncompleteGene}} 없음"
@@ -1992,6 +2020,7 @@
   "key": "eGeneResearch2",
   "name": "유전자 연구 ~ 2장",
   "series": "유전자 연구",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "유물 {{relic:eCompleteGene}} 보유"
@@ -2054,6 +2083,7 @@
   "key": "eAncientMonk",
   "name": "고대의 수도승",
   "series": "고대의 수도승",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -2188,6 +2218,7 @@
   "key": "eWatchMaster",
   "name": "시계 장인 ~ 1장",
   "series": "시계 장인",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eUnknowRelic12}} 보유"
@@ -2246,6 +2277,7 @@
   "key": "eWatchMaster2",
   "name": "시계 장인 ~ 2장",
   "series": "시계 장인",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "유물 {{relic:eAccelerationWatch}} 보유"
@@ -2345,6 +2377,7 @@
   "key": "eWatchMaster3",
   "name": "시계 장인 ~ 3장",
   "series": "시계 장인",
+  "ch": "3장",
   "flags": [],
   "terms": [
    "유물 {{relic:eCursedWatch}} 보유"
@@ -2402,6 +2435,7 @@
   "key": "eShadeGoddess",
   "name": "그림자의 여신 ~ 1장",
   "series": "그림자의 여신",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eUnknowRelic7}} 보유"
@@ -2505,6 +2539,7 @@
   "key": "eShadeGoddess2",
   "name": "그림자의 여신 ~ 2장",
   "series": "그림자의 여신",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "유물 {{relic:eShiningShadowMark}} 보유"
@@ -2578,6 +2613,7 @@
   "key": "eSwampMonster",
   "name": "늪지 괴물 ~ 1장",
   "series": "늪지 괴물",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eUnknowRelic13}} 보유"
@@ -2674,6 +2710,7 @@
   "key": "eSwampMonster2",
   "name": "늪지 괴물 ~ 2장",
   "series": "늪지 괴물",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "유물 {{relic:eLittleSwampMonster}} 보유"
@@ -2757,6 +2794,7 @@
   "key": "eHolyGrailMaker",
   "name": "성배 제작자 ~ 1장",
   "series": "성배 제작자",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "유물 {{relic:eAltarRangeInc}} 보유"
@@ -2829,6 +2867,7 @@
   "key": "eHolyGrailMaker2",
   "name": "성배 제작자 ~ 2장",
   "series": "성배 제작자",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "{{event:eHolyGrailMaker}}에서 「성배」 선택",
@@ -2925,6 +2964,7 @@
   "key": "eHolyGrailMaker3",
   "name": "성배 제작자 ~ 3장",
   "series": "성배 제작자",
+  "ch": "3장",
   "flags": [],
   "terms": [
    "유물 {{relic:eRestoreHolyGrail}} 보유"
@@ -3094,6 +3134,7 @@
   "key": "eAncientFallenAngel",
   "name": "타천사 ~ 1장",
   "series": "타천사",
+  "ch": "1장",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -3147,6 +3188,7 @@
   "key": "eAncientFallenAngel2",
   "name": "타천사 ~ 2장",
   "series": "타천사",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "{{event:eAncientFallenAngel}}에서 「수락한다」 선택",
@@ -3220,6 +3262,7 @@
   "key": "eAncientFallenAngel3",
   "name": "타천사 ~ 3장",
   "series": "타천사",
+  "ch": "3장",
   "flags": [],
   "terms": [
    "{{event:eAncientFallenAngel2}}에서 「받는다」 선택",
@@ -3293,6 +3336,7 @@
   "key": "eAncientFallenAngel4",
   "name": "타천사 ~ 4장",
   "series": "타천사",
+  "ch": "4장",
   "flags": [],
   "terms": [
    "{{event:eAncientFallenAngel3}}에서 「받는다」 선택",
@@ -3366,6 +3410,7 @@
   "key": "eAnotherDream",
   "name": "또다른 꿈",
   "series": "또다른 꿈",
+  "ch": "",
   "flags": [
    "반복"
   ],
@@ -3465,6 +3510,7 @@
   "key": "eSoullackReaper",
   "name": "힘 잃은 사신",
   "series": "힘 잃은 사신",
+  "ch": "",
   "flags": [],
   "terms": [
    "제단 보유"
@@ -3541,6 +3587,7 @@
   "key": "eFallenBlood",
   "name": "타락한 피",
   "series": "타락한 피",
+  "ch": "",
   "flags": [],
   "terms": [
    "포로 1명 이상"
@@ -3624,6 +3671,7 @@
   "key": "eAngerEcho",
   "name": "분노의 메아리 ~ 1장",
   "series": "분노의 메아리",
+  "ch": "1장",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -3681,6 +3729,7 @@
   "key": "eAngerEcho2",
   "name": "분노의 메아리 ~ 2장",
   "series": "분노의 메아리",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "유물 {{relic:eLockAngerStatue}} 보유",
@@ -3749,6 +3798,7 @@
   "key": "eAngerEcho3",
   "name": "분노의 메아리 ~ 3장",
   "series": "분노의 메아리",
+  "ch": "3장",
   "flags": [],
   "terms": [
    "유물 {{relic:eLiberatedAngerStatue}} 보유"
@@ -3853,6 +3903,7 @@
   "key": "eVisitDragonHunter",
   "name": "용 사냥꾼의 방문",
   "series": "용 사냥꾼의 방문",
+  "ch": "",
   "flags": [],
   "terms": [
    "유물 {{relic:eElderDragon}} 보유"
@@ -3935,6 +3986,7 @@
   "key": "ePrisonerDealer",
   "name": "포로 상인",
   "series": "포로 상인",
+  "ch": "",
   "flags": [
    "반복"
   ],
@@ -4008,6 +4060,7 @@
   "key": "eSoulFountain",
   "name": "영혼의 샘",
   "series": "영혼의 샘",
+  "ch": "",
   "flags": [],
   "terms": [
    "난이도 11 이상"
@@ -4094,6 +4147,7 @@
   "key": "eRescueGirl",
   "name": "구조 신호",
   "series": "구조 신호",
+  "ch": "",
   "flags": [],
   "terms": [
    "시설 {{room:eOpertaion}} 보유"
@@ -4154,6 +4208,7 @@
   "key": "eInviteDeepSea",
   "name": "심해로의 초대",
   "series": "심해로의 초대",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -4333,6 +4388,7 @@
   "key": "eTreeGranches",
   "name": "세계수의 가지",
   "series": "세계수의 가지",
+  "ch": "",
   "flags": [],
   "terms": [
    "몬스터 {{mon:143}} 보유"
@@ -4416,6 +4472,7 @@
   "key": "eVolcanoHeart",
   "name": "화산 심장부",
   "series": "화산 심장부",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -4506,6 +4563,7 @@
   "key": "eSoulGap",
   "name": "영혼이 새어나오는 틈새",
   "series": "영혼이 새어나오는 틈새",
+  "ch": "",
   "flags": [],
   "terms": [
    "난이도 11 이상",
@@ -4588,6 +4646,7 @@
   "key": "eDangerDimensionDoor",
   "name": "위험천만 차원문",
   "series": "위험천만 차원문",
+  "ch": "",
   "flags": [],
   "terms": [],
   "nodes": {
@@ -4751,6 +4810,7 @@
   "key": "eFireContract1A",
   "name": "불의 계약 ~ 1장",
   "series": "불의 계약",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "{{event:eWaterContract1A}}에서 「계약한다」 선택 안 함",
@@ -4811,6 +4871,7 @@
   "key": "eFireContract2A",
   "name": "불의 계약 ~ 2장",
   "series": "불의 계약",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "몬스터 {{mon:161}} 보유",
@@ -4885,6 +4946,7 @@
   "key": "eWaterContract1A",
   "name": "물의 계약 ~ 1장",
   "series": "물의 계약",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "{{event:eFireContract1A}}에서 「계약한다」 선택 안 함",
@@ -4945,6 +5007,7 @@
   "key": "eWaterContract2A",
   "name": "물의 계약 ~ 2장",
   "series": "물의 계약",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "몬스터 {{mon:160}} 보유",
@@ -5019,6 +5082,7 @@
   "key": "eNatureContract1A",
   "name": "자연의 계약 ~ 1장",
   "series": "자연의 계약",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "{{event:eFireContract1A}}에서 「계약한다」 선택 안 함",
@@ -5079,6 +5143,7 @@
   "key": "eNatureContract2A",
   "name": "자연의 계약 ~ 2장",
   "series": "자연의 계약",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "몬스터 {{mon:159}} 보유",
@@ -5153,6 +5218,7 @@
   "key": "eLightContract1A",
   "name": "빛의 계약 ~ 1장",
   "series": "빛의 계약",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "{{event:eDarkContract1A}}에서 「계약한다」 선택 안 함"
@@ -5212,6 +5278,7 @@
   "key": "eLightContract2A",
   "name": "빛의 계약 ~ 2장",
   "series": "빛의 계약",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "몬스터 {{mon:162}} 보유",
@@ -5286,6 +5353,7 @@
   "key": "eDarkContract1A",
   "name": "어둠의 계약 ~ 1장",
   "series": "어둠의 계약",
+  "ch": "1장",
   "flags": [],
   "terms": [
    "{{event:eLightContract1A}}에서 「계약한다」 선택 안 함"
@@ -5345,6 +5413,7 @@
   "key": "eDarkContract2A",
   "name": "어둠의 계약 ~ 2장",
   "series": "어둠의 계약",
+  "ch": "2장",
   "flags": [],
   "terms": [
    "몬스터 {{mon:158}} 보유",
@@ -5419,6 +5488,7 @@
   "key": "eOldLibrary",
   "name": "고대 도서관",
   "series": "고대 도서관",
+  "ch": "",
   "flags": [],
   "terms": [
    "얻을 수 있는 책이 남아 있음"
@@ -5501,6 +5571,7 @@
   "key": "eHiddenDark",
   "name": "어둠 너머로 ~ 1장",
   "series": "어둠 너머로",
+  "ch": "1장",
   "flags": [
    "마계"
   ],
@@ -5561,6 +5632,7 @@
   "key": "eBloomDark",
   "name": "어둠 너머로 ~ 2장",
   "series": "어둠 너머로",
+  "ch": "2장",
   "flags": [
    "마계"
   ],
@@ -5623,6 +5695,7 @@
   "key": "ePassDark",
   "name": "어둠 너머로 ~ 3장",
   "series": "어둠 너머로",
+  "ch": "3장",
   "flags": [
    "마계"
   ],
@@ -5684,6 +5757,7 @@
   "key": "eFallenGoddess1",
   "name": "타락한 여신 ~ 1장",
   "series": "타락한 여신",
+  "ch": "1장",
   "flags": [
    "마계"
   ],
@@ -5743,6 +5817,7 @@
   "key": "eFallenGoddess2",
   "name": "타락한 여신 ~ 2장",
   "series": "타락한 여신",
+  "ch": "2장",
   "flags": [
    "마계"
   ],
@@ -5803,6 +5878,7 @@
   "key": "eFallenGoddess3",
   "name": "타락한 여신 ~ 3장",
   "series": "타락한 여신",
+  "ch": "3장",
   "flags": [
    "마계",
    "반복"
@@ -5864,6 +5940,7 @@
   "key": "eFallenGoddess4",
   "name": "타락한 여신 ~ 4장",
   "series": "타락한 여신",
+  "ch": "4장",
   "flags": [
    "마계",
    "반복"
@@ -5913,6 +5990,7 @@
   "key": "eSingTheWar",
   "name": "전쟁 군주의 영혼",
   "series": "전쟁 군주의 영혼",
+  "ch": "",
   "flags": [
    "마계",
    "반복"

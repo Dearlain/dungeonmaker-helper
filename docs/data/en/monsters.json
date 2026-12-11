@@ -1,0 +1,9595 @@
+{
+ "monsters": [
+  {
+   "id": 1,
+   "name": "Minotaur Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "Overwhelm",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Weak〕 to an enemy.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_001.png"
+  },
+  {
+   "id": 2,
+   "name": "Orc Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "Smash",
+     "desc": "Inflict {DMG} damage to the enemy. Inflict 400% on 〔Armor〕.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_002.png"
+  },
+  {
+   "id": 3,
+   "name": "Goblin Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    120.0,
+    70.0
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "Trickery",
+     "desc": "Inflict double damage to enemy under the effect of 〔Haze〕 or 〔Stun〕."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_003.png"
+  },
+  {
+   "id": 4,
+   "name": "Ent Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    14.0,
+    5.5
+   ],
+   "skills": [
+    {
+     "name": "Vine Lasso",
+     "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to all enemies in the room.",
+     "dmg": [
+      18.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_004.png"
+  },
+  {
+   "id": 5,
+   "name": "Nymph Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "Life Bloomer",
+     "desc": "Restore LIFE by {HEAL} and Apply 12 (+2 per level) 〔Regeneration〕 to an ally.",
+     "dmg": [
+      0.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_005.png"
+  },
+  {
+   "id": 6,
+   "name": "Imp Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    112.5,
+    68.125
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    15.125,
+    5.78125
+   ],
+   "skills": [
+    {
+     "name": "Havoc",
+     "desc": "Apply 3 〔Haze〕 to all enemies in the room."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_006.png"
+  },
+  {
+   "id": 7,
+   "name": "Hell Hound Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    127.5,
+    71.875
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "Hellfire Claws",
+     "desc": "Inflict {DMG} damage to an enemy. If the target is under the effect of 〔Burn〕, repeat 4 times.",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_007.png"
+  },
+  {
+   "id": 8,
+   "name": "Salamander Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    142.5,
+    75.625
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.125,
+    5.03125
+   ],
+   "skills": [
+    {
+     "name": "Burning Sword",
+     "desc": "Inflict {DMG} damage, and then inflict additional damage as much as enemy's 〔Burn〕.",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_008.png"
+  },
+  {
+   "id": 9,
+   "name": "Nightmare Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    14.75,
+    5.6875
+   ],
+   "skills": [
+    {
+     "name": "Nightmare Spear",
+     "desc": "Inflict {DMG} damage. Inflict 1 〔Stun〕 if the enemy has the 〔Panic〕 status.",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_009.png"
+  },
+  {
+   "id": 10,
+   "name": "Slime Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "Healing Wave",
+     "desc": "Apply 2 (+0.25 per level) 〔Regeneration〕 to all allies in the room when being attacked."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_010.png"
+  },
+  {
+   "id": 11,
+   "name": "Lizardman Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    22.75,
+    10.6875
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "Cleansing Wave",
+     "desc": "Remove all debuffs of one ally's."
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_011.png"
+  },
+  {
+   "id": 12,
+   "name": "Succubus Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    180.0,
+    85.0
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "Love Whiplash",
+     "desc": "Inflict {DMG} damage and 1 〔Charm〕 to an enemy.",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_012.png"
+  },
+  {
+   "id": 13,
+   "name": "Black Knight Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "Deadman Sword",
+     "desc": "For each attack, deal 15% additional damage for each unique debuff on the enemy."
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_013.png",
+   "get": [
+    {
+     "ev": "eDeathKnight",
+     "how": "direct",
+     "path": [
+      "Uncover",
+      "Keep digging",
+      "Revive"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −5%",
+      "마왕 생명력 −10%",
+      "마왕 생명력 −20%",
+      "몬스터 {{mon:13}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Phoenix Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    285.0,
+    111.25
+   ],
+   "atk": [
+    39.0,
+    14.75
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Reviving Flame",
+     "desc": "At the time of death, inflict {DMG} to all enemies in the room and revive with full LIFE. This effect is only activated once per battle.",
+     "dmg": [
+      999.0,
+      99.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_014.png"
+  },
+  {
+   "id": 15,
+   "name": "Medusa Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    255.0,
+    103.75
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "Petrifying Curse",
+     "desc": "Apply 1 〔Stun〕, 3 〔Vulnerable〕 to all enemies in the room."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_015.png"
+  },
+  {
+   "id": 16,
+   "name": "Ifrit Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    42.75,
+    15.6875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "Fire Dance",
+     "desc": "Inflict {DMG} damage and Apply 6 (+0.35 per level) 〔Burn〕 to the attacker.",
+     "dmg": [
+      7.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_016.png"
+  },
+  {
+   "id": 17,
+   "name": "Naga Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    18.5,
+    6.625
+   ],
+   "skills": [
+    {
+     "name": "Sword Dance",
+     "desc": "Inflict {DMG} damage to all enemies in the room 4 times.",
+     "dmg": [
+      9.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_017.png"
+  },
+  {
+   "id": 18,
+   "name": "Reaper Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    225.0,
+    96.25
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "Shrieking Soul",
+     "desc": "Apply 3 〔Vulnerable〕, 3 〔Weak〕, 3 〔Panic〕 to all enemies in the room."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_018.png"
+  },
+  {
+   "id": 19,
+   "name": "Ghoul Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "Toxic Claws",
+     "desc": "Inflict 15 (+0.75 per level) 〔Poison〕 each time you inflict damage."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_019.png"
+  },
+  {
+   "id": 20,
+   "name": "Gargoyle Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "Magic Zone",
+     "desc": "Apply 2 〔Shield〕, 2 〔Immune〕 to all allies in the room."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_020.png"
+  },
+  {
+   "id": 21,
+   "name": "Gargoyle Girl",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "Magic Zone",
+     "desc": "Apply 2 〔Shield〕, 2 〔Immune〕 to all allies in the room."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": false,
+   "icon": "img/monsters/Mon_021.png"
+  },
+  {
+   "id": 22,
+   "name": "Lich Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    21.5,
+    7.375
+   ],
+   "skills": [
+    {
+     "name": "Corpse Explosion",
+     "desc": "Inflict {DMG} damage and Apply 10 (+1 per level) 〔Corpse Explosion〕 to an enemy.",
+     "dmg": [
+      20.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_022.png"
+  },
+  {
+   "id": 23,
+   "name": "Vampire Girl",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    17.75,
+    6.4375
+   ],
+   "skills": [
+    {
+     "name": "Scarlet Aurora",
+     "desc": "Apply 6 (+0.3 per level) 〔Vampire〕 to all allies in the room when attacking enemy."
+    }
+   ],
+   "keywords": [
+    "eBlood",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_023.png"
+  },
+  {
+   "id": 24,
+   "name": "Thetis",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    540.0,
+    175.0
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "Abysmal Curse",
+     "desc": "Apply 3 〔Dull〕 to heroes entering the dungeon. Also, damage received from enemies under the effect of 〔Slow〕 or 〔Dull〕 will decrease by 50%."
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    11,
+    123
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_024.png"
+  },
+  {
+   "id": 25,
+   "name": "Arachne",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    56.5,
+    19.125
+   ],
+   "def": [
+    41.0,
+    12.25
+   ],
+   "skills": [
+    {
+     "name": "Spider Web",
+     "desc": "Apply 15 〔Vulnerable〕 and 〔Slow〕 to heroes entering the room. Also, damage inflicted to enemies under the effect of 〔Slow〕 increases by 100%."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    131,
+    18
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_025.png"
+  },
+  {
+   "id": 26,
+   "name": "Cleopatra",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    510.0,
+    167.5
+   ],
+   "atk": [
+    44.0,
+    16.0
+   ],
+   "def": [
+    53.0,
+    15.25
+   ],
+   "skills": [
+    {
+     "name": "Femme Fatale",
+     "desc": "Apply 2 〔Charm〕 to heroes that entered the dungeon. Also, inflict 100% more damage to enemies under the effect of 〔Charm〕."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    15,
+    17,
+    109
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_026.png"
+  },
+  {
+   "id": 27,
+   "name": "Suparna",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    450.0,
+    152.5
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    35.0,
+    10.75
+   ],
+   "skills": [
+    {
+     "name": "Fire Storm",
+     "desc": "Inflict {DMG} damage and Apply 36 (+2 per level) 〔Burn〕 to all enemies in the dungeon. Also, damage received from enemies under the effect of 〔Burn〕 is reduced by 30%.",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    14,
+    112
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_027.png"
+  },
+  {
+   "id": 28,
+   "name": "Fairy",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    47.0,
+    13.75
+   ],
+   "skills": [
+    {
+     "name": "Healing Wind",
+     "desc": "Apply 12 (+1 per level) 〔Regeneration〕 and 2 〔Shield〕 to all allies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    104,
+    4
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_028.png"
+  },
+  {
+   "id": 29,
+   "name": "White Fang",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    495.0,
+    163.75
+   ],
+   "atk": [
+    57.75,
+    19.4375
+   ],
+   "def": [
+    38.0,
+    11.5
+   ],
+   "skills": [
+    {
+     "name": "Avalanche",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 to all enemies in the dungeon. Apply extra 1 〔Stun〕 to enemies under the effect of 〔Slow〕.",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    2,
+    119,
+    121
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_029.png"
+  },
+  {
+   "id": 30,
+   "name": "Shiva",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    525.0,
+    171.25
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "Poignant Chill",
+     "desc": "Apply 2 〔Stun〕 to heroes entering the room. Also, Apply 1 〔Stun〕 to attacking enemies."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    10,
+    121
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_030.png"
+  },
+  {
+   "id": 31,
+   "name": "Sephiroth",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    600.0,
+    190.0
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    48.5,
+    14.125
+   ],
+   "skills": [
+    {
+     "name": "Deep Roots",
+     "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to all enemies in combat. Also, Apply 1 〔Chained〕 to attacking enemies.",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    4,
+    131
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_031.png"
+  },
+  {
+   "id": 32,
+   "name": "Baphomet",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    465.0,
+    156.25
+   ],
+   "atk": [
+    55.25,
+    18.8125
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "Black Curtain",
+     "desc": "Apply 5 〔Haze〕 to heroes entering the dungeon. Also, damage infliceted to enemies under the effect of 〔Haze〕 is increased by 100%."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    18,
+    130,
+    129
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_032.png"
+  },
+  {
+   "id": 33,
+   "name": "Death Knight",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    555.0,
+    178.75
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    39.5,
+    11.875
+   ],
+   "skills": [
+    {
+     "name": "Blade of Death",
+     "desc": "Inflict {DMG} damage to target, and Apply extra 15% damage per number of 〔Immortality〕 applied to self. Apply 3 〔Immortality〕 to all monsters if this kills an enemy.",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    13,
+    124
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_033.png"
+  },
+  {
+   "id": 34,
+   "name": "Red Wyvern",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    435.0,
+    148.75
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    36.5,
+    11.125
+   ],
+   "skills": [
+    {
+     "name": "Flame Blitz",
+     "desc": "Apply 20 (+1 per level) 〔Burn〕 to heroes entering the dungeon. Also, Gain 2 〔Acceleration〕 from attacking enemies under the effect of 〔Burn〕."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    8,
+    110
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_034.png"
+  },
+  {
+   "id": 35,
+   "name": "Dryanid",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    585.0,
+    186.25
+   ],
+   "atk": [
+    46.5,
+    16.625
+   ],
+   "def": [
+    42.5,
+    12.625
+   ],
+   "skills": [
+    {
+     "name": "Healing Rain",
+     "desc": "Fully restore LIFE of all monsters in the room and Apply 1 〔Absorption〕."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    5,
+    9
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_035.png"
+  },
+  {
+   "id": 36,
+   "name": "Bone Dragon",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    570.0,
+    182.5
+   ],
+   "atk": [
+    45.25,
+    16.3125
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "Bad Breath",
+     "desc": "Inflict {DMG} damage and Apply 5 〔Weak〕 and 〔Vulnerable〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    130,
+    22
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_036.png"
+  },
+  {
+   "id": 37,
+   "name": "Ignis",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    915.0,
+    268.75
+   ],
+   "atk": [
+    217.75,
+    59.4375
+   ],
+   "def": [
+    134.0,
+    35.5
+   ],
+   "skills": [
+    {
+     "name": "Volcanic Rage",
+     "desc": "Apply 2 〔Focus〕, 〔Acceleration〕, and 〔Hatred〕 to all allies in the dungeon. Also, Apply 2 〔Stun〕 and {VATK} 〔Burn〕 to the attacker."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_037.png",
+   "get": [
+    {
+     "ev": "eVolcanoHeart",
+     "how": "book",
+     "book": "Summoner's Book of Volcano",
+     "path": [
+      "Open the door",
+      "Go get the book"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −50%",
+      "책 {{book:eVolcanoSummonor}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Crow",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    870.0,
+    257.5
+   ],
+   "atk": [
+    236.5,
+    64.125
+   ],
+   "def": [
+    116.0,
+    31.0
+   ],
+   "skills": [
+    {
+     "name": "Enraged Soul",
+     "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all monsters in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_038.png",
+   "get": [
+    {
+     "ev": "eSoulFountain",
+     "how": "direct",
+     "path": [
+      "Prisoner"
+     ],
+     "cond": [
+      "포로 10명 이상"
+     ],
+     "eff": [
+      "포로 10명 잃음",
+      "몬스터 {{mon:38}} 획득"
+     ]
+    },
+    {
+     "ev": "eSoulFountain",
+     "how": "book",
+     "book": "Summoner's Book of Soul",
+     "path": [
+      "Soul"
+     ],
+     "cond": [
+      "영혼 100 이상"
+     ],
+     "eff": [
+      "영혼 −100",
+      "책 {{book:eSoulSummoner}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Dragon Miko",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    765.0,
+    231.25
+   ],
+   "atk": [
+    244.0,
+    66.0
+   ],
+   "def": [
+    117.5,
+    31.375
+   ],
+   "skills": [
+    {
+     "name": "Deep Sea Invitation",
+     "desc": "Inflict {DMG} damage, Apply 3 〔Slow〕, 2 〔Dull〕, and 1 〔Overweight〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_039.png",
+   "get": [
+    {
+     "ev": "eInviteDeepSea",
+     "how": "direct",
+     "path": [
+      "Enter",
+      "Go deeper",
+      "Go deeper",
+      "Go deeper",
+      "Help of Dragon Palace"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −15%",
+      "마왕 생명력 −20%",
+      "마왕 생명력 −25%",
+      "마왕 생명력 −30%",
+      "몬스터 {{mon:39}} 획득",
+      "마왕 생명력 모두 회복"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Soul Harvester",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1290.0,
+    362.5
+   ],
+   "atk": [
+    205.25,
+    56.3125
+   ],
+   "def": [
+    111.5,
+    29.875
+   ],
+   "skills": [
+    {
+     "name": "Soul Grant",
+     "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all traps in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_040.png",
+   "get": [
+    {
+     "ev": "eSoulGap",
+     "how": "direct",
+     "path": [
+      "Offer sacrifice"
+     ],
+     "cond": [
+      "포로 {{name:Voodoo Magician}} 보유"
+     ],
+     "eff": [
+      "포로 {{name:Voodoo Magician}} 잃음",
+      "몬스터 {{mon:40}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Messenger of the Sky",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1050.0,
+    302.5
+   ],
+   "atk": [
+    214.0,
+    58.5
+   ],
+   "def": [
+    125.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "Thunder",
+     "desc": "Apply 24 (+2 per level) 〔Shock〕 and 2 〔Recharge〕 to all enemies in the dungeon, and 1 〔Stun〕 at 35% chance."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_041.png",
+   "get": [
+    {
+     "ev": "eDangerDimensionDoor",
+     "how": "book",
+     "book": "Summoner's Book of Lightning Glyph",
+     "path": [
+      "Enter",
+      "Enter",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −10%",
+      "마왕 생명력 −10%",
+      "책 {{book:eLightningGlyph}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Ancient Druid",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    202.75,
+    55.6875
+   ],
+   "def": [
+    123.5,
+    32.875
+   ],
+   "skills": [
+    {
+     "name": "Ancient Potion",
+     "desc": "Apply 12% of max LIFE + 〔Regeneration〕, 〔Armor〕, 〔Fury〕 as much of 100% of LIFE lost to all monsters in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_042.png",
+   "get": [
+    {
+     "ev": "eTreeGranches",
+     "how": "direct",
+     "path": [
+      "Use"
+     ],
+     "cond": [
+      "몬스터 {{mon:143}} 보유"
+     ],
+     "eff": [
+      "몬스터 {{mon:143}} 잃음",
+      "몬스터 {{mon:42}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Dimension Girl",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1110.0,
+    317.5
+   ],
+   "atk": [
+    212.75,
+    58.1875
+   ],
+   "def": [
+    120.5,
+    32.125
+   ],
+   "skills": [
+    {
+     "name": "Super-Dimensional Maneuver",
+     "desc": "Gain 1 〔Dodge〕 for every action. Also, the monster's attack won't be missed or absorbed."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_043.png",
+   "get": [
+    {
+     "ev": "eRescueGirl",
+     "how": "book",
+     "book": "Unknown Encryption",
+     "path": [
+      "Receive signal"
+     ],
+     "cond": [],
+     "eff": [
+      "시설 {{room:eOpertaion}} 잃음",
+      "책 {{book:eUnknownCryptogram}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "A. Thetis",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5600.0,
+    1400.0
+   ],
+   "atk": [
+    336.0,
+    84.0
+   ],
+   "def": [
+    104.0,
+    26.0
+   ],
+   "skills": [
+    {
+     "name": "Abyssal Brand",
+     "desc": "〔Dull〕 applies to damage dealt by monsters that are not traps."
+    },
+    {
+     "name": "Abysmal Curse",
+     "desc": "Apply 3 〔Dull〕 to heroes entering the dungeon. Also, damage received from enemies under the effect of 〔Slow〕 or 〔Dull〕 will decrease by 50%."
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    24,
+    39,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_044.png"
+  },
+  {
+   "id": 45,
+   "name": "A. Arachne",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5200.0,
+    120.0
+   ],
+   "atk": [
+    442.0,
+    110.5
+   ],
+   "def": [
+    38.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Infinite Web",
+     "desc": "Enemy in the dungeon receives 1 〔Web〕 each time it takes damage."
+    },
+    {
+     "name": "Spider Web",
+     "desc": "Apply 15 〔Vulnerable〕 and 〔Slow〕 to heroes entering the room. Also, damage inflicted to enemies under the effect of 〔Slow〕 increases by 100%."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    25,
+    37,
+    38
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_045.png"
+  },
+  {
+   "id": 46,
+   "name": "A. Cleopatra",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5400.0,
+    125.0
+   ],
+   "atk": [
+    327.0,
+    81.75
+   ],
+   "def": [
+    133.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "Lethal Seduction",
+     "desc": "A monster that inflicts damage to an enemy under 〔Charm〕 effect gets 〔Pleasure〕 as much as 100% of its ATK."
+    },
+    {
+     "name": "Femme Fatale",
+     "desc": "Apply 2 〔Charm〕 to heroes that entered the dungeon. Also, inflict 100% more damage to enemies under the effect of 〔Charm〕."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    26,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_046.png"
+  },
+  {
+   "id": 47,
+   "name": "A. Suparna",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5000.0,
+    115.0
+   ],
+   "atk": [
+    401.0,
+    100.25
+   ],
+   "def": [
+    99.0,
+    24.75
+   ],
+   "skills": [
+    {
+     "name": "Endless Heat",
+     "desc": "Enemy in the dungeon receives {VATK} 〔Burn〕 each time it takes an action."
+    },
+    {
+     "name": "Fire Storm",
+     "desc": "Inflict {DMG} damage and Apply 36 (+2 per level) 〔Burn〕 to all enemies in the dungeon. Also, damage received from enemies under the effect of 〔Burn〕 is reduced by 30%.",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    27,
+    37,
+    41
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_047.png"
+  },
+  {
+   "id": 48,
+   "name": "A. Fairy",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    120.0
+   ],
+   "atk": [
+    387.0,
+    96.75
+   ],
+   "def": [
+    103.0,
+    25.75
+   ],
+   "skills": [
+    {
+     "name": "Healing Fairy",
+     "desc": "Gain {VATK} 〔Regeneration〕 each time any monster takes an action. Also, healing amount of 〔Regeneration〕 increases by 100%."
+    },
+    {
+     "name": "Healing Wind",
+     "desc": "Apply 12 (+1 per level) 〔Regeneration〕 and 2 〔Shield〕 to all allies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    28,
+    42,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_048.png"
+  },
+  {
+   "id": 49,
+   "name": "A. White Fang",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5300.0,
+    122.5
+   ],
+   "atk": [
+    433.0,
+    108.25
+   ],
+   "def": [
+    37.0,
+    9.25
+   ],
+   "skills": [
+    {
+     "name": "Ice Fog",
+     "desc": "The enemy in the dungeon gains 3 〔Slow〕 and 1 〔Frostbite〕 each time it takes an action."
+    },
+    {
+     "name": "Avalanche",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 to all enemies in the dungeon. Apply extra 1 〔Stun〕 to enemies under the effect of 〔Slow〕.",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    29,
+    38,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_049.png"
+  },
+  {
+   "id": 50,
+   "name": "A. Shiva",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5500.0,
+    127.5
+   ],
+   "atk": [
+    369.0,
+    92.25
+   ],
+   "def": [
+    81.0,
+    20.25
+   ],
+   "skills": [
+    {
+     "name": "Freezing Curse",
+     "desc": "Applies 1 〔Stun〕 to any hero that attacked an ally in the dungeon. Also, enemies in 〔Stun〕 state receive 200% extra damage. This effect is dungeon wide."
+    },
+    {
+     "name": "Poignant Chill",
+     "desc": "Apply 2 〔Stun〕 to heroes entering the room. Also, Apply 1 〔Stun〕 to attacking enemies."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    30,
+    37,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_050.png"
+  },
+  {
+   "id": 51,
+   "name": "A. Sephiroth",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    140.0
+   ],
+   "atk": [
+    299.0,
+    74.75
+   ],
+   "def": [
+    101.0,
+    25.25
+   ],
+   "skills": [
+    {
+     "name": "Binding Curse",
+     "desc": "〔Rigidity〕 〔Stun〕, 〔Chained〕 stats applied to the enemy increases by 1. Also, damage to immobilized enemy increases by 100%."
+    },
+    {
+     "name": "Deep Roots",
+     "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to all enemies in combat. Also, Apply 1 〔Chained〕 to attacking enemies.",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    31,
+    40,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_051.png"
+  },
+  {
+   "id": 52,
+   "name": "A. Baphomet",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    117.5
+   ],
+   "atk": [
+    411.0,
+    102.75
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "Mind Shatter",
+     "desc": "〔Haze〕 ignores 〔Immune〕 when given to enemy. Enemy will receive 5% extra damage per 〔Haze〕 stack applied to it. This effect is dungeon-wide."
+    },
+    {
+     "name": "Black Curtain",
+     "desc": "Apply 5 〔Haze〕 to heroes entering the dungeon. Also, damage infliceted to enemies under the effect of 〔Haze〕 is increased by 100%."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    32,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_052.png"
+  },
+  {
+   "id": 53,
+   "name": "A. Death Knight",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5700.0,
+    132.5
+   ],
+   "atk": [
+    388.0,
+    97.0
+   ],
+   "def": [
+    42.0,
+    10.5
+   ],
+   "skills": [
+    {
+     "name": "Immortal Charge",
+     "desc": "Deals {DMG} damage to all enemies in the dungeon. For each enemy killed by this attack, applies 5 〔Immortality〕 and 2 〔Immortal Rage〕 to all monsters.",
+     "dmg": [
+      500.0,
+      5.0
+     ]
+    },
+    {
+     "name": "Blade of Death",
+     "desc": "Inflict {DMG} damage to target, and Apply extra 15% damage per number of 〔Immortality〕 applied to self. Apply 3 〔Immortality〕 to all monsters if this kills an enemy.",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    33,
+    37,
+    38
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_053.png"
+  },
+  {
+   "id": 54,
+   "name": "A. Red Wyvern",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4900.0,
+    112.5
+   ],
+   "atk": [
+    481.0,
+    120.25
+   ],
+   "def": [
+    29.0,
+    7.25
+   ],
+   "skills": [
+    {
+     "name": "Explosive Brand",
+     "desc": "When an enemy is damaged in the dungeon, spend 10% of the 〔Burn〕 stat to deal 1000% of the spent stat as extra damage."
+    },
+    {
+     "name": "Flame Blitz",
+     "desc": "Apply 20 (+1 per level) 〔Burn〕 to heroes entering the dungeon. Also, Gain 2 〔Acceleration〕 from attacking enemies under the effect of 〔Burn〕."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    34,
+    37,
+    41
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_054.png"
+  },
+  {
+   "id": 55,
+   "name": "A. Dryanid",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5900.0,
+    137.5
+   ],
+   "atk": [
+    340.0,
+    85.0
+   ],
+   "def": [
+    70.0,
+    17.5
+   ],
+   "skills": [
+    {
+     "name": "Healing Aura",
+     "desc": "All monsters recover 20% of the lost LIFE when taking an action. If LIFE is less than half, Gain 1 〔Absorption〕."
+    },
+    {
+     "name": "Healing Rain",
+     "desc": "Fully restore LIFE of all monsters in the room and Apply 1 〔Absorption〕."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    35,
+    40,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_055.png"
+  },
+  {
+   "id": 56,
+   "name": "A. Bone Dragon",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    135.0
+   ],
+   "atk": [
+    333.0,
+    83.25
+   ],
+   "def": [
+    87.0,
+    21.75
+   ],
+   "skills": [
+    {
+     "name": "Decaying Fog",
+     "desc": "ATK of enemies in 〔Weak〕 state decrease by 50%. Damage received by enemy with 〔Vulnerable〕 state increase by 3% per 〔Vulnerable〕 applied."
+    },
+    {
+     "name": "Bad Breath",
+     "desc": "Inflict {DMG} damage and Apply 5 〔Weak〕 and 〔Vulnerable〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    36,
+    40,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_056.png"
+  },
+  {
+   "id": 57,
+   "name": "A. Ignis",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7100.0,
+    192.5
+   ],
+   "atk": [
+    222.0,
+    55.5
+   ],
+   "def": [
+    68.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Boiling Rage",
+     "desc": "All monsters' 〔Fury〕 effect increase by 2% per 〔Hatred〕 applied to self."
+    },
+    {
+     "name": "Volcanic Rage",
+     "desc": "Apply 2 〔Focus〕, 〔Acceleration〕, and 〔Hatred〕 to all allies in the dungeon. Also, Apply 2 〔Stun〕 and {VATK} 〔Burn〕 to the attacker."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eElemental"
+   ],
+   "recipe": [
+    25,
+    37,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_057.png"
+  },
+  {
+   "id": 58,
+   "name": "A. Crow",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    185.0
+   ],
+   "atk": [
+    386.0,
+    96.5
+   ],
+   "def": [
+    34.0,
+    8.5
+   ],
+   "skills": [
+    {
+     "name": "Haunted Facility",
+     "desc": "All trap effects increase per ratio of souls filling the Altar."
+    },
+    {
+     "name": "Enraged Soul",
+     "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all monsters in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [
+    33,
+    38,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_058.png"
+  },
+  {
+   "id": 59,
+   "name": "A. Dragon Miko",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    167.5
+   ],
+   "atk": [
+    392.0,
+    98.0
+   ],
+   "def": [
+    98.0,
+    24.5
+   ],
+   "skills": [
+    {
+     "name": "Abyssal Weapon",
+     "desc": "Enemies Gain 1 〔Overweight〕 each time they take damage."
+    },
+    {
+     "name": "Deep Sea Invitation",
+     "desc": "Inflict {DMG} damage, Apply 3 〔Slow〕, 2 〔Dull〕, and 1 〔Overweight〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [
+    32,
+    39,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_059.png"
+  },
+  {
+   "id": 60,
+   "name": "A. Soul Harvester",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6600.0,
+    255.0
+   ],
+   "atk": [
+    261.0,
+    65.25
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "Soul Weapon",
+     "desc": "All monster ATK increase per ratio of souls filling the Altar."
+    },
+    {
+     "name": "Soul Grant",
+     "desc": "Every time a Soul is acquired from altar's effect, Apply 1 〔Hatred〕 to all traps in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [
+    36,
+    38,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_060.png"
+  },
+  {
+   "id": 61,
+   "name": "A. Messenger of the Sky",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    215.0
+   ],
+   "atk": [
+    368.0,
+    92.0
+   ],
+   "def": [
+    32.0,
+    8.0
+   ],
+   "skills": [
+    {
+     "name": "Living Electricity",
+     "desc": "〔Shock〕 applied to enemies in 〔Recharge〕 state increase by 2% per 〔Recharge〕 possessed. Damage received by enemy in 〔Electrical Short〕 state increase by 10% per 〔Electrical Short〕 possessed."
+    },
+    {
+     "name": "Thunder",
+     "desc": "Apply 24 (+2 per level) 〔Shock〕 and 2 〔Recharge〕 to all enemies in the dungeon, and 1 〔Stun〕 at 35% chance."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [
+    35,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_061.png"
+  },
+  {
+   "id": 62,
+   "name": "A. Ancient Druid",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4600.0,
+    240.0
+   ],
+   "atk": [
+    359.0,
+    89.75
+   ],
+   "def": [
+    181.0,
+    45.25
+   ],
+   "skills": [
+    {
+     "name": "Primordial Remedy",
+     "desc": "Applies 10 〔Focus〕 and 5 〔Nature's Power〕 to all monsters in the dungeon."
+    },
+    {
+     "name": "Ancient Potion",
+     "desc": "Apply 12% of max LIFE + 〔Regeneration〕, 〔Armor〕, 〔Fury〕 as much of 100% of LIFE lost to all monsters in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    31,
+    38,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_062.png"
+  },
+  {
+   "id": 63,
+   "name": "A. Dimension Girl",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7400.0,
+    225.0
+   ],
+   "atk": [
+    167.0,
+    41.75
+   ],
+   "def": [
+    93.0,
+    23.25
+   ],
+   "skills": [
+    {
+     "name": "Precision Tracker",
+     "desc": "When an enemy in 〔Stealth〕 state receives damage, it has a 30% chance to decrease 〔Stealth〕 by 1. Also, the target cannot evade when a monster in 〔Focus〕 state attacks."
+    },
+    {
+     "name": "Super-Dimensional Maneuver",
+     "desc": "Gain 1 〔Dodge〕 for every action. Also, the monster's attack won't be missed or absorbed."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [
+    24,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_063.png"
+  },
+  {
+   "id": 64,
+   "name": "Wisp Girl",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    40.0,
+    15.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Superconductive Spirit",
+     "desc": "Apply 6 (+0.6 per level) 〔Shock〕 and 1 〔Recharge〕 to all enemies in the dungeon when hit. Damage received is decreased by 60%."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_064.png"
+  },
+  {
+   "id": 65,
+   "name": "Kirin",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1000.0,
+    290.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    100.0,
+    27.0
+   ],
+   "skills": [
+    {
+     "name": "Thunderous Judgment",
+     "desc": "Apply 10 〔Electrical Short〕 to all enemies in the dungeon, and 〔Electrical Short〕 is triggered immediately."
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eSocerer"
+   ],
+   "recipe": [
+    168,
+    169,
+    64
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_065.png"
+  },
+  {
+   "id": 101,
+   "name": "Slime",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    10.0,
+    7.5
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "Regeneration",
+     "desc": "Gain 3 (+0.5 per level) 〔Regeneration〕 when attacked."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_101.png"
+  },
+  {
+   "id": 102,
+   "name": "Dark Slime",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "Toxic Mucus",
+     "desc": "Apply 4 (+0.3 per level) 〔Poison〕 to enemies that have attacked you or received damage from you."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_102.png"
+  },
+  {
+   "id": 103,
+   "name": "King Slime",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "Ultraregeneration",
+     "desc": "Gain 8 (+0.8 per level) 〔Regeneration〕 when attacked."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_103.png"
+  },
+  {
+   "id": 104,
+   "name": "Imp",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    3.8,
+    2.95
+   ],
+   "skills": [
+    {
+     "name": "Cunning Whisper",
+     "desc": "Apply 3 〔Haze〕 to an enemy."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_104.png"
+  },
+  {
+   "id": 105,
+   "name": "Goblin",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    8.8,
+    6.2
+   ],
+   "def": [
+    3.2,
+    1.8
+   ],
+   "skills": [
+    {
+     "name": "Loot Collection",
+     "desc": "50% chance to Gain 1 Gold when killing an enemy."
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_105.png"
+  },
+  {
+   "id": 106,
+   "name": "Skull",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "Skull",
+     "desc": "Become immune to 〔Poison〕. Gain 3 〔Immortality〕 at the start of the battle."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_106.png"
+  },
+  {
+   "id": 107,
+   "name": "Skull Knight",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "Art of Death",
+     "desc": "Gain 2 〔Immortality〕 for every 3 attacks."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_107.png"
+  },
+  {
+   "id": 108,
+   "name": "Zombie",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "Barely Alive",
+     "desc": "Gain 3 (+0.5 per level) 〔Armor〕 for every damage received."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_108.png"
+  },
+  {
+   "id": 109,
+   "name": "Mummy",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "Mummy's Curse",
+     "desc": "Apply 5 〔Weak〕 to all enemies in the room."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_109.png"
+  },
+  {
+   "id": 110,
+   "name": "Salamander",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "Charred Leather",
+     "desc": "Convert 〔Burn〕 applied to you to 〔Fury〕. Also, damage received from enemies under the effect of 〔Burn〕 is reduced by 50%."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_110.png"
+  },
+  {
+   "id": 111,
+   "name": "Lizardman",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    162.5,
+    80.625
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "Sword n' Shield",
+     "desc": "Gain 3 (+0.75 per level) 〔Armor〕 for every attack."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_111.png"
+  },
+  {
+   "id": 112,
+   "name": "Harpy",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "Flight",
+     "desc": "Gain 3 〔Dodge〕."
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_112.png"
+  },
+  {
+   "id": 113,
+   "name": "Orc",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    147.5,
+    76.875
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "Berserk",
+     "desc": "Gain 50 〔Rampage〕 at the start of the battle."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_113.png"
+  },
+  {
+   "id": 114,
+   "name": "High Orc",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "War Cry",
+     "desc": "Apply 6 (+1 per level) 〔Fury〕 to all allies in the room."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_114.png"
+  },
+  {
+   "id": 115,
+   "name": "Hell Hound",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "Hellfire",
+     "desc": "When inflicting damage, apply 12 (+1 per level) 〔Burn〕 to target."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_115.png"
+  },
+  {
+   "id": 116,
+   "name": "Cerberus",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "Triple Heads",
+     "desc": "Attacks target 2 more enemies. ATK decreases by 33%."
+    }
+   ],
+   "keywords": [
+    "eDemon",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_116.png"
+  },
+  {
+   "id": 117,
+   "name": "Gargoyle",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "Rune Protection",
+     "desc": "Gain 3 〔Shield〕, 3 〔Immune〕"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_117.png"
+  },
+  {
+   "id": 118,
+   "name": "Dire Wolf",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "Predation",
+     "desc": "Inflict {DMG} damage and apply 3 〔Vulnerable〕 to an enemy.",
+     "dmg": [
+      19.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_118.png"
+  },
+  {
+   "id": 119,
+   "name": "Werewolf",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    230.0,
+    97.5
+   ],
+   "atk": [
+    24.4,
+    11.1
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "Blood Hunting",
+     "desc": "All allies in adjacent rooms gain 2 〔Acceleration〕, 2 〔Focus〕."
+    }
+   ],
+   "keywords": [
+    "eHunter",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_119.png"
+  },
+  {
+   "id": 120,
+   "name": "Golem",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "Stone Skin",
+     "desc": "〔DEF〕 increases by 5 (+0.25 per level)."
+    }
+   ],
+   "keywords": [
+    "eGuardian",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_120.png"
+  },
+  {
+   "id": 121,
+   "name": "Ice Golem",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    17.0,
+    6.25
+   ],
+   "skills": [
+    {
+     "name": "Ice Armor",
+     "desc": "〔DEF〕 increases by 5 (+0.25 per level). Apply 1 〔Slow〕 to attackers."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_121.png"
+  },
+  {
+   "id": 122,
+   "name": "Bat",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "Ultrasonic Wave",
+     "desc": "Inflict {DMG} damage and apply 1 〔Rigidity〕 to an enemy.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_122.png"
+  },
+  {
+   "id": 123,
+   "name": "Sahuagin",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    110.0,
+    67.5
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "Deep Sea Spear",
+     "desc": "Inflict {DMG} damage to an enemy. If the target is under the effect of 〔Weak〕, deal double damage.",
+     "dmg": [
+      24.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_123.png"
+  },
+  {
+   "id": 124,
+   "name": "Nightmare",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "Fear Alive",
+     "desc": "Apply 3 〔Panic〕 to enemies entering the room."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_124.png"
+  },
+  {
+   "id": 125,
+   "name": "Minotaur",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "Power",
+     "desc": "Doubles the effect of 〔Fury〕."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_125.png"
+  },
+  {
+   "id": 126,
+   "name": "Minotaur King",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    275.0,
+    108.75
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "Crushing Power",
+     "desc": "Gain 5 (+0.5 per level) 〔Fury〕 at the start of the battle. Double the effect of 〔Fury〕."
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_126.png"
+  },
+  {
+   "id": 127,
+   "name": "Ogre",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    19.6,
+    9.9
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "Swing",
+     "desc": "Inflict {DMG} damage to an enemy. Repeat 3 times.",
+     "dmg": [
+      16.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_127.png"
+  },
+  {
+   "id": 128,
+   "name": "Cyclops",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    305.0,
+    116.25
+   ],
+   "atk": [
+    26.8,
+    11.7
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "Shockwave",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Vulnerable〕 to all enemies in the room.",
+     "dmg": [
+      14.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_128.png"
+  },
+  {
+   "id": 129,
+   "name": "Lich",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "Corpse Harvest",
+     "desc": "Gain 2 〔Immortality〕 every time a unit dies in this room."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_129.png"
+  },
+  {
+   "id": 130,
+   "name": "Reaper",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    14.6,
+    5.65
+   ],
+   "skills": [
+    {
+     "name": "Soul Harvest",
+     "desc": "Inflict {DMG} damage to an enemy. If this skill kills the enemy, recover all allies' LIFE by {VATK}.",
+     "dmg": [
+      32.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_130.png"
+  },
+  {
+   "id": 131,
+   "name": "Ent",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    25.6,
+    11.4
+   ],
+   "def": [
+    15.2,
+    5.8
+   ],
+   "skills": [
+    {
+     "name": "Vine Lasso",
+     "desc": "Inflict {DMG} damage and Apply 1 〔Chained〕 to an enemy.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_131.png"
+  },
+  {
+   "id": 132,
+   "name": "Phoenix",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "Breath of Fire",
+     "desc": "Inflict {DMG} damage and 36 (+1.5 per level) 〔Burn〕 to all enemies in the room.",
+     "dmg": [
+      24.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_132.png"
+  },
+  {
+   "id": 134,
+   "name": "Dullahan",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "Fear Strike",
+     "desc": "Inflict {DMG} damage and Apply 4 〔Panic〕 to an enemy. Deal 5% extra damage per number of target's 〔Panic〕 stack.",
+     "dmg": [
+      16.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_134.png"
+  },
+  {
+   "id": 135,
+   "name": "Mimic",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    13.6,
+    8.4
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "Boxed Fear",
+     "desc": "Gain 5 〔Defense〕 and restore LIFE by {HEAL}.",
+     "dmg": [
+      0.0,
+      10.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_135.png"
+  },
+  {
+   "id": 136,
+   "name": "Hellfire Imp",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "Hellfire Skewer",
+     "desc": "Inflict {DMG} damage and Apply 36 (+1.5 per level) 〔Burn〕 to target.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_136.png"
+  },
+  {
+   "id": 137,
+   "name": "Fire Wolf",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    35.2,
+    13.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "Hellfire Breath",
+     "desc": "Inflict {DMG} damage and 18 (+0.75 per level) 〔Burn〕 to all enemies in the room.",
+     "dmg": [
+      19.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_137.png"
+  },
+  {
+   "id": 138,
+   "name": "Lava Golem",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    350.0,
+    127.5
+   ],
+   "atk": [
+    42.4,
+    15.6
+   ],
+   "def": [
+    23.6,
+    7.9
+   ],
+   "skills": [
+    {
+     "name": "Lava Skin",
+     "desc": "Damage received is reduced by 40%. Also, Apply 8 (+0.4 per level) 〔Burn〕 to the attacker."
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_138.png"
+  },
+  {
+   "id": 139,
+   "name": "Skull Hound",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "Rotten Claw",
+     "desc": "Inflict {DMG} damage and Apply 4 〔Weak〕 to target.",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_139.png"
+  },
+  {
+   "id": 140,
+   "name": "Shadowmere",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Fear Mark",
+     "desc": "Inflict 10 〔Panic〕 to all enemies in the room. Deal 50% more damage to enemies with 〔Panic〕."
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_140.png"
+  },
+  {
+   "id": 141,
+   "name": "Ancient Mummy",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    410.0,
+    142.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    28.4,
+    9.1
+   ],
+   "skills": [
+    {
+     "name": "Immortal Being",
+     "desc": "Gain 5 〔Immortality〕 at the beginning of battle. Also, damage received from enemies under the effect of 〔Panic〕 decreases by 75%."
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_141.png"
+  },
+  {
+   "id": 142,
+   "name": "Zealot",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "Idolatry",
+     "desc": "Damage received decreases by 33%, and healing effect received increases by 100%."
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_142.png"
+  },
+  {
+   "id": 143,
+   "name": "Druid",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    290.0,
+    112.5
+   ],
+   "atk": [
+    48.4,
+    17.1
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "Natural Potion",
+     "desc": "Apply 36 (+1.8 per level) 〔Regeneration〕, 2 〔Shield〕 to all allies in the room."
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_143.png"
+  },
+  {
+   "id": 144,
+   "name": "Honeybee",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "Prey Sighted",
+     "desc": "Apply 5 〔Focus〕 to all allies in the room."
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_144.png"
+  },
+  {
+   "id": 145,
+   "name": "Siren",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    21.2,
+    7.3
+   ],
+   "skills": [
+    {
+     "name": "Siren Song",
+     "desc": "Apply 3 〔Charm〕 to all enemies in the room."
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_145.png"
+  },
+  {
+   "id": 146,
+   "name": "Water Golem",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    320.0,
+    120.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "Form of Water",
+     "desc": "Apply 2 〔Slow〕 to the attacker. Also, damage received from enemies under 〔Slow〕 effect is reduced by 60%."
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_146.png"
+  },
+  {
+   "id": 147,
+   "name": "Sea Drake",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "Chilly Breath",
+     "desc": "Inflict {DMG} damage, Apply 3 〔Slow〕, and 1 〔Stun〕 to all enemies in the room.",
+     "dmg": [
+      16.0,
+      1.2
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_147.png"
+  },
+  {
+   "id": 148,
+   "name": "Seed of Darkness",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Darkness",
+     "desc": "Apply 8 〔Immortality〕 and 〔Immortal Rage〕 to all monsters at the beginning of battle."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_148.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "direct",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Seed of Nature",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Nature",
+     "desc": "Apply 10 〔Absorption〕 and 〔Rebound〕 to all monsters at the beginning of battle."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_149.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "direct",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Seed of Water",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Water",
+     "desc": "Apply 6 〔Slow〕 and 〔Frostbite〕 to enemies entering the dungeon."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_150.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "direct",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Seed of Fire",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Fire",
+     "desc": "When a hero enters the room, Apply 48 (+3 per level) 〔Burn〕 and 4 〔Living Bomb〕 to all heroes in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_151.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "direct",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Seed of Light",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Light",
+     "desc": "When a hero enters the room, Apply 36 (+1.5 per level) 〔Shock〕 and 5 〔Recharge〕 to all heroes in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_152.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "direct",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Corrupted Shadow Elemental",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Gift of Darkness",
+     "desc": "Apply 8 〔Immortality〕 and 〔Immortal Rage〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Darkness",
+     "desc": "Apply 4 〔Immortality〕 and 〔Immortal Rage〕 to all allies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    148,
+    139,
+    140
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_153.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Corrupted Nature Elemental",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Gift of Nature",
+     "desc": "Apply 10 〔Absorption〕 and 〔Rebound〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Nature",
+     "desc": "Apply 5 〔Absorption〕 and 〔Rebound〕 to all allies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    149,
+    142,
+    143
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_154.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Corrupted Water Elemental",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Gift of Water",
+     "desc": "Apply 6 〔Slow〕 and 〔Frostbite〕 to enemies entering the dungeon."
+    },
+    {
+     "name": "Baptism of Water",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 and 〔Frostbite〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    150,
+    145,
+    146
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_155.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Corrupted Fire Elemental",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Gift of Fire",
+     "desc": "When a hero enters the room, Apply 48 (+3 per level) 〔Burn〕 and 4 〔Living Bomb〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Fire",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 24 (+2 per level) 〔Burn〕 and 2 〔Living Bomb〕.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    151,
+    136,
+    137
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_156.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Corrupted Light Elemental",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "Gift of Light",
+     "desc": "When a hero enters the room, Apply 36 (+1.5 per level) 〔Shock〕 and 5 〔Recharge〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Light",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 12 (+1.2 per level) 〔Shock〕 and 2 〔Electrical Short〕.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    152,
+    15,
+    23
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_157.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Corrupted Grand Shadow Elemental",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Darkness",
+     "desc": "Apply 8 〔Immortality〕 and 〔Immortal Rage〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Darkness",
+     "desc": "Apply 4 〔Immortality〕 and 〔Immortal Rage〕 to all allies in the dungeon."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    153,
+    141,
+    36
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_158.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "name": "Corrupted Grand Nature Elemental",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Nature",
+     "desc": "Apply 10 〔Absorption〕 and 〔Rebound〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Nature",
+     "desc": "Apply 5 〔Absorption〕 and 〔Rebound〕 to all allies in the dungeon."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    154,
+    144,
+    28
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_159.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Corrupted Grand Water Elemental",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Water",
+     "desc": "Apply 6 〔Slow〕 and 〔Frostbite〕 to enemies entering the dungeon."
+    },
+    {
+     "name": "Baptism of Water",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 and 〔Frostbite〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    155,
+    147,
+    24
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_160.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Corrupted Grand Fire Elemental",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Fire",
+     "desc": "When a hero enters the room, Apply 48 (+3 per level) 〔Burn〕 and 4 〔Living Bomb〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Fire",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 24 (+2 per level) 〔Burn〕 and 2 〔Living Bomb〕.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    156,
+    138,
+    27
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_161.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Corrupted Grand Light Elemental",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Light",
+     "desc": "When a hero enters the room, Apply 36 (+1.5 per level) 〔Shock〕 and 5 〔Recharge〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Light",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 12 (+1.2 per level) 〔Shock〕 and 2 〔Electrical Short〕.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    157,
+    26,
+    32
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_162.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "Make a contract",
+      "Take it"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Corrupted Lord of Shadow",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Darkness",
+     "desc": "Apply 8 〔Immortality〕 and 〔Immortal Rage〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Darkness",
+     "desc": "Apply 4 〔Immortality〕 and 〔Immortal Rage〕 to all allies in the dungeon."
+    },
+    {
+     "name": "Power of Darkness",
+     "desc": "〔Panic〕 applied to all monsters are converted to 〔Hatred〕, and 〔Corpse Explosion〕 applied to enemy is doubled."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    },
+    {
+     "name": "Immortal Being",
+     "desc": "You cannot be killed by any effect."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_163.png",
+   "get": [
+    {
+     "ev": "eDarkContract2A",
+     "how": "direct",
+     "path": [
+      "Summon",
+      "Make a contract"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:158}} 잃음",
+      "시설 {{room:eGraveyard}} 잃음",
+      "몬스터 {{mon:163}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Corrupted Lord of Nature",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Nature",
+     "desc": "Apply 10 〔Absorption〕 and 〔Rebound〕 to all monsters at the beginning of battle."
+    },
+    {
+     "name": "Baptism of Nature",
+     "desc": "Apply 5 〔Absorption〕 and 〔Rebound〕 to all allies in the dungeon."
+    },
+    {
+     "name": "Power of Nature",
+     "desc": "〔Poison〕 applied all monsters are converted to 〔Regeneration〕, and 〔Poison〕 applied to enemy is doubled."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    },
+    {
+     "name": "Immortal Being",
+     "desc": "You cannot be killed by any effect."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_164.png",
+   "get": [
+    {
+     "ev": "eNatureContract2A",
+     "how": "direct",
+     "path": [
+      "Summon",
+      "Make a contract"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:159}} 잃음",
+      "시설 {{room:eTreeofLife}} 잃음",
+      "몬스터 {{mon:164}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Corrupted Lord of Water",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Water",
+     "desc": "Apply 6 〔Slow〕 and 〔Frostbite〕 to enemies entering the dungeon."
+    },
+    {
+     "name": "Baptism of Water",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Slow〕 and 〔Frostbite〕 to all enemies in the dungeon.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "Power of Water",
+     "desc": "〔Slow〕 applied to all monsters are converted to 〔Hatred〕, and 〔Slow〕 applied to enemy is doubled."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    },
+    {
+     "name": "Immortal Being",
+     "desc": "You cannot be killed by any effect."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_165.png",
+   "get": [
+    {
+     "ev": "eWaterContract2A",
+     "how": "direct",
+     "path": [
+      "Summon",
+      "Make a contract"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:160}} 잃음",
+      "시설 {{room:eFrostStorm}} 잃음",
+      "몬스터 {{mon:165}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Corrupted Lord of Fire",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Fire",
+     "desc": "When a hero enters the room, Apply 48 (+3 per level) 〔Burn〕 and 4 〔Living Bomb〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Fire",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 24 (+2 per level) 〔Burn〕 and 2 〔Living Bomb〕.",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "Power of Fire",
+     "desc": "〔Burn〕 applied to all monsters are converted to 〔Fury〕, and 〔Burn〕 applied to enemy is doubled."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    },
+    {
+     "name": "Immortal Being",
+     "desc": "You cannot be killed by any effect."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_166.png",
+   "get": [
+    {
+     "ev": "eFireContract2A",
+     "how": "direct",
+     "path": [
+      "Summon",
+      "Make a contract"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:161}} 잃음",
+      "시설 {{room:eFireStorm}} 잃음",
+      "몬스터 {{mon:166}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Corrupted Lord of Light",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "Gift of Light",
+     "desc": "When a hero enters the room, Apply 36 (+1.5 per level) 〔Shock〕 and 5 〔Recharge〕 to all heroes in adjacent rooms."
+    },
+    {
+     "name": "Baptism of Light",
+     "desc": "Inflict {DMG} damage to all enemies in the dungeon and Apply them 12 (+1.2 per level) 〔Shock〕 and 2 〔Electrical Short〕.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "Power of Light",
+     "desc": "〔Shock〕 applied to all monsters are converted to 〔Fury〕, and 〔Shock〕 applied to enemy is doubled."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    },
+    {
+     "name": "Immortal Being",
+     "desc": "You cannot be killed by any effect."
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_167.png",
+   "get": [
+    {
+     "ev": "eLightContract2A",
+     "how": "direct",
+     "path": [
+      "Summon",
+      "Make a contract"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:162}} 잃음",
+      "시설 {{room:ePrism}} 잃음",
+      "몬스터 {{mon:167}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Lightning Drake",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "Flash",
+     "desc": "Apply 60 (+1.5 per level) 〔Shock〕 and 3 〔Recharge〕 to all enemies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "ePredator",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_168.png"
+  },
+  {
+   "id": 169,
+   "name": "Lightning Wolf",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    160.0,
+    80.0
+   ],
+   "atk": [
+    56.0,
+    19.0
+   ],
+   "def": [
+    16.0,
+    6.0
+   ],
+   "skills": [
+    {
+     "name": "Lightning Reflex",
+     "desc": "Every time enemies inflicted with 〔Shock〕 receive damage, they receive 2 〔Quick〕. Increases DEX by 200%."
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_169.png"
+  },
+  {
+   "id": 20001,
+   "name": "Corrupted Wizard",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "C. Wizard",
+     "desc": "Inflict {DMG} damage and Apply 5 〔Corruption〕 to all enemies in adjacent rooms.",
+     "dmg": [
+      28.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_001.png"
+  },
+  {
+   "id": 20002,
+   "name": "Corrupted Priest",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    356.0,
+    178.66667
+   ],
+   "atk": [
+    55.5,
+    24.5
+   ],
+   "def": [
+    37.8,
+    15.6
+   ],
+   "skills": [
+    {
+     "name": "C. Priest",
+     "desc": "Apply 1 〔Immortality〕 to all monsters in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_002.png"
+  },
+  {
+   "id": 20003,
+   "name": "Corrupted Archer",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    40.0,
+    19.33333
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Archer",
+     "desc": "Inflict {DMG} damage to all enemies in the room, and Apply 〔Poison〕 and 〔Corpse Explosion〕 as much as 300% of the ATK.",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_003.png"
+  },
+  {
+   "id": 20004,
+   "name": "Corrupted Swordsman",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    376.0,
+    185.33333
+   ],
+   "atk": [
+    53.0,
+    23.66667
+   ],
+   "def": [
+    38.8,
+    15.93333
+   ],
+   "skills": [
+    {
+     "name": "C. Swordsman",
+     "desc": "Become immune to 〔Burn〕, 〔Poison〕, and receive 50% less damage."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_004.png"
+  },
+  {
+   "id": 20005,
+   "name": "Corrupted Guard",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    364.0,
+    181.33333
+   ],
+   "atk": [
+    54.5,
+    24.16667
+   ],
+   "def": [
+    38.2,
+    15.73333
+   ],
+   "skills": [
+    {
+     "name": "C. Guard",
+     "desc": "Apply 3 〔Dull〕 to enemies entering the dungeon. Inflict 400% extra damage to enemies under the effect of 〔Dull〕, apply 5 〔Corruption〕 and reduce 〔Dull〕 by 1."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_005.png"
+  },
+  {
+   "id": 20006,
+   "name": "Corrupted Berserker",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "C. Berserker",
+     "desc": "Gain 3 〔Hatred〕 and 1 〔Corruption〕 every time dealing or receiving damage."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_006.png"
+  },
+  {
+   "id": 20007,
+   "name": "Corrupted Assassin",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "C. Assassin",
+     "desc": "Gain 12 (+1 per level) 〔Vampire〕 and 〔Fury〕 when attacking an enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_007.png"
+  },
+  {
+   "id": 20008,
+   "name": "Corrupted Rogue",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    232.0,
+    137.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "C. Rogue",
+     "desc": "If an enemy dies in the dungeon, Gain 2 〔Hatred〕 and recover 50% of LIFE lost."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_008.png"
+  },
+  {
+   "id": 20009,
+   "name": "Corrupted Farmer",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    336.0,
+    172.0
+   ],
+   "atk": [
+    58.0,
+    25.33333
+   ],
+   "def": [
+    36.8,
+    15.26667
+   ],
+   "skills": [
+    {
+     "name": "C. Farmer",
+     "desc": "〔LIFE〕, 〔ATK〕, 〔DEF〕 are increased by 30%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_009.png"
+  },
+  {
+   "id": 20010,
+   "name": "Corrupted Adventurer",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "C. Adventurer",
+     "desc": "Whenever 〔Absorption〕 is activated, Gain 〔Armor〕 as much as 50% maximum LIFE. Gain 10 〔Absorption〕 at the beginning of battle."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_010.png"
+  },
+  {
+   "id": 20011,
+   "name": "Corrupted Villager",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    340.0,
+    173.33333
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Villager",
+     "desc": "Every time the enemy attacks, inflict extra damage equal to 1% of attack damage per 〔Slow〕 of the enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_011.png"
+  },
+  {
+   "id": 20012,
+   "name": "Corrupted Bard",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    320.0,
+    166.66667
+   ],
+   "atk": [
+    60.0,
+    26.0
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "C. Bard",
+     "desc": "Apply 2 〔Charm〕, 3 〔Corruption〕 to all enemies in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_012.png"
+  },
+  {
+   "id": 20013,
+   "name": "Corrupted Monk",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    37.5,
+    18.5
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "C. Monk",
+     "desc": "On every 2th attack, Gain 3 〔Focus〕, 〔Dodge〕, and 〔Hatred〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_013.png"
+  },
+  {
+   "id": 20014,
+   "name": "Corrupted Knight",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    444.0,
+    208.0
+   ],
+   "atk": [
+    44.5,
+    20.83333
+   ],
+   "def": [
+    42.2,
+    17.06667
+   ],
+   "skills": [
+    {
+     "name": "C. Knight",
+     "desc": "Apply enemy 1 〔Corruption〕 and 3 〔Curse〕 every time you inflict or receive damage."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_014.png"
+  },
+  {
+   "id": 20015,
+   "name": "Corrupted Royal Guard",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "C. Royal Guard",
+     "desc": "Damage inflicted to enemies under the effect of 〔Corruption〕 increases by 120%. Also, damage received from enemies under the effect of 〔Corruption〕 is reduced by 60%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_015.png"
+  },
+  {
+   "id": 20016,
+   "name": "Corrupted Paladin",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    348.0,
+    176.0
+   ],
+   "atk": [
+    56.5,
+    24.83333
+   ],
+   "def": [
+    37.4,
+    15.46667
+   ],
+   "skills": [
+    {
+     "name": "C. Paladin",
+     "desc": "Apply 1 〔Corruption〕 to all enemies in adjacent rooms when dealing damage to an enemy. When attacking an enemy, double the effect of 〔Corruption〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_016.png"
+  },
+  {
+   "id": 20017,
+   "name": "Corrupted Angel",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Angel",
+     "desc": "Deal {DMG} damage to all enemies in adjacent rooms and switch the targets' 〔Focus〕 to 〔Weak〕, and 〔Defense〕 to 〔Vulnerable〕.",
+     "dmg": [
+      36.0,
+      0.75
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_017.png"
+  },
+  {
+   "id": 20018,
+   "name": "Corrupted Cook",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    29.0,
+    12.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Cook",
+     "desc": "Apply 〔Regeneration〕 as much as own LIFE lost, as well as 5 〔Rampage〕 to all allies in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_018.png"
+  },
+  {
+   "id": 20019,
+   "name": "Corrupted Alchemist",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    460.0,
+    213.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    27.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "C. Alchemist",
+     "desc": "Boosts ATK of all traps by 15%. Also, Gain 〔Hatred〕 as much as number of traps placed in the dungeon at the beginning of the battle."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_019.png"
+  },
+  {
+   "id": 20020,
+   "name": "Corrupted Gunner",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    512.0,
+    230.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Gunner",
+     "desc": "The number of normal attacks is increased by 1-3 times."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_020.png"
+  },
+  {
+   "id": 20021,
+   "name": "Corrupted Voodoo Magician",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    410.0,
+    196.66667
+   ],
+   "atk": [
+    89.0,
+    35.66667
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "C. Voodoo Magician",
+     "desc": "Apply 5 〔Panic〕 and 〔Corruption〕 to heroes entering the dungeon. Also, inflict 150% extra damage to enemies under the effect of 〔Panic〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_021.png"
+  },
+  {
+   "id": 20022,
+   "name": "Corrupted Valkyrie",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "C. Valkyrie",
+     "desc": "Apply 2 〔Corruption〕 to enemies that stepped on traps. Also, Gain 2 〔Hatred〕 when an enemy enters the battle room."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_022.png"
+  },
+  {
+   "id": 20023,
+   "name": "Corrupted Dragon Slayer",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    1000.0,
+    393.33334
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Dragon Slayer",
+     "desc": "Inflict {DMG} damage and Apply 10 〔Corruption〕 to all enemies in adjacent rooms. Apply 2 〔Quick〕 to all monsters in the dungeon upon killing an enemy with this skill.",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_023.png"
+  },
+  {
+   "id": 20024,
+   "name": "Corrupted Martial Artist",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    20.0,
+    9.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Martial Artist",
+     "desc": "Apply 1 〔Rigidity〕 at 35% chance when inflicting damage to an enemy. For every 4th attack, Gain 1 〔Focus〕, 〔Acceleration〕, 〔Dodge〕, and 〔Mirror〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_024.png"
+  },
+  {
+   "id": 20025,
+   "name": "Corrupted Miko",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    91.0,
+    36.33333
+   ],
+   "def": [
+    16.0,
+    8.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Miko",
+     "desc": "Apply 3 〔Curse〕 and 〔Corruption〕 whenever damage is done to an enemy. Inflict extra damage as much as 3% per 〔Curse〕 applied to the enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_025.png"
+  },
+  {
+   "id": 20026,
+   "name": "Corrupted Executor",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Executioner",
+     "desc": "Apply 5 〔Focus〕 and 1 〔Hatred〕 to adjacent traps. Also, monster's attack will never miss."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_026.png"
+  },
+  {
+   "id": 20027,
+   "name": "Corrupted Voodoo Doctor",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "Cursed Soul",
+     "desc": "Normal attack targets all enemies in the current room. Each time you damage an enemy in 〔Immune〕 state, decrease 〔Immune〕 by 3 and applies 〔Curse〕 and 〔Panic〕 of equal amount."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_027.png"
+  },
+  {
+   "id": 20028,
+   "name": "Corrupted Gardener",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "Black Poison",
+     "desc": "Applies 200 (+10 per level) 〔Poison〕 and 3 〔Spore〕 to all enemies in the dungeon. Attacking an enemy in 〔Poison〕 state will deal extra damage equal to 〔Poison〕 possessed by the target."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_028.png"
+  },
+  {
+   "id": 20029,
+   "name": "Corrupted Explosion Tank",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "Explosive Fist",
+     "desc": "Each time you damage the enemy, applies 60 (+3 per level) 〔Burn〕 and 1 〔Living Bomb〕. Changes 〔Burn〕 applied to self to 〔Fury〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_029.png"
+  },
+  {
+   "id": 20030,
+   "name": "Corrupted Lightning Summoner",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "Chain Lightning",
+     "desc": "Applies 150 (+5 per level) 〔Shock〕 and 3 〔Electrical Short〕 to all enemies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_030.png"
+  },
+  {
+   "id": 20031,
+   "name": "Corrupted Frost Summoner",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "Black Ice",
+     "desc": "Each time you damage the enemy, applies 3 〔Overweight〕. Deals 5% extra damage per 〔Overweight〕 possessed by target."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_031.png"
+  },
+  {
+   "id": 20032,
+   "name": "Corrupted ID: Pinky",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "Tainted Grasp",
+     "desc": "Always affected by 〔Elasticity〕 and 〔Rebound〕. Gains 5 〔Focus〕 with each damage taken."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_032.png"
+  },
+  {
+   "id": 20033,
+   "name": "Corrupted ID: Exercise Girl",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "Bloodied Sword",
+     "desc": "Inflicts damage that ignores absorption when attacking an enemy. Own 〔Vampire〕 effect is doubled."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_033.png"
+  },
+  {
+   "id": 20034,
+   "name": "Corrupted ID: High School Girl",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "Release Curse",
+     "desc": "Inflicts {DMG} damage to all enemies in the room, and gives 10 〔Curse〕. Own 〔Curse〕 is changed to 〔Focus〕.",
+     "dmg": [
+      666.0,
+      1.66
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_034.png"
+  },
+  {
+   "id": 20035,
+   "name": "Corrupted ID: Star Bunny",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "Abyssal Dance",
+     "desc": "Gives 1 〔Dodge〕 and 〔Rampage〕 to all adjacent allies with each damage taken."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_035.png"
+  },
+  {
+   "id": 20036,
+   "name": "Corrupted ID: lIlllllIII",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "Tainted Scissors",
+     "desc": "Removes half of the debuffs on self and gains 〔Fury〕 or 〔Focus〕 of equal amount when attacking an enemy. Always affected by 〔Phantom〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_036.png"
+  },
+  {
+   "id": 20101,
+   "name": "Corrupted Elite Wizard",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Wizard",
+     "desc": "Inflict {DMG} damage to all enemies in adjacent rooms and take away their 〔Immortality〕 by 3. Inflict 200% extra damage to enemies under the effect of 〔Immortality〕.",
+     "dmg": [
+      48.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_101.png"
+  },
+  {
+   "id": 20102,
+   "name": "Corrupted Elite Priest",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Priest",
+     "desc": "Apply 8 (+0.8 per level) 〔Vampire〕 and 2 〔Bloodlust〕 to all monsters in the dungeon. Apply extra 8 (+0.8 per level) 〔Fury〕 to allies under the effect of 〔Rampage〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_102.png"
+  },
+  {
+   "id": 20103,
+   "name": "Corrupted Elite Archer",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Archer",
+     "desc": "Inflict {DMG} damage and Apply 10 (+1 per level) 〔Corpse Explosion〕 to all enemies in adjacent rooms.",
+     "dmg": [
+      60.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_103.png"
+  },
+  {
+   "id": 20104,
+   "name": "Corrupted Elite Swordsman",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Swordsman",
+     "desc": "Apply 12 (+1 per level) 〔Burn〕 and 〔Corpse Explosion〕 to enemy whenever you inflict or receive damage."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_104.png"
+  },
+  {
+   "id": 20105,
+   "name": "Corrupted Elite Guard",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Guard",
+     "desc": "When attacking an enemy, Apply them {VATK} 〔Burn〕, and Gain the same amount of 〔Fury〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_105.png"
+  },
+  {
+   "id": 20106,
+   "name": "Corrupted Elite Berserker",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Berserker",
+     "desc": "Gain 8 (+0.4 per level) 〔Fury〕 every time dealing or receiving damage. Also, effect of 〔Fury〕 will be increased by 100%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_106.png"
+  },
+  {
+   "id": 20107,
+   "name": "Corrupted Elite Assassin",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Assassin",
+     "desc": "Gain 30 〔Hatred〕 at the beginning of battle. When attacking enemy, inflict double the damage at 1% chance per 1 〔Hatred〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_107.png"
+  },
+  {
+   "id": 20108,
+   "name": "Corrupted Elite Rogue",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Rogue",
+     "desc": "When inflicting damage on the enemy, convert 〔Defense〕 and 〔Focus〕 of the target to 〔Corruption〕 as much as 5."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_108.png"
+  },
+  {
+   "id": 20109,
+   "name": "Corrupted Elite Farmer",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Farmer",
+     "desc": "Whenever inflicting damage on the enemy, Apply 3 〔Vulnerable〕 and 2 〔Corruption〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_109.png"
+  },
+  {
+   "id": 20110,
+   "name": "Corrupted Elite Adventurer",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Adventurer",
+     "desc": "Remove 〔Dodge Trap〕 from all heroes in the dungeon, and Apply 3 〔Dull〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_110.png"
+  },
+  {
+   "id": 20111,
+   "name": "Corrupted Elite Villager",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Villager",
+     "desc": "Apply 4 〔Weak〕 to heroes entering the dungeon. Also, Apply 4 〔Vulnerable〕 and 〔Weak〕 whenever damage is done to an enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_111.png"
+  },
+  {
+   "id": 20112,
+   "name": "Corrupted Elite Bard",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Bard",
+     "desc": "Apply 12 (+1 per level) 〔Pleasure〕 and 1 〔Ecstasy〕 to all allies in adjacent rooms. Inflict extra damage as much as 〔Pleasure〕 owned when attacking the enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_112.png"
+  },
+  {
+   "id": 20113,
+   "name": "Corrupted Elite Monk",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Monk",
+     "desc": "〔Blind〕 and 〔Haze〕 you receive will be switched to 〔Hatred〕. Normal attacks will target 2 more enemies."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_113.png"
+  },
+  {
+   "id": 20114,
+   "name": "Corrupted Elite Knight",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Knight",
+     "desc": "Gain 〔Armor〕 as much as 50% of maximum LIFE whenever 〔Immortality〕 is triggered. When attacking enemy, Apply additional damage as much as 25% of 〔Armor〕 applied to self."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_114.png"
+  },
+  {
+   "id": 20115,
+   "name": "Corrupted Elite Royal Guard",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    532.0,
+    237.33333
+   ],
+   "atk": [
+    61.0,
+    26.33333
+   ],
+   "def": [
+    35.6,
+    14.86667
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Royal Guard",
+     "desc": "For every 2th attack, Gain 1 〔Immortality〕. Gain 3 〔Hatred〕 when 〔Immortality〕 is triggered."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_115.png"
+  },
+  {
+   "id": 20116,
+   "name": "Corrupted Elite Paladin",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Paladin",
+     "desc": "When attacking an enemy, convert 〔Vulnerable〕 applied to the enemy to 〔Corruption〕 and Apply 5 〔Vulnerable〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_116.png"
+  },
+  {
+   "id": 20117,
+   "name": "Corrupted Elite Angel",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "C. Elite Angel",
+     "desc": "On every 10th attack, Apply 1 〔Immortality〕 and 〔Immortal Rage〕 to all monsters. At the time of death, Apply 10 〔Corruption〕 to all heroes."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_117.png"
+  },
+  {
+   "id": 20118,
+   "name": "Corrupted Chef",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    810.0,
+    330.0
+   ],
+   "atk": [
+    55.0,
+    24.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Chef",
+     "desc": "Removes 1 random debuff from the allies in the room and Apply them 10 〔Rampage〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_118.png"
+  },
+  {
+   "id": 20119,
+   "name": "Corrupted Elementalist",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    32.0,
+    13.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Elementalist",
+     "desc": "Apply 〔Poison〕 as much as 10% of the damage inflicted to the enemy by all traps. Apply 1 〔Spore〕 to enemies that stepped on the trap at 2% chance."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_119.png"
+  },
+  {
+   "id": 20120,
+   "name": "Corrupted Heavy Gunner",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    69.0,
+    29.0
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Heavy Gunner",
+     "desc": "Attack all enemies in the room during normal attacks. Attack all enemies in adjacent rooms if under the effect of 〔Focus〕. ATK is reduced by 33%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_120.png"
+  },
+  {
+   "id": 20121,
+   "name": "Corrupted Necromancer",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    510.0,
+    230.0
+   ],
+   "atk": [
+    94.0,
+    37.33333
+   ],
+   "def": [
+    26.0,
+    11.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Necromancer",
+     "desc": "Inflict 500% extra damage at the cost of 〔Immortality〕 when attacking enemy. Gain 2 〔Immortality〕 if someone dies in the dungeon."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_121.png"
+  },
+  {
+   "id": 20122,
+   "name": "Corrupted Seraph",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    700.0,
+    293.33334
+   ],
+   "atk": [
+    80.0,
+    32.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Seraph",
+     "desc": "Apply 1 〔Hatred〕 and 1 〔Immortality〕 to all monsters upon killing an enemy. Apply double the amount to self."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_122.png"
+  },
+  {
+   "id": 20123,
+   "name": "Corrupted Asura",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    25.0,
+    11.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Asura",
+     "desc": "Inflict {DMG} damage and Apply 3 〔Rigidity〕 to all enemies in the room. Apply 1 〔Rigidity〕 to enemies entering the room. Monster's combat ability is increased by 25%.",
+     "dmg": [
+      48.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_123.png"
+  },
+  {
+   "id": 20124,
+   "name": "Corrupted Miko of Oracle",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    96.0,
+    38.0
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "C. Miko of Oracle",
+     "desc": "When a trap kills an enemy, acquire 1 Soul at 50% chance. Apply 2 〔Curse〕, 〔Weak〕, and 〔Vulnerable〕 to enemies who steps on traps."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_124.png"
+  },
+  {
+   "id": 20125,
+   "name": "Corrupted Inquisitor",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    640.0,
+    273.33334
+   ],
+   "atk": [
+    72.0,
+    30.0
+   ],
+   "def": [
+    39.0,
+    16.0
+   ],
+   "skills": [
+    {
+     "name": "C. Inquisitor",
+     "desc": "Attacks will never miss. DEX is decreased by 50%, but attack count is increased by 4."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_125.png"
+  },
+  {
+   "id": 20201,
+   "name": "Corrupted Mana Scientist",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Mana Scientist",
+     "desc": "Apply 30 (+2 per level) 〔Regeneration〕 and 1 〔Immortality〕 to all allies in the dungeon. Gain 10 〔Immortality〕 at the beginning of battle."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_201.png"
+  },
+  {
+   "id": 20202,
+   "name": "Corrupted Reverend Mother",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "C. Reverend Mother",
+     "desc": "Gain 5 〔Immune〕 at the beginning of battle. For every 6th attack, Apply 1 〔Immune〕 to all monsters."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_202.png"
+  },
+  {
+   "id": 20203,
+   "name": "Corrupted Pirate",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "C. Pirate",
+     "desc": "Every 3th attack inflicts extra 700% damage."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_203.png"
+  },
+  {
+   "id": 20204,
+   "name": "Corrupted Knight Captain",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "C. Knight Captain",
+     "desc": "When inflicting damage to the enemy, Apply 5 〔Vulnerable〕. Also, inflict extra damage as much as 2.5% per 〔Vulnerable〕 of the enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_204.png"
+  },
+  {
+   "id": 20205,
+   "name": "Corrupted Lancer",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "C. Lancer",
+     "desc": "When attacking enemy, Apply additional damage as much as 30% of your current LIFE. Also, Gain 1 〔Hatred〕 every time you kill an enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_205.png"
+  },
+  {
+   "id": 20206,
+   "name": "Corrupted Barbarian Warrior",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Barbarian Warrior",
+     "desc": "For every 4th attack, Gain 36 (+3 per level) 〔Fury〕 and 2 〔Merciless〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_206.png"
+  },
+  {
+   "id": 20207,
+   "name": "Corrupted King Murderer",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "C. King Murderer",
+     "desc": "If you attack the first enemy you encounter in this battle, inflict extra 1200% damage and acquire 2 〔Hatred〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_207.png"
+  },
+  {
+   "id": 20208,
+   "name": "Corrupted Vagabond",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    84.0,
+    34.0
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "C. Vagabond",
+     "desc": "When attacking an enemy, Apply 500% extra damage at 20% chance. Additional damage will be increased by 5% per 〔Immortality〕 granted to you."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_208.png"
+  },
+  {
+   "id": 20209,
+   "name": "Corrupted Blacksmith",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "C. Blacksmith",
+     "desc": "Apply enemy 2 〔Corruption〕 and 2 〔Curse〕 every time you inflict damage. Also, damage inflicted on an enemy in 〔Armor〕 status increases by  2% per 〔Corruption〕 granted to an enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_209.png"
+  },
+  {
+   "id": 20210,
+   "name": "Corrupted Inuit",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "C. Inuit",
+     "desc": "Convert 〔Slow〕 applied to you to 〔Hatred〕. Also, Gain 2 〔Hatred〕 every time you inflict damage to enemies under the effect of 〔Slow〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_210.png"
+  },
+  {
+   "id": 20211,
+   "name": "Corrupted Maid",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "C. Maid",
+     "desc": "Inflicts {DMG} damage to all enemies in the room. Removes 1 random debuff per enemy damaged.",
+     "dmg": [
+      36.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_211.png"
+  },
+  {
+   "id": 20212,
+   "name": "Corrupted Snake Tamer",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "C. Snake Tamer",
+     "desc": "Apply 40 (+1 per level) 〔Poison〕, 1 〔Coagulation〕 to all enemies in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_212.png"
+  },
+  {
+   "id": 20213,
+   "name": "Corrupted Dancer",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "C. Dancer",
+     "desc": "Gain 1 〔Dodge〕 for every damage received. Gain 1 〔Hatred〕 when 〔Dodge〕 is triggered."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_213.png"
+  },
+  {
+   "id": 20214,
+   "name": "Corrupted Magic Swordsman",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "C. Magic Swordman",
+     "desc": "Apply 3 〔Curse〕 to heroes entering the dungeon. When attacking an enemy, obtain 〔Hatred〕 as much as 〔Curse〕 of the target and then remove target's 〔Curse〕 effect."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_214.png"
+  },
+  {
+   "id": 20216,
+   "name": "Corrupted Higher Paladin",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Higher Paladin",
+     "desc": "When a hero enters the room, recover as much as 60% of lost LIFE and Gain 〔Fury〕 and 〔Regeneration〕. LIFE is increased by 200%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_216.png"
+  },
+  {
+   "id": 20217,
+   "name": "Corrupted Archangel",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "C. Archangel",
+     "desc": "When receiving damage, Gain 〔Fury〕 as much as 100% of the ATK. Also, Apply 25 〔Hatred〕 to all monsters at the time of death."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_217.png"
+  },
+  {
+   "id": 20218,
+   "name": "Corrupted Coo-King",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    910.0,
+    363.33334
+   ],
+   "atk": [
+    65.0,
+    27.66667
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Coo-King",
+     "desc": "Apply 〔Regeneration〕 and 〔Fury〕 as much as 150% of LIFE lost to all monsters in adjacent rooms and also give 3 〔Rampage〕 and 〔Absorption〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_218.png"
+  },
+  {
+   "id": 20219,
+   "name": "Corrupted Jeweler",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    660.0,
+    280.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    42.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "C. Jeweler",
+     "desc": "6 (+0.25 per level) 〔Burn〕, 〔Shock〕, 〔Poison〕, 〔Corpse Explosion〕 is applied when attacking the enemy."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_219.png"
+  },
+  {
+   "id": 20220,
+   "name": "Corrupted Tactical Weapon",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    79.0,
+    32.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Weapon",
+     "desc": "Normal attacks target all enemies in the room. Also, damage from the attacks will not be absorbed. DEX is decreased by 25%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_220.png"
+  },
+  {
+   "id": 20221,
+   "name": "Corrupted Witch of Death",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    104.0,
+    40.66667
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "C. Witch",
+     "desc": "Upon granting 〔Immortality〕, Gain 1 〔Hatred〕 and 〔Immortal Rage〕. On every 10th attack, Apply 3 〔Immortality〕 to all monsters in adjacent rooms."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_221.png"
+  },
+  {
+   "id": 20222,
+   "name": "Corrupted Athena",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    90.0,
+    36.0
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "C. Athena",
+     "desc": "Apply 3 〔Obey〕 and 〔Corruption〕 to enemies entering the dungeon. Inflict 15% extra damage per 〔Obey〕 given to enemy when attacking an enemy under effect of 〔Obey〕."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_222.png"
+  },
+  {
+   "id": 20223,
+   "name": "Corrupted Little Dragon",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    780.0,
+    320.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "C. Dragon",
+     "desc": "Apply 1 〔Rigidity〕 to the attacker. Also, Gain 1 〔Dodge〕 every time dealing or receiving damage from enemy. Monster's combat ability is increased by 50%."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_223.png"
+  },
+  {
+   "id": 20224,
+   "name": "Corrupted Empress",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    106.0,
+    41.33333
+   ],
+   "def": [
+    31.0,
+    13.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Empress",
+     "desc": "Apply 3 〔Immune〕 and 〔Shield〕 to all monsters at the beginning of the battle. On every 10th attack, Apply 1 〔Immune〕 and 〔Shield〕 to all monsters."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_224.png"
+  },
+  {
+   "id": 20225,
+   "name": "Corrupted Godspeaker",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    740.0,
+    306.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    49.0,
+    19.33333
+   ],
+   "skills": [
+    {
+     "name": "C. Godspeaker",
+     "desc": "Inflict {DMG} damage to all enemies in the room. This attack cannot be missed or absorbed. Apply 3 〔Hatred〕 to all monsters in the dungeon upon killing an enemy with this attack.",
+     "dmg": [
+      350.0,
+      3.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_225.png"
+  },
+  {
+   "id": 20301,
+   "name": "Corrupted Water Goddess",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "Fall of Hope",
+     "desc": "Give 1 〔Despair〕 to an enemy that enters the dungeon. LIFE and ATK increase by 1% per 〔Corruption〕 you own."
+    },
+    {
+     "name": "Essence of Corruption",
+     "desc": "Gain 100 〔Corruption〕 at the start of battle. Gain 25 〔Corruption〕 with each action. When attacking an enemy, apply your 〔Corruption〕 to the enemy."
+    },
+    {
+     "name": "Abyssal Slow",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state applies 〔Slow〕 equal to 100% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Abyssal Lifeleech",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state gains 〔Vampire〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_301.png"
+  },
+  {
+   "id": 20302,
+   "name": "Corrupted Fire Goddess",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "Fall of Hope",
+     "desc": "Give 1 〔Despair〕 to an enemy that enters the dungeon. LIFE and ATK increase by 1% per 〔Corruption〕 you own."
+    },
+    {
+     "name": "Essence of Corruption",
+     "desc": "Gain 100 〔Corruption〕 at the start of battle. Gain 25 〔Corruption〕 with each action. When attacking an enemy, apply your 〔Corruption〕 to the enemy."
+    },
+    {
+     "name": "Abyssal Rage",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state gains 〔Fury〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Abyssal Flame",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state applies 〔Burn〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_302.png"
+  },
+  {
+   "id": 20303,
+   "name": "Corrupted Nature Goddess",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "Fall of Hope",
+     "desc": "Give 1 〔Despair〕 to an enemy that enters the dungeon. LIFE and ATK increase by 1% per 〔Corruption〕 you own."
+    },
+    {
+     "name": "Essence of Corruption",
+     "desc": "Gain 100 〔Corruption〕 at the start of battle. Gain 25 〔Corruption〕 with each action. When attacking an enemy, apply your 〔Corruption〕 to the enemy."
+    },
+    {
+     "name": "Abyssal Regeneration",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state gains 〔Regeneration〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Abyssal Thorn",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state gains 〔Thorn〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_303.png"
+  },
+  {
+   "id": 20304,
+   "name": "Corrupted Darkness Goddess",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "Fall of Hope",
+     "desc": "Give 1 〔Despair〕 to an enemy that enters the dungeon. LIFE and ATK increase by 1% per 〔Corruption〕 you own."
+    },
+    {
+     "name": "Essence of Corruption",
+     "desc": "Gain 100 〔Corruption〕 at the start of battle. Gain 25 〔Corruption〕 with each action. When attacking an enemy, apply your 〔Corruption〕 to the enemy."
+    },
+    {
+     "name": "Abyssal Venom",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state applies 〔Poison〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Abyssal Decay",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state applies 〔Corpse Explosion〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_304.png"
+  },
+  {
+   "id": 20305,
+   "name": "Corrupted Light Goddess",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "Fall of Hope",
+     "desc": "Give 1 〔Despair〕 to an enemy that enters the dungeon. LIFE and ATK increase by 1% per 〔Corruption〕 you own."
+    },
+    {
+     "name": "Essence of Corruption",
+     "desc": "Gain 100 〔Corruption〕 at the start of battle. Gain 25 〔Corruption〕 with each action. When attacking an enemy, apply your 〔Corruption〕 to the enemy."
+    },
+    {
+     "name": "Abyssal Lightning",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state applies 〔Shock〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Abyssal Pleasure",
+     "desc": "An ally who attacks an enemy in 〔Corruption〕 state gains 〔Pleasure〕 equal to 1% of 〔ATK〕 per the enemy's 〔Corruption〕."
+    },
+    {
+     "name": "Higher One",
+     "desc": "Combat ability is doubled, as well as being strongly resistant to most debuffs."
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_305.png"
+  }
+ ],
+ "keywords": {
+  "eAssasin": {
+   "name": "Assassin",
+   "cat": "직업",
+   "desc": "Assassin has 15% chance to deal critical damage with base attack.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "499% critical damage"
+    },
+    {
+     "n": 4,
+     "text": "999% critical damage"
+    },
+    {
+     "n": 7,
+     "text": "1999% critical damage"
+    },
+    {
+     "n": 10,
+     "text": "3999% critical damage"
+    }
+   ]
+  },
+  "eBeast": {
+   "name": "Beast",
+   "cat": "직업",
+   "desc": "Beast increases base attack speed, and has a 15% chance to gain 〔Acceleration〕 each time the enemy is damaged.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Attack speed +100%"
+    },
+    {
+     "n": 5,
+     "text": "Attack speed +400%"
+    },
+    {
+     "n": 9,
+     "text": "Attack speed +800%"
+    }
+   ]
+  },
+  "eBerserker": {
+   "name": "Berserker",
+   "cat": "직업",
+   "desc": "Berserkers gain 〔Rampage〕 when battle starts.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Rampage +150"
+    },
+    {
+     "n": 5,
+     "text": "Rampage +250"
+    },
+    {
+     "n": 7,
+     "text": "Rampage +350"
+    },
+    {
+     "n": 10,
+     "text": "Rampage +500 · Ally Rampage effect +100%"
+    }
+   ]
+  },
+  "eBless": {
+   "name": "Blessing",
+   "cat": "속성",
+   "desc": "Blessing gives  〔Immune〕 to all allies when battles starts.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Immune +10"
+    },
+    {
+     "n": 4,
+     "text": "Immune +25"
+    },
+    {
+     "n": 6,
+     "text": "Immune +40"
+    }
+   ]
+  },
+  "eBlood": {
+   "name": "Blood",
+   "cat": "속성",
+   "desc": "Blood increases ally LIFE recovery and enables dealing more damage to the enemy when LIFE is low.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "LIFE recovery +100% · Damage dealt depending on LIFE lost +200%"
+    },
+    {
+     "n": 4,
+     "text": "LIFE recovery +200% · Damage dealt depending on LIFE lost +400%"
+    },
+    {
+     "n": 6,
+     "text": "LIFE recovery +300% · Damage dealt depending on LIFE lost +600%"
+    }
+   ]
+  },
+  "eBrawler": {
+   "name": "Brawler",
+   "cat": "직업",
+   "desc": "Brawler has very high LIFE.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Max LIFE +100%"
+    },
+    {
+     "n": 4,
+     "text": "Max LIFE +300%"
+    },
+    {
+     "n": 6,
+     "text": "Max LIFE +500%"
+    },
+    {
+     "n": 10,
+     "text": "Max LIFE +900% · 1 Elasticity gained when attacking enemy"
+    }
+   ]
+  },
+  "eChaos": {
+   "name": "Chaos",
+   "cat": "속성",
+   "desc": "Chaos increases 〔Burn〕, 〔Shock〕, 〔Corpse Explosion〕 and 〔Poison〕 gained by the enemy.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Debuff increase +33%"
+    },
+    {
+     "n": 5,
+     "text": "Debuff increase +66%"
+    },
+    {
+     "n": 7,
+     "text": "Debuff increase +99%"
+    }
+   ]
+  },
+  "eCommander": {
+   "name": "Commander",
+   "cat": "직업",
+   "desc": "Commander increases ally ATK.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "ATK +25%"
+    },
+    {
+     "n": 5,
+     "text": "ATK +50%"
+    },
+    {
+     "n": 8,
+     "text": "ATK +100%"
+    }
+   ]
+  },
+  "eDeepsea": {
+   "name": "Abyss",
+   "cat": "속성",
+   "desc": "Abyss gives 〔Dull〕 to all enemies when battle starts, and decreases movement speed of dazed enemies.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Dull +10 · Enemy movement speed -10%"
+    },
+    {
+     "n": 4,
+     "text": "Dull +20 · Enemy movement speed -25%"
+    },
+    {
+     "n": 6,
+     "text": "Dull +40 · Enemy movement speed -40%"
+    },
+    {
+     "n": 8,
+     "text": "Dull +100 · Enemy movement speed -60%"
+    }
+   ]
+  },
+  "eDemon": {
+   "name": "Demon",
+   "cat": "직업",
+   "desc": "Demon has a 66% chance to reduce enemy's buffs when damaging the enemy,.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "20% decrease of random buff (minimum 2)"
+    },
+    {
+     "n": 4,
+     "text": "40% decrease of random buff (minimum 4)"
+    },
+    {
+     "n": 7,
+     "text": "60% decrease of random buff (minimum 6)"
+    }
+   ]
+  },
+  "eElemental": {
+   "name": "Spirit",
+   "cat": "직업",
+   "desc": "Spirit gains resistance to skill attacks other than base attack.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "40% reduction for damage other than basic"
+    },
+    {
+     "n": 6,
+     "text": "65% reduction for damage other than basic"
+    },
+    {
+     "n": 9,
+     "text": "90% reduction for damage other than basic"
+    }
+   ]
+  },
+  "eFallen": {
+   "name": "Corruption",
+   "cat": "속성",
+   "desc": "Corruption characters increase the effect of 〔Corruption〕 received by the target when attacking the enemy.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Enemy Corruption effect +40%"
+    },
+    {
+     "n": 4,
+     "text": "Enemy Corruption effect +80%"
+    },
+    {
+     "n": 7,
+     "text": "Enemy Corruption effect +150%"
+    },
+    {
+     "n": 10,
+     "text": "Enemy Corruption effect +250%"
+    }
+   ]
+  },
+  "eFlame": {
+   "name": "Flame",
+   "cat": "속성",
+   "desc": "Flame characters give 〔Burn〕 in proportion to ATK when damaging the enemy.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "100% of ATK"
+    },
+    {
+     "n": 4,
+     "text": "300% of ATK"
+    },
+    {
+     "n": 7,
+     "text": "600% of ATK"
+    },
+    {
+     "n": 10,
+     "text": "900% of ATK  · 2% chance to give Living Bomb"
+    }
+   ]
+  },
+  "eFly": {
+   "name": "Flight",
+   "cat": "속성",
+   "desc": "Flight gives 〔Dodge Trap〕 and 〔Dodge〕 to ally when battle starts.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Dodge Trap +2 · Dodge +20"
+    },
+    {
+     "n": 4,
+     "text": "Dodge Trap +4 · Dodge +40"
+    },
+    {
+     "n": 6,
+     "text": "Dodge Trap +6 · Dodge +60"
+    }
+   ]
+  },
+  "eGhost": {
+   "name": "Ghost",
+   "cat": "직업",
+   "desc": "Ghost gives 〔Curse〕 to all enemies when battle starts. This applies to enemies who entered the dungeon.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Curse +10"
+    },
+    {
+     "n": 6,
+     "text": "Curse +20"
+    },
+    {
+     "n": 9,
+     "text": "Curse +40"
+    }
+   ]
+  },
+  "eGolem": {
+   "name": "Creation",
+   "cat": "직업",
+   "desc": "Creation is immune to some harmful effects.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Burn, Poison, Corpse Explosion"
+    },
+    {
+     "n": 4,
+     "text": "Burn, Poison, Corpse Explosion · Stun, Rigidity"
+    },
+    {
+     "n": 6,
+     "text": "Burn, Poison, Corpse Explosion · Stun, Rigidity, Curse"
+    }
+   ]
+  },
+  "eGuardian": {
+   "name": "Guardian",
+   "cat": "직업",
+   "desc": "Guardian decreases all damages received by the ally.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "15% damage reduction"
+    },
+    {
+     "n": 6,
+     "text": "30% damage reduction"
+    },
+    {
+     "n": 8,
+     "text": "45% damage reduction"
+    },
+    {
+     "n": 10,
+     "text": "60% damage reduction"
+    }
+   ]
+  },
+  "eHealer": {
+   "name": "Healer",
+   "cat": "직업",
+   "desc": "Healers have a small chance to remove a harmful effect on an ally when using their skills on the ally.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "30% chance"
+    },
+    {
+     "n": 6,
+     "text": "60% chance"
+    },
+    {
+     "n": 9,
+     "text": "100% chance"
+    }
+   ]
+  },
+  "eHunter": {
+   "name": "Hunter",
+   "cat": "직업",
+   "desc": "Hunter makes an attack that cannot be dodged, but ATK can be adjusted.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "ATK 60%"
+    },
+    {
+     "n": 5,
+     "text": "ATK 150%"
+    },
+    {
+     "n": 8,
+     "text": "ATK 300%"
+    }
+   ]
+  },
+  "eIce": {
+   "name": "Cold",
+   "cat": "속성",
+   "desc": "Cold has a small chance to give 〔Stun〕 status to an enemy damaged in battle.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Enemy stun chance +15%"
+    },
+    {
+     "n": 4,
+     "text": "Enemy stun chance +30%"
+    },
+    {
+     "n": 6,
+     "text": "Enemy stun chance +45%"
+    }
+   ]
+  },
+  "eLightning": {
+   "name": "Electricity",
+   "cat": "속성",
+   "desc": "Electricity gives 〔Shock〕 in proportion to own ATK when ally is attacking the enemy.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "100% of ATK"
+    },
+    {
+     "n": 4,
+     "text": "300% of ATK"
+    },
+    {
+     "n": 6,
+     "text": "500% of ATK"
+    }
+   ]
+  },
+  "eMagician": {
+   "name": "Wizard",
+   "cat": "직업",
+   "desc": "Wizard greatly increases activation type skill damage to enemies.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Skill damage +700%"
+    },
+    {
+     "n": 6,
+     "text": "Skill damage +1500%"
+    },
+    {
+     "n": 9,
+     "text": "Skill damage +3000%"
+    }
+   ]
+  },
+  "eMystery": {
+   "name": "Mystery",
+   "cat": "속성",
+   "desc": "Mystery gives  〔Phantom〕 to all allies when battle starts.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Phantom +20"
+    },
+    {
+     "n": 4,
+     "text": "Phantom +50"
+    },
+    {
+     "n": 6,
+     "text": "Phantom +100"
+    }
+   ]
+  },
+  "eNature": {
+   "name": "Nature",
+   "cat": "속성",
+   "desc": "Nature has a small chance to enable ally to resist harmful effects.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "10% chance"
+    },
+    {
+     "n": 4,
+     "text": "20% chance"
+    },
+    {
+     "n": 6,
+     "text": "30% chance"
+    },
+    {
+     "n": 8,
+     "text": "60% chance"
+    }
+   ]
+  },
+  "ePredator": {
+   "name": "Predator",
+   "cat": "직업",
+   "desc": "Predator fully recovers LIFE when killing an enemy, and increases ATK.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "ATK +20% per enemy killed"
+    },
+    {
+     "n": 6,
+     "text": "ATK +50% per enemy killed"
+    },
+    {
+     "n": 9,
+     "text": "ATK +100% per enemy killed"
+    }
+   ]
+  },
+  "eRage": {
+   "name": "Wrath",
+   "cat": "속성",
+   "desc": "Wrath characters generate 〔Fury〕 in proportion to their ATK when attacking the enemy.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "200% of ATK"
+    },
+    {
+     "n": 5,
+     "text": "400% of ATK"
+    },
+    {
+     "n": 7,
+     "text": "600% of ATK"
+    },
+    {
+     "n": 10,
+     "text": "900% of ATK  · Ally Fury effect +200%"
+    }
+   ]
+  },
+  "eShadow": {
+   "name": "Darkness",
+   "cat": "속성",
+   "desc": "Darkness increases the chance of an enemy attack to miss.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Enemy attack miss chance +22%"
+    },
+    {
+     "n": 6,
+     "text": "Enemy attack miss chance +44%"
+    },
+    {
+     "n": 9,
+     "text": "Enemy attack miss chance +66%"
+    }
+   ]
+  },
+  "eSlime": {
+   "name": "Sap",
+   "cat": "직업",
+   "desc": "Sap reduces damage received in proportion to LIFE lost.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "60% damage reduction depending on lost LIFE"
+    },
+    {
+     "n": 4,
+     "text": "90% damage reduction depending on lost LIFE"
+    }
+   ]
+  },
+  "eSocerer": {
+   "name": "Sorcerer",
+   "cat": "직업",
+   "desc": "Sorcerer has a small chance to use activation skill twice.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "30% chance"
+    },
+    {
+     "n": 5,
+     "text": "60% chance"
+    },
+    {
+     "n": 7,
+     "text": "100% chance · Skill Cooldown -60%"
+    }
+   ]
+  },
+  "eSwordman": {
+   "name": "Bladesman",
+   "cat": "직업",
+   "desc": "Bladesman has a 40% chance to increase number of attacks when attacking the enemy.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Number of attacks +2"
+    },
+    {
+     "n": 4,
+     "text": "Number of attacks +4"
+    },
+    {
+     "n": 6,
+     "text": "Number of attacks +6"
+    },
+    {
+     "n": 9,
+     "text": "Number of attacks +9"
+    }
+   ]
+  },
+  "eTrick": {
+   "name": "Scheme",
+   "cat": "속성",
+   "desc": "Schemes increase the damage and debuffs effects of traps.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Trap performance +40%"
+    },
+    {
+     "n": 5,
+     "text": "Trap performance +80%"
+    },
+    {
+     "n": 7,
+     "text": "Trap performance +120%"
+    },
+    {
+     "n": 10,
+     "text": "Trap performance +200%"
+    }
+   ]
+  },
+  "eUndead": {
+   "name": "Immortality",
+   "cat": "속성",
+   "desc": "Immortality has a small chance to gain 〔Immortality〕 when receiving damage.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "15% chance"
+    },
+    {
+     "n": 6,
+     "text": "30% chance"
+    },
+    {
+     "n": 10,
+     "text": "60% chance"
+    }
+   ]
+  },
+  "eVanguard": {
+   "name": "Vanguard",
+   "cat": "직업",
+   "desc": "Vanguard gains 〔Taunt〕 when battle starts, and greatly reduces damage received while in 〔Taunt〕 status.",
+   "steps": [
+    {
+     "n": 2,
+     "text": "Taunt +20 · 35% damage reduction"
+    },
+    {
+     "n": 4,
+     "text": "Taunt +40 · 50% damage reduction"
+    },
+    {
+     "n": 6,
+     "text": "Taunt +60 · 75% damage reduction"
+    },
+    {
+     "n": 9,
+     "text": "Taunt +1000 · 95% damage reduction"
+    }
+   ]
+  },
+  "eVenom": {
+   "name": "Deadly Poison",
+   "cat": "속성",
+   "desc": "Deadly Poison characters can deal more damage depending on the LIFE lost by the target when attacking the enemy.",
+   "steps": [
+    {
+     "n": 3,
+     "text": "Damage dealt depending on LIFE lost +200%"
+    },
+    {
+     "n": 5,
+     "text": "Damage dealt depending on LIFE lost +400%"
+    },
+    {
+     "n": 8,
+     "text": "Damage dealt depending on LIFE lost +700%"
+    }
+   ]
+  }
+ },
+ "roomGet": {
+  "ePower": [
+   {
+    "ev": "eBlacksmith",
+    "how": "shrine",
+    "path": [
+     "Use the anvil"
+    ],
+    "cond": [
+     "몬스터 1마리 이상"
+    ],
+    "eff": [
+     "모든 몬스터에게 장비",
+     "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
+  "eCorrupt": [
+   {
+    "ev": "eFallenShrine",
+    "how": "shrine",
+    "path": [
+     "Pray"
+    ],
+    "cond": [
+     "골드 500 이상"
+    ],
+    "eff": [
+     "골드 −500",
+     "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
+  "eInfiniteWatch": [
+   {
+    "ev": "eWatchMaster3",
+    "how": "direct",
+    "path": [
+     "Hire"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eInfiniteWatch}} 획득"
+    ]
+   }
+  ],
+  "eSwampMonster": [
+   {
+    "ev": "eSwampMonster2",
+    "how": "direct",
+    "path": [
+     "Facility"
+    ],
+    "cond": [],
+    "eff": [
+     "유물 {{relic:eLittleSwampMonster}} 잃음",
+     "시설 {{room:eSwampMonster}} 획득"
+    ]
+   }
+  ],
+  "eWorldSeedling": [
+   {
+    "ev": "eTreeGranches",
+    "how": "direct",
+    "path": [
+     "Plant it in the dungeon"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eWorldSeedling}} 획득"
+    ]
+   },
+   {
+    "note": "용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 (일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
+    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+   }
+  ],
+  "eHazyHellstone": [
+   {
+    "ev": "eHiddenDark",
+    "how": "direct",
+    "path": [
+     "Take"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −10000",
+     "시설 {{room:eHazyHellstone}} 획득"
+    ]
+   }
+  ],
+  "eHellStone": [
+   {
+    "ev": "eBloomDark",
+    "how": "direct",
+    "path": [
+     "Unleash"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −25000",
+     "시설 {{room:eHazyHellstone}} 잃음",
+     "시설 {{room:eHellStone}} 획득"
+    ]
+   }
+  ],
+  "eHellGate": [
+   {
+    "ev": "ePassDark",
+    "how": "recipe",
+    "path": [
+     "Injecting"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −50000",
+     "시설 {{room:eHellGate}} 레시피 획득"
+    ]
+   }
+  ],
+  "eWorldTree": [
+   {
+    "note": "{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. 용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
+    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+   }
+  ]
+ }
+}

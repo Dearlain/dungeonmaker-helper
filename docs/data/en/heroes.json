@@ -1,0 +1,3738 @@
+[
+ {
+  "id": 10001,
+  "name": "Wizard",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "Magic Arrow",
+    "desc": "Inflict {DMG} damage to a random enemy. Repeat 3 times.",
+    "dmg": [
+     4.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Frost Arrow",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Slow〕 to an enemy.",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 120,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20001,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_001.png"
+ },
+ {
+  "id": 10002,
+  "name": "Priest",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "Brilliant Light",
+    "desc": "Apply 3 〔Blind〕 to all enemies in the room."
+   },
+   {
+    "name": "Sacred Flame",
+    "desc": "Apply {DMG} damage to target and remove 〔Immortality〕 applied to target.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 200,
+  "camps": [
+   {
+    "name": "Church",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20002,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_002.png"
+ },
+ {
+  "id": 10003,
+  "name": "Archer",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 80,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20003,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_003.png"
+ },
+ {
+  "id": 10004,
+  "name": "Swordsman",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "Shield Block",
+    "desc": "Gain 5 〔Defense〕."
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 160,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20004,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_004.png"
+ },
+ {
+  "id": 10005,
+  "name": "Guard",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "Armor Break",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Fragile〕 to an enemy.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 180,
+  "camps": [
+   {
+    "name": "Church",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20005,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_005.png"
+ },
+ {
+  "id": 10006,
+  "name": "Berserker",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "Trial of Power",
+    "desc": "Inflict {DMG} damage to an enemy. Apply 2 〔Weak〕 if the enemy's ATK is lower than monster's ATK.",
+    "dmg": [
+     30.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 240,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20006,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_006.png"
+ },
+ {
+  "id": 10007,
+  "name": "Assassin",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "Quick Reflex",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 3 times."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Stealth",
+    "desc": "Gain 1 〔Stealth〕 at the start of the battle."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 280,
+  "camps": [
+   {
+    "name": "Thieves Hideout",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "Shadow Border",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20007,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_007.png"
+ },
+ {
+  "id": 10008,
+  "name": "Rogue",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "Sandthrower",
+    "desc": "Inflict {DMG} damage and Apply 1 〔Blind〕 to an enemy.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Stealth",
+    "desc": "Gain 1 〔Stealth〕 at the start of the battle."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 60,
+  "camps": [
+   {
+    "name": "Thieves Hideout",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "Shadow Border",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20008,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_008.png"
+ },
+ {
+  "id": 10009,
+  "name": "Farmer",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 20,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20009,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_009.png"
+ },
+ {
+  "id": 10010,
+  "name": "Adventurer",
+  "kind": "일반 용사",
+  "grade": 1,
+  "order": 1,
+  "skills": [
+   {
+    "name": "Narrow Escape",
+    "desc": "Gain 2 〔Dodge Trap〕 when entering the dungeon. Damage received from traps decrease by 30%."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 75.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 1,
+  "special": null,
+  "boss": null,
+  "escort": 100,
+  "camps": [
+   {
+    "name": "Wanderer",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20010,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_010.png"
+ },
+ {
+  "id": 10011,
+  "name": "Villager",
+  "kind": "일반 용사",
+  "grade": 0,
+  "order": 0,
+  "skills": [
+   {
+    "name": "Sandthrower",
+    "desc": "Inflict {DMG} damage and Apply 1 〔Blind〕 to an enemy.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 50.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 0,
+  "special": null,
+  "boss": null,
+  "escort": 40,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20011,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_011.png"
+ },
+ {
+  "id": 10012,
+  "name": "Bard",
+  "kind": "일반 용사",
+  "grade": 2,
+  "order": 2,
+  "skills": [
+   {
+    "name": "Acceleration",
+    "desc": "Apply 4 〔Acceleration〕 to an ally."
+   },
+   {
+    "name": "Heal",
+    "desc": "Recover {HEAL} LIFE of ally.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 100.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 2,
+  "special": null,
+  "boss": null,
+  "escort": 140,
+  "camps": [
+   {
+    "name": "Wanderer",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20012,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_012.png"
+ },
+ {
+  "id": 10013,
+  "name": "Monk",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "Blindsense",
+    "desc": "Become immune to 〔Blind〕 and 〔Panic〕."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 220,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20013,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_013.png"
+ },
+ {
+  "id": 10014,
+  "name": "Knight",
+  "kind": "일반 용사",
+  "grade": 3,
+  "order": 3,
+  "skills": [
+   {
+    "name": "Shield Wall",
+    "desc": "Apply 3 〔Defense〕 to all allies in the room."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 3,
+  "special": null,
+  "boss": null,
+  "escort": 260,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20014,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_014.png"
+ },
+ {
+  "id": 10015,
+  "name": "Royal Guard",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "Taunt",
+    "desc": "Gain 10 〔Taunt〕."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 300,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20015,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_015.png"
+ },
+ {
+  "id": 10016,
+  "name": "Paladin",
+  "kind": "일반 용사",
+  "grade": 4,
+  "order": 4,
+  "skills": [
+   {
+    "name": "Holy Warrior",
+    "desc": "Gain 3 〔Hatred〕, 3 〔Shield〕 when entering the Battle Room."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 150.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 320,
+  "camps": [
+   {
+    "name": "Church",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20016,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_016.png"
+ },
+ {
+  "id": 10017,
+  "name": "Angel",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 4,
+  "skills": [
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Divine Blessing",
+    "desc": "Apply 1 〔Quick〕, 1 〔Acceleration〕, 1 〔Shield〕, and {BV4} 〔Focus〕 to allies."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 4,
+  "special": null,
+  "boss": null,
+  "escort": 340,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20017,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_017.png"
+ },
+ {
+  "id": 10018,
+  "name": "Cook",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 10,
+  "skills": [
+   {
+    "name": "Hearty Dish",
+    "desc": "All heroes in adjacent rooms recover LIFE as much as 15% of their LIFE lost, and Gain 2 〔Absorption〕. Gain 3 〔Absorption〕 upon entering the dungeon."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 10,
+  "special": null,
+  "boss": null,
+  "escort": 680,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20018,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_018.png"
+ },
+ {
+  "id": 10019,
+  "name": "Alchemist",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 11,
+  "skills": [
+   {
+    "name": "Mystery Potion",
+    "desc": "When attacking enemy, Apply 〔Poison〕 as much as LIFE lost from the target. Also, 〔Corpse Explosion〕 and 〔Poison〕 applied to self are converted to 〔Regeneration〕."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 11,
+  "special": null,
+  "boss": null,
+  "escort": 700,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20019,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_019.png"
+ },
+ {
+  "id": 10020,
+  "name": "Gunner",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 12,
+  "skills": [
+   {
+    "name": "Minigun",
+    "desc": "DEX increases by 800%, but ATK is reduced by 80%."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 12,
+  "special": null,
+  "boss": null,
+  "escort": 720,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20020,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_020.png"
+ },
+ {
+  "id": 10021,
+  "name": "Voodoo Magician",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 13,
+  "skills": [
+   {
+    "name": "Necromancy",
+    "desc": "Inflict {DMG} damage to enemies in the room and turn their 〔Immortality〕 into 〔Vulnerable〕.",
+    "dmg": [
+     120.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Vow of Death",
+    "desc": "Gain 3 〔Immortality〕 at the beginning of battle. Upon receiving 6th damage, Gain 1 〔Immortality〕."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 13,
+  "special": null,
+  "boss": null,
+  "escort": 740,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "Shadow Guild",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20021,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_021.png"
+ },
+ {
+  "id": 10022,
+  "name": "Valkyrie",
+  "kind": "일반 용사",
+  "grade": 5,
+  "order": 14,
+  "skills": [
+   {
+    "name": "Blessing of Light",
+    "desc": "Apply 3 〔Focus〕, 〔Acceleration〕, and 〔Dodge〕 to all heroes in the dungeon. Apply 10 〔Hatred〕 to all heroes upon death."
+   }
+  ],
+  "mental": 175.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 14,
+  "special": null,
+  "boss": null,
+  "escort": 760,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20022,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_022.png"
+ },
+ {
+  "id": 10023,
+  "name": "Dragon Slayer",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Dragon Slayer",
+    "desc": "Apply 5 〔Hatred〕 and 20 (+5 per level) 〔Fury〕 to all allies in the dungeon. Also, remove target's 〔Armor〕 upon inflicting 100% penetrating damage to an enemy."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": true,
+  "goddess": false,
+  "fallen": 20023,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_023.png"
+ },
+ {
+  "id": 10024,
+  "name": "Martial Artist",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 15,
+  "skills": [
+   {
+    "name": "Fighting",
+    "desc": "Apply 2 〔Rigidity〕 at 35% chance when inflicting damage to an enemy. For every 4th attack, Gain 1 〔Focus〕, 〔Acceleration〕, 〔Dodge〕, and 〔Mirror〕."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 15,
+  "special": null,
+  "boss": null,
+  "escort": 1200,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20024,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_024.png"
+ },
+ {
+  "id": 10025,
+  "name": "Miko",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Expulsion Ceremony",
+    "desc": "Remove random buff from all enemies in the room and give them 5 〔Curse〕. Also, become immune to 〔Haze〕 and 〔Charm〕."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 16,
+  "special": null,
+  "boss": null,
+  "escort": 1220,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": false
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20025,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_025.png"
+ },
+ {
+  "id": 10026,
+  "name": "Executor",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Expulsion Bullet",
+    "desc": "Apply 3 〔Curse〕 and 〔Corruption〕 whenever damage is done to an enemy. Also, immediately kill enemies with low LIFE at a low chance."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 17,
+  "special": null,
+  "boss": null,
+  "escort": 1240,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20026,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_026.png"
+ },
+ {
+  "id": 10027,
+  "name": "Voodoo Doctor",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 38,
+  "skills": [
+   {
+    "name": "Light Curse",
+    "desc": "When entering the dungeon, 〔Immune〕 applied to all enemies is changed to 〔Curse〕 and applies 10 〔Panic〕.  〔Curse〕 or 〔Panic〕 applied to self is changed to 〔Quick〕."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "Myth",
+  "general": 38,
+  "special": 33,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20027,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_027.png"
+ },
+ {
+  "id": 10028,
+  "name": "Gardener",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 39,
+  "skills": [
+   {
+    "name": "Poison Fog",
+    "desc": "Applies 60 (+3 per level) 〔Poison〕 and 1 〔Spore〕 to all enemies in the dungeon with each attack. Attacking an enemy in 〔Poison〕 state will deal extra damage equal to 〔Poison〕 possessed by the target."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "Myth",
+  "general": 39,
+  "special": 34,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20028,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_028.png"
+ },
+ {
+  "id": 10029,
+  "name": "Explosion Tank",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 40,
+  "skills": [
+   {
+    "name": "Flame Fist",
+    "desc": "Normal attack targets all enemies in the current room. applies 100 (+5 per level) 〔Burn〕 and 1 〔Living Bomb〕 each time the enemy is damaged. Changes 〔Burn〕 applied to self to 〔Regeneration〕."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "Myth",
+  "general": 40,
+  "special": 35,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20029,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_029.png"
+ },
+ {
+  "id": 10030,
+  "name": "Lightning Summoner",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 41,
+  "skills": [
+   {
+    "name": "Electric Shield",
+    "desc": "Does not receive damage from 〔Shock〕. Deals damage equal to 25% of 〔Shock〕 given to self to all adjacent enemies when receiving damage."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "Myth",
+  "general": 41,
+  "special": 36,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20030,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_030.png"
+ },
+ {
+  "id": 10031,
+  "name": "Frost Summoner",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 42,
+  "skills": [
+   {
+    "name": "Ice Dragon Trainer",
+    "desc": "Each time an enemy is damaged, changes all 〔Acceleration〕 of target to 〔Slow〕 and applies 10 〔Overweight〕. Also, 〔Slow〕, 〔Frostbite〕, 〔Overweight〕 applied to self is changed to 〔Elasticity〕."
+   }
+  ],
+  "mental": 500.0,
+  "minDiff": 31,
+  "minDiffName": "Myth",
+  "general": 42,
+  "special": 37,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20031,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_031.png"
+ },
+ {
+  "id": 10032,
+  "name": "ID: Pinky",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "Life Grasp",
+    "desc": "Always affected by 〔Elasticity〕 and 〔Rebound〕. Gains 5 〔Defense〕 with each damage taken."
+   },
+   {
+    "name": "Otherworld Hero",
+    "desc": "Gains 10 〔Immune〕 and 〔Immortality〕 at the start of battle."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "Reality",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20032,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_032.png"
+ },
+ {
+  "id": 10033,
+  "name": "ID: Exercise Girl",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "Formless Sword",
+    "desc": "Inflicts damage that ignores absorption when an enemy attacks, and ignores DEF. Gains 8 〔Hatred〕 with each damage inflicted on the enemy."
+   },
+   {
+    "name": "Otherworld Hero",
+    "desc": "Gains 10 〔Immune〕 and 〔Immortality〕 at the start of battle."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "Reality",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20033,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_033.png"
+ },
+ {
+  "id": 10034,
+  "name": "ID: High School Girl",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "Cursed Eye",
+    "desc": "When attacking an enemy in a 〔Curse〕 state, removes 1 random buff and gains 25 〔Curse〕. When killed, gives own 〔Curse〕 to all enemies in the dungeon."
+   },
+   {
+    "name": "Otherworld Hero",
+    "desc": "Gains 10 〔Immune〕 and 〔Immortality〕 at the start of battle."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "Reality",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20034,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_034.png"
+ },
+ {
+  "id": 10035,
+  "name": "ID: Star Bunny",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "Absolute Evasion",
+    "desc": "Only receives damage from 1 attack per 0.5 second. Gains 4 〔Focus〕 and 〔Hatred〕 with each damage taken."
+   },
+   {
+    "name": "Otherworld Hero",
+    "desc": "Gains 10 〔Immune〕 and 〔Immortality〕 at the start of battle."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "Reality",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20035,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_035.png"
+ },
+ {
+  "id": 10036,
+  "name": "ID: lIlllllIII",
+  "kind": "일반 용사",
+  "grade": 6,
+  "order": 20,
+  "skills": [
+   {
+    "name": "Twisted Scissors",
+    "desc": "Halves all buffs gained by the target when attacking an enemy. Always affected by 〔Phantom〕."
+   },
+   {
+    "name": "Otherworld Hero",
+    "desc": "Gains 10 〔Immune〕 and 〔Immortality〕 at the start of battle."
+   }
+  ],
+  "mental": 1000.0,
+  "minDiff": 41,
+  "minDiffName": "Reality",
+  "general": 20,
+  "special": 15,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20036,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_036.png"
+ },
+ {
+  "id": 10101,
+  "name": "Elite Wizard",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "Magic Explosion",
+    "desc": "Inflict {DMG} damage to all enemies in the room.",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Flame Arrow",
+    "desc": "Inflict {DMG} damage and Apply 6 (+1.2 per level) 〔Burn〕 to an enemy.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Big Explosion",
+    "desc": "Inflict {DMG} damage to all enemies in adjacent rooms.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 120,
+  "escort": 460,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20101,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_101.png"
+ },
+ {
+  "id": 10102,
+  "name": "Elite Priest",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Sacred Flame",
+    "desc": "Apply {DMG} damage to target and remove 〔Immortality〕 applied to target.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 200,
+  "escort": 540,
+  "camps": [
+   {
+    "name": "Church",
+    "need": 0,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20102,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_102.png"
+ },
+ {
+  "id": 10103,
+  "name": "Elite Archer",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "Challenger's Cry",
+    "desc": "Gain 5 〔Taunt〕 and 5 〔Defense〕."
+   },
+   {
+    "name": "Heavy Blow",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Stun〕 to an enemy.",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 80,
+  "escort": 420,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20103,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_103.png"
+ },
+ {
+  "id": 10104,
+  "name": "Elite Swordsman",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "Parry Weapon",
+    "desc": "Gain 1 〔Defense〕 on attack."
+   },
+   {
+    "name": "Battlecry",
+    "desc": "Apply 3 〔Weak〕 to all enemies in the room."
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 160,
+  "escort": 500,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20104,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_104.png"
+ },
+ {
+  "id": 10105,
+  "name": "Elite Guard",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "Pierce",
+    "desc": "Inflict {DMG} damage to an enemy. Inflict additional damage as much as half of enemy's DEF.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Disarm",
+    "desc": "Apply 5 〔Weak〕 to an enemy."
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 180,
+  "escort": 520,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20105,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_105.png"
+ },
+ {
+  "id": 10106,
+  "name": "Elite Berserker",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "Willpower",
+    "desc": "Become immune to 〔Stun〕 and 〔Rigidity〕."
+   },
+   {
+    "name": "Spin Strike",
+    "desc": "Inflict {DMG} damage to all enemies in the room.",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 240,
+  "escort": 580,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20106,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_106.png"
+ },
+ {
+  "id": 10107,
+  "name": "Elite Assassin",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "Stealth",
+    "desc": "Gain 1 〔Stealth〕 at the start of the battle."
+   },
+   {
+    "name": "Smoke Shell",
+    "desc": "Apply 2 〔Dodge〕 to all allies in the room."
+   },
+   {
+    "name": "Strangle",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Panic〕 to an enemy.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 280,
+  "escort": 620,
+  "camps": [
+   {
+    "name": "Thieves Hideout",
+    "need": 3,
+    "boss": true
+   },
+   {
+    "name": "Shadow Guild",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "Shadow Border",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20107,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_107.png"
+ },
+ {
+  "id": 10108,
+  "name": "Elite Rogue",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "Intuition",
+    "desc": "Gain 5 〔Dodge Trap〕 when entering the dungeon. Damage received from traps decrease by 60%."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 60,
+  "escort": 400,
+  "camps": [
+   {
+    "name": "Thieves Hideout",
+    "need": 3,
+    "boss": false
+   },
+   {
+    "name": "Shadow Guild",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "Shadow Border",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20108,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_108.png"
+ },
+ {
+  "id": 10109,
+  "name": "Elite Farmer",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "Challenger's Cry",
+    "desc": "Gain 5 〔Taunt〕 and 5 〔Defense〕."
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 20,
+  "escort": 360,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20109,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_109.png"
+ },
+ {
+  "id": 10110,
+  "name": "Elite Adventurer",
+  "kind": "정예 용사",
+  "grade": 2,
+  "order": 6,
+  "skills": [
+   {
+    "name": "Survival Instinct",
+    "desc": "Restore {HEAL} LIFE and leave the battle immediately. Not effective in the Dark Lord's Room.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 125.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 1,
+  "boss": 100,
+  "escort": 440,
+  "camps": [
+   {
+    "name": "Wanderer",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20110,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_110.png"
+ },
+ {
+  "id": 10111,
+  "name": "Elite Villager",
+  "kind": "정예 용사",
+  "grade": 1,
+  "order": 5,
+  "skills": [
+   {
+    "name": "Feint",
+    "desc": "Receive 66% less damage from AoE attacks."
+   }
+  ],
+  "mental": 87.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 0,
+  "boss": 40,
+  "escort": 380,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": true
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20111,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_111.png"
+ },
+ {
+  "id": 10112,
+  "name": "Elite Bard",
+  "kind": "정예 용사",
+  "grade": 3,
+  "order": 7,
+  "skills": [
+   {
+    "name": "Divine Blessing",
+    "desc": "Apply 1 〔Quick〕, 1 〔Acceleration〕, 1 〔Shield〕, and {BV4} 〔Focus〕 to allies."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   }
+  ],
+  "mental": 162.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 2,
+  "boss": 140,
+  "escort": 480,
+  "camps": [
+   {
+    "name": "Wanderer",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20112,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_112.png"
+ },
+ {
+  "id": 10113,
+  "name": "Elite Monk",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "Blindsense",
+    "desc": "Become immune to 〔Blind〕 and 〔Panic〕."
+   },
+   {
+    "name": "Eye of Mind",
+    "desc": "Gain 15 〔Focus〕 and {SBV2} 〔Defense〕 at the beginning of the battle. Also, monster's attack will never miss."
+   },
+   {
+    "name": "Foresight",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 2 times."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 220,
+  "escort": 560,
+  "camps": [
+   {
+    "name": "Town",
+    "need": 0,
+    "boss": false
+   },
+   {
+    "name": "Shadow Guild",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20113,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_113.png"
+ },
+ {
+  "id": 10114,
+  "name": "Elite Knight",
+  "kind": "정예 용사",
+  "grade": 4,
+  "order": 8,
+  "skills": [
+   {
+    "name": "Legend Weapon",
+    "desc": "Gain 20 〔Hatred〕 at the beginning of battle, and Gain 1 〔Hatred〕 every time you attack an enemy."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 200.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 3,
+  "boss": 260,
+  "escort": 600,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20114,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_114.png"
+ },
+ {
+  "id": 10115,
+  "name": "Elite Royal Guard",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "Holy Warrior",
+    "desc": "Gain 3 〔Hatred〕, 3 〔Shield〕 when entering the Battle Room."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 300,
+  "escort": null,
+  "camps": [
+   {
+    "name": "City",
+    "need": 6,
+    "boss": true
+   },
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20115,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_115.png"
+ },
+ {
+  "id": 10116,
+  "name": "Elite Paladin",
+  "kind": "정예 용사",
+  "grade": 5,
+  "order": 9,
+  "skills": [
+   {
+    "name": "Holy Warrior",
+    "desc": "Gain 3 〔Hatred〕, 3 〔Shield〕 when entering the Battle Room."
+   },
+   {
+    "name": "Goddess Blessing",
+    "desc": "Damage from the Dark Lord is reduced by 60%."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 237.5,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 320,
+  "escort": 640,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": true
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20116,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_116.png"
+ },
+ {
+  "id": 10117,
+  "name": "Elite Angel",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 9,
+  "skills": [
+   {
+    "name": "Ruling Light",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Blind〕 to all enemies in the room.",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": null,
+  "special": 4,
+  "boss": 340,
+  "escort": 660,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   },
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20117,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_117.png"
+ },
+ {
+  "id": 10118,
+  "name": "Chef",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 10,
+  "skills": [
+   {
+    "name": "The Last Supper",
+    "desc": "All heroes in the dungeon recover LIFE as much as 10% of their LIFE lost, and Gain 1 〔Absorption〕. Gain 5 〔Absorption〕 upon entering the dungeon."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 5,
+  "boss": 680,
+  "escort": 1100,
+  "camps": [
+   {
+    "name": "Castle",
+    "need": 9,
+    "boss": false
+   },
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20118,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_118.png"
+ },
+ {
+  "id": 10119,
+  "name": "Elementalist",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 11,
+  "skills": [
+   {
+    "name": "Pest Eradication",
+    "desc": "Apply 〔Poison〕 to all enemies in the room as much as 20% of target's current LIFE upon entering a battle room. Also, Apply 〔Poison〕 to the attacker as much as own ATK."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 6,
+  "boss": 700,
+  "escort": 1120,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": true
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20119,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_119.png"
+ },
+ {
+  "id": 10120,
+  "name": "Heavy Gunner",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 12,
+  "skills": [
+   {
+    "name": "Bazooka",
+    "desc": "Normal attacks target all enemies in adjacent rooms. Also, the attack is immune to 〔Stun〕 and will not miss."
+   },
+   {
+    "name": "Magic Weapon",
+    "desc": "Armor penetration increases by 20%."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 7,
+  "boss": 720,
+  "escort": 1140,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20120,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_120.png"
+ },
+ {
+  "id": 10121,
+  "name": "Necromancer",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 13,
+  "skills": [
+   {
+    "name": "Penetrating Death",
+    "desc": "Inflict {DMG} damage to enemies in adjacent rooms and remove all of their 〔Immortality〕 effects. Also, Gain 〔Immortality〕 as many enemies as you damaged.",
+    "dmg": [
+     80.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Vow of Death",
+    "desc": "Gain 3 〔Immortality〕 at the beginning of battle. Upon receiving 6th damage, Gain 1 〔Immortality〕."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 8,
+  "boss": 740,
+  "escort": 1160,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20121,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_121.png"
+ },
+ {
+  "id": 10122,
+  "name": "Seraph",
+  "kind": "정예 용사",
+  "grade": 6,
+  "order": 14,
+  "skills": [
+   {
+    "name": "Divine Blessing",
+    "desc": "Apply 3 〔Shield〕 and 〔Immune〕 to all heroes in the dungeon. Apply 20 〔Corruption〕 to all monsters upon death."
+   },
+   {
+    "name": "Faith",
+    "desc": "Become immune to 〔Betray〕, 〔Panic〕, and 〔Corruption〕."
+   }
+  ],
+  "mental": 275.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 9,
+  "boss": 760,
+  "escort": 1180,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20122,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_122.png"
+ },
+ {
+  "id": 10123,
+  "name": "Asura",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 15,
+  "skills": [
+   {
+    "name": "Asura Dance",
+    "desc": "Apply 2 〔Rigidity〕 to all enemies in the room when entering the Battle Room. Monster's combat ability is increased by 25%. Also, For every 2th attack, Gain 1 〔Focus〕, 〔Acceleration〕, 〔Dodge〕, and 〔Mirror〕."
+   },
+   {
+    "name": "Legend Weapon",
+    "desc": "Gain 20 〔Hatred〕 at the beginning of battle, and Gain 1 〔Hatred〕 every time you attack an enemy."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 10,
+  "boss": 1200,
+  "escort": 1680,
+  "camps": [
+   {
+    "name": "Merc Guild",
+    "need": 15,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20123,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_123.png"
+ },
+ {
+  "id": 10124,
+  "name": "Miko of Oracle",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Purification Ceremony",
+    "desc": "Remove all debuff from all allies in the room and Apply them 5 〔Immune〕. Also, become immune to 〔Haze〕, 〔Charm〕, and 〔Betray〕."
+   },
+   {
+    "name": "Anti-magic Rune",
+    "desc": "Gain 5 〔Immune〕."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 11,
+  "boss": 1220,
+  "escort": 1700,
+  "camps": [
+   {
+    "name": "Magic City",
+    "need": 12,
+    "boss": false
+   },
+   {
+    "name": "Ivory Tower",
+    "need": 20,
+    "boss": true
+   },
+   {
+    "name": "Mysterious Town",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20124,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_124.png"
+ },
+ {
+  "id": 10125,
+  "name": "Inquisitor",
+  "kind": "정예 용사",
+  "grade": 7,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Vindication of Light",
+    "desc": "Attack count is increased by 1. Apply 3 〔Curse〕 and 〔Corruption〕 whenever damage is done to an enemy. Also, immediately kill enemies with low LIFE at a low chance."
+   },
+   {
+    "name": "Holy Weapon",
+    "desc": "Gain 30 〔Hatred〕 and 〔Quick〕 upon entering the Dark Lord's Room."
+   }
+  ],
+  "mental": 375.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": 12,
+  "boss": 1240,
+  "escort": 1720,
+  "camps": [
+   {
+    "name": "Sanctuary",
+    "need": 30,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20125,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_125.png"
+ },
+ {
+  "id": 10201,
+  "name": "Mana Scientist",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Ecology",
+    "desc": "Transfer 〔Regeneration〕 of all enemies in the room to self when entering the Battle Room."
+   },
+   {
+    "name": "Magic Explosion",
+    "desc": "Inflict {DMG} damage to all enemies in the room.",
+    "dmg": [
+     30.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Regeneration Steel",
+    "desc": "〔Regeneration〕 applied to self is converted into double amount of 〔Armor〕."
+   },
+   {
+    "name": "Mana Shield",
+    "desc": "Apply 3 〔Shield〕 to an ally."
+   },
+   {
+    "name": "Magic Barrier",
+    "desc": "Apply 3 〔Shield〕 to all allies in the room."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 460,
+  "escort": 880,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20201,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_201.png"
+ },
+ {
+  "id": 10202,
+  "name": "Reverend Mother",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Pacify",
+    "desc": "Apply 3 〔Immune〕 to all heroes when entering the Battle Room. Also, Gain 1 〔Immune〕 for every damage received."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Sacred Flame",
+    "desc": "Apply {DMG} damage to target and remove 〔Immortality〕 applied to target.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   },
+   {
+    "name": "Goddess Blessing",
+    "desc": "Damage from the Dark Lord is reduced by 60%."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 540,
+  "escort": 960,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20202,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_202.png"
+ },
+ {
+  "id": 10203,
+  "name": "Pirate",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Russian Roulette",
+    "desc": "The 7th attack deals 1000% damage."
+   },
+   {
+    "name": "Executioner",
+    "desc": "Damage inflicted is doubled if target's LIFE is below 50%."
+   },
+   {
+    "name": "Foresight",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 2 times."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Narrow Escape",
+    "desc": "Gain 2 〔Dodge Trap〕 when entering the dungeon. Damage received from traps decrease by 30%."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 420,
+  "escort": 840,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20203,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_203.png"
+ },
+ {
+  "id": 10204,
+  "name": "Knight Captain",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Defense Captain",
+    "desc": "Apply 3 〔Defense〕 to all allies in the room for every 2 attack received."
+   },
+   {
+    "name": "Vanguard",
+    "desc": "Gain 3 〔Taunt〕, 3 〔Absorption〕 when entering the Battle Room."
+   },
+   {
+    "name": "Parry Weapon",
+    "desc": "Gain 1 〔Defense〕 on attack."
+   },
+   {
+    "name": "Assault Captain",
+    "desc": "Apply 2 〔Stun〕 to all enemies in the room when entering the Battle Room."
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 500,
+  "escort": 920,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20204,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_204.png"
+ },
+ {
+  "id": 10205,
+  "name": "Lancer",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Giant Hunter",
+    "desc": "When attacking enemy, Apply additional damage as much as 8% of target's current LIFE."
+   },
+   {
+    "name": "Armor Break",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Fragile〕 to an enemy.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Vanguard",
+    "desc": "Gain 3 〔Taunt〕, 3 〔Absorption〕 when entering the Battle Room."
+   },
+   {
+    "name": "Chain Armor",
+    "desc": "Gain 〔Armor〕 as much as 20% of maximum LIFE at the beginning of the battle."
+   },
+   {
+    "name": "Magic Weapon",
+    "desc": "Armor penetration increases by 20%."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 520,
+  "escort": 940,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20205,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_205.png"
+ },
+ {
+  "id": 10206,
+  "name": "Barbarian Warrior",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "Turnaround",
+    "desc": "Transfer 〔Fury〕 of all enemies in the room to self when entering the Battle Room."
+   },
+   {
+    "name": "Power",
+    "desc": "Doubles the effect of 〔Fury〕."
+   },
+   {
+    "name": "Commander",
+    "desc": "Apply 20 (+1.5 per level) 〔Fury〕 to all allies in the room."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Combat Fury",
+    "desc": "Gain 20 (+1 per level) 〔Fury〕 every time you attack an enemy."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 580,
+  "escort": 1000,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20206,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_206.png"
+ },
+ {
+  "id": 10207,
+  "name": "King Murderer",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "Eradication",
+    "desc": "When you attack the first enemy you encounter in this battle, Apply additional damage as much as 60% of target's current LIFE."
+   },
+   {
+    "name": "Narrow Escape",
+    "desc": "Gain 2 〔Dodge Trap〕 when entering the dungeon. Damage received from traps decrease by 30%."
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Stealth",
+    "desc": "Gain 1 〔Stealth〕 at the start of the battle."
+   },
+   {
+    "name": "Feint",
+    "desc": "Receive 66% less damage from AoE attacks."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 620,
+  "escort": 1040,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20207,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_207.png"
+ },
+ {
+  "id": 10208,
+  "name": "Vagabond",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Samurai",
+    "desc": "20% chance to deal additional damage as much as 50% of target's current LIFE when attacking an enemy."
+   },
+   {
+    "name": "Blindsense",
+    "desc": "Become immune to 〔Blind〕 and 〔Panic〕."
+   },
+   {
+    "name": "Spin Strike",
+    "desc": "Inflict {DMG} damage to all enemies in the room.",
+    "dmg": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Feint",
+    "desc": "Receive 66% less damage from AoE attacks."
+   },
+   {
+    "name": "Foresight",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 2 times."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 400,
+  "escort": 820,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20208,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_208.png"
+ },
+ {
+  "id": 10209,
+  "name": "Blacksmith",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "Engineer",
+    "desc": "Apply additional damage as much as 〔Armor〕 applied to target, and remove all 〔Armor〕, 〔Shield〕, and 〔Defense〕.",
+    "dmg": [
+     10.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Weapon Break",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Weak〕 to an enemy.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Armor Break",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Fragile〕 to an enemy.",
+    "dmg": [
+     16.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Leather Armor",
+    "desc": "Gain 〔Armor〕 as much as 10% of maximum LIFE at the beginning of the battle, and 1 〔Dodge〕."
+   },
+   {
+    "name": "Willpower",
+    "desc": "Become immune to 〔Stun〕 and 〔Rigidity〕."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 360,
+  "escort": 780,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20209,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_209.png"
+ },
+ {
+  "id": 10210,
+  "name": "Inuit",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 16,
+  "skills": [
+   {
+    "name": "Frosty Wind",
+    "desc": "Become immune to 〔Slow〕. Apply 8 〔Slow〕 to all monsters upon entering the battle room."
+   },
+   {
+    "name": "Frosty Tornado",
+    "desc": "Apply 3 〔Slow〕 to all enemies in the room."
+   },
+   {
+    "name": "Frost Arrow",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Slow〕 to an enemy.",
+    "dmg": [
+     14.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Avalanche",
+    "desc": "When inflicting damage, Apply 3 〔Slow〕 and 〔Frostbite〕 to target."
+   },
+   {
+    "name": "Survival Instinct",
+    "desc": "Restore {HEAL} LIFE and leave the battle immediately. Not effective in the Dark Lord's Room.",
+    "dmg": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 16,
+  "special": 11,
+  "boss": 440,
+  "escort": 860,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20210,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_210.png"
+ },
+ {
+  "id": 10211,
+  "name": "Maid",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 15,
+  "skills": [
+   {
+    "name": "Cleaner",
+    "desc": "Inflict {DMG} damage to target and remove a random buff given to target.",
+    "dmg": [
+     24.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Sandthrower",
+    "desc": "Inflict {DMG} damage and Apply 1 〔Blind〕 to an enemy.",
+    "dmg": [
+     8.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Sandstorm",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Blind〕 to all enemies in the room.",
+    "dmg": [
+     16.0,
+     1.5
+    ]
+   },
+   {
+    "name": "Mass Accel",
+    "desc": "Apply 2 〔Acceleration〕 to all allies in the room."
+   },
+   {
+    "name": "Disarm",
+    "desc": "Apply 5 〔Weak〕 to an enemy."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 15,
+  "special": 10,
+  "boss": 380,
+  "escort": 800,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20211,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_211.png"
+ },
+ {
+  "id": 10212,
+  "name": "Snake Tamer",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 17,
+  "skills": [
+   {
+    "name": "Snake Venom",
+    "desc": "When attacking enemy, Apply 〔Poison〕 as much as 50% of target's current LIFE."
+   },
+   {
+    "name": "Scarlet Moon",
+    "desc": "Apply 8 (+0.8 per level) 〔Vampire〕, 2 〔Bloodlust〕 to all allies in the room."
+   },
+   {
+    "name": "Immortal Body",
+    "desc": "All healing effect is doubled if LIFE is below 50%."
+   },
+   {
+    "name": "Multistrike",
+    "desc": "Inflict {DMG} damage to an enemy. Repeat 3 times.",
+    "dmg": [
+     6.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Blindsense",
+    "desc": "Become immune to 〔Blind〕 and 〔Panic〕."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 17,
+  "special": 12,
+  "boss": 480,
+  "escort": 900,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20212,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_212.png"
+ },
+ {
+  "id": 10213,
+  "name": "Dancer",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "Ultimate Dance",
+    "desc": "Gain 1 〔Dodge〕 for every damage received."
+   },
+   {
+    "name": "Intuition",
+    "desc": "Gain 5 〔Dodge Trap〕 when entering the dungeon. Damage received from traps decrease by 60%."
+   },
+   {
+    "name": "Strangle",
+    "desc": "Inflict {DMG} damage and Apply 3 〔Panic〕 to an enemy.",
+    "dmg": [
+     12.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Heavy Blow",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Stun〕 to an enemy.",
+    "dmg": [
+     20.0,
+     3.0
+    ]
+   },
+   {
+    "name": "Foresight",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 2 times."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 560,
+  "escort": 980,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20213,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_213.png"
+ },
+ {
+  "id": 10214,
+  "name": "Magic Swordsman",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 18,
+  "skills": [
+   {
+    "name": "Cursed Being",
+    "desc": "Apply 10 〔Curse〕 to all enemies in the room when entering the Battle Room. Apply 3 〔Curse〕 to enemy every time you inflict damage to an enemy."
+   },
+   {
+    "name": "Big Explosion",
+    "desc": "Inflict {DMG} damage to all enemies in adjacent rooms.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Magic Barrier",
+    "desc": "Apply 3 〔Shield〕 to all allies in the room."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   },
+   {
+    "name": "Ruler's Gloves",
+    "desc": "Gain 20 (+2 per level) 〔Pleasure〕 every time dealing or receiving damage."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 18,
+  "special": 13,
+  "boss": 600,
+  "escort": 1020,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20214,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_214.png"
+ },
+ {
+  "id": 10216,
+  "name": "Higher Paladin",
+  "kind": "전설 용사",
+  "grade": 5,
+  "order": 19,
+  "skills": [
+   {
+    "name": "Salvation",
+    "desc": "Recover all of target's LIFE, and Apply 〔Armor〕 as much as 100% of the restored LIFE.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Commander",
+    "desc": "Apply 20 (+1.5 per level) 〔Fury〕 to all allies in the room."
+   },
+   {
+    "name": "Divine Blessing",
+    "desc": "Apply 1 〔Quick〕, 1 〔Acceleration〕, 1 〔Shield〕, and {BV4} 〔Focus〕 to allies."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   },
+   {
+    "name": "Holy Warrior",
+    "desc": "Gain 3 〔Hatred〕, 3 〔Shield〕 when entering the Battle Room."
+   }
+  ],
+  "mental": 300.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 640,
+  "escort": 1060,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20216,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_216.png"
+ },
+ {
+  "id": 10217,
+  "name": "Archangel",
+  "kind": "전설 용사",
+  "grade": 6,
+  "order": 19,
+  "skills": [
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Ruling Light",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Blind〕 to all enemies in the room.",
+    "dmg": [
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Silver Weapon",
+    "desc": "Apply 100% additional damage to enemy under 〔Immortality〕 effect, and decrease their 〔Immortality〕 stat by 1.5."
+   },
+   {
+    "name": "Holy Response",
+    "desc": "Gain 2 〔Shield〕 every time LIFE is recovered."
+   }
+  ],
+  "mental": 350.0,
+  "minDiff": 0,
+  "minDiffName": null,
+  "general": 19,
+  "special": 14,
+  "boss": 660,
+  "escort": 1080,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20217,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_217.png"
+ },
+ {
+  "id": 10218,
+  "name": "Coo-King",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 25,
+  "skills": [
+   {
+    "name": "Glutted Stomach",
+    "desc": "Gain 5 〔Absorption〕 at the beginning of battle. On every 8th attack, remove 〔Fury〕, 〔Acceleration〕, and 〔Rampage〕 from all monsters in adjacent rooms and Apply them 3 〔Overweight〕."
+   },
+   {
+    "name": "Aptitude",
+    "desc": "Cooldown of Active skills is reduced to half."
+   },
+   {
+    "name": "Elastic Armor",
+    "desc": "Gain 10 〔Elasticity〕 at the beginning of battle. Upon receiving 2th damage, Gain 1 〔Elasticity〕."
+   },
+   {
+    "name": "Absolute Barrier",
+    "desc": "Apply 5 〔Shield〕 to an ally."
+   },
+   {
+    "name": "Immortal Body",
+    "desc": "All healing effect is doubled if LIFE is below 50%."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 25,
+  "special": 20,
+  "boss": 1100,
+  "escort": 1580,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": false
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20218,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_218.png"
+ },
+ {
+  "id": 10219,
+  "name": "Jeweler",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 26,
+  "skills": [
+   {
+    "name": "Rainbow Gemstones",
+    "desc": "Turn all 〔Burn〕, 〔Shock〕, 〔Poison〕, and 〔Corpse Explosion〕 stacks into 〔Armor〕 at a low chance. When attacking enemy, inflict additional damage as much as 10% of 〔Armor〕 stack."
+   },
+   {
+    "name": "Rune Prison",
+    "desc": "Apply 2 〔Rigidity〕 to an enemy."
+   },
+   {
+    "name": "Frosty Tornado",
+    "desc": "Apply 3 〔Slow〕 to all enemies in the room."
+   },
+   {
+    "name": "Mass Accel",
+    "desc": "Apply 2 〔Acceleration〕 to all allies in the room."
+   },
+   {
+    "name": "Earthquake",
+    "desc": "Inflict {DMG} damage and Apply 2 〔Stun〕 to all enemies in the room.",
+    "dmg": [
+     16.0,
+     1.2
+    ]
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 26,
+  "special": 21,
+  "boss": 1120,
+  "escort": 1600,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20219,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_219.png"
+ },
+ {
+  "id": 10220,
+  "name": "Tactical Weapon",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 27,
+  "skills": [
+   {
+    "name": "Blaster",
+    "desc": "Attack all monsters in the current room and the Dark Lord's Room. Monster's attack will never miss.",
+    "dmg": [
+     100.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Commander",
+    "desc": "Apply 20 (+1.5 per level) 〔Fury〕 to all allies in the room."
+   },
+   {
+    "name": "Mirror Armor",
+    "desc": "Gain 3 〔Mirror〕 at the beginning of battle. Upon receiving 8th damage, Gain 1 〔Mirror〕."
+   },
+   {
+    "name": "Pathfinder",
+    "desc": "Apply 1 〔Dodge Trap〕 to all heroes upon death by trap. Apply 2 〔Dodge〕 to all heroes upon death by another character."
+   },
+   {
+    "name": "Plate Armor",
+    "desc": "Gain 〔Armor〕 as much as 30% of maximum LIFE at the beginning of the battle, but also Gain 3 〔Slow〕."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 27,
+  "special": 22,
+  "boss": 1140,
+  "escort": 1620,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20220,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_220.png"
+ },
+ {
+  "id": 10221,
+  "name": "Witch of Death",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 28,
+  "skills": [
+   {
+    "name": "Sacred Jewel",
+    "desc": "Deals {DMG} damage to all enemies in the dungeon and changes 〔Immortality〕 possessed by the target to 〔Curse〕. Gain 25 〔Immortality〕 at the beginning of battle.",
+    "dmg": [
+     200.0,
+     2.0
+    ]
+   },
+   {
+    "name": "Vow of Death",
+    "desc": "Gain 3 〔Immortality〕 at the beginning of battle. Upon receiving 6th damage, Gain 1 〔Immortality〕."
+   },
+   {
+    "name": "Mana Shield",
+    "desc": "Apply 3 〔Shield〕 to an ally."
+   },
+   {
+    "name": "Foresight",
+    "desc": "Gain 1 〔Dodge〕 when damage is received 2 times."
+   },
+   {
+    "name": "Illusion",
+    "desc": "Gain 5 〔Phantom〕 at the beginning of battle. Upon receiving 2th damage, Gain 1 〔Phantom〕."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 28,
+  "special": 23,
+  "boss": 1160,
+  "escort": 1640,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20221,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_221.png"
+ },
+ {
+  "id": 10222,
+  "name": "Athena",
+  "kind": "전설 용사",
+  "grade": 7,
+  "order": 29,
+  "skills": [
+   {
+    "name": "Goddess Advent",
+    "desc": "Apply 15 〔Obey〕 and 〔Betray〕 to all monsters upon entering the Battle Room. Apply 1 〔Mirror〕 to all heroes upon death."
+   },
+   {
+    "name": "Magic Barrier",
+    "desc": "Apply 3 〔Shield〕 to all allies in the room."
+   },
+   {
+    "name": "Mana Shield",
+    "desc": "Apply 3 〔Shield〕 to an ally."
+   },
+   {
+    "name": "Holy Warrior",
+    "desc": "Gain 3 〔Hatred〕, 3 〔Shield〕 when entering the Battle Room."
+   },
+   {
+    "name": "Divine Blessing",
+    "desc": "Apply 1 〔Quick〕, 1 〔Acceleration〕, 1 〔Shield〕, and {BV4} 〔Focus〕 to allies."
+   }
+  ],
+  "mental": 400.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 29,
+  "special": 24,
+  "boss": 1180,
+  "escort": 1660,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20222,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_222.png"
+ },
+ {
+  "id": 10223,
+  "name": "Little Dragon",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 35,
+  "skills": [
+   {
+    "name": "Iron Fist",
+    "desc": "Apply 1 〔Rigidity〕 to the attacker. Also, Gain 1 〔Dodge〕 every time dealing or receiving damage from enemy."
+   },
+   {
+    "name": "Parry Weapon",
+    "desc": "Gain 1 〔Defense〕 on attack."
+   },
+   {
+    "name": "Feint",
+    "desc": "Receive 66% less damage from AoE attacks."
+   },
+   {
+    "name": "Mirror Armor",
+    "desc": "Gain 3 〔Mirror〕 at the beginning of battle. Upon receiving 8th damage, Gain 1 〔Mirror〕."
+   },
+   {
+    "name": "Combat Fury",
+    "desc": "Gain 20 (+1 per level) 〔Fury〕 every time you attack an enemy."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 35,
+  "special": 30,
+  "boss": 1680,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "The Duke's Castle",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20223,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_223.png"
+ },
+ {
+  "id": 10224,
+  "name": "Empress",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 36,
+  "skills": [
+   {
+    "name": "The Last Ruler",
+    "desc": "Apply 1 〔Immune〕 and 〔Shield〕 to all heroes upon entering the Battle Room."
+   },
+   {
+    "name": "Ruler's Staff",
+    "desc": "Apply 10 〔Obey〕 to enemies entering the room."
+   },
+   {
+    "name": "Big Explosion",
+    "desc": "Inflict {DMG} damage to all enemies in adjacent rooms.",
+    "dmg": [
+     20.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Willpower",
+    "desc": "Become immune to 〔Stun〕 and 〔Rigidity〕."
+   },
+   {
+    "name": "Defense Captain",
+    "desc": "Apply 3 〔Defense〕 to all allies in the room for every 2 attack received."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 36,
+  "special": 31,
+  "boss": 1700,
+  "escort": 1740,
+  "camps": [
+   {
+    "name": "Royal Palace",
+    "need": -1,
+    "boss": true
+   }
+  ],
+  "event": false,
+  "goddess": false,
+  "fallen": 20224,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_224.png"
+ },
+ {
+  "id": 10225,
+  "name": "Godspeaker",
+  "kind": "전설 용사",
+  "grade": 8,
+  "order": 37,
+  "skills": [
+   {
+    "name": "The Ruin of Evil",
+    "desc": "Inflict {DMG} damage to all enemies in the room and immediately kill them at a low chance. This attack cannot be missed or absorbed.",
+    "dmg": [
+     350.0,
+     3.5
+    ]
+   },
+   {
+    "name": "Holy Weapon",
+    "desc": "Gain 30 〔Hatred〕 and 〔Quick〕 upon entering the Dark Lord's Room."
+   },
+   {
+    "name": "Cleansing Armor",
+    "desc": "Gain 5 〔Immune〕 at the beginning of battle. Upon receiving 4th damage, Gain 1 〔Immune〕."
+   },
+   {
+    "name": "Silver Weapon",
+    "desc": "Apply 100% additional damage to enemy under 〔Immortality〕 effect, and decrease their 〔Immortality〕 stat by 1.5."
+   },
+   {
+    "name": "Aptitude",
+    "desc": "Cooldown of Active skills is reduced to half."
+   }
+  ],
+  "mental": 450.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": 37,
+  "special": 32,
+  "boss": 1720,
+  "escort": 1740,
+  "camps": [],
+  "event": false,
+  "goddess": false,
+  "fallen": 20225,
+  "prisoner": true,
+  "icon": "img/heroes/Hero_225.png"
+ },
+ {
+  "id": 10301,
+  "name": "Water Goddess",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Water Goddess",
+    "desc": "When entering the dungeon, all heroes become immune to 〔Slow〕, 〔Frostbite〕 and all monsters cannot Gain 〔Dodge〕 anymore."
+   },
+   {
+    "name": "Deathly Cold",
+    "desc": "All monsters Gain 3 〔Overweight〕. Also after ending an action, LIFE decreases by 1% of lost LIFE per 〔Overweight〕 possessed."
+   },
+   {
+    "name": "Eye of Truth",
+    "desc": "No debuff will cause it to attack an ally."
+   },
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20301,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_301.png"
+ },
+ {
+  "id": 10302,
+  "name": "Fire Goddess",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Fire Goddess",
+    "desc": "When entering the dungeon, all heroes on the dungeon become immune to 〔Burn〕, 〔Stun〕 and all monsters cannot Gain 〔Fury〕 anymore."
+   },
+   {
+    "name": "Black Powder Fog",
+    "desc": "All monsters Gain 〔Burn〕 equal to ATK each time they take an action. Also, when a monster in 〔Burn〕 state is attacked, all monsters in adjacent rooms receive damage equal to 〔Burn〕 stat."
+   },
+   {
+    "name": "Eye of Truth",
+    "desc": "No debuff will cause it to attack an ally."
+   },
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20302,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_302.png"
+ },
+ {
+  "id": 10303,
+  "name": "Nature Goddess",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Nature Goddess",
+    "desc": "When entering the dungeon, all heroes become immune to 〔Poison〕, 〔Chained〕 and all monsters cannot Gain 〔Regeneration〕 anymore."
+   },
+   {
+    "name": "Frenzied Poison",
+    "desc": "All monsters Gain 〔Poison〕 equal to 30% of max LIFE each time they take an action. Also, when a hero attacks a monster in 〔Poison〕 state, Gain 〔Fury〕 and 〔Regeneration〕 equal to 〔Poison〕 stat."
+   },
+   {
+    "name": "Eye of Truth",
+    "desc": "No debuff will cause it to attack an ally."
+   },
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20303,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_303.png"
+ },
+ {
+  "id": 10304,
+  "name": "Darkness Goddess",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Darkness Goddess",
+    "desc": "When entering the dungeon, all heroes become immune to 〔Corpse Explosion〕, 〔Panic〕 and all monsters cannot Gain 〔Immortality〕 anymore."
+   },
+   {
+    "name": "Dark Madness",
+    "desc": "When 〔Curse〕 or 〔Panic〕 is applied to a hero, applies an identical amount of 〔Hatred〕 and 〔Quick〕."
+   },
+   {
+    "name": "Eye of Truth",
+    "desc": "No debuff will cause it to attack an ally."
+   },
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20304,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_304.png"
+ },
+ {
+  "id": 10305,
+  "name": "Light Goddess",
+  "kind": "여신",
+  "grade": 8,
+  "order": 160,
+  "skills": [
+   {
+    "name": "Light Goddess",
+    "desc": "When entering the dungeon, all heroes become immune to 〔Shock〕, 〔Blind〕 and all monsters cannot Gain 〔Focus〕 anymore."
+   },
+   {
+    "name": "Light Bolt",
+    "desc": "When an enemy in 〔Shock〕 state attacked, deals damage 2 more times equal to 〔Shock〕 stat. In 〔Blind〕 state, the number of extra damages increase to 5."
+   },
+   {
+    "name": "Eye of Truth",
+    "desc": "No debuff will cause it to attack an ally."
+   },
+   {
+    "name": "Divine Presence",
+    "desc": "Apply 10 〔Curse〕 to enemies that have attacked you or received damage from you. Recover all heroes' LIFE at time of death."
+   },
+   {
+    "name": "Divine Brilliance",
+    "desc": "Recover {HEAL} LIFE of all allies in the room and remove all debuffs.",
+    "dmg": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "mental": 10000.0,
+  "minDiff": 21,
+  "minDiffName": "Legend",
+  "general": null,
+  "special": null,
+  "boss": null,
+  "escort": null,
+  "camps": [],
+  "event": false,
+  "goddess": true,
+  "fallen": 20305,
+  "prisoner": false,
+  "icon": "img/heroes/Hero_305.png"
+ }
+]

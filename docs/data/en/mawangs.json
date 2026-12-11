@@ -1,0 +1,2753 @@
+[
+ {
+  "id": 1001,
+  "key": "eMWTest",
+  "name": "Lilith",
+  "race": "악마",
+  "icon": "img/mawang/Mon_1001_icon.png",
+  "unlock": "처음부터 사용 가능",
+  "challenge": [
+   {
+    "name": "Metronome",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   245.0,
+   5.0
+  ],
+  "atk": [
+   26.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eWhip",
+    "name": "Whip",
+    "cost": 1,
+    "desc": "Tap the screen to inflict 12 (+ATK×1.8) damage to the nearest hero. The Dark Lord gains 1 〔Pleasure〕.",
+    "icon": "img/mawang/eWhip.png"
+   },
+   {
+    "key": "eCharm",
+    "name": "Climax",
+    "cost": 4,
+    "desc": "Give 4 〔Pleasure〕, 10 〔Focus〕 and 2 〔Ecstasy〕 to all monsters.",
+    "icon": "img/mawang/eCharm.png"
+   },
+   {
+    "key": "eLove",
+    "name": "Forbidden Love",
+    "cost": 10,
+    "desc": "Give 20 〔Hatred〕 to all monsters and recovers LIFE as much as 100% of LIFE lost. Give all heroes 5 〔Charm〕.",
+    "icon": "img/mawang/eLove.png"
+   },
+   {
+    "key": "eObey",
+    "name": "Obey",
+    "cost": 20,
+    "desc": "Inflict damage to all heroes equal to 2000% of 〔Pleasure〕 granted to the Dark Lord and give 20 〔Obey〕.",
+    "icon": "img/mawang/eObey.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Whip",
+    "desc": "「Whip」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Queen's Orders",
+    "desc": "〔Pleasure〕 given to the Dark Lord with 「Whip」 is also given to a random ally.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Charm",
+    "desc": "Unlocks 「Climax」.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Whip of Temptation",
+    "desc": "Inflicting damage with 「Whip」 will give 1 〔Charm〕 at a low chance.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Succubus",
+    "desc": "Start the game with a Succubus Girl in your deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Forbidden Love",
+    "desc": "「Forbidden Love」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Long Whip",
+    "desc": "「Whip」 inflicts additional damage to 2 other enemy.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Pleasure",
+    "desc": "Damage of 「Whip」 increases equal to 100% of 〔Pleasure〕 granted to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Succubi Sisters",
+    "desc": "Start the game with 2 Succubus Girls in your deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Perfume",
+    "desc": "Every time an enemy enters the Dark Lord's Room, give 1 〔Mirror〕 to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Obey",
+    "desc": "「Obey」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Deep Affection",
+    "desc": "Damage inflicted to enemy increases by 5% per 1 〔Charm〕 given to self.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Off Guard",
+    "desc": "〔Charm〕 ignores 〔Immune〕.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Loyalty",
+    "desc": "Get 1 〔Rampage〕 every time 〔Pleasure〕 activates.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Long Live the Queen",
+    "desc": "Give all 〔Pleasure〕 owned when a monster dies.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "Extra 〔Pleasure〕 is given equal to 100% of the stat given by 〔Regeneration〕, 〔Fury〕 and 〔Pleasure〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Pleasure〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "When enemy is in 〔Charm〕 or 〔Haze〕 state, effect of 〔Vulnerable〕 increases by 100%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Pleasure〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Prevent Pleasure reduction",
+     "desc": "Increases the chance of 〔Pleasure〕 stacks remaining unchanged after 〔Pleasure〕 is triggered.",
+     "per": "1.4%",
+     "max": 50
+    },
+    {
+     "name": "Ecstasy reduces damage",
+     "desc": "Receive less damage while under effect of 〔Ecstasy〕.",
+     "per": "1.8%",
+     "max": 50
+    },
+    {
+     "name": "Obey efficiency",
+     "desc": "Increases the effect of 〔Obey〕 on enemies.",
+     "per": "3%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Obey extra damage",
+     "desc": "Enemies with 〔Obey〕 receive more damage.",
+     "per": "3%",
+     "max": 50
+    },
+    {
+     "name": "More Pleasure Acquisition",
+     "desc": "Increases 〔Pleasure〕 acquisition amount.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Get Ecstasy on attack",
+     "desc": "Get 〔Ecstasy〕 at a low chance when attacking.",
+     "per": "1%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Lilith",
+   "Transcendent Lilith",
+   "Honeymoon Lilith",
+   "Lilith the Empress",
+   "Lilith the Celestial Angel",
+   "Lilith on the Beach",
+   "Witch Lilith",
+   "Santa Lilith",
+   "Little Lilith",
+   "Lovely Lilith",
+   "White Lilith",
+   "Lilith of Tea-set "
+  ]
+ },
+ {
+  "id": 1002,
+  "key": "eMWTest2",
+  "name": "Elizabeth",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1002_icon.png",
+  "unlock": "처음부터 사용 가능",
+  "challenge": [
+   {
+    "name": "Choose A or B",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eBite",
+    "name": "Bite",
+    "cost": 1,
+    "desc": "Tap the screen to deal 12 (+ATK×1.5) damage to the nearest hero, and 1% extra damage per 〔Bloodlust〕 granted to the Dark Lord. The Dark Lord gains 〔Vampire〕 when the enemy receives damage.",
+    "icon": "img/mawang/eBite.png"
+   },
+   {
+    "key": "eBatswarm",
+    "name": "Vampiric Impulse",
+    "cost": 4,
+    "desc": "Grants 4 〔Vampire〕 and 4 〔Bloodlust〕 to all monsters.",
+    "icon": null
+   },
+   {
+    "key": "eBloodlord",
+    "name": "Blood Lord",
+    "cost": 10,
+    "desc": "The Dark Lord absorbs all 〔Vampire〕 of all monsters who possess 〔Vampire〕. Gains extra 〔Fury〕 and 〔Armor〕 per absorbed stat, and the monster who loses 〔Vampire〕 gains LIFE equal to it.",
+    "icon": null
+   },
+   {
+    "key": "eBloodflow",
+    "name": "Hemokinesis",
+    "cost": 20,
+    "desc": "Spends all of the 〔Vampire〕 granted to the Dark Lord to deal 280 (+ATK×10) damage and extra damage equal to 300% of the stacks spent to all heroes, and grants 〔Fury〕 equal to the stacks to all monsters.",
+    "icon": "img/mawang/eBloodflow.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Bite",
+    "desc": "「Bite」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Anemia",
+    "desc": "Give 3 〔Vulnerable〕 to enemy you damaged using 「Bite」.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Bat Colony",
+    "desc": "「Vampiric Impulse」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Bloodthirst",
+    "desc": "Damage of 「Bite」 increases equal to 100% of 〔Vampire〕 granted to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Vampire",
+    "desc": "Start the game with a Vampire Girl in your deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Blood Lord",
+    "desc": "「Blood Lord」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Blood Rage",
+    "desc": "You get 〔Fury〕 as much as LIFE recovered using 〔Vampire〕.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Blood River",
+    "desc": "When a monster in 〔Bloodlust〕 status deals damage to an enemy, it deals 10% extra damage per 〔Bloodlust〕 it possesses.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Vampire Sisters",
+    "desc": "Start the game with 2 Vampire Girls in your deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Bloody Smell",
+    "desc": "Every time an enemy enters the Dark Lord's Room, give 3 〔Bloodlust〕 to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Hemokinesis",
+    "desc": "「Hemokinesis」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Blood Armor",
+    "desc": "Get 〔Armor〕 as much as 30% of LIFE recovered by 〔Vampire〕.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Blood Circulation",
+    "desc": "When LIFE is full, recovery with 〔Vampire〕 will not consume 〔Vampire〕.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Vampire Bat",
+    "desc": "Grants 〔Fury〕 equal to 50% of 〔Vampire〕 granted by 「Vampiric Impulse」.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Hemostasis",
+    "desc": "When 「Hemokinesis」 is used, 〔Vampire〕 is not consumed at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Vampire〕 is given as much as 100% of the value given by 〔Regeneration〕, 〔Fury〕 and 〔Vampire〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Vampire〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "When in 〔Bloodlust〕 state, effect of 〔Vampire〕 increases by 50%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Vampire〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Vampire extra damage",
+     "desc": "Inflict additional damage to the enemy in proportion to 〔Vampire〕 stacks.",
+     "per": "10%",
+     "max": 50
+    },
+    {
+     "name": "Generate Armor with Vampire",
+     "desc": "When 〔Vampire〕 is triggered, get 〔Armor〕 in proportion to 〔Vampire〕 stacks.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Prevent Vampire reduction",
+     "desc": "Increases the chance of 〔Vampire〕 stacks remaining unchanged after 〔Vampire〕 is triggered.",
+     "per": "1.6%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Get bonus Fury with Bloodlust",
+     "desc": "When getting 〔Bloodlust〕 stacks, get bonus 〔Fury〕 as much as the amount in proportion to 〔Vampire〕 stacks.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Get Regeneration for overhealing with Vampire",
+     "desc": "Get 〔Regeneration〕 as much as the amount in proportion to LIFE overhealed with 〔Vampire〕.",
+     "per": "4%",
+     "max": 50
+    },
+    {
+     "name": "Bloodlust reduces damage",
+     "desc": "Receive less damage while under effect of 〔Bloodlust〕.",
+     "per": "1.8%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Elizabeth",
+   "Transcendent Elizabeth",
+   "Bloody Queen Elizabeth",
+   "Elizabeth the Vampire Princess",
+   "Elizabeth the Blood Admiral",
+   "Elizabeth on the beach",
+   "Witch Elizabeth",
+   "Ice Queen Elizabeth",
+   "Little Elizabeth",
+   "Lovely Elizabeth",
+   "Black Elizabeth",
+   "Elizabeth of Tea-set "
+  ]
+ },
+ {
+  "id": 1003,
+  "key": "eMWTest3",
+  "name": "Rebecca",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1003_icon.png",
+  "unlock": "마계 상점에서 해금",
+  "challenge": [
+   {
+    "name": "A Poor Tenant",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eDarkbolt",
+    "name": "Shadow Arrow",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 12 (+ATK×1.5) damage to the nearest hero, and give 1 〔Corpse Explosion〕.",
+    "icon": "img/mawang/eDarkbolt.png"
+   },
+   {
+    "key": "eScream",
+    "name": "Scream of Death",
+    "cost": 4,
+    "desc": "Deals 24 (+ATK×1.8) damage to all heroes and grants 2 〔Panic〕 and 2 〔Curse〕.",
+    "icon": "img/mawang/eScream.png"
+   },
+   {
+    "key": "eLifedeath",
+    "name": "Life and Death",
+    "cost": 10,
+    "desc": "Give 5 〔Immortality〕 to all monsters. Give 3 〔Corpse Explosion〕 to all heroes.",
+    "icon": "img/mawang/eLifedeath.png"
+   },
+   {
+    "key": "eDecay",
+    "name": "Death Command",
+    "cost": 20,
+    "desc": "Give 10 〔Immortal Rage〕, 40 〔Focus〕, and 10 〔Fury〕 to all monsters.",
+    "icon": "img/mawang/eDecay.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Shadow Arrow",
+    "desc": "「Shadow Arrow」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Crack of Darkness",
+    "desc": "「Shadow Arrow」 grants 3 〔Vulnerable〕.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Scream of Death",
+    "desc": "「Scream of Death」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Nasty Scream",
+    "desc": "Give 5 〔Vulnerable〕 to enemies that were damaged from 「Scream of Death」.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Immortal Aid",
+    "desc": "Start the game with a Reaper in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Life and Death",
+    "desc": "「Life and Death」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Penetrating Darkness",
+    "desc": "「Shadow Arrow」 gives double the amount of 〔Corpse Explosion〕 to enemies under effect of 〔Panic〕.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Cohesive Darkness",
+    "desc": "「Shadow Arrow」 gives 3 〔Panic〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Immortal Reinforcement",
+    "desc": "Start the game with a Lich Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Room of Fear",
+    "desc": "Give 3 〔Panic〕 to enemy entering Dark Lord's Room.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Decay",
+    "desc": "「Death Command」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Penetrating Soul",
+    "desc": "Whenever an ally monster dies, Rebecca gets 5 〔Immortality〕.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Soul Arrow",
+    "desc": "Damage of 「Shadow Arrow」 is increased by 20% per 1 〔Immortality〕 stat given to Rebecca.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Expansion",
+    "desc": "The damage area of 〔Corpse Explosion〕 is transferred to an adjacent room.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Rotten Flesh",
+    "desc": "Fury given by 「Death Command」 increases in proportion to the lost LIFE of target.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Corpse Explosion〕 is given as much as 50% of the value given by 〔Burn〕, 〔Shock〕 and 〔Corpse Explosion〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Corpse Explosion〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Ally's 〔Regenerated Body〕 effect decreases by 80%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Corpse Explosion〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Immortality LIFE recovery",
+     "desc": "Recover a small amount of LIFE (in proportion to Max LIFE) when 〔Immortality〕 is triggered.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Get bonus Shield upon Immortality trigger",
+     "desc": "When 〔Immortality〕 is triggered, get 〔Shield〕 at a low chance.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Trigger Corpse Explosion when hit",
+     "desc": "When an enemy with 〔Corpse Explosion〕 receives damage, 〔Corpse Explosion〕 is triggered immediately at a low chance.",
+     "per": "2%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Immortal Rage efficiency",
+     "desc": "Increases the effect of 〔Immortal Rage〕.",
+     "per": "4%",
+     "max": 50
+    },
+    {
+     "name": "Wider Corpse Explosion range",
+     "desc": "When 〔Corpse Explosion〕 is activated, has a low chance to deal damage to all enemies in the dungeon.",
+     "per": "1%",
+     "max": 50
+    },
+    {
+     "name": "Corpse Explosion efficiency",
+     "desc": "Increases the damage of 〔Corpse Explosion〕.",
+     "per": "2%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Rebecca",
+   "Transcendent Rebecca",
+   "Grim Rebecca",
+   "Rebecca in Fox Mask",
+   "Rebecca the Dark Empress",
+   "Lifeguard Rebecca",
+   "Witch Rebecca",
+   "Rebecca of the Snowy Field",
+   "Little Rebecca",
+   "Lovely Rebecca",
+   "White Rebecca",
+   "Rebecca of Tea-set "
+  ]
+ },
+ {
+  "id": 1004,
+  "key": "eMWTest4",
+  "name": "Emma",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1004_icon.png",
+  "unlock": "마계 상점에서 해금",
+  "challenge": [
+   {
+    "name": "Broken Illusion",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eSplit",
+    "name": "Split",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 12 (+ATK×1.5) damage to the nearest hero, and give 0.5 〔Fury〕 to the Dark Lord.",
+    "icon": "img/mawang/eSplit.png"
+   },
+   {
+    "key": "eShout",
+    "name": "Rallying Cry",
+    "cost": 4,
+    "desc": "Give 2 Fury, 5 〔Hatred〕, and 2 〔Merciless〕 to monsters in combat.",
+    "icon": "img/mawang/eShout.png"
+   },
+   {
+    "key": "eRagebomb",
+    "name": "Fury Explosion",
+    "cost": 10,
+    "desc": "Inflict damage as much as Emma's 1000% of 〔Fury〕 stack and give 3 〔Stun〕 to all heroes.",
+    "icon": "img/mawang/eRagebomb.png"
+   },
+   {
+    "key": "eEncourage",
+    "name": "Encouragement",
+    "cost": 20,
+    "desc": "Generate 20 〔Fury〕 for all monsters, and give them 10 〔Focus〕, 〔Defense〕, and 〔Elasticity〕.",
+    "icon": "img/mawang/eEncourage.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Split",
+    "desc": "「Split」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Cheer",
+    "desc": "Using 「Split」 will give the same amount of 〔Fury〕 to a random monster in the dungeon.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Rallying Cry",
+    "desc": "「Rallying Cry」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Powerful Cry",
+    "desc": "Using 「Rallying Cry」 gives 1 〔Rigidity〕 to enemies in combat.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Minotaur",
+    "desc": "Start the game with a Minotaur Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Fury Explosion",
+    "desc": "「Fury Explosion」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Armor Breaker",
+    "desc": "Inflicting damage with 「Split」 gives 3 〔Vulnerable〕 and 〔Corruption〕.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Pain Tolerance",
+    "desc": "「Fury Explosion」 gives 〔Armor〕 to the Dark Lord as much as 50% of Emma's 〔Fury〕.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Minotaur Sisters",
+    "desc": "Start the game with 2 Minotaur Girls in your deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Pressure",
+    "desc": "Give 3 〔Stun〕 to enemy entering Dark Lord's Room.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Encouragement",
+    "desc": "「Encouragement」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Revenge",
+    "desc": "Whenever an ally monster dies, Emma gets 〔Fury〕 as much as 300% of ATK.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Vigor",
+    "desc": "When 「Split」 targets an enemy in 〔Vulnerable〕 state, it deals damage to all enemies in the area where that target exists.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Rage Focus",
+    "desc": "When in the 〔Focus〕 state, the 〔Fury〕 acquired is increased by 150%.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Inspire",
+    "desc": "「Encouragement」 gives 〔Regeneration〕 as much as 100% of LIFE lost.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Fury〕 is given as much as 100% of the value given by 〔Armor〕, 〔Vampire〕 and 〔Fury〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 400% more 〔Fury〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Enemy's 〔Fury〕 effect decreases by 50%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Fury〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "More Fury Acquisition",
+     "desc": "Increases 〔Fury〕 acquisition amount.",
+     "per": "4%",
+     "max": 50
+    },
+    {
+     "name": "Fury reduces damage",
+     "desc": "Receive less damage while under effect of 〔Fury〕.",
+     "per": "1.8%",
+     "max": 50
+    },
+    {
+     "name": "Prevent Fury reduction",
+     "desc": "At a low chance, the 〔Fury〕 stack is not used even after attack.",
+     "per": "1.2%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Get Merciless on attack",
+     "desc": "At attack, get 〔Merciless〕 at a low chance.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Reduce efficiency of enemy's Fury ",
+     "desc": "Reduces efficiency of enemy's 〔Fury〕",
+     "per": "1.8%",
+     "max": 50
+    },
+    {
+     "name": "Fury efficiency",
+     "desc": "Increases the effect of 〔Fury〕.",
+     "per": "2%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Emma",
+   "Transcendent Emma",
+   "Uhwudong Emma",
+   "Cherry Blossom Emma",
+   "Emma the Celestial Angel",
+   "Surfing Emma",
+   "Wizard Emma",
+   "Rudolph Emma",
+   "Little Emma",
+   "Lovely Emma",
+   "Black Emma",
+   "Emma of Tea-set "
+  ]
+ },
+ {
+  "id": 1005,
+  "key": "eMWTest5",
+  "name": "Tania",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1005_icon.png",
+  "unlock": "마계 상점에서 해금",
+  "challenge": [
+   {
+    "name": "Fate Unknown",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eIgnite",
+    "name": "Ignite",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 10 (+ATK×1.6) damage to the nearest hero, and give 3 〔Burn〕.",
+    "icon": "img/mawang/eIgnite.png"
+   },
+   {
+    "key": "eBurning",
+    "name": "Burning Will",
+    "cost": 4,
+    "desc": "Give 4 〔Focus〕 and 〔Acceleration〕 to all monsters.",
+    "icon": "img/mawang/eBurning.png"
+   },
+   {
+    "key": "eLivingbomb",
+    "name": "Combustion",
+    "cost": 10,
+    "desc": "Cause explosion to all heroes under effect of 〔Burn〕. The explosion will consume all of heroes' 〔Burn〕 and inflict damage as much as 300% of 〔Burn〕 stat to all heroes in the area.",
+    "icon": "img/mawang/eLivingbomb.png"
+   },
+   {
+    "key": "eCombust",
+    "name": "Combust",
+    "cost": 20,
+    "desc": "Give 15 〔Burn〕 and 3 〔Living Bomb〕 to all enemies.",
+    "icon": "img/mawang/eCombust.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Ignite",
+    "desc": "「Ignite」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Flame Explosion",
+    "desc": "「Ignite」 gives 1 〔Living Bomb〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Burning Will",
+    "desc": "「Burning Will」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "News of Victory",
+    "desc": "Dark Lord gets 5 〔Acceleration〕 when a hero dies.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Phoenix",
+    "desc": "Start the game with a Phoenix in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Living Bomb",
+    "desc": "「Combustion」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Complete Combustion",
+    "desc": "The damage of 「Ignite」 increases 20% per 〔Acceleration〕 possessed by the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Firecracker",
+    "desc": "Grants 1 〔Quick〕 to all monsters per enemy killed with 「Combustion」.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Ifrit",
+    "desc": "Start the game with a Ifrit Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Excitement",
+    "desc": "Every time a hero enters the Dark Lord's Room, give 3 〔Acceleration〕 to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Combust",
+    "desc": "「Combust」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Excitement",
+    "desc": "When 「Ignite」 targets an enemy in 〔Living Bomb〕 state, it deals damage to all enemies in the area where that target exists.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Overspeed",
+    "desc": "Default DEX increases by 1% per 1 〔Acceleration〕 given to self. It increases up to 200%.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Heated Weapon",
+    "desc": "When dealing damage to an enemy, deals extra 20% of 〔Burn〕 possessed by the target.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Blazing Heat",
+    "desc": "〔Burn〕 ignores 〔Immune〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Burn〕 is given as much as 100% of the value given by 〔Shock〕, 〔Poison〕 and 〔Burn〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Burn〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "When enemy 〔Burn〕 is activated, receives damage equal to 〔Burn〕 and the stat is halved.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Burn〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Give Burn, remove Armor",
+     "desc": "When giving 〔Burn〕 to an enemy, reduce their 〔Armor〕 in proportion to the 〔Burn〕 amount.",
+     "per": "20%",
+     "max": 50
+    },
+    {
+     "name": "Reduce enemy LIFE recovery",
+     "desc": "Reduces enemy's LIFE recovery.",
+     "per": "1.8%",
+     "max": 50
+    },
+    {
+     "name": "Wider Living Bomb range",
+     "desc": "When 〔Living Bomb〕 is activated, has a low chance to deal damage to all enemies in the dungeon.",
+     "per": "1%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Reduce efficiency of enemy's Acceleration",
+     "desc": "Reduces efficiency of enemy's 〔Acceleration〕",
+     "per": "3%",
+     "max": 50
+    },
+    {
+     "name": "Living Bomb efficiency",
+     "desc": "Increases the damage of 〔Living Bomb〕.",
+     "per": "4%",
+     "max": 50
+    },
+    {
+     "name": "Burn extra damage",
+     "desc": "Inflict extra damage to the enemy with 〔Burn〕 in proportion to their 〔Burn〕 stacks.",
+     "per": "1%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Tania",
+   "Transcendent Tania",
+   "Lantern Tania",
+   "Tania and Fire Festival",
+   "Tania and Fireworks",
+   "Tania on Vacation",
+   "Witch Tania",
+   "Soldier Tania",
+   "Little Tania",
+   "Lovely Tania",
+   "White Tania",
+   "Tania of Tea-set "
+  ]
+ },
+ {
+  "id": 1006,
+  "key": "eMWTest6",
+  "name": "Floria",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1006_icon.png",
+  "unlock": "마계 상점에서 해금",
+  "challenge": [
+   {
+    "name": "Big Earthquake",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eDrain",
+    "name": "Nutrient Absorption",
+    "cost": 1,
+    "desc": "Deals 10 (+ATK×1) damage to the nearest hero and grants 1 〔Seed〕 to the Dark Lord. When 〔Seed〕 is used at 10 or higher, spends all 〔Seed〕 to deal damage to all heroes in the dungeon and also deal 20% extra damage per 〔Seed〕 spent.",
+    "icon": "img/mawang/eDrain.png"
+   },
+   {
+    "key": "eNature",
+    "name": "Nature's Protection",
+    "cost": 3,
+    "desc": "Grants 1 〔Regeneration〕 to all monsters and the Dark Lord gains 2 〔Seed〕. When 〔Seed〕 is used at 6 or higher, spends all 〔Seed〕 to grant 〔Absorption〕 and 〔Rebound〕 equal to the stacks spent to all monsters.",
+    "icon": "img/mawang/eNature.png"
+   },
+   {
+    "key": "ePurify",
+    "name": "Enraged Nature",
+    "cost": 10,
+    "desc": "Grants 10 〔Fury〕 and 20 〔Focus〕 to all monsters and the Dark Lord gains 5 〔Seed〕. When 〔Seed〕 is used at 10 or higher, spends all 〔Seed〕 to grant 〔Hatred〕 and 〔Rebound〕 equal to the stacks spent to all monsters.",
+    "icon": "img/mawang/ePurify.png"
+   },
+   {
+    "key": "eHarvest",
+    "name": "Harvest",
+    "cost": 20,
+    "desc": "Deals 400 (+ATK×10) damage to all enemies and gains 〔Seed〕 equal to the number of enemies damaged. When 〔Seed〕 is 50 or higher, spends all 〔Seed〕 to grant 〔Elasticity〕 and 〔Rebound〕 to all allies.",
+    "icon": "img/mawang/eHarvest.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Nutrient Absorption",
+    "desc": "「Nutrient Absorption」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Tiny Seed",
+    "desc": "Get extra 1 〔Seed〕 if enemy is defeated with 「Nutrient Absorption」.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Nature's Protection",
+    "desc": "「Nature's Protection」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Fruit of Protection",
+    "desc": "When the Dark Lord is damaged, the damage is decreased by 1% per 〔Seed〕 possessed.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Nymph",
+    "desc": "Start the game with a Nymph Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Cleanse",
+    "desc": "「Enraged Nature」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Nature's Power",
+    "desc": "「Nature's Protection」 gives 1 extra 〔Nature's Power〕.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Harmony",
+    "desc": "Give 100% 〔Fury〕 as much as 〔Regeneration〕 given by 「Nature's Protection」.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Ent",
+    "desc": "Start the game with a Ent Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Field",
+    "desc": "Every time a hero enters the Dark Lord's Room, give 3 〔Seed〕 to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Harvest",
+    "desc": "「Harvest」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Tree Bark",
+    "desc": "〔Absorption〕 will be triggered at 5% LIFE.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Nature",
+    "desc": "When LIFE is full, recovery with 〔Regeneration〕 will not consume 〔Regeneration〕.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Elasticity",
+    "desc": "Inflict extra damage as much as 20% per your 〔Rebound〕 stack.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Mother Nature",
+    "desc": "「Harvest」 gives 20 〔Focus〕 to allies and 20 〔Weak〕 to enemies.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Regeneration〕 is given as much as 100% of the value given by 〔Armor〕, 〔Fury〕 and 〔Regeneration〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 400% more 〔Regeneration〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Ally's 〔Regenerated Skin〕 effect decreases by 80%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Regeneration〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Get extra Seed",
+     "desc": "When you get 〔Seed〕 stacks, get extra 〔Seed〕 at a low chance.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Regeneration proportional damage",
+     "desc": "Inflict additional damage to the enemy in proportion to 〔Regeneration〕 stacks.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Armor extra damage",
+     "desc": "Inflict more damage to enemies under effect of 〔Armor〕.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Initial Seed stacks",
+     "desc": "Get 〔Seed〕 at the beginning of battle.",
+     "per": "1",
+     "max": 50
+    },
+    {
+     "name": "Eliminate debuff on Regeneration trigger",
+     "desc": "At a low chance, remove 1 debuff from self when 〔Regeneration〕 is triggered.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "LIFE recovery amount UP",
+     "desc": "LIFE recovery amount of all monsters is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Floria",
+   "Transcendent Floria",
+   "Floria in Jeogori",
+   "Floria in the Spring",
+   "Queen Floria",
+   "Floria on Vacation",
+   "Witch Floria",
+   "Santa Floria",
+   "Little Floria",
+   "Lovely Floria",
+   "Black Floria",
+   "Floria of Tea-set "
+  ]
+ },
+ {
+  "id": 1007,
+  "key": "eMWTest7",
+  "name": "Marielle",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1007_icon.png",
+  "unlock": "마계 상점에서 해금",
+  "challenge": [
+   {
+    "name": "A Fate Decided",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eFrostbolt",
+    "name": "Frost Arrow",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 16 (+ATK×2) damage to the nearest hero, and give 3 〔Slow〕.",
+    "icon": "img/mawang/eFrostbolt.png"
+   },
+   {
+    "key": "eCrushingwave",
+    "name": "Waves",
+    "cost": 4,
+    "desc": "Give 1 〔Rigidity〕 to all enemies. Give additional 3 〔Dull〕 to enemies under effect of Slow.",
+    "icon": "img/mawang/eCrushingwave.png"
+   },
+   {
+    "key": "eTidalwave",
+    "name": "Undulating Wave",
+    "cost": 10,
+    "desc": "Give 5 〔Dodge〕 and 〔Acceleration〕 to all monsters, and give 5 〔Slow〕 and 〔Dull〕 to all heroes.",
+    "icon": "img/mawang/eTidalwave.png"
+   },
+   {
+    "key": "eSpindrift",
+    "name": "Spray",
+    "cost": 20,
+    "desc": "Every 3 seconds, give 15 〔Slow〕 and 3 〔Frostbite〕 to all heroes. Repeats 5 times.",
+    "icon": "img/mawang/eSpindrift.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Frost Arrow",
+    "desc": "「Frost Arrow」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Cold Snap",
+    "desc": "「Frost Arrow」 gives 1 〔Frostbite〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Waves",
+    "desc": "「Waves」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Rough Waves",
+    "desc": "「Waves」 gives 10 〔Vulnerable〕 to target.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Ice Golem",
+    "desc": "Start the game with an Ice Golem in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Undulating Wave",
+    "desc": "「Undulating Wave」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Cleansing Wave",
+    "desc": "Grants 〔Immune〕 to all allies when 「Undulating Wave」 is used.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Healing Flow",
+    "desc": "「Undulating Wave」 recovers 75% of LIFE lost.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Ice Golem",
+    "desc": "Start the game with an Ice Golem in deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Blessing of Water",
+    "desc": "Every time a hero enters the Dark Lord's Room, give 3 〔Dodge〕 to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Spray",
+    "desc": "「Spray」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Hail",
+    "desc": "When 「Frost Arrow」 targets an enemy in 〔Frostbite〕 state, it deals damage to all enemies in the area where that target exists.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Trauma",
+    "desc": "Heroes that received damage from a trap under effect of 〔Dull〕 will get 1 〔Weak〕.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Poignant Chill",
+    "desc": "The damage of 「Frost Arrow」 is increased by 50% per 〔Slow〕 that is given to the target.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Waterstream",
+    "desc": "The number of repetitions of 「Spray」 increased by 5.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "The damage of the trap is increased by 50% of the debuff granted by the trap.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 400% more 〔Slow〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "When 〔Haze〕 owned by enemy is consumed, the consumed stat is changed to 〔Dull〕.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Slow〕 given by facility increases by 100%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Frostbite efficiency",
+     "desc": "Increases the effect of 〔Frostbite〕.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Dull efficiency",
+     "desc": "Increases the effect of 〔Dull〕.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Slow enemy Move Speed reduction",
+     "desc": "Movement Speed of enemies under effect of 〔Slow〕 is reduced.",
+     "per": "1.2%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Dull enemy miss",
+     "desc": "Attack from enemies under effect of 〔Dull〕 will miss at a low chance.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Prevent Frostbite reduction",
+     "desc": "Increases the chance of 〔Frostbite〕 stacks remaining unchanged after 〔Frostbite〕 is triggered.",
+     "per": "1.4%",
+     "max": 50
+    },
+    {
+     "name": "Give Slow on trap activation",
+     "desc": "Give the target 10 〔Slow〕 at a low chance if they received damage from a trap.",
+     "per": "0.8%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Marielle",
+   "Transcendent Marielle",
+   "Marielle in Hanbok",
+   "Marielle and Koi",
+   "Marielle the Celestial Queen",
+   "Sailor Marielle",
+   "Wizard Marielle",
+   "Marielle the Gift",
+   "Little Marielle",
+   "Lovely Marielle",
+   "White Marielle",
+   "Marielle of Tea-set "
+  ]
+ },
+ {
+  "id": 1008,
+  "key": "eMWTest8",
+  "name": "Irea",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1008_icon.png",
+  "unlock": "도전모드에서 해금",
+  "challenge": [
+   {
+    "name": "Protect Your Lord",
+    "what": "마왕",
+    "diff": "보통"
+   },
+   {
+    "name": "Protect Your Lord",
+    "what": "각성",
+    "diff": "어려움"
+   },
+   {
+    "name": "Protect Your Lord",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eThunderbolt",
+    "name": "Thunderbolt",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 12 (+ATK×1.3) damage to the nearest hero, and give 0.7 〔Shock〕.",
+    "icon": "img/mawang/eThunderbolt.png"
+   },
+   {
+    "key": "eBlindingFlash",
+    "name": "Blinding Flash",
+    "cost": 4,
+    "desc": "Give 2 〔Blind〕 and 10 〔Vulnerable〕 to all enemies.",
+    "icon": "img/mawang/eBlindingFlash.png"
+   },
+   {
+    "key": "eElectricCharge",
+    "name": "Electric Charge",
+    "cost": 10,
+    "desc": "Give 2 〔Shock〕 and 2 〔Recharge〕 to all enemies.",
+    "icon": "img/mawang/eElectricCharge.png"
+   },
+   {
+    "key": "eThunderBranding",
+    "name": "Thunderstrike Branding",
+    "cost": 20,
+    "desc": "Give 3 〔Electrical Short〕 and 3 〔Rigidity〕 to all enemies.",
+    "icon": "img/mawang/eThunderBranding.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Thunderbolt",
+    "desc": "「Thunderbolt」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Electric Shock",
+    "desc": "「Thunderbolt」 gives 1 〔Recharge〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Blinding Flash",
+    "desc": "「Blinding Flash」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Electrolyte",
+    "desc": "〔Shock〕 given to enemies in 〔Vulnerable〕 state is doubled.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Electric Shield",
+    "desc": "If damage is received from the enemy while under effect of 〔Shield〕, give 〔Shock〕 equal to self ATK.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Electric Charge",
+    "desc": "「Electric Charge」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Lightning Flash",
+    "desc": "「Electric Charge」 consumes 1 〔Slow〕 stack from the target and gives them double 〔Shock〕.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Paralysis",
+    "desc": "Temporarily immobilize the enemy when they receive damage under 〔Shock〕 effect on the move.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Punishment of Light",
+    "desc": "All enemies receive 2% additional damage per 1 〔Blind〕.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Halo",
+    "desc": "Give 5 〔Blind〕 to enemies entering the Dark Lord's Room.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Thunderstrike Branding",
+    "desc": "「Thunderstrike Branding」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Strong Impact",
+    "desc": "The damage of 「Thunderbolt」 is increased by 10% per target's 〔Recharge〕.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Lightning Sword",
+    "desc": "Irea's ATK is increased by 100%. Also, every time Irea attacks an enemy directly, 〔Shock〕 is given to the target as much as her ATK.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Lightning Bolt",
+    "desc": "When 「Thunderbolt」 targets an enemy in 〔Vulnerable〕 state, it deals damage to all enemies in the area where that target exists.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Lightning Strike",
+    "desc": "「Thunderstrike Branding」 gives 100 extra 〔Vulnerable〕.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Shock〕 is given as much as 50% of the value given by 〔Burn〕, 〔Poison〕 and 〔Shock〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Shock〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Enemy's 〔Rigidity Resist〕 effect decreases by 50%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Shock〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Get Recharge on hit",
+     "desc": "If an enemy under effect of 〔Shock〕 receives damage, get 〔Recharge〕 at a low chance.",
+     "per": "1%",
+     "max": 50
+    },
+    {
+     "name": "Armor target extra damage by Shock",
+     "desc": "When attacking enemy under effect of 〔Armor〕, extra damage from 〔Shock〕 is increased.",
+     "per": "6%",
+     "max": 50
+    },
+    {
+     "name": "Electrical Short efficiency",
+     "desc": "Increases the damage of 〔Electrical Short〕.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Give Rigidity on Electrical Short trigger",
+     "desc": "Enemies that received extra damage from 〔Electrical Short〕 get 〔Rigidity〕 at a low chance.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Prevent Shock reduction",
+     "desc": "Increases the chance of 〔Shock〕 stacks remaining unchanged after 〔Shock〕 is triggered.",
+     "per": "1.4%",
+     "max": 50
+    },
+    {
+     "name": "Shock efficiency",
+     "desc": "Additional damage of 〔Shock〕 is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Irea",
+   "Transcendent Irea",
+   "Irea the Celestial Angel",
+   "Princess Irea",
+   "Irea the Imperial Princess",
+   "Diver Irea",
+   "Witch Irea",
+   "Snowman Irea",
+   "Little Irea",
+   "Lovely Irea",
+   "Black Irea",
+   "Irea of Tea-set "
+  ]
+ },
+ {
+  "id": 1009,
+  "key": "eMWTest9",
+  "name": "Viper",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1009_icon.png",
+  "unlock": "도전모드에서 해금",
+  "challenge": [
+   {
+    "name": "Primitive Battle",
+    "what": "마왕",
+    "diff": "보통"
+   },
+   {
+    "name": "Primitive Battle",
+    "what": "각성",
+    "diff": "어려움"
+   },
+   {
+    "name": "Primitive Battle",
+    "what": "초월",
+    "diff": "전설"
+   }
+  ],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eVenomFang",
+    "name": "Venom Fang",
+    "cost": 1,
+    "desc": "Tap anywhere on the screen to inflict 12 (+ATK×1) damage to the nearest hero, and give 1 〔Poison〕.",
+    "icon": "img/mawang/eVenomFang.png"
+   },
+   {
+    "key": "eInfect",
+    "name": "Infection",
+    "cost": 4,
+    "desc": "Inflict damage as much as 100% of each enemies' 〔Poison〕 stack if they are under effect of 〔Poison〕, and give them 1 〔Coagulation〕.",
+    "icon": "img/mawang/eInfect.png"
+   },
+   {
+    "key": "eSnakeTrap",
+    "name": "Snake Trap",
+    "cost": 10,
+    "desc": "Set off poison mist from all traps to give 0.4 〔Poison〕 and 1 〔Spore〕 to all enemies adjacent to each trap.",
+    "icon": "img/mawang/eSnakeTrap.png"
+   },
+   {
+    "key": "eGaze",
+    "name": "Petrifying Gaze",
+    "cost": 20,
+    "desc": "Causes an explosion to enemies with 〔Poison〕, inflicting damage to all adjacent enemies as much as 200% of their 〔Poison〕 stacks. Give 3 〔Rigidity〕 to enemies in the Dark Lord's Room.",
+    "icon": "img/mawang/eGaze.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Venom Fang",
+    "desc": "「Venom Fang」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Hunt",
+    "desc": "Get 3 〔Hatred〕 every time you kill an enemy with 「Venom Fang」.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Infection",
+    "desc": "「Infection」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Wound Infection",
+    "desc": "「Infection」 gives 5 extra 〔Vulnerable〕.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "Ghoul Girl",
+    "desc": "Start the game with a Ghoul Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Snake Trap",
+    "desc": "「Snake Trap」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Double Viper Fangs",
+    "desc": "Attack 2 more random target when using 「Venom Fang」",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Viper",
+    "desc": "「Snake Trap」 gives 1 extra 〔Dull〕.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Medusa Girl",
+    "desc": "Start the game with a Medusa Girl in deck.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Poison Energy",
+    "desc": "Give 2 〔Rigidity〕 to enemies entering the Dark Lord's Room.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Petrifying Gaze",
+    "desc": "「Petrifying Gaze」 is unlocked.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Poison Absorption",
+    "desc": "The damage of 〔Poison〕 is increased by 10% per target's 〔Coagulation〕.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Poisonous Touch",
+    "desc": "Give 〔Poison〕 to target every time the Dark Lord attacks an enemy directly.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Poison Penetration",
+    "desc": "〔Poison〕 ignores 〔Immune〕 at 100% chance.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Snake's Eye",
+    "desc": "「Petrifying Gaze」 now gives 〔Rigidity〕 to all enemies that have been targeted by 「Petrifying Gaze」, as well as enemies in the Dark Lord's Room.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Poison〕 is given as much as 50% of the value given by 〔Burn〕, 〔Shock〕 and 〔Poison〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Poison〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Enemy's 〔Rigidity Resist〕 effect decreases by 50%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Poison〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Prevent Poison reduction",
+     "desc": "Increases the chance of 〔Poison〕 stacks remaining unchanged after 〔Poison〕 is triggered.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Poison efficiency",
+     "desc": "Increases the damage of 〔Poison〕.",
+     "per": "8%",
+     "max": 50
+    },
+    {
+     "name": "Poison related trap performance",
+     "desc": "Increase the performance of traps that give 〔Poison〕",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Give Poison in proportion to ATK",
+     "desc": "Give 〔Poison〕 in proportion ATK when enemy attacks.",
+     "per": "2.4%",
+     "max": 50
+    },
+    {
+     "name": "Rigidity extra damage",
+     "desc": "Enemies with 〔Rigidity〕 receive more damage.",
+     "per": "4%",
+     "max": 50
+    },
+    {
+     "name": "Get Coagulation on hit",
+     "desc": "If an enemy under effect of 〔Poison〕 receives damage, get 〔Coagulation〕 at a low chance.",
+     "per": "0.8%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened Viper",
+   "Transcendent Viper",
+   "Lovely Viper",
+   "Black Viper",
+   "White Viper",
+   "Little Viper",
+   "Viper of Tea-set "
+  ]
+ },
+ {
+  "id": 1010,
+  "key": "eMWTest10",
+  "name": "Luca",
+  "race": "언데드",
+  "icon": "img/mawang/Mon_1010_icon.png",
+  "unlock": "스토리 진행으로 해금",
+  "challenge": [],
+  "hp": [
+   225.0,
+   5.0
+  ],
+  "atk": [
+   28.0,
+   1.0
+  ],
+  "def": [
+   12.0,
+   0.5
+  ],
+  "powers": [
+   {
+    "key": "eSpike",
+    "name": "Hateful Thorns",
+    "cost": 1,
+    "desc": "Inflict 1 (+ATK×2) damage to enemy. The Dark Lord gains 1 〔Thorn〕.",
+    "icon": "img/mawang/eSpike.png"
+   },
+   {
+    "key": "eThornsarmor",
+    "name": "Thorn Armor",
+    "cost": 4,
+    "desc": "Give 1 〔Thorn〕, 3 〔Elasticity〕 and 3 〔Absorption〕 to all allies.",
+    "icon": "img/mawang/eThornsarmor.png"
+   },
+   {
+    "key": "eRevengewave",
+    "name": "Revenge Wave",
+    "cost": 10,
+    "desc": "Consume all 〔Thorn〕 you possess. Inflict damage equal to 1000% of consumed stack to all enemies and gain 〔Armor〕.",
+    "icon": "img/mawang/eRevengewave.png"
+   },
+   {
+    "key": "eGiveandtake",
+    "name": "Grudge and Revenge",
+    "cost": 20,
+    "desc": "Give 20 〔Grudge〕, 20 〔Revenge〕 and 10 〔Fury〕 to all allies.",
+    "icon": "img/mawang/eGiveandtake.png"
+   }
+  ],
+  "traits": [
+   {
+    "lv": 1,
+    "name": "Hateful Thorns",
+    "desc": "「Hateful Thorns」 is available.",
+    "store": false
+   },
+   {
+    "lv": 2,
+    "name": "Sharp Thorns",
+    "desc": "〔Thorn〕 activates during enemy attack, and deals extra damage equal to 〔Thorn〕.",
+    "store": false
+   },
+   {
+    "lv": 3,
+    "name": "Thorn Armor",
+    "desc": "「Thorn Armor」 is available.",
+    "store": false
+   },
+   {
+    "lv": 4,
+    "name": "Pain Transfer",
+    "desc": "Get 〔Thorn〕 equal to 100% of DEF.",
+    "store": false
+   },
+   {
+    "lv": 5,
+    "name": "It Was Mine",
+    "desc": "Begin the game with 'Relic: Morning Star'.",
+    "store": false
+   },
+   {
+    "lv": 6,
+    "name": "Revenge Wave",
+    "desc": "「Revenge Wave」 is available.",
+    "store": false
+   },
+   {
+    "lv": 7,
+    "name": "Thorn Hell",
+    "desc": "Damage of 「Hateful Thorns」 increases as much as 100% of the 〔Thorn〕 stack given to the Dark Lord.",
+    "store": false
+   },
+   {
+    "lv": 8,
+    "name": "Revenge Power",
+    "desc": "Inflict extra damage equal to 5% per 〔Revenge〕 possessed by 「Revenge Wave」.",
+    "store": false
+   },
+   {
+    "lv": 9,
+    "name": "Hard Thorns",
+    "desc": "Give  〔Armor〕 equal to 〔Thorn〕 given by 「Thorn Armor」.",
+    "store": false
+   },
+   {
+    "lv": 10,
+    "name": "Sorrow",
+    "desc": "Each time an ally dies, give 1 〔Grudge〕 and 〔Revenge〕 to all allies.",
+    "store": false
+   },
+   {
+    "lv": 11,
+    "name": "Grudge and Revenge",
+    "desc": "「Grudge and Revenge」 is available.",
+    "store": false
+   },
+   {
+    "lv": 12,
+    "name": "Thorn Shield",
+    "desc": "When in 〔Defense〕 state, 〔Thorn〕 deals extra damage equal to self ATK.",
+    "store": false
+   },
+   {
+    "lv": 13,
+    "name": "Lethal Thorn",
+    "desc": "〔Thorn〕 damage increases by 100% for enemy in 〔Vulnerable〕  state.",
+    "store": false
+   },
+   {
+    "lv": 14,
+    "name": "Counterattack",
+    "desc": "When 〔Revenge〕 activates, gain 1 〔Grudge〕.",
+    "store": false
+   },
+   {
+    "lv": 15,
+    "name": "Endless Rage",
+    "desc": "When receiving lethal damage in battle, consume 1 〔Grudge〕 and 〔Revenge〕 to get 〔Immortality〕 effect.",
+    "store": false
+   },
+   {
+    "lv": 16,
+    "name": "Transcendent Power I",
+    "desc": "Maximum Mana increases by 10.",
+    "store": true
+   },
+   {
+    "lv": 17,
+    "name": "Transcendent Power Ⅱ",
+    "desc": "〔Thorn〕 is given as much as 100% of the value given by 〔Armor〕, 〔Fury〕 and 〔Thorn〕 given by the facility.",
+    "store": true
+   },
+   {
+    "lv": 18,
+    "name": "Transcendent Power Ⅲ",
+    "desc": "The boss skills give 200% more 〔Thorn〕.",
+    "store": true
+   },
+   {
+    "lv": 19,
+    "name": "Transcendent Power Ⅳ",
+    "desc": "Ally's 〔Armor Fragment〕 effect decreases by 50%.",
+    "store": true
+   },
+   {
+    "lv": 20,
+    "name": "Transcendent Power Ⅴ",
+    "desc": "〔Thorn〕 given by facility increases by 1000%.",
+    "store": true
+   }
+  ],
+  "beyond": [
+   [
+    {
+     "name": "Prevent Thorn reduction",
+     "desc": "Increases the chance of 〔Thorn〕 stacks remaining unchanged after 〔Thorn〕 is triggered.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Thorn efficiency",
+     "desc": "Increases the damage of 〔Thorn〕.",
+     "per": "8%",
+     "max": 50
+    },
+    {
+     "name": "Get Grudge on attack",
+     "desc": "Get 〔Grudge〕 at a low chance when attacking.",
+     "per": "0.5%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Get Revenge on hit",
+     "desc": "Get 〔Revenge〕 at a low chance when you receive damage.",
+     "per": "0.5%",
+     "max": 50
+    },
+    {
+     "name": "Grudge efficiency",
+     "desc": "Increases the effect of 〔Grudge〕.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Wider Thorn range",
+     "desc": "When 〔Thorn〕 is activated, has a low chance to deal damage to all enemies in adjacent room.",
+     "per": "1%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Trap damage UP",
+     "desc": "Performance of all traps is increased.",
+     "per": "1.2%",
+     "max": 50
+    },
+    {
+     "name": "Monster DEX UP",
+     "desc": "DEX of all monsters is increased.",
+     "per": "0.6%",
+     "max": 50
+    },
+    {
+     "name": "Dark Lord ATK UP",
+     "desc": "Dark Lord's ATK is increased.",
+     "per": "4%",
+     "max": 50
+    }
+   ],
+   [
+    {
+     "name": "Mana regeneration speed UP",
+     "desc": "Mana regeneration speed is increased.",
+     "per": "0.8%",
+     "max": 50
+    },
+    {
+     "name": "Gold acquisition UP",
+     "desc": "Increases the amount of Gold earned from battles.",
+     "per": "2%",
+     "max": 50
+    },
+    {
+     "name": "Soul acquisition UP",
+     "desc": "Increases the amount of Soul earned from battles.",
+     "per": "2%",
+     "max": 50
+    }
+   ]
+  ],
+  "skins": [
+   "Awakened [V1]",
+   "Transcendent [V1]",
+   "[V1] of Tea-set ",
+   "Little Luca"
+  ]
+ }
+]

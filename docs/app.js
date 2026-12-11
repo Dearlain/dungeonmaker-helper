@@ -366,8 +366,8 @@ const statStr = ([base, grow]) => `${+base.toFixed(2)}<span class="grow">+${+gro
 function monMatches(m, q) {
   if (!q) return true;
   if (matches(m, q)) return true;
-  const nq = q.replace(/\s+/g, "");
-  return m.skills.some((s) => (s.name + s.desc).replace(/\s+/g, "").includes(nq)) || (m.keywords || []).some((k) => KW[k] && KW[k].name === nq);
+  const nq = q.replace(/\s+/g, "").toLowerCase();
+  return m.skills.some((s) => (s.name + s.desc).replace(/\s+/g, "").toLowerCase().includes(nq)) || (m.keywords || []).some((k) => KW[k] && KW[k].name.toLowerCase() === nq);
 }
 function renderMonList() {
   const list = MONS.filter((m) => (mon.hidden || m.showDic) && (mon.kind === "전체" || m.kind === mon.kind)
@@ -553,9 +553,9 @@ function toolChip(k) {
   return `<button type="button" class="tool-chip${tort.tool === k ? " on" : ""}" data-tool="${k}" title="${esc(t.desc)}">${esc(t.name)}${t.basic ? '<span class="basic">기본</span>' : ""}</button>`;
 }
 function renderTortList() {
-  const nq = tort.q.replace(/\s+/g, "");
+  const nq = tort.q.replace(/\s+/g, "").toLowerCase();
   const tierOf = (p) => (tort.tool ? p.eff[tort.tool] ?? 9 : 0);
-  const list = TORT.prisoners.filter((p) => (tort.kind === "전체" || p.kind === tort.kind) && (!nq || p.name.replace(/\s+/g, "").includes(nq)))
+  const list = TORT.prisoners.filter((p) => (tort.kind === "전체" || p.kind === tort.kind) && (!nq || p.name.replace(/\s+/g, "").toLowerCase().includes(nq)))
     .sort((a, b) => tierOf(a) - tierOf(b) || a.grade - b.grade || a.name.localeCompare(b.name, "ko"));
   $("#tort-count").textContent = `${list.length}명`;
   $("#tort-grid").innerHTML = list.map((p) => `<div class="card mcard${p.id === tort.sel ? " active" : ""}" data-pr="${p.id}" title="${esc(p.name)}">
@@ -637,7 +637,7 @@ function renderEvList() {
   $("#ev-list").innerHTML = groups.map((g) => {
     const one = g.items.length === 1 && !isSeries(g.items[0]);
     const rows = g.items.map((e) => `<div class="ev-row${e.key === evs.sel ? " active" : ""}" data-ev="${e.key}">
-        ${e.img ? `<img class="ev-thumb" src="${e.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${lockMark("ev", e)}${esc(one ? e.name : e.name.replace(/^.* ~ /, ""))}</span><span class="badges">${flagBadges(e)}</span>
+        ${e.img ? `<img class="ev-thumb" src="${e.img}" alt="" loading="lazy">` : ""}<span class="ev-nm">${lockMark("ev", e)}${esc(one ? e.name : (e.ch || e.name))}</span><span class="badges">${flagBadges(e)}</span>
         ${e.terms.length ? `<span class="ev-terms">조건: ${esc(e.terms.map(plain).join(", "))}</span>` : ""}</div>`).join("");
     return one ? rows : `<div class="ev-group"><div class="ev-group-title">${esc(g.series)}</div>${rows}</div>`;
   }).join("") || '<p class="muted">검색 결과가 없습니다.</p>';
@@ -671,7 +671,7 @@ function showEvent(key, scroll, panel) {
   evs.sel = key;
   const chapters = isSeries(ev) ? EVENTS.filter((e) => e.series === ev.series) : [];
   let h = `<div class="head ev-head">${ev.img ? `<img class="ev-img" src="${ev.img}" alt="">` : ""}<div><h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div></div></div>`;
-  if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
+  if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc((c.ch || c.name))}</button>`).join("")}</div>`;
   h += unlockHtml("ev", ev);
   h += exclusiveHtml(key);
   h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
@@ -719,8 +719,8 @@ function mwChip(id) {
 function mwMatches(m, q) {
   if (!q) return true;
   if (matches(m, q)) return true;
-  const nq = q.replace(/\s+/g, "");
-  return [...m.powers, ...m.traits, ...m.beyond.flat()].some((x) => (x.name + x.desc).replace(/\s+/g, "").includes(nq));
+  const nq = q.replace(/\s+/g, "").toLowerCase();
+  return [...m.powers, ...m.traits, ...m.beyond.flat()].some((x) => (x.name + x.desc).replace(/\s+/g, "").toLowerCase().includes(nq));
 }
 function renderMwList() {
   const list = MAWANGS.filter((m) => mwMatches(m, mwv.q) && unlockPass("mw", m, mwv.unlock));
@@ -781,7 +781,7 @@ function relicSub(r) {
 }
 function relicMatches(r, q) {
   if (!q) return true;
-  return matches(r, q) || r.desc.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+  return matches(r, q) || r.desc.replace(/\s+/g, "").toLowerCase().includes(q.replace(/\s+/g, "").toLowerCase());
 }
 function renderRelicList() {
   const list = RELICS.filter((r) => (rel.hidden || r.showDic) && (rel.kind === "전체" || relicKind(r) === rel.kind) && relicMatches(r, rel.q) && unlockPass("relic", r, rel.unlock))
@@ -837,7 +837,7 @@ function buffChip(key) {
 }
 function buffMatches(b, q) {
   if (!q) return true;
-  return matches(b, q) || b.desc.replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+  return matches(b, q) || b.desc.replace(/\s+/g, "").toLowerCase().includes(q.replace(/\s+/g, "").toLowerCase());
 }
 const usesMemo = {};
 function buffUses(b) {
@@ -921,8 +921,8 @@ const kwIcon = (k) => { const m = kwShown(k)[0] || kwMons(k)[0]; return m ? m.ic
 const kwBtn = (k, n) => (KW[k] ? `<button type="button" class="kw-btn" data-kw="${k}" title="키워드 '${esc(KW[k].name)}' 보기">${esc(KW[k].name)}${n != null ? ` <span class="muted small">${n}</span>` : ""}</button>` : "");
 function kwMatches(w, q) {
   if (!q) return true;
-  const nq = q.replace(/\s+/g, "");
-  return matches(w, q) || (w.desc + w.steps.map((s) => s.text).join("")).replace(/\s+/g, "").includes(nq);
+  const nq = q.replace(/\s+/g, "").toLowerCase();
+  return matches(w, q) || (w.desc + w.steps.map((s) => s.text).join("")).replace(/\s+/g, "").toLowerCase().includes(nq);
 }
 function renderKwList() {
   const list = KWS.filter((w) => (kwv.cat === "전체" || w.cat === kwv.cat) && kwMatches(w, kwv.q))
@@ -1002,7 +1002,7 @@ function bookChip(key) {
 }
 function bookMatches(b, q) {
   if (!q) return true;
-  return matches(b, q) || plainDesc(b.desc).replace(/\s+/g, "").includes(q.replace(/\s+/g, ""));
+  return matches(b, q) || plainDesc(b.desc).replace(/\s+/g, "").toLowerCase().includes(q.replace(/\s+/g, "").toLowerCase());
 }
 const plainDesc = (t) => t.replace(/[〔〕]/g, "");
 const gradeText = (b) => (b.grades.length > 1 ? `${b.grades[0]}~${b.grades[b.grades.length - 1]}등급` : `${b.grades[0]}등급`);
@@ -1067,7 +1067,7 @@ function equipChip(id) {
 const statLine = (x) => [["생명력", x.hp], ["공격력", x.atk], ["방어력", x.def]].filter(([, v]) => v).map(([n, v]) => `${n} +${+v.toFixed(2)}`).join(" · ");
 function equipMatches(x, q) {
   if (!q) return true;
-  return matches(x, q) || (x.skill && plainDesc(x.skill.name + x.skill.desc).replace(/\s+/g, "").includes(q.replace(/\s+/g, "")));
+  return matches(x, q) || (x.skill && plainDesc(x.skill.name + x.skill.desc).replace(/\s+/g, "").toLowerCase().includes(q.replace(/\s+/g, "").toLowerCase()));
 }
 function renderEquipList() {
   const order = { "일반 장비": 0, 키워드: 1, "키워드 보석": 1, 보옥: 2 };
@@ -1142,8 +1142,8 @@ function linkChip(link) {
 function shopMatches(k, q) {
   if (!q) return true;
   const it = shopIt(k);
-  const nq = q.replace(/\s+/g, "");
-  return matches(it, q) || ((it.desc || "") + (it.note || "") + it.kind).replace(/\s+/g, "").includes(nq);
+  const nq = q.replace(/\s+/g, "").toLowerCase();
+  return matches(it, q) || ((it.desc || "") + (it.note || "") + it.kind).replace(/\s+/g, "").toLowerCase().includes(nq);
 }
 function renderShopPacks() {
   $("#shop-packs").innerHTML = `<button type="button" class="pack${shv.pack ? "" : " on"}" data-pack="">
@@ -1660,7 +1660,7 @@ function renderInvSlots(C, avail) {
 function setInvSize(n) {
   n = Math.max(0, Math.min(INV_MAX, n | 0));
   const lost = Object.keys(SLOTS).reduce((a, s) => a + boardInv(s).slice(n).filter(Boolean).length, 0);
-  if (lost && !confirm(`줄어드는 칸에 든 시설 ${lost}개가 빠져요. 줄일까요?`)) return renderBoard();
+  if (lost && !confirm(LANG === "ko" ? `줄어드는 칸에 든 시설 ${lost}개가 빠져요. 줄일까요?` : LANG === "ja" ? `減るマスにある施設${lost}件が外れます。減らしますか？` : `${lost} facilities in the removed slots will be taken out. Continue?`)) return renderBoard();
   for (const s of Object.keys(SLOTS)) boardInv(s).length = Math.min(boardInv(s).length, n);
   sim.invSize = n;
   if (isInvK(sim.selCell) && invIdx(sim.selCell) >= n) sim.selCell = null;
@@ -2061,7 +2061,7 @@ async function exportImage() {
 
   ctx.fillStyle = "#e7d7b5"; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = "#3a2a1d"; ctx.font = font(24); ctx.textBaseline = "middle";
-  ctx.fillText(`${SLOTS[sim.slot]} 던전 — ${M[sim.map].name}`, pad, pad + 20);
+  ctx.fillText(`${t(SLOTS[sim.slot] + " 던전")} — ${t(M[sim.map].name)}`, pad, pad + 20);
 
   const ox = pad, oy = pad + titleH;
   ctx.fillStyle = "#c0392b";
@@ -2093,13 +2093,13 @@ async function exportImage() {
   }
   roundRect(ctx, ox + g.mawang.left, oy + g.mawang.top, g.C, g.C, 10);
   ctx.fillStyle = "#8e1d16"; ctx.fill();
-  ctx.fillStyle = "#f6d6c8"; ctx.font = font(20); ctx.textAlign = "center"; ctx.fillText("마왕", ox + g.mawang.left + g.C / 2, oy + g.mawang.top + g.C / 2);
+  ctx.fillStyle = "#f6d6c8"; ctx.font = font(20); ctx.textAlign = "center"; ctx.fillText(t("마왕"), ox + g.mawang.left + g.C / 2, oy + g.mawang.top + g.C / 2);
   ctx.fillStyle = "#c0392b"; ctx.font = font(40);
   for (const y of M[sim.map].enter) { const p = g.gate(y); ctx.fillText("《", ox + p.left + g.C * 0.3, oy + p.top + g.C / 2); }
   ctx.textAlign = "left";
   if (boxN) {
     const by = oy + g.height + 40;
-    ctx.fillStyle = "#6b5440"; ctx.font = font(16); ctx.fillText("보관함", ox, by - 18);
+    ctx.fillStyle = "#6b5440"; ctx.font = font(16); ctx.fillText(t("보관함"), ox, by - 18);
     for (let i = 0; i < boxN; i++) {
       const X = ox + i * (g.C + g.G / 2), C = g.C, key = box["i" + i];
       roundRect(ctx, X, by, C, C, 10);
@@ -2129,7 +2129,7 @@ async function exportImage() {
     }
   }
   ctx.fillStyle = "#8a7558"; ctx.font = font(12, 400);
-  ctx.fillText("던전메이커 헬퍼 (비공식 팬 도구) · 게임 데이터 " + $("#data-version").textContent, pad, H - pad + 4);
+  ctx.fillText(t("던전메이커 헬퍼 (비공식 팬 도구) · 게임 데이터") + " " + $("#data-version").textContent, pad, H - pad + 4);
 
   cv.toBlob((blob) => {
     if (!blob) return toast("이미지를 만들지 못했어요.");
@@ -2153,7 +2153,7 @@ function initSim() {
   $("#btn-copy-cur").addEventListener("click", () => {
     const cur = sim.boards.cur;
     const hasGoal = Object.keys(itemsOf("goal")).length;
-    if (hasGoal && !confirm("목표 배치를 현재 던전 배치(보관함 포함)로 덮어쓸까요?")) return;
+    if (hasGoal && !confirm(t("목표 배치를 현재 던전 배치(보관함 포함)로 덮어쓸까요?"))) return;
     sim.boards.goal.map = cur.map;
     sim.boards.goal.layouts[cur.map] = { p: { ...boardLayout("cur").p } };
     sim.boards.goal.inv = [...boardInv("cur")];
@@ -2163,14 +2163,14 @@ function initSim() {
   $("#btn-clear").addEventListener("click", () => {
     const box = Object.keys(invItems(sim.slot)).length;
     if (!Object.keys(layout().p).length && !box) return;
-    if (!confirm(`이 맵에 놓인 시설${box ? "과 보관함" : ""}을 모두 지울까요?`)) return;
+    if (!confirm(LANG === "ko" ? `이 맵에 놓인 시설${box ? "과 보관함" : ""}을 모두 지울까요?` : LANG === "ja" ? `このマップの施設${box ? "と保管箱" : ""}をすべて消しますか？` : `Clear all facilities on this map${box ? " and storage" : ""}?`)) return;
     layout().p = {}; boardInv(sim.slot).length = 0; sim.selCell = null; save(); renderBoard();
   });
   $("#btn-share").addEventListener("click", async () => {
     const url = location.href.split("#")[0] + "#s=" + encodeState();
     history.replaceState(null, "", url);
     try { await navigator.clipboard.writeText(url); toast("배치 링크를 복사했어요."); }
-    catch (_) { prompt("이 링크를 복사하세요", url); }
+    catch (_) { prompt(t("이 링크를 복사하세요"), url); }
   });
   $("#btn-image").addEventListener("click", exportImage);
 
@@ -2256,9 +2256,10 @@ function initSim() {
 
 /* ---------------- boot ---------------- */
 (async function main() {
+  i18nStart();
   // no-cache = revalidate with the server each load, so a data update is never paired with stale JSON
   const getJson = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
-  const [fac, maps, monData, events, torture, heroes, relics, mawangs, buffs, books, equips, shop] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs", "buffs", "books", "equips", "shop"].map((n) => getJson(`data/${n}.json`)));
+  const [fac, maps, monData, events, torture, heroes, relics, mawangs, buffs, books, equips, shop] = await Promise.all(["facilities", "maps", "monsters", "events", "torture", "heroes", "relics", "mawangs", "buffs", "books", "equips", "shop"].map((n) => getJson(`${DATA_DIR}${n}.json`)));
   FAC = fac; MAPS = maps;
   for (const f of FAC) F[f.key] = f;
   RELICS = relics;

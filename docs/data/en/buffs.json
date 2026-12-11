@@ -1,0 +1,767 @@
+[
+ {
+  "key": "eAttack",
+  "name": "ATK",
+  "kind": "이로운 효과",
+  "desc": "Damage inflicted to enemy is increased by this stat.",
+  "icon": "img/buffs/B_ATTACK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDefence",
+  "name": "DEF",
+  "kind": "이로운 효과",
+  "desc": "Damage received from enemy is reduced by this stat.",
+  "icon": "img/buffs/B_DEFENCE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHP",
+  "name": "LIFE",
+  "kind": "이로운 효과",
+  "desc": "LIFE increased.",
+  "icon": "img/buffs/B_HP.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eArmor",
+  "name": "Armor",
+  "kind": "이로운 효과",
+  "desc": "Reduces damage received from the enemy equal to this stat. Stat decrease in proportion to damage reduced, and you gain 〔Armor Fragment〕 equal to stat.",
+  "icon": "img/buffs/B_ARMOR.png",
+  "anti": "eAntiArmor",
+  "of": null
+ },
+ {
+  "key": "eRage",
+  "name": "Fury",
+  "kind": "이로운 효과",
+  "desc": "Adds additional damage to an attack or skill equal to Fury stats. Fury stats are halved each time it is activated.",
+  "icon": "img/buffs/B_RAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBurn",
+  "name": "Burn",
+  "kind": "해로운 효과",
+  "desc": "Negates LIFE recovery effect equal to the following LIFE recovery stat. LIFE recovery stat decreases as much as the negation. It cancels 〔Regeneration〕, and vice versa.",
+  "icon": "img/buffs/B_BURN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBerserk",
+  "name": "Rampage",
+  "kind": "이로운 효과",
+  "desc": "Damage to enemy is increased by 2% and damage to self is increased by 1% per 〔Rampage〕.",
+  "icon": "img/buffs/B_BERSERK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eVamp",
+  "name": "Vampire",
+  "kind": "이로운 효과",
+  "desc": "Inflicts extra damage equal to Vampire stat when attacking the enemy, and recovers LIFE equal to the stat. Stat is halved with each attack.",
+  "icon": "img/buffs/B_VAMP.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHaste",
+  "name": "Acceleration",
+  "kind": "이로운 효과",
+  "desc": "DEX is increased by 50% and effect increases depending on the 〔Acceleration〕 possessed. Stat is halved with each action.",
+  "icon": "img/buffs/B_HASTE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSlow",
+  "name": "Slow",
+  "kind": "해로운 효과",
+  "desc": "DEX is decreased by 50% and effect increases depending on the 〔Slow〕 possessed. Stat is halved with each action.",
+  "icon": "img/buffs/B_SLOW.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFocus",
+  "name": "Focus",
+  "kind": "이로운 효과",
+  "desc": "The next attack inflicts 50% extra damage, and effect increases depending on the 〔Focus〕 possessed. Stat is halved with each action.",
+  "icon": "img/buffs/B_FOCUS.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eConfuse",
+  "name": "Haze",
+  "kind": "해로운 효과",
+  "desc": "The next action is executed towards a random target. Stat decreases by 1 and you gain 1 〔Haze Resist〕 per action,.",
+  "icon": "img/buffs/B_CONFUSE.png",
+  "anti": "eAntiConfuse",
+  "of": null
+ },
+ {
+  "key": "eStun",
+  "name": "Stun",
+  "kind": "해로운 효과",
+  "desc": "Unable to take action for 1 turn. Stat decreases by 1 and you gain 1 〔Stun Resist〕 per action,.",
+  "icon": "img/buffs/B_STUN.png",
+  "anti": "eAntiStun",
+  "of": null
+ },
+ {
+  "key": "eVulnerable",
+  "name": "Vulnerable",
+  "kind": "해로운 효과",
+  "desc": "Damage received is increased by 50%, and effect increases depending on the 〔Vulnerable〕 possessed. Stat is halved when receiving damage.",
+  "icon": "img/buffs/B_VULNERABLE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBlock",
+  "name": "Defense",
+  "kind": "이로운 효과",
+  "desc": "Damage received is decreased by 50%, and effect increases depending on the 〔Defense〕 possessed. Stat is halved when receiving damage.",
+  "icon": "img/buffs/B_BLOCK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eWeak",
+  "name": "Weak",
+  "kind": "해로운 효과",
+  "desc": "ATK decreased by 50%, and effect increases depending on the 〔Weak〕 possessed. Stat is halved with each action.",
+  "icon": "img/buffs/B_WEAK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFeeble",
+  "name": "Fragile",
+  "kind": "해로운 효과",
+  "desc": "Ignores the DEF of the next attack you receive and decreases 〔Regeneration〕 and 〔Pleasure〕 equal to 50% of the damage received. Effect increases depending on the 〔Fragile〕 possessed. Stat is halved when receiving damage.",
+  "icon": "img/buffs/B_FEEBLE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eShield",
+  "name": "Shield",
+  "kind": "이로운 효과",
+  "desc": "Negates the damage received by self. Stat decreases by 1 and you gain 1  〔Inattention〕 per damage negation.",
+  "icon": "img/buffs/B_SHIELD.png",
+  "anti": "eAntiShield",
+  "of": null
+ },
+ {
+  "key": "eEvade",
+  "name": "Dodge",
+  "kind": "이로운 효과",
+  "desc": "Evades the next attack. Stat decreases by 1 and you gain 1  〔Dodge Resist〕 per evasion.",
+  "icon": "img/buffs/B_EVADE.png",
+  "anti": "eAntiEvade",
+  "of": null
+ },
+ {
+  "key": "eRegen",
+  "name": "Regeneration",
+  "kind": "이로운 효과",
+  "desc": "Recover LIFE equal to Regeneration stats at the start of action. Stat is halved with each activation. Cancels 〔Burn〕, and vice versa.",
+  "icon": "img/buffs/B_REGEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eShock",
+  "name": "Shock",
+  "kind": "해로운 효과",
+  "desc": "Receive additional damage as much as Shock stat when receiving damage. The stat is reduced to half each time it is activated.",
+  "icon": "img/buffs/B_SHOCK.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePoison",
+  "name": "Poison",
+  "kind": "해로운 효과",
+  "desc": "Receive damage as much as this stat at the beginning of action, and then the stat is reduced to half.",
+  "icon": "img/buffs/B_POISON.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eImmune",
+  "name": "Immune",
+  "kind": "이로운 효과",
+  "desc": "Negates the next debuff you receive. Stat decreases by 1 and you gain 1  〔Immune Resist〕 per debuff negation. Cancels 〔Curse〕, and vice versa.",
+  "icon": "img/buffs/B_IMMUNE.png",
+  "anti": "eAntiImmune",
+  "of": null
+ },
+ {
+  "key": "eFear",
+  "name": "Panic",
+  "kind": "해로운 효과",
+  "desc": "Cannot use skills. Stat decreases by 1 and you gain 1 〔Fear Resist〕 per action.",
+  "icon": "img/buffs/B_FEAR.png",
+  "anti": "eAntiFear",
+  "of": null
+ },
+ {
+  "key": "eEntangle",
+  "name": "Chained",
+  "kind": "해로운 효과",
+  "desc": "Disables normal attack for the next action. Stat is reduced by 1 and you gain 1 〔Chained Resist〕 per every action.",
+  "icon": "img/buffs/B_ENTANGLE.png",
+  "anti": "eAntiEntangle",
+  "of": null
+ },
+ {
+  "key": "eCorpsebomb",
+  "name": "Corpse Explosion",
+  "kind": "해로운 효과",
+  "desc": "When killed while in Corpse Explosion state, inflicts damage equal to stat of Corpse Explosion to nearby allies.",
+  "icon": "img/buffs/B_CORPSEBOMB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCharm",
+  "name": "Charm",
+  "kind": "해로운 효과",
+  "desc": "The next attack will target an ally. Stat decreases by 1 and you gain 1  〔Charm Resist〕 per action.",
+  "icon": "img/buffs/B_CHARM.png",
+  "anti": "eAntiCharm",
+  "of": null
+ },
+ {
+  "key": "eTrapevade",
+  "name": "Dodge Trap",
+  "kind": "이로운 효과",
+  "desc": "Dodge all traps.",
+  "icon": "img/buffs/B_TRAPEVADE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eTaunt",
+  "name": "Taunt",
+  "kind": "이로운 효과",
+  "desc": "Become all enemies' target.",
+  "icon": "img/buffs/B_TAUNT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBlind",
+  "name": "Blind",
+  "kind": "해로운 효과",
+  "desc": "The next attack will always miss. Stat decreases by 1 and you gain 1  〔Blind Resist〕 per action.",
+  "icon": "img/buffs/B_BLIND.png",
+  "anti": "eAntiBlind",
+  "of": null
+ },
+ {
+  "key": "eThorns",
+  "name": "Thorn",
+  "kind": "이로운 효과",
+  "desc": "Inflicts damage as much as 〔Thorn〕 stat to enemy who inflicted damage. The stat is reduced to half each time it is activated.",
+  "icon": "img/buffs/B_THORNS.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDispel",
+  "name": "Cleanse",
+  "kind": "이로운 효과",
+  "desc": "Removes all debuffs.",
+  "icon": "img/buffs/B_DISPEL.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHardSkin",
+  "name": "Shell",
+  "kind": "이로운 효과",
+  "desc": "Reduces damage received as much as Shell stat when damage greater than Shell stat is received.",
+  "icon": "img/buffs/B_HARDSKIN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eUndead",
+  "name": "Immortality",
+  "kind": "이로운 효과",
+  "desc": "Survive fatal attack with 1 LIFE. Stat decreases by 1 and you gain 1  〔Regenerated Body〕 per effect activation.",
+  "icon": "img/buffs/B_UNDEAD.png",
+  "anti": "eAntiUndead",
+  "of": null
+ },
+ {
+  "key": "eAbsorb",
+  "name": "Absorption",
+  "kind": "이로운 효과",
+  "desc": "Only take damage equal to 10% of your Maximum LIFE should the damage be greater than 10% of your Maximum LIFE. Reduce Absorption by 1 each time it is activated.",
+  "icon": "img/buffs/B_ABSORB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eDaze",
+  "name": "Dull",
+  "kind": "해로운 효과",
+  "desc": "Damage received from traps is increased by 100%. The stat is reduced by 1 each time it is activated.",
+  "icon": "img/buffs/B_DAZE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSeed",
+  "name": "Seed",
+  "kind": "이로운 효과",
+  "desc": "A seed that holds the power of nature. Used by Floria's Abilities.",
+  "icon": "img/buffs/B_SEED.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHide",
+  "name": "Stealth",
+  "kind": "이로운 효과",
+  "desc": "The hero moves to the next room without entering the battle room.",
+  "icon": "img/buffs/B_HIDE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCurse",
+  "name": "Curse",
+  "kind": "해로운 효과",
+  "desc": "Negates the next buff you receive. Stat decreases by 1 and you gain 1  〔Curse Resist〕 per buff negation. Cancels 〔Immune〕, and vice versa.",
+  "icon": "img/buffs/B_CURSE.png",
+  "anti": "eAntiCurse",
+  "of": null
+ },
+ {
+  "key": "eRecharge",
+  "name": "Recharge",
+  "kind": "해로운 효과",
+  "desc": "Prevents reduction of Shock stat 1 time when receiving damage.",
+  "icon": "img/buffs/B_RECHARGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eObey",
+  "name": "Obey",
+  "kind": "해로운 효과",
+  "desc": "Damage received is increased by 15% per 〔Obey〕. This stat decreased by 1 every time the enemy receives damage, and the enemy that inflicted damage gets 〔Pleasure〕 as much as its ATK.",
+  "icon": "img/buffs/B_OBEY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBetray",
+  "name": "Betray",
+  "kind": "해로운 효과",
+  "desc": "The next attack on ally deals double damage. Stat decreases by 1 per each time ally is damaged.",
+  "icon": "img/buffs/B_BETRAY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFrostbite",
+  "name": "Frostbite",
+  "kind": "해로운 효과",
+  "desc": "Damage received increases 5% per 〔Slow〕 possessed, and effect increases depending on 〔Dull〕 possessed. Stat is halved when receiving damage.",
+  "icon": "img/buffs/B_FROSTBITE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eElastic",
+  "name": "Elasticity",
+  "kind": "이로운 효과",
+  "desc": "Cancels the next damage to be received by up to 10% of max. LIFE. The stat is reduced by 1 each time damage is received.",
+  "icon": "img/buffs/B_ELASTIC.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eMirror",
+  "name": "Mirror",
+  "kind": "이로운 효과",
+  "desc": "Forces the next enemy attempting to attack you to attack itself. Stat decreases by 1 and you gain 1  〔Mirror Fragment〕 per effect activation.",
+  "icon": "img/buffs/B_MIRROR.png",
+  "anti": "eAntiMirror",
+  "of": null
+ },
+ {
+  "key": "eUnforgiving",
+  "name": "Merciless",
+  "kind": "이로운 효과",
+  "desc": "Prevents reduction of 〔Fury〕 stat 1 time after attacking an enemy.",
+  "icon": "img/buffs/B_UNFORGIVING.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eBloodlust",
+  "name": "Bloodlust",
+  "kind": "이로운 효과",
+  "desc": "DEX and ATK increase by 10% when possessing 〔Vampire〕, and effect increases depending on 〔Bloodlust〕 possessed. Stat is halved with each action.",
+  "icon": "img/buffs/B_BLOODLUST.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eHate",
+  "name": "Hatred",
+  "kind": "이로운 효과",
+  "desc": "Damage to enemies increases by 1% per stat. No effect can decrease or remove this.",
+  "icon": "img/buffs/B_HATE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCorrupt",
+  "name": "Corruption",
+  "kind": "해로운 효과",
+  "desc": "Damage received increases by 1% per stat. No effect can decrease or remove this.",
+  "icon": "img/buffs/B_CORRUPT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eLivingBomb",
+  "name": "Living Bomb",
+  "kind": "해로운 효과",
+  "desc": "Upon receiving the next damage, cause explosion and inflict damage to allies in nearby area as much as current 〔Burn〕 stat.",
+  "icon": "img/buffs/B_LIVINGBOMB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eRebound",
+  "name": "Rebound",
+  "kind": "이로운 효과",
+  "desc": "Get 〔Fury〕 equal to 10% of LIFE when you next receive damage, and effect increases depending on the 〔Rebound〕 stat possessed. Stat is halved when receiving damage.",
+  "icon": "img/buffs/B_REBOUND.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eImmortalRage",
+  "name": "Immortal Rage",
+  "kind": "이로운 효과",
+  "desc": "The next attack deals 5% extra damage per 〔Immortality〕 stat possessed, and effect increases depending on the 〔Immortal Rage〕 stat possessed. Stat is halved with each attack.",
+  "icon": "img/buffs/B_IMMORTALRAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eLeakage",
+  "name": "Electrical Short",
+  "kind": "해로운 효과",
+  "desc": "When killed, inflicts damage equal to 10% of 〔Shock〕 possessed per 〔Electrical Short〕 to enemies in adjacent regions.",
+  "icon": "img/buffs/B_LEAKAGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eStiff",
+  "name": "Rigidity",
+  "kind": "해로운 효과",
+  "desc": "Cannot take action for 1 second per 〔Rigidity〕. Gains 〔Rigidity Resist〕 each time 〔Rigidity〕 is given.",
+  "icon": "img/buffs/B_STIFF.png",
+  "anti": "eAntiStiff",
+  "of": null
+ },
+ {
+  "key": "eSwift",
+  "name": "Quick",
+  "kind": "이로운 효과",
+  "desc": "DEX is increased by 1%.",
+  "icon": "img/buffs/B_SWIFT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eOverweight",
+  "name": "Overweight",
+  "kind": "해로운 효과",
+  "desc": "Action delay is increased by 1%.",
+  "icon": "img/buffs/B_OVERWEIGHT.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePeace",
+  "name": "Peace",
+  "kind": "해로운 효과",
+  "desc": "ATK is fixed at 1 until next action.",
+  "icon": "img/buffs/B_PEACE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eCoagulate",
+  "name": "Coagulation",
+  "kind": "해로운 효과",
+  "desc": "Prevents 〔Poison〕 stat from decreasing 1 time.",
+  "icon": "img/buffs/B_COAGULATE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eSpore",
+  "name": "Spore",
+  "kind": "해로운 효과",
+  "desc": "At the time of death, applies 10% of 〔Poison〕 damage per 〔Spore〕 to nearby enemies.",
+  "icon": "img/buffs/B_SPORE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eFatigue",
+  "name": "Fatigue",
+  "kind": "해로운 효과",
+  "desc": "DEX is delayed by 1%. No buff or debuff can reduce or remove this.",
+  "icon": "img/buffs/B_FATIGUE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eIllusion",
+  "name": "Phantom",
+  "kind": "이로운 효과",
+  "desc": "Avoids being the target of the next wide-ranged attack.",
+  "icon": "img/buffs/B_ILLUSION.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eWeb",
+  "name": "Web",
+  "kind": "해로운 효과",
+  "desc": "Receives 10% extra damage per 〔Web〕. When 〔Web〕 stacks 10 or more times, 〔Web〕 is removed and gets 1 〔Rigidity〕.",
+  "icon": "img/buffs/B_WEB.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eForceofnature",
+  "name": "Nature's Power",
+  "kind": "이로운 효과",
+  "desc": "When damaging the next enemy, deals extra damage equal to 〔Regeneration〕 given to self.",
+  "icon": "img/buffs/B_FORCEOFNATURE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eEcstacy",
+  "name": "Ecstasy",
+  "kind": "이로운 효과",
+  "desc": "Prevents 〔Pleasure〕 stat from decreasing 1 time.",
+  "icon": "img/buffs/B_ECSTACY.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "ePleasure",
+  "name": "Pleasure",
+  "kind": "이로운 효과",
+  "desc": "Changes to 〔Fury〕 when attacking an enemy, and to 〔Regeneration〕 when receiving damage. Half of 〔Pleasure〕 remains after the change.",
+  "icon": "img/buffs/B_PLEASURE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eGrudge",
+  "name": "Grudge",
+  "kind": "이로운 효과",
+  "desc": "The next attack's damage increases 15% per 〔Grudge〕. This stat decreases by 1 per attack, but 〔Pleasure〕 equal to self ATK is gained.",
+  "icon": "img/buffs/B_GRUDGE.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eRevenge",
+  "name": "Revenge",
+  "kind": "이로운 효과",
+  "desc": "When about to receive damage, negates the damage once and 〔Thorn〕 equal to self ATK is gained.",
+  "icon": "img/buffs/B_REVENGE.png",
+  "anti": "eAntiRevenge",
+  "of": null
+ },
+ {
+  "key": "eBroken",
+  "name": "Failure",
+  "kind": "해로운 효과",
+  "desc": "Negates the activation of the next facility.",
+  "icon": "img/buffs/B_BROKEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eAntiArmor",
+  "name": "Armor Fragment",
+  "kind": "내성",
+  "desc": "〔Armor Fragment〕 owned increases 〔Armor〕's cost in proportion to max LIFE.",
+  "icon": "img/buffs/B_ANTIARMOR.png",
+  "anti": null,
+  "of": "eArmor"
+ },
+ {
+  "key": "eAntiFear",
+  "name": "Fear Resist",
+  "kind": "내성",
+  "desc": "〔Panic〕 cost gradually increases depending on the 〔Fear Resist〕 owned.",
+  "icon": "img/buffs/B_ANTIFEAR.png",
+  "anti": null,
+  "of": "eFear"
+ },
+ {
+  "key": "eAntiConfuse",
+  "name": "Haze Resist",
+  "kind": "내성",
+  "desc": "〔Haze〕 cost gradually increases depending on the 〔Haze Resist〕 owned.",
+  "icon": "img/buffs/B_ANTICONFUSE.png",
+  "anti": null,
+  "of": "eConfuse"
+ },
+ {
+  "key": "eAntiStun",
+  "name": "Stun Resist",
+  "kind": "내성",
+  "desc": "〔Stun〕 cost gradually increases depending on the 〔Stun Resist〕 owned.",
+  "icon": "img/buffs/B_ANTISTUN.png",
+  "anti": null,
+  "of": "eStun"
+ },
+ {
+  "key": "eAntiShield",
+  "name": "Inattention",
+  "kind": "내성",
+  "desc": "〔Shield〕 cost gradually increases depending on the 〔Inattention〕 owned.",
+  "icon": "img/buffs/B_ANTISHIELD.png",
+  "anti": null,
+  "of": "eShield"
+ },
+ {
+  "key": "eAntiEvade",
+  "name": "Dodge Resist",
+  "kind": "내성",
+  "desc": "〔Dodge〕 cost gradually increases depending on the 〔Dodge Resist〕 owned.",
+  "icon": "img/buffs/B_ANTIEVADE.png",
+  "anti": null,
+  "of": "eEvade"
+ },
+ {
+  "key": "eAntiEntangle",
+  "name": "Chained Resist",
+  "kind": "내성",
+  "desc": "〔Chained〕 cost gradually increases depending on the 〔Chained Resist〕 owned.",
+  "icon": "img/buffs/B_ANTIENTANGLE.png",
+  "anti": null,
+  "of": "eEntangle"
+ },
+ {
+  "key": "eAntiCharm",
+  "name": "Charm Resist",
+  "kind": "내성",
+  "desc": "〔Charm〕 cost gradually increases depending on the 〔Charm Resist〕 owned.",
+  "icon": "img/buffs/B_ANTICHARM.png",
+  "anti": null,
+  "of": "eCharm"
+ },
+ {
+  "key": "eAntiBlind",
+  "name": "Blind Resist",
+  "kind": "내성",
+  "desc": "〔Blind〕 cost gradually increases depending on the 〔Blind Resist〕 owned.",
+  "icon": "img/buffs/B_ANTIBLIND.png",
+  "anti": null,
+  "of": "eBlind"
+ },
+ {
+  "key": "eAntiUndead",
+  "name": "Regenerated Body",
+  "kind": "내성",
+  "desc": "〔Immortality〕 cost gradually increases depending on the 〔Regenerated Body〕 owned.",
+  "icon": "img/buffs/B_ANTIUNDEAD.png",
+  "anti": null,
+  "of": "eUndead"
+ },
+ {
+  "key": "eAntiMirror",
+  "name": "Mirror Fragment",
+  "kind": "내성",
+  "desc": "〔Mirror〕 cost gradually increases depending on the 〔Mirror Fragment〕 owned.",
+  "icon": "img/buffs/B_ANTIMIRROR.png",
+  "anti": null,
+  "of": "eMirror"
+ },
+ {
+  "key": "eAntiStiff",
+  "name": "Rigidity Resist",
+  "kind": "내성",
+  "desc": "〔Rigidity〕 cost gradually increases depending on the 〔Rigidity Resist〕 owned.",
+  "icon": "img/buffs/B_ANTISTIFF.png",
+  "anti": null,
+  "of": "eStiff"
+ },
+ {
+  "key": "eAntiRegen",
+  "name": "Regenerated Skin",
+  "kind": "내성",
+  "desc": "When recovering LIFE, gains 〔Regenerated Skin〕 equal to the LIFE recovered. Recovery amount gradually decreases depending on the 〔Regenerated Skin〕 owned.",
+  "icon": "img/buffs/B_ANTIREGEN.png",
+  "anti": null,
+  "of": null
+ },
+ {
+  "key": "eAntiImmune",
+  "name": "Immune Resist",
+  "kind": "내성",
+  "desc": "〔Immune〕 cost gradually increases depending on the 〔Immune Resist〕 owned.",
+  "icon": "img/buffs/B_ANTIIMMUNE.png",
+  "anti": null,
+  "of": "eImmune"
+ },
+ {
+  "key": "eAntiCurse",
+  "name": "Curse Resist",
+  "kind": "내성",
+  "desc": "〔Curse〕 cost gradually increases depending on the 〔Curse Resist〕 owned.",
+  "icon": "img/buffs/B_ANTICURSE.png",
+  "anti": null,
+  "of": "eCurse"
+ },
+ {
+  "key": "eAntiRevenge",
+  "name": "Calmness",
+  "kind": "내성",
+  "desc": "〔Revenge〕 cost gradually increases depending on the 〔Calmness〕 owned.",
+  "icon": "img/buffs/B_ANTIREVENGE.png",
+  "anti": null,
+  "of": "eRevenge"
+ },
+ {
+  "key": "eDispair",
+  "name": "Despair",
+  "kind": "해로운 효과",
+  "desc": "Maximum LIFE and buff you gain decrease by half.",
+  "icon": "img/buffs/B_DISPAIR.png",
+  "anti": null,
+  "of": null
+ }
+]

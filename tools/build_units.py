@@ -29,12 +29,19 @@ def clean(text):
     return re.sub(r"<[^>]+>", "", text).strip()
 
 
-def build(WORK, SITE, facility_keys):
+def build(WORK, SITE, facility_keys, COL="Kor", data=None):
     T = lambda n: json.load(open(os.path.join(WORK, "tables", n + ".json"), encoding="utf-8"))
     S = T("Strings")
-    ko = lambda sheet: {x["ID"]: x["Kor"] for x in S[sheet]}
+    tr = lambda x: x.get(COL) or x["Kor"]  # 게임 글의 언어 칸 (비면 한국어)
+    # 게임 글 안에 끼워 넣는 짧은 말 (따로 서는 이름표는 한국어로 두고 화면의 i18n.js가 바꾼다)
+    W = {"Eng": {"perlv": " (+%s per level)", "mana": "Mana", "vol": " Vol.%d", "atk": "%s (+ATK×%s)", "cost": " Cost Reduction",
+                 "skin": " Costume", "step": " (Step %s)", "equip": "Equipment %d"},
+         "Jpn": {"perlv": "（レベルごとに+%s）", "mana": "マナ", "vol": " %d巻", "atk": "%s(+攻撃力×%s)", "cost": " コスト減少",
+                 "skin": " コスチューム", "step": "（%s段階）", "equip": "装備 %d"}}.get(COL, {})
+    w = lambda k, ko_: W.get(k, ko_)
+    ko = lambda sheet: {x["ID"]: tr(x) for x in S[sheet]}
     unit_ko, skill_ko, skdsc_ko = ko("UNIT"), ko("SKILL"), ko("SKLDSC")
-    buff_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["BUFF"]}
+    buff_ko = {x["ID"][1:].upper(): tr(x) for x in S["BUFF"]}
     buff_by_key = ko("BUFF")
     kw_ko, kwdsc_ko, kwsub_ko = ko("KEYWORD"), ko("KEYWORDDESC"), ko("KEYWORDSUBDDESC")
     room_name = {r["Key"]: r["Name"] for r in T("RoomKind")["Sheet1"]}
@@ -57,7 +64,7 @@ def build(WORK, SITE, facility_keys):
 
     # ---------------- skills ----------------
     def lv_note(fac):
-        return "" if not fac or float(fac) == 0 else " (레벨당 +%s)" % fmt(fac)
+        return "" if not fac or float(fac) == 0 else w("perlv", " (레벨당 +%s)") % fmt(fac)
 
     def render_skill(key):
         s = skills.get(key)
@@ -78,7 +85,7 @@ def build(WORK, SITE, facility_keys):
             if tok == "V1":
                 return fmt(s["Value01"]) + lv_note(s["V1LvFac"])
             if tok == "V1P":
-                return pct(s["Value01"]) + ("" if not s["V1LvFac"] else " (레벨당 +%s)" % pct(s["V1LvFac"]))
+                return pct(s["Value01"]) + ("" if not s["V1LvFac"] else w("perlv", " (레벨당 +%s)") % pct(s["V1LvFac"]))
             if tok == "V2":
                 return fmt(s["Value02"])
             if tok == "V2P":
@@ -167,8 +174,8 @@ def build(WORK, SITE, facility_keys):
     # ---------------- 유물 (로그라이크 전용은 빼 둔다: Flag 에 rogue) ----------------
     # Grade 0~4 의 이름(일반/고급/희귀…)은 코드에서 확인하지 못해 숫자로만 보여 준다.
     rlcdsc_ko = ko("RLCDSC")
-    power_ko = {x["ID"][1:].upper(): x["Kor"] for x in S["POWER"]}
-    pw_names = {x["ID"]: x["Kor"] for x in S["POWER"]}
+    power_ko = {x["ID"][1:].upper(): tr(x) for x in S["POWER"]}
+    pw_names = {x["ID"]: tr(x) for x in S["POWER"]}
     for x in T("Power")["Data"]:  # 토큰 이름이 키와 다른 것도 있다 ([P_THNBOLT] = eThunderbolt)
         if x["Replace"].startswith("[P_") and x["ID"] in pw_names:
             power_ko[x["Replace"][3:-1]] = pw_names[x["ID"]]
@@ -183,7 +190,7 @@ def build(WORK, SITE, facility_keys):
             if tok == "V1":
                 return fmt(r["Value01"]) + lv_note(r["V1LV"])
             if tok == "V1P":
-                return pct(r["Value01"]) + ("" if not r["V1LV"] else " (레벨당 +%s)" % pct(r["V1LV"]))
+                return pct(r["Value01"]) + ("" if not r["V1LV"] else w("perlv", " (레벨당 +%s)") % pct(r["V1LV"]))
             if tok == "V2":
                 return fmt(r["Value02"])
             if tok == "V2P":
@@ -193,7 +200,7 @@ def build(WORK, SITE, facility_keys):
             if tok.startswith("P_") and tok[2:] in power_ko:  # 마왕 능력 이름
                 return "「" + power_ko[tok[2:]] + "」"
             if tok in ("MANACRYSTAL", "EMPTY_MANACRYSTAL"):  # 게임에서는 마나 결정 아이콘
-                return "마나"
+                return w("mana", "마나")
             return "{" + tok + "}"
         return re.sub(r"\[([A-Z0-9_]+)\]", sub, clean(rlcdsc_ko.get(r["Desc"], "")))
 
@@ -235,7 +242,7 @@ def build(WORK, SITE, facility_keys):
         buff = b["Buff"].split(",")[0]
         if "[BUFF]" in name:
             name = name.replace("[BUFF]", buff_by_key.get(buff, buff))
-        return name + (" %d권" % b["Volume"] if b["Volume"] else "")
+        return name + (w("vol", " %d권") % b["Volume"] if b["Volume"] else "")
 
     def book_desc(b):
         grades = b["Garde"].split(",")
@@ -300,7 +307,7 @@ def build(WORK, SITE, facility_keys):
         if origin:
             name = gem_tpl.replace("[V1]", unit_name(origin))
         else:
-            name = equip_ko.get(str(r["Id"]), "장비 %d" % r["Id"])
+            name = equip_ko.get(str(r["Id"]), w("equip", "장비 %d") % r["Id"])
         skill = None
         if r["Skill"] == "Random":
             skill = {"name": "무작위", "desc": "얻을 때 스킬 하나가 무작위로 붙습니다."}
@@ -354,7 +361,7 @@ def build(WORK, SITE, facility_keys):
         def sub(m):
             tok = m.group(1)
             if tok == "DMG":
-                return "%s(+공격력×%s)" % (fmt(x["Dmg"]), fmt(x["ATK"])) if x["ATK"] else fmt(x["Dmg"])
+                return w("atk", "%s(+공격력×%s)") % (fmt(x["Dmg"]), fmt(x["ATK"])) if x["ATK"] else fmt(x["Dmg"])
             if tok == "VATK":
                 return fmt(x["VATK"])
             if tok in ("BV", "BV2", "BV3"):
@@ -654,7 +661,7 @@ def build(WORK, SITE, facility_keys):
             flags.append("로그라이크 전용")
         name = ev_name.get(st, st)
         nodes = {x["Key"]: node_json(x) for x in ev_rows if x["StartEvent"] == st}
-        events.append({"key": st, "name": name, "series": name.split(" ~ ")[0], "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes,
+        events.append({"key": st, "name": name, "series": re.split(r" ~ |～", name)[0].strip(), "ch": (re.split(r" ~ |～", name, 1) + [""])[1].strip("～ "), "flags": flags, "terms": terms(head["Terms"]), "nodes": nodes,
                        "img": ev_img(head["Sprite"])})
 
     # ---------------- 획득 방법 (이벤트 → 선택지 → 몬스터·시설 / 레시피 / 소환서) ----------------
@@ -859,10 +866,10 @@ def build(WORK, SITE, facility_keys):
         elif sc == "eUnlockBook":
             bk = sv if sv in book_keys else re.sub(r"\d+$", "", sv)
             step = sv[len(bk):]
-            name = book_full.get(bk, sv) + (" (%s단계)" % step if step else "")
+            name = book_full.get(bk, sv) + (w("step", " (%s단계)") % step if step else "")
             link = ["bk", bk] if bk in book_keys else None
         elif sc == "eUnlockEquip":
-            name, link = eq_name.get(int(v), "장비 %d" % v), ["eq", int(v)] if int(v) in equip_ids else None
+            name, link = eq_name.get(int(v), w("equip", "장비 %d") % v), ["eq", int(v)] if int(v) in equip_ids else None
         elif sc == "eUnlockEvent":
             name, link = ev_keys.get(sv, ev_name.get(sv, sv)), ["ev", sv] if sv in ev_keys else None
         elif sc == "eUnlockWorld":
@@ -879,7 +886,7 @@ def build(WORK, SITE, facility_keys):
             name = "%s: %s" % (unit_name(u), names["MWRC"].get(sv, sv)) if u else names["MWRC"].get(sv, sv)
             link = ["mw", u] if u in mw_ids else None
         elif sc == "eReduceMWCost":
-            name = pw_names.get(sv, sv) + " 비용 감소"
+            name = pw_names.get(sv, sv) + w("cost", " 비용 감소")
         elif sc == "eUnlockKeyword":
             name = "%s: %s" % (unit_name(v), kw_ko.get(sv, sv))
             link = ["mon", int(v)] if int(v) in ids else None
@@ -890,7 +897,7 @@ def build(WORK, SITE, facility_keys):
         elif sc == "eUnlockRoomComponent":
             name = names["RUMCOMPONENT"].get(sv, sv)
         elif sc in ("eUnlockHeroSkin", "eUnlockUnitSkin", "eUnlockSkin"):
-            name = names["UNITSKIN"].get(sv, "") or (unit_name(v) + " 스킨")
+            name = names["UNITSKIN"].get(sv, "") or (unit_name(v) + w("skin", " 스킨"))
         # 능력(eAbility·eFunction 등): 상점 이름·설명 그대로, [V1] = 한 번 살 때 오르는 값
         if name is None:
             name = rs_name.get(r["StrtName"], r["Key"])
@@ -964,7 +971,7 @@ def build(WORK, SITE, facility_keys):
     shop = {"packs": shop_packs, "items": shop_items}
 
     # 몬스터·시설 ↔ 이벤트 연결(얻는 곳, 필요한 곳)은 app.js가 {{mon:..}} {{room:..}} 표시를 훑어서 만든다.
-    data = os.path.join(SITE, "data")
+    data = data or os.path.join(SITE, "data")
     json.dump(torture, open(os.path.join(data, "torture.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(heroes, open(os.path.join(data, "heroes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(relics, open(os.path.join(data, "relics.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

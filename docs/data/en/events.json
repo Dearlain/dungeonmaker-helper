@@ -1,0 +1,6039 @@
+[
+ {
+  "key": "eAmber",
+  "name": "Amber Stone",
+  "series": "Amber Stone",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAmber": {
+    "text": "You found an amber stone hanging from a dangerous position. An unknown creature is asleep inside.",
+    "choices": [
+     {
+      "label": "Dig",
+      "cond": [],
+      "eff": [
+       "호박석 획득"
+      ],
+      "next": [
+       "eAmberMining"
+      ]
+     },
+     {
+      "label": "Wake",
+      "cond": [],
+      "eff": [
+       "몬스터 획득"
+      ],
+      "next": [
+       "eAmberAwaken"
+      ]
+     }
+    ]
+   },
+   "eAmberMining": {
+    "text": "You dug up the Amber Stone and returned to the dungeon.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAmberAwaken": {
+    "text": "A monster inside the amber stone woke up and joined you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAmber.png"
+ },
+ {
+  "key": "eGremlin",
+  "name": "Goblin's Riddle",
+  "series": "Goblin's Riddle",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGremlin": {
+    "text": "A goblin crawls out of the cave underneath the dungeon and gives you a riddle.",
+    "choices": [
+     {
+      "label": "Destroy",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 파괴 (선택)"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "Convert",
+      "cond": [
+       "시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 변환"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     },
+     {
+      "label": "Upgrade",
+      "cond": [
+       "개조하지 않은 시설 1개 이상"
+      ],
+      "eff": [
+       "시설 1개 개조"
+      ],
+      "next": [
+       "eGremlinLeave"
+      ]
+     }
+    ]
+   },
+   "eGremlinLeave": {
+    "text": "The goblin silently disappeared.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGremlin.png"
+ },
+ {
+  "key": "eMonsterGate",
+  "name": "Mystery Portal",
+  "series": "Mystery Portal",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eMonsterGate": {
+    "text": "While taking a walk, you found a portal emitting light. A dimensional fairy appears to tell you about it. \"Great power lies here!\"",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 승급"
+      ],
+      "next": [
+       "eMonsterGateUse",
+       "eMonsterGateLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateUse": {
+    "text": "The monster returned from the portal with a completely different aura than before.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMonsterGateLost": {
+    "text": "Suddenly, the gate closed shut and the fairy disappeared. Your monster never came back.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eMonsterGate.png"
+ },
+ {
+  "key": "eEggDealer",
+  "name": "Egg Collector",
+  "series": "Egg Collector",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eEggDealer": {
+    "text": "An egg collector came to the dungeon. \"The best monster will hatch from this egg!\"",
+    "choices": [
+     {
+      "label": "Buy 1",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "희귀 몬스터 획득 (2)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "Buy 2",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000",
+       "희귀 몬스터 획득 (5)"
+      ],
+      "next": [
+       "eEggDealerBuy"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eEggDealerBuy": {
+    "text": "The egg collector left with a delightful smile on his face.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eEggDealer.png"
+ },
+ {
+  "key": "eBlacksmith",
+  "name": "Abandoned Smelter",
+  "series": "Abandoned Smelter",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBlacksmith": {
+    "text": "You found an abandoned smelter. In the center, you found an anvil with a mysterious power.",
+    "choices": [
+     {
+      "label": "Use the anvil",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "모든 몬스터에게 장비",
+       "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+      ],
+      "next": [
+       "eBlacksmithShrine"
+      ]
+     },
+     {
+      "label": "Take the equipment",
+      "cond": [],
+      "eff": [
+       "장비 1개 획득"
+      ],
+      "next": []
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithShrine": {
+    "text": "Once you lay your hands on it, it showers you with an endless amount of armors and weapons. Then, it becomes an shrine, emitting strong power.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBlacksmithEquip": {
+    "text": "You leave the anvil behind and take only one piece of equipment with you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBlacksmith.png"
+ },
+ {
+  "key": "eMysteryEgg",
+  "name": "Mysterious Egg",
+  "series": "Mysterious Egg",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eMysteryEgg": {
+    "text": "You found a mysterious egg.",
+    "choices": [
+     {
+      "label": "Cook",
+      "cond": [],
+      "eff": [
+       "몬스터 생명력 +10%"
+      ],
+      "next": [
+       "eMysteryEggFry"
+      ]
+     },
+     {
+      "label": "Take",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eDragonEgg}} 획득"
+      ],
+      "next": [
+       "eMysteryEggHatch"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggFry": {
+    "text": "You cook and share the egg with everyone. Everyone feels energized.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eMysteryEggHatch": {
+    "text": "Carefully, you took the egg into the Dark Lord's chamber.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eMysteryEgg.png"
+ },
+ {
+  "key": "eHammer",
+  "name": "Magic Hammer",
+  "series": "Magic Hammer",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eHammer": {
+    "text": "You found a magical hammer that has lost most of its power. It seems like it will break after one last use.",
+    "choices": [
+     {
+      "label": "Use",
+      "cond": [],
+      "eff": [
+       "시설 1개 승급"
+      ],
+      "next": [
+       "eHammerUse",
+       "eHammerLost"
+      ],
+      "prob": null
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerUse": {
+    "text": "Once you wielded the hammer, it emitted a blinding light. As a result, the facility became even stronger.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHammerLost": {
+    "text": "Once you wielded the hammer, it emitted a blinding light. As a result, the facility disappeared.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHammer.png"
+ },
+ {
+  "key": "eBladeTrap",
+  "name": "Blade Trap",
+  "series": "Blade Trap",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBladeTrap": {
+    "text": "While searching the underground dungeon, you found a rotating blade flying around in the open space. This rotating blade keeps bouncing off the wall but never stops.",
+    "choices": [
+     {
+      "label": "Catch the blade",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%",
+       "유물 {{relic:eTrapCriticalChance}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquire"
+      ]
+     },
+     {
+      "label": "Send a monster",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eTrapCriticalChance}} 획득"
+      ],
+      "next": [
+       "eBladeTrapAcquireMon"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquire": {
+    "text": "You caught the blade when the rotating blade flew towards you. Fortunately, you were able to catch the blade without suffering a fatal wound.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeTrapAcquireMon": {
+    "text": "The monster you sent has stopped the blade, but soon it stopped breathing. You leave with the treasure.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBladeGetRelicFail": {
+    "text": "You almost managed to grab the incoming blade -but had to let it go, unable to withstand the twisting force. A deep gash was left on the hand that grabbed the blade.",
+    "choices": [
+     {
+      "label": "Retry",
+      "cond": [],
+      "eff": [
+       "이벤트 {{event:eBladeTrap}} 다시 발생"
+      ],
+      "next": [
+       "eBladeTrap"
+      ]
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBladeTrap.png"
+ },
+ {
+  "key": "eDream",
+  "name": "Dream",
+  "series": "Dream",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eDream": {
+    "text": "During a short nap, you have a dream. It feels like something is going to appear beyond the foggy landscape in your dream. You think of what will appear before you.",
+    "choices": [
+     {
+      "label": "Facility",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "Monster",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     },
+     {
+      "label": "Prisoner",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eDreamAfter"
+      ]
+     }
+    ]
+   },
+   "eDreamAfter": {
+    "text": "You wake up the moment the thing emerged from the other side of your dream. And what you saw in your dream is sitting right in front of you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDream.png"
+ },
+ {
+  "key": "eBloodPortal",
+  "name": "Bloody Portal",
+  "series": "Bloody Portal",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eBloodPortal": {
+    "text": "A bloody portal has appeared in front of you. You must make a sacrifice to get a reward of equivalent worth.",
+    "choices": [
+     {
+      "label": "Sacrifice",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −40%",
+       "몬스터 생명력 +20%"
+      ],
+      "next": [
+       "eBloodPortalPray"
+      ]
+     },
+     {
+      "label": "Watch",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "마왕 레벨 +10"
+      ],
+      "next": [
+       "eBloodPortalStay"
+      ]
+     }
+    ]
+   },
+   "eBloodPortalPray": {
+    "text": "With your blood, the portal gets distorted and the entire dungeon receives the blessing of blood.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloodPortalStay": {
+    "text": "Once the monster entered the portal, you feel a powerful force rushing into your body.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBloodPortal.png"
+ },
+ {
+  "key": "eGiologist",
+  "name": "The Geologist",
+  "series": "The Geologist",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eGiologist": {
+    "text": "An old man came to your dungeon. He tells you that he is lost and asks for your help.",
+    "choices": [
+     {
+      "label": "Lie",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeroMoreRoam}} 획득"
+      ],
+      "next": [
+       "eGiologistSimple"
+      ]
+     },
+     {
+      "label": "Tell him everything",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeroDontRoam}} 획득"
+      ],
+      "next": [
+       "eGiologistDetail"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistSimple": {
+    "text": "You lie and give him all the wrong details. The old man soon comes up with a map and hands it to you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGiologistDetail": {
+    "text": "You give him the full details about the dungeon. The old man soon comes up with a detailed map and hands it to you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGiologist.png"
+ },
+ {
+  "key": "eLostSword",
+  "name": "The Lost Sword",
+  "series": "The Lost Sword",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eLostSword": {
+    "text": "You have found a legendary sword that has been lost for centuries. You need a sacrifice to bring back the ancient energy.",
+    "choices": [
+     {
+      "label": "Equip",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −70%",
+       "유물 {{relic:eMWVampGiveHate}} 획득"
+      ],
+      "next": [
+       "eLostSwordGet"
+      ]
+     },
+     {
+      "label": "Melt it",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eHateOnMonsterDead}} 획득"
+      ],
+      "next": [
+       "eLostSwordSmelt"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordGet": {
+    "text": "You wield the sword yourself. You can feel the sword draining your life energy, but the sword is filled up with energy just before you lose consciousness.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLostSwordSmelt": {
+    "text": "You sacrifice a monster for the sword. The sword soon regained its power and you can now wield it.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLostSword.png"
+ },
+ {
+  "key": "eTrade",
+  "name": "Suspicious Vendor",
+  "series": "Suspicious Vendor",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eTrade": {
+    "text": "A suspicious vendor appears at the dungeon and proposes a deal. He demands Gold for a sack he claims that contains \"good stuff\".",
+    "choices": [
+     {
+      "label": "Trade",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 유물 구매",
+       "무작위 유물 획득"
+      ],
+      "next": [
+       "eTradeEnd"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTradeEnd": {
+    "text": "The vendor left with a satisfied smile.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrade.png"
+ },
+ {
+  "key": "eSpider",
+  "name": "Emerald Spider",
+  "series": "Emerald Spider",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eSpider": {
+    "text": "A spider with deadly poison is guarding precious treasures.",
+    "choices": [
+     {
+      "label": "Attack",
+      "cond": [],
+      "eff": [
+       "마왕 최대 생명력 −50",
+       "유물 {{relic:eEmerald}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "Offer sacrifice",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "몬스터 1마리 제물 (선택)",
+       "유물 {{relic:eEmerald}} 획득"
+      ],
+      "next": [
+       "eSpiderKill"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSpiderKill": {
+    "text": "You defeated the spider and acquired the treasure, but the cost was high.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSpider.png"
+ },
+ {
+  "key": "eNatureGift",
+  "name": "The God of Nature",
+  "series": "The God of Nature",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eNatureGift": {
+    "text": "The earth rumbled and the God of Nature made appeared before you. He said he'll give you a gift from nature in return for a sacrifice.",
+    "choices": [
+     {
+      "label": "Offer sacrifice",
+      "cond": [
+       "유물 1개 이상"
+      ],
+      "eff": [
+       "유물 1개 파괴",
+       "몬스터 방어력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "Offer sacrifice",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 1마리 잃음",
+       "몬스터 공격력 +20%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     },
+     {
+      "label": "Offer sacrifice",
+      "cond": [],
+      "eff": [
+       "무작위 시설 1개 파괴",
+       "몬스터 생명력 +30%"
+      ],
+      "next": [
+       "eNatureGiftGet"
+      ]
+     }
+    ]
+   },
+   "eNatureGiftGet": {
+    "text": "The God of Nature blesses you with a gentle smile.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureGiftLeave": {
+    "text": "",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureGift.png"
+ },
+ {
+  "key": "eFallenShrine",
+  "name": "The Abandoned Shrine",
+  "series": "The Abandoned Shrine",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eFallenShrine": {
+    "text": "You found an abandoned shrine. With an earsplitting sound, it begins to emit powerful energy. It will be dangerous if you don't calm it down.",
+    "choices": [
+     {
+      "label": "Pray",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500",
+       "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "Pray",
+      "cond": [],
+      "eff": [
+       "무작위 성소 효과"
+      ],
+      "next": [
+       "eFallenShrineActivate"
+      ]
+     },
+     {
+      "label": "Offer sacrifice",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eFallenShrineOffer"
+      ]
+     }
+    ]
+   },
+   "eFallenShrineActivate": {
+    "text": "When you use the shrine, it shines brightly as it disappears. The disappeared shrine is shining brightly in one of the rooms in the dungeon.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenShrineOffer": {
+    "text": "The shrine calms down with the offering. You leave behind the sleeping shrine.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenShrine.png"
+ },
+ {
+  "key": "eRoamingGiant",
+  "name": "Roaming Beast",
+  "series": "Roaming Beast",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eRoamingGiant": {
+    "text": "A huge beast that was wandering outside finds the dungeon and tries to break in. If you don't stop this beast make a ruckus, it will do a lot of damage to the dungeon.",
+    "choices": [
+     {
+      "label": "Defeat it",
+      "cond": [
+       "몬스터 1마리 이상"
+      ],
+      "eff": [
+       "마왕 생명력 −40%",
+       "모든 몬스터 강화"
+      ],
+      "next": [
+       "eRoamingGiantKill"
+      ]
+     },
+     {
+      "label": "Watch",
+      "cond": [],
+      "eff": [
+       "시설 3개 봉인"
+      ],
+      "next": [
+       "eRoamingGiantStay"
+      ]
+     }
+    ]
+   },
+   "eRoamingGiantKill": {
+    "text": "You and your monsters have defeated the beast. You have been wounded, but your monsters have grown stronger through this experience.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRoamingGiantStay": {
+    "text": "The beast made a scene in the dungeon and destroyed some parts of it before it left. For the time being, you won't be able to use some of the areas in the dungeon.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRoamingGiant.png"
+ },
+ {
+  "key": "eSlimeRace",
+  "name": "Slime Race",
+  "series": "Slime Race",
+  "ch": "",
+  "flags": [
+   "반복",
+   "로그라이크"
+  ],
+  "terms": [],
+  "nodes": {
+   "eSlimeRace": {
+    "text": "A flyer came to the dungeon. The flyer says, \"SLIME RACE!\" At the stadium, a gambling match of guessing the winner from a handful of slimes is going on.",
+    "choices": [
+     {
+      "label": "Participate",
+      "cond": [
+       "골드 50 이상"
+      ],
+      "eff": [
+       "참가비 골드 −50"
+      ],
+      "next": [
+       "eSlimeRaceAccept"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSlimeRaceLeave"
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceAccept": {
+    "text": "When you show your interest to participate, they show you a few slimes to participate in the race. You have to choose slime to bet money on.",
+    "choices": [
+     {
+      "label": "Green Slime",
+      "cond": [],
+      "eff": [
+       "우승 시 큰 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "Blue Slime",
+      "cond": [],
+      "eff": [
+       "우승 시 작은 배당 (50)"
+      ],
+      "next": [
+       "eSlimeRaceWin",
+       "eSlimeRaceLose"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eSlimeRaceWin": {
+    "text": "Your slime won the race! You have been given a great reward.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLose": {
+    "text": "Your slime has lost the race. You didn't get anything.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSlimeRaceLeave": {
+    "text": "You came back to the dungeon from the stadium.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSlimeRace.png"
+ },
+ {
+  "key": "eTrapMaster",
+  "name": "Wandering Demon",
+  "series": "Wandering Demon",
+  "ch": "",
+  "flags": [
+   "로그라이크"
+  ],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eTrapMaster": {
+    "text": "A demon wandering around the world came to visit the dungeon. He suggests he'll modify your dungeon traps using his experience of tricking humans for many years.",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "모든 함정 강화"
+      ],
+      "next": [
+       "eTrapMasterAccept"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapMasterRefuse"
+      ]
+     }
+    ]
+   },
+   "eTrapMasterAccept": {
+    "text": "The demon moves busy in the dungeon to modify the traps. All traps that the demon laid hands on have been upgraded.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapMasterRefuse": {
+    "text": "The demon frowned, and turned away.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapMaster.png"
+ },
+ {
+  "key": "eDeathKnight",
+  "name": "Hero's Grave",
+  "series": "Hero's Grave",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDeathKnight": {
+    "text": "Found the grave of an ancient hero.",
+    "choices": [
+     {
+      "label": "Uncover",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −5%"
+      ],
+      "next": [
+       "eDeathKnightDig"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig": {
+    "text": "You dig up the grave, but find nothing yet. A light radiates from the ancient grave and you get a wound from it.",
+    "choices": [
+     {
+      "label": "Keep digging",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDeathKnightDig2"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightDig2": {
+    "text": "While digging up the grave, you find the coffin where the mighty hero lays. Using Dark Lord's blood, you can revive the hero.",
+    "choices": [
+     {
+      "label": "Revive",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%",
+       "몬스터 {{mon:13}} 획득"
+      ],
+      "next": [
+       "eDeathKnightRevive"
+      ]
+     },
+     {
+      "label": "Burn",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "장비 {{equip:54}} 획득"
+      ],
+      "next": [
+       "eDeathKnightSword"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDeathKnightLeave"
+      ]
+     }
+    ]
+   },
+   "eDeathKnightRevive": {
+    "text": "As you shed blood on the body of the hero, he slowly raises his body. This hero has been revived as your loyal underling.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightLeave": {
+    "text": "You came back to the dungeon from the grave.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDeathKnightSword": {
+    "text": "You burn the hero's body. The hero's sword lies in the ash of the hero.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDeathKnight.png"
+ },
+ {
+  "key": "eRemodelingEntrance",
+  "name": "Portal Summoner",
+  "series": "Portal Summoner",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eRemodelingEntrance": {
+    "text": "A Portal Summoner comes and asks if you want to remodel the entrance of your dungeon.",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{relic:eBigDimensionDoor}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "Accept",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000, 유물 구매",
+       "유물 {{relic:eSmallDimensionDoor}} 획득"
+      ],
+      "next": [
+       "eRemodelingSuccess"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eRemodelingLeave"
+      ]
+     }
+    ]
+   },
+   "eRemodelingSuccess": {
+    "text": "You have successfully remodeled your dungeon entrance. The summoner left after receiving Gold.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRemodelingLeave": {
+    "text": "You decline the offer, and the disappointed summoner left.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRemodelingEntrance.png"
+ },
+ {
+  "key": "eTrapResearcher",
+  "name": "Cube Study ~ Chapter 1",
+  "series": "Cube Study",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCrudeCube}} 없음",
+   "유물 {{relic:eUpgradeCube}} 없음",
+   "유물 {{relic:eShiningCube}} 없음",
+   "유물 {{relic:eDarkCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher": {
+    "text": "A trap researcher offered that he'd strengthen your traps using an ancient cubes in exchange for research investment.",
+    "choices": [
+     {
+      "label": "Big investment",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "Small investment",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcherSuccess": {
+    "text": "The trap researcher leaves to get started after receiving Gold.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherFail": {
+    "text": "The trap researcher leaves to get started after receiving Gold.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcherLeave": {
+    "text": "You refused to invest. The trap researcher left with disappointment.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcherSub1",
+  "name": "Cube Study ~ Chapter 1-1",
+  "series": "Cube Study",
+  "ch": "Chapter 1-1",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「Small investment」 선택 (실패)",
+   "유물 {{relic:eCrudeCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcherSub1": {
+    "text": "The trap researcher who left to do the research came back with a depressed look on his face. \nHe says the research has failed and asks for more investment.",
+    "choices": [
+     {
+      "label": "Big investment",
+      "cond": [
+       "골드 1000 이상"
+      ],
+      "eff": [
+       "골드 −1000"
+      ],
+      "next": [
+       "eTrapResearcherSuccess"
+      ]
+     },
+     {
+      "label": "Small investment",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250"
+      ],
+      "next": [
+       "eTrapResearcherSuccess",
+       "eTrapResearcherFail"
+      ],
+      "prob": [
+       0.25,
+       0.75
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcherLeave"
+      ]
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher2",
+  "name": "Cube Study ~ Chapter 2",
+  "series": "Cube Study",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher}}에서 「Big investment」 선택 (성공)",
+   "유물 {{relic:eCrudeCube}} 없음"
+  ],
+  "nodes": {
+   "eTrapResearcher2": {
+    "text": "The trap researcher came back. He hands you a cube, saying that the Devil Cube has been completed.",
+    "choices": [
+     {
+      "label": "Take the completed cube",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCrudeCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher2UpgradeCube"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2UpgradeCube": {
+    "text": "You can feel a strange power radiating from the cube. The trap researcher says he can make it even stronger with a bit more investment.",
+    "choices": [
+     {
+      "label": "Big investment",
+      "cond": [
+       "골드 2500 이상"
+      ],
+      "eff": [
+       "골드 −2500"
+      ],
+      "next": [
+       "eTrapResearcher2Invest"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher2Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher2Leave": {
+    "text": "You say that you won't take the finished cube, and the trap researcher left with a weird expression on his face.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher2Invest": {
+    "text": "The trap researcher took his Gold and left with a confident attitude.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher3",
+  "name": "Cube Study ~ Chapter 3",
+  "series": "Cube Study",
+  "ch": "Chapter 3",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher2}}에서 「Big investment」 선택",
+   "유물 {{relic:eCrudeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher3": {
+    "text": "The trap researcher showed up with a Devil Cube emitting strong energy.",
+    "choices": [
+     {
+      "label": "Take the completed cube",
+      "cond": [
+       "유물 {{relic:eCrudeCube}} 보유"
+      ],
+      "eff": [
+       "유물 {{relic:eCrudeCube}} 잃음",
+       "유물 {{relic:eUpgradeCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher3UpgradeCube"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3UpgradeCube": {
+    "text": "As you look at the Devil Cube, the trap researcher tells you that he can come up with even stronger cube if he could have a bit more time and money, and asks for more investment.",
+    "choices": [
+     {
+      "label": "Inject Soul",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eTrapResearcher3Invest"
+      ]
+     },
+     {
+      "label": "Sacrifice the researcher",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Kill"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher3Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher3Leave": {
+    "text": "You refuse to invest more, and the trap researcher left.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Invest": {
+    "text": "The trap researcher left with a devious smile on his face.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher3Kill": {
+    "text": "Suddenly, a black smoke burst out of the cube, absorbing the trap researcher. The cube became unstable. Seeing the cube, you decide to wait.",
+    "choices": [
+     {
+      "label": "Wait",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher4",
+  "name": "Cube Study ~ Chapter 4",
+  "series": "Cube Study",
+  "ch": "Chapter 4",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「Inject Soul」 선택",
+   "유물 {{relic:eUpgradeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4": {
+    "text": "You met the trap researcher holding a shining cube in his hands. He says the research was very successful, and hands you the cube.",
+    "choices": [
+     {
+      "label": "Take the completed cube",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음",
+       "유물 {{relic:eShiningCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Success"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Leave"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Success": {
+    "text": "With a satisfied look on his face, the trap researcher left saying that he has finished all research on the Devil Cube.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Leave": {
+    "text": "The trap researcher took the cube, leaving behind a wistful smile.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher.png"
+ },
+ {
+  "key": "eTrapResearcher4Sub1",
+  "name": "Cube Study ~ Chapter 4-1",
+  "series": "Cube Study",
+  "ch": "Chapter 4-1",
+  "flags": [],
+  "terms": [
+   "{{event:eTrapResearcher3}}에서 「Sacrifice the researcher」 선택",
+   "유물 {{relic:eUpgradeCube}} 보유"
+  ],
+  "nodes": {
+   "eTrapResearcher4Sub1": {
+    "text": "The cube, throbbing and unstable, suddenly began to shine and got covered in a black shadow.",
+    "choices": [
+     {
+      "label": "Touch the cube",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1ShowCube"
+      ]
+     },
+     {
+      "label": "Abandon",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1ShowCube": {
+    "text": "As soon as you touch the cube, a cube emitting dark energy appeared with a big explosion.",
+    "choices": [
+     {
+      "label": "Take the completed cube",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUpgradeCube}} 잃음",
+       "유물 {{relic:eDarkCube}} 획득"
+      ],
+      "next": [
+       "eTrapResearcher4Sub1Finish"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eTrapResearcher4Sub1AbandonCube"
+      ]
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1AbandonCube": {
+    "text": "You don't feel good about the cube, and leave it.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTrapResearcher4Sub1Finish": {
+    "text": "You don't like the strange cube, but the trap researcher is gone and you can't do any more research on it.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTrapResearcher4Sub1.png"
+ },
+ {
+  "key": "eGeneResearch",
+  "name": "Genetic Research ~ Chapter 1",
+  "series": "Genetic Research",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eIncompleteGene}} 없음"
+  ],
+  "nodes": {
+   "eGeneResearch": {
+    "text": "You meet a ghost in an abandoned genetic lab. The ghost asks you if you can help with its genetic research.",
+    "choices": [
+     {
+      "label": "Help",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eIncompleteGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearchGetTool"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearchLeave"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchGetTool": {
+    "text": "When you receive the incomplete DNA, the ghost tells you one more thing. \"To improve the incomplete DNA for me, equip this and analyze the heroes' DNA!\"",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "장비 {{equip:56}} 획득"
+      ],
+      "next": [
+       "eGeneResearchSeeYouNext"
+      ]
+     }
+    ]
+   },
+   "eGeneResearchLeave": {
+    "text": "The ghost was disappointed, and disappeared into thin air.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eGeneResearchSeeYouNext": {
+    "text": "The ghost disappeared, saying it would come back once the DNA is completed.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGeneResearch.png"
+ },
+ {
+  "key": "eGeneResearch2",
+  "name": "Genetic Research ~ Chapter 2",
+  "series": "Genetic Research",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCompleteGene}} 보유"
+  ],
+  "nodes": {
+   "eGeneResearch2": {
+    "text": "The ghost saw the DNA that you completed and danced around you. \"I love the results! Thank you! I'll give you the ancient DNA as a gift!\"",
+    "choices": [
+     {
+      "label": "Ruler",
+      "cond": [
+       "유물 {{relic:eRulerGene}} 없음"
+      ],
+      "eff": [
+       "유물 {{relic:eCompleteGene}} 잃음",
+       "유물 {{relic:eRulerGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "Guardian",
+      "cond": [
+       "유물 {{relic:eTutelarGene}} 없음"
+      ],
+      "eff": [
+       "유물 {{relic:eCompleteGene}} 잃음",
+       "유물 {{relic:eTutelarGene}} 획득"
+      ],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eGeneResearch2Thanks"
+      ]
+     }
+    ]
+   },
+   "eGeneResearch2Thanks": {
+    "text": "The ghost disappeared with a pleased expression on its face.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eGeneResearch.png"
+ },
+ {
+  "key": "eAncientMonk",
+  "name": "The Ancient Monk",
+  "series": "The Ancient Monk",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientMonk": {
+    "text": "You found a monk who was training deep underground. The monk turned around and looks at you.\nThe monk asks, \"Would you be interested in joining me in my ascetic training?\"",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkGetMark"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     },
+     {
+      "label": "Attack",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkFight"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkGetMark": {
+    "text": "The monk approaches you, saying that you must be stigmatized for the asceticism.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAsceticMark}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientMonkUserLeave"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkUserLeave": {
+    "text": "You leave behind the monk who shrugs and says \"too bad.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkFight": {
+    "text": "With all of your battle experiences, you attack the monk. The monk easily dodged your attack. This won't be a easy fight.",
+    "choices": [
+     {
+      "label": "Fight",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −75%",
+       "마왕 레벨 +50"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "Send a monster",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음",
+       "몬스터 레벨 +10"
+      ],
+      "next": [
+       "eAncientMonkManyDamage"
+      ]
+     },
+     {
+      "label": "Surrender",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAsceticMark}} 획득"
+      ],
+      "next": [
+       "eAncientMonkCarveMark"
+      ]
+     }
+    ]
+   },
+   "eAncientMonkCarveMark": {
+    "text": "The monk left the stigma on you, and walked away.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientMonkManyDamage": {
+    "text": "You defeated the monk after a long fight, but you suffered more damage than you thought.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientMonk.png"
+ },
+ {
+  "key": "eWatchMaster",
+  "name": "The Watchmaker ~ Chapter 1",
+  "series": "The Watchmaker",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic12}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster": {
+    "text": "A watchmaker who is wearing countless watches like a robe pays you a visit. \n\"Do you have any Speed Potion by chance? Give it to me, and I can upgrade its effect for you.\"",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic12}} 잃음",
+       "유물 {{relic:eAccelerationWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMasterGivePotion"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMasterLeave"
+      ]
+     }
+    ]
+   },
+   "eWatchMasterGivePotion": {
+    "text": "When you hand him the potion, he picks out a small watch from his body, and poured the potion on the watch. Then he left, saying that he'll be in touch.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMasterLeave": {
+    "text": "The watchmaker left, saying, \"That's too bad.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eWatchMaster2",
+  "name": "The Watchmaker ~ Chapter 2",
+  "series": "The Watchmaker",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eAccelerationWatch}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster2": {
+    "text": "The watchmaker who made you the Accelerating Watch came back. He wants to take a look at the watch that he made you before.",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAccelerationWatch}} 잃음"
+      ],
+      "next": [
+       "eWatchMaster2Invest"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Invest": {
+    "text": "Hm. Well made, indeed. A little more improvement, and this could hold even stronger power...\nThe watchmaker asks if you could hand him the Souls you had collected.",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eWatchMaster2Upgrade"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAccelerationWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Fail"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Fail": {
+    "text": "The watchmaker shrugged and left.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster2Upgrade": {
+    "text": "The watchmaker mumbled something and infused Soul into the watch. He hands you the new watch that emits dark energy.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCursedWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster2Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster2Leave": {
+    "text": "Please treasure my watch, and use it well. I'll be back.\nThe watchmaker disappears deep into the dungeon, leaving behind the rattling sound of watches on his body.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eWatchMaster3",
+  "name": "The Watchmaker ~ Chapter 3",
+  "series": "The Watchmaker",
+  "ch": "Chapter 3",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eCursedWatch}} 보유"
+  ],
+  "nodes": {
+   "eWatchMaster3": {
+    "text": "The watchmaker came back, and asks that he wants to use heroes to further research time. He says he'll work for you if you could give him somewhere to work.",
+    "choices": [
+     {
+      "label": "Hire",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eInfiniteWatch}} 획득"
+      ],
+      "next": [
+       "eWatchMaster3Hire"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWatchMaster3Leave"
+      ]
+     }
+    ]
+   },
+   "eWatchMaster3Hire": {
+    "text": "The watchmaker settles down on the spot you gave him.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWatchMaster3Leave": {
+    "text": "The watchmaker said \"You may regret this!\" when he left. You have a feeling that he will never come back.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWatchMaster.png"
+ },
+ {
+  "key": "eShadeGoddess",
+  "name": "The Goddess of Shadow ~ Chapter 1",
+  "series": "The Goddess of Shadow",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic7}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess": {
+    "text": "You found a historical site that has been long-abandoned. There is a device glowing with blue light. It seems like you can put a rune inside the hole in the middle.",
+    "choices": [
+     {
+      "label": "Insert rune",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic7}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddessShowGoddess"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLeave"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessShowGoddess": {
+    "text": "As soon as you insert the rune into the device, the Goddess of Shadow appeared. She says, \"You who have awakened me, pledge your loyalty.\"",
+    "choices": [
+     {
+      "label": "Vow loyalty",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShadowMark}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eShadeGoddessLastPropose"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddessGetMark": {
+    "text": "You have sworn your loyalty to the goddess as the \"Servant of Shadow\". The goddess left, telling you to uphold the name of the shadow.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLeave": {
+    "text": "You feel uneasy about the device and leave the place.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eShadeGoddessLastPropose": {
+    "text": "The Goddess of Shadow withdrew her smile. \"I shall give you a last chance. There will be no mercy for who doesn't pledge their loyalty to me.\"",
+    "choices": [
+     {
+      "label": "Vow loyalty",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShadowMark}} 획득"
+      ],
+      "next": [
+       "eShadeGoddessGetMark"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −100000%"
+      ],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eShadeGoddess.png"
+ },
+ {
+  "key": "eShadeGoddess2",
+  "name": "The Goddess of Shadow ~ Chapter 2",
+  "series": "The Goddess of Shadow",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eShiningShadowMark}} 보유"
+  ],
+  "nodes": {
+   "eShadeGoddess2": {
+    "text": "While you were asleep, the Goddess of Shadow appeared. \"I feel the power overflowing in the Mark of Shadow. Show it to me.\"",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eShiningShadowMark}} 잃음"
+      ],
+      "next": [
+       "eShadeGoddess2Blessing"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Blessing": {
+    "text": "Goddess is pleased with the power of the mark, and tells you that she will bless you.",
+    "choices": [
+     {
+      "label": "Full moon",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFullMoonNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "Half moon",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHalfMoonNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     },
+     {
+      "label": "Crescent",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eCrescentNecklace}} 획득"
+      ],
+      "next": [
+       "eShadeGoddess2Loyal"
+      ]
+     }
+    ]
+   },
+   "eShadeGoddess2Loyal": {
+    "text": "The goddess blessed you and demands your for an undying loyalty to her. \n\"I pledge my undying loyalty to you.\"\nWhen you finish bowing, the goddess is gone.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eShadeGoddess2.png"
+ },
+ {
+  "key": "eSwampMonster",
+  "name": "Swamp Monster ~ Chapter 1",
+  "series": "Swamp Monster",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eUnknowRelic13}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster": {
+    "text": "While patrolling the dungeon, you feel something sticky on the ground. It's almost as though there is a swamp in your dungeon. You follow the trail and find a little swamp monster crawling all over the dungeon.",
+    "choices": [
+     {
+      "label": "Catch it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eUnknowRelic13}} 잃음"
+      ],
+      "next": [
+       "eSwampMonsterGet"
+      ]
+     },
+     {
+      "label": "Watch",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonsterNotGet"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterGet": {
+    "text": "You catch the swamp monster with the power of the net you had. It was tough, but you managed to catch it alive.",
+    "choices": [
+     {
+      "label": "Withdraw the net",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eStickyNet}} 획득",
+       "유물 {{relic:eLittleSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterRest"
+      ]
+     },
+     {
+      "label": "Burn it whole",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eSwampMonsterCurse}} 획득"
+      ],
+      "next": [
+       "eSwampMonsterFire"
+      ]
+     }
+    ]
+   },
+   "eSwampMonsterNotGet": {
+    "text": "Without knowing that you were watching, the crawling monster wandered off. Looking at the sticky trail left by the swamp monster, you think you should really clean up the dungeon.",
+    "choices": [
+     {
+      "label": "Cleaner",
+      "cond": [],
+      "eff": [
+       "모든 시설 레벨 −5"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterRest": {
+    "text": "Tired of fighting against a swamp monster, you tie the entrance of the net tightly and rest for a while.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonsterFire": {
+    "text": "You wonder about how to handle the captured swamp monster. You see how much it soiled your dungeon and decide to burn it whole.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSwampMonster.png"
+ },
+ {
+  "key": "eSwampMonster2",
+  "name": "Swamp Monster ~ Chapter 2",
+  "series": "Swamp Monster",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLittleSwampMonster}} 보유"
+  ],
+  "nodes": {
+   "eSwampMonster2": {
+    "text": "The swamp monster you captured before has grown so big that you can't keep it locked up anymore. You have to build or fix a facility for the swamp monster so it can stay in the dungeon.",
+    "choices": [
+     {
+      "label": "Facility",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLittleSwampMonster}} 잃음",
+       "시설 {{room:eSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakePlayRoom"
+      ]
+     },
+     {
+      "label": "Dungeon",
+      "cond": [
+       "골드 1500 이상"
+      ],
+      "eff": [
+       "골드 −1500",
+       "유물 {{relic:eLittleSwampMonster}} 잃음",
+       "유물 {{relic:eWallSwampMonster}} 획득"
+      ],
+      "next": [
+       "eSwampMonster2MakeBigDungeon"
+      ]
+     },
+     {
+      "label": "Leave it alone",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSwampMonster2MakeConfine"
+      ]
+     }
+    ]
+   },
+   "eSwampMonster2MakePlayRoom": {
+    "text": "The facility for the swamp monster has been completed. The swamp monster will scare the heroes.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeBigDungeon": {
+    "text": "You changed the structure of the dungeon passages so that swamp monster will be able to pass through them. The heroes will suffer from all the sticky goo when they're intruding.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSwampMonster2MakeConfine": {
+    "text": "You have locked up the swamp monster in the deepest part of your dungeon.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSwampMonster.png"
+ },
+ {
+  "key": "eHolyGrailMaker",
+  "name": "Holy Grail ~ Chapter 1",
+  "series": "Holy Grail",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eAltarRangeInc}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker": {
+    "text": "A chalice maker with sharp-looking eyes came to find you. He says he can use your Goblet of Soul to restore the Holy Grail or create a Soul Pot.",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eAltarRangeInc}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMakerMake"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMakerLeave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerMake": {
+    "text": "The chalice maker fiddled with the Goblet of Soul for a while, and hands you something. \"From what I can see, this Soul Goblet can be made into two forms\"",
+    "choices": [
+     {
+      "label": "Holy Grail",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBrokenHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMakerContinue"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMakerLeave": {
+    "text": "The chalice maker lifted his eyebrows and left with a sour face.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMakerContinue": {
+    "text": "The chalice maker handed you the Broken Holy Grail and shook his hands before leaving to continue his research on how to restore the Holy Grail.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker.png"
+ },
+ {
+  "key": "eHolyGrailMaker2",
+  "name": "Holy Grail ~ Chapter 2",
+  "series": "Holy Grail",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "{{event:eHolyGrailMaker}}에서 「Holy Grail」 선택",
+   "포로 5명 이상"
+  ],
+  "nodes": {
+   "eHolyGrailMaker2": {
+    "text": "The chalice maker came back to restore the Broken Holy Grail. \"Ahem- I found out that I need a sacrifice to restore the Holy Grail.\"",
+    "choices": [
+     {
+      "label": "Offer sacrifice",
+      "cond": [
+       "포로 5명 이상"
+      ],
+      "eff": [
+       "포로 5명 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "Sacrifice Soul",
+      "cond": [
+       "영혼 500 이상"
+      ],
+      "eff": [
+       "영혼 −500"
+      ],
+      "next": [
+       "eHolyGrailMaker2Restore"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Restore": {
+    "text": "With the sacrifice, the broken Holy Grail was fixed.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBrokenHolyGrail}} 잃음",
+       "유물 {{relic:eRestoreHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker2Continue"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker2Leave"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker2Leave": {
+    "text": "The chalice maker left, saying, \"But the broken one won't do...\"",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker2Continue": {
+    "text": "The chalice maker, with a faint smile on his face, went back saying that he'll get ready for the final ceremony.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker2.png"
+ },
+ {
+  "key": "eHolyGrailMaker3",
+  "name": "Holy Grail ~ Chapter 3",
+  "series": "Holy Grail",
+  "ch": "Chapter 3",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eRestoreHolyGrail}} 보유"
+  ],
+  "nodes": {
+   "eHolyGrailMaker3": {
+    "text": "The chalice maker asks you to follow him, saying that the final ceremony is ready. You follow him, and find a girl sitting on the altar. The chalice maker says that it's his daughter who was born for the Holy Grail.",
+    "choices": [
+     {
+      "label": "Sacrifice the girl",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3C"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3B": {
+    "text": "The black liquid from the Grail covers the girl and melts down, absorbing the Holy Grail. Then it turns into a sphere before revealing the completed Holy Grail.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBlackHolyGrail}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3J"
+      ]
+     },
+     {
+      "label": "Destroy",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3D"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3C": {
+    "text": "The chalice maker seems delirious when he says, \"Oh, don't worry about her. It's merely a tool for the Holy Grail!\" The chalice maker choked the girl, and she fainted.",
+    "choices": [
+     {
+      "label": "Sacrifice the girl",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3B"
+      ]
+     },
+     {
+      "label": "Sacrifice the chalice maker",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3E"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eRestoreHolyGrail}} 잃음"
+      ],
+      "next": [
+       "eHolyGrailMaker3F"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3D": {
+    "text": "You try to destroy the unstable Holy Grail. An explosion occurred with a thundering noise, and the chalice maker died in it. The Holy Grail does not break, but it loses its power.",
+    "choices": [
+     {
+      "label": "Wake up the girl",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3E": {
+    "text": "The liquid from the Grail covered up the chalice maker and melts down with a strong reaction. In the end, the Holy Grail lost its power without being completed.",
+    "choices": [
+     {
+      "label": "Wake up the girl",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3F": {
+    "text": "The chalice maker sneaks behind you to take the Holy Grail while you had your back turned, but the liquid from the Grail spilled and melted him down. In the end, the Holy Grail lost its power without being completed.",
+    "choices": [
+     {
+      "label": "Wake up the girl",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHolyGrailMaker3G"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3G": {
+    "text": "When your hand reached the girl, the girl's body radiated and floated into the air. Then the girl disappeared, turning into a new Holy Grail (pot), and is placed in front of you.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eSoulPot}} 획득"
+      ],
+      "next": [
+       "eHolyGrailMaker3H"
+      ]
+     }
+    ]
+   },
+   "eHolyGrailMaker3H": {
+    "text": "You seal the Holy Grail deep inside your dungeon so that no one can use its power.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHolyGrailMaker3J": {
+    "text": "You can feel mysteriously strong power from the completed Holy Grail. When you look up, the chalice maker is walking away with a satisfied look on his face.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHolyGrailMaker3.png"
+ },
+ {
+  "key": "eAncientFallenAngel",
+  "name": "Fallen Angel ~ Chapter 1",
+  "series": "Fallen Angel",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAncientFallenAngel": {
+    "text": "You met a fallen angel from the ancient times who is barely alive. The Ancient Fallen Angel makes an interesting offer as you're walking past him. \n\"*Cough* W-wait, you there! Yes, you! If you bring me an angel, alive, I will give you a precious treasure of mine! \"",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelB"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngelC"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngelB": {
+    "text": "The fallen angel disappeared, saying that he'll be waiting for me.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngelC": {
+    "text": "The Ancient Fallen Angel left while coughing uncontrollably.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel2",
+  "name": "Fallen Angel ~ Chapter 2",
+  "series": "Fallen Angel",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel}}에서 「Accept」 선택",
+   "포로 {{name:Angel}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel2": {
+    "text": "Someone came to you as you captured an angel. It is the Ancient Fallen Angel from before. The fallen angel seems happy as he saw the captured angel, and asks you to hand the angel over.",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "포로 {{name:Angel}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel2B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel2C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2B": {
+    "text": "Once you gave the captured angel to the Ancient Fallen Angel, he disappears for a while. After a while, the fallen angel came back with some blood on his body and gives you a treasure as he promised.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eBlackMask}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel2D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel2C": {
+    "text": "The fallen angel kept looking back, but eventually left.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel2D": {
+    "text": "The Ancient Fallen Angel left after handing you a relic, saying he'll be back for more later.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel3",
+  "name": "Fallen Angel ~ Chapter 3",
+  "series": "Fallen Angel",
+  "ch": "Chapter 3",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel2}}에서 「Take it」 선택",
+   "포로 {{name:Elite Angel}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel3": {
+    "text": "The Ancient Fallen Angel came back, looking a lot better than before. \n\"I heard you captured an elite angel this time. Could you give it to me?\"",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "포로 {{name:Elite Angel}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel3B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel3C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3B": {
+    "text": "The fallen angel took away the prisoner you gave him, and came back after a while with blood all over his body. He thanks you and gives you a treasure.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFallenController}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel3D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel3C": {
+    "text": "The fallen angel left, disappointed.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel3D": {
+    "text": "The Ancient Fallen Angel left with a smile, saying, \"I'll be back for more angel later. Please get me a stronger one next time.\"",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAncientFallenAngel4",
+  "name": "Fallen Angel ~ Chapter 4",
+  "series": "Fallen Angel",
+  "ch": "Chapter 4",
+  "flags": [],
+  "terms": [
+   "{{event:eAncientFallenAngel3}}에서 「Take it」 선택",
+   "포로 {{name:Archangel}} 보유"
+  ],
+  "nodes": {
+   "eAncientFallenAngel4": {
+    "text": "The Ancient Fallen Angel came to you, as he heard that you've captured the Archangel. He reaches out and says, \"Wow, an archangel this time?\"",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "포로 {{name:Archangel}} 잃음"
+      ],
+      "next": [
+       "eAncientFallenAngel4B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAncientFallenAngel4C"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4B": {
+    "text": "Again, the Ancient Fallen Angel took away the prisoner and came back after a while with blood on his wings. He hands you a treasure saying that it's the last one.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eFallenSoulMarble}} 획득"
+      ],
+      "next": [
+       "eAncientFallenAngel4D"
+      ]
+     }
+    ]
+   },
+   "eAncientFallenAngel4C": {
+    "text": "Tsk, the fallen angel left, mumbling something about how this could heal him completely.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAncientFallenAngel4D": {
+    "text": "\"I knew I could count on you! Thank you for everything!\", said the Ancient Fallen Angel as he left without looking back.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAncientFallenAngel.png"
+ },
+ {
+  "key": "eAnotherDream",
+  "name": "Another Dream",
+  "series": "Another Dream",
+  "ch": "",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "제단 보유",
+   "이벤트 {{event:eDream}} 진행"
+  ],
+  "nodes": {
+   "eAnotherDream": {
+    "text": "*Mumble mumble* You hear someone's voice while you're asleep. \"Can you hear me? This is the gateway to your dream. You have to pay to get in.\"",
+    "choices": [
+     {
+      "label": "Accept",
+      "cond": [
+       "영혼 50 이상"
+      ],
+      "eff": [
+       "영혼 −50"
+      ],
+      "next": [
+       "eAnotherDreamB"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eAnotherDreamC"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamB": {
+    "text": "Once you paid the admission fee, you see a new landscape unfold before you.",
+    "choices": [
+     {
+      "label": "Facility",
+      "cond": [],
+      "eff": [
+       "시설 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "Monster",
+      "cond": [],
+      "eff": [
+       "몬스터 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     },
+     {
+      "label": "Prisoner",
+      "cond": [
+       "감옥 보유"
+      ],
+      "eff": [
+       "포로 선택 획득 (1)"
+      ],
+      "next": [
+       "eAnotherDreamD"
+      ]
+     }
+    ]
+   },
+   "eAnotherDreamC": {
+    "text": "You wake up without dreaming at all.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAnotherDreamD": {
+    "text": "You suddenly wake up when you chose what you want. What you chose in your dream lies before you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAnotherDream.png"
+ },
+ {
+  "key": "eSoullackReaper",
+  "name": "Powerless Reaper",
+  "series": "Powerless Reaper",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "제단 보유"
+  ],
+  "nodes": {
+   "eSoullackReaper": {
+    "text": "A reaper who looks especially grim comes to ask for your help. \"A hero got to me. Spare me some Souls, and I will bless your dungeon with the blessing of death.\"",
+    "choices": [
+     {
+      "label": "Small Soul",
+      "cond": [
+       "영혼 400 이상"
+      ],
+      "eff": [
+       "영혼 −400",
+       "함정 피해 +25%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "Large Soul",
+      "cond": [
+       "영혼 1000 이상"
+      ],
+      "eff": [
+       "영혼 −1000",
+       "함정 피해 +20%",
+       "함정 부가 효과 +20%"
+      ],
+      "next": [
+       "eSoullackReaperB"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoullackReaperC"
+      ]
+     }
+    ]
+   },
+   "eSoullackReaperB": {
+    "text": "The reaper took Souls in exchange for his blessings.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoullackReaperC": {
+    "text": "The reaper got upset, but knowing that he can't really do anything about it, he just glared at you before he left. After he's gone, you find a small piece of Soul with dark energy from where he was standing.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eReaperSoulPiece}} 획득"
+      ],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoullackReaper.png"
+ },
+ {
+  "key": "eFallenBlood",
+  "name": "Vile Blood",
+  "series": "Vile Blood",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "포로 1명 이상"
+  ],
+  "nodes": {
+   "eFallenBlood": {
+    "text": "You found a door made of rusty iron that you have never seen before. It has a weathered sign that says \"Laboratory\" on it, so you decide to open the door. While looking around, you found a drug labeled \"Corruption Injector\". You wonder how you should use this.",
+    "choices": [
+     {
+      "label": "Egg",
+      "cond": [
+       "유물 {{relic:eDragonEgg}} 보유"
+      ],
+      "eff": [
+       "유물 {{relic:eDragonEgg}} 잃음",
+       "유물 {{relic:eFallenDragonEgg}} 획득"
+      ],
+      "next": [
+       "eFallenBloodB"
+      ]
+     },
+     {
+      "label": "Prisoner",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "포로 1명을 타락용사로"
+      ],
+      "next": [
+       "eFallenBloodC"
+      ]
+     },
+     {
+      "label": "Leave it alone",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenBloodD"
+      ]
+     }
+    ]
+   },
+   "eFallenBloodB": {
+    "text": "You inject the drug to the Ancient Egg. The egg rattled and fell silent. You patiently wait for it to hatch.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodC": {
+    "text": "You injected the drug to the prisoner. The prisoner turned into a corrupted hero, and pledges their loyalty to you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenBloodD": {
+    "text": "You leave the lab and seal the door so that it will never be found again.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenBlood.png"
+ },
+ {
+  "key": "eAngerEcho",
+  "name": "Echoing Fury ~ Chapter 1",
+  "series": "Echoing Fury",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eAngerEcho": {
+    "text": "There are corpses of heroes and monsters near the stone statue in the center of the huge square outside the dungeon. You approach the stone statue in the center.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLockAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEchoB"
+      ]
+     },
+     {
+      "label": "Destroy",
+      "cond": [],
+      "eff": [
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEchoC"
+      ]
+     }
+    ]
+   },
+   "eAngerEchoB": {
+    "text": "You feel a mysterious aura from the stone statue, so you take it back to the dungeon.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEchoC": {
+    "text": "You can feel an intense aura from the destroyed stone statue.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eAngerEcho2",
+  "name": "Echoing Fury ~ Chapter 2",
+  "series": "Echoing Fury",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLockAngerStatue}} 보유",
+   "봉인된 분노 석상 조건 충족"
+  ],
+  "nodes": {
+   "eAngerEcho2": {
+    "text": "Monsters tend to fight more than usual ever since you brought the strange statue to the dungeon. It might be because of the aura from the statue.",
+    "choices": [
+     {
+      "label": "Leave it alone",
+      "cond": [
+       "몬스터 2마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 2마리 잃음"
+      ],
+      "next": [
+       "eAngerEcho2B",
+       "eAngerEcho2B"
+      ],
+      "prob": [
+       0.1,
+       0.9
+      ]
+     },
+     {
+      "label": "Destroy",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLockAngerStatue}} 잃음",
+       "몬스터 공격력 +10%"
+      ],
+      "next": [
+       "eAngerEcho2C"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho2B": {
+    "text": "The stone statue's energy is getting stronger, but you decided to keep it. Monsters are still frequently getting into fistfights.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho2C": {
+    "text": "You decided to destroy the stone statue. When you smashed it, a strong aura burst out of the it and then became calm.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eAngerEcho3",
+  "name": "Echoing Fury ~ Chapter 3",
+  "series": "Echoing Fury",
+  "ch": "Chapter 3",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eLiberatedAngerStatue}} 보유"
+  ],
+  "nodes": {
+   "eAngerEcho3": {
+    "text": "You must decide whether to take the stone statue to the heroes' village, or to feed all of your prisoners to it to prevent any more harm. Otherwise, you have to destroy the stone statue.",
+    "choices": [
+     {
+      "label": "Infiltrate into the village",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "유물 {{relic:eRuinedTownPicture}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3B"
+      ]
+     },
+     {
+      "label": "Prison camp",
+      "cond": [
+       "포로 1명 이상"
+      ],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "모든 포로 잃음"
+      ],
+      "next": [
+       "eAngerEcho3C"
+      ]
+     },
+     {
+      "label": "Destroy",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eLiberatedAngerStatue}} 잃음",
+       "몬스터 공격력 +15%"
+      ],
+      "next": [
+       "eAngerEcho3D"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3B": {
+    "text": "You left the statue in the heroes' village. A while later, you found nothing but traces of massacre that happened among the heroes. The stone is now peaceful, but you've become notorious among the heroes.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eTemperateAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3C": {
+    "text": "You left the statue in the square with your prisoners. When you went back few hours later, all the prisoners were dead from fighting each other. The stone is now peaceful.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eTemperateAngerStatue}} 획득"
+      ],
+      "next": [
+       "eAngerEcho3E"
+      ]
+     }
+    ]
+   },
+   "eAngerEcho3D": {
+    "text": "You destroyed the stone statue. An intense aura burst out of it, and then became silent.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eAngerEcho3E": {
+    "text": "The stone statue has been pacified. But no one knows when it will come back.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eAngerEcho.png"
+ },
+ {
+  "key": "eVisitDragonHunter",
+  "name": "Dragon Hunter's Visit",
+  "series": "Dragon Hunter's Visit",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "유물 {{relic:eElderDragon}} 보유"
+  ],
+  "nodes": {
+   "eVisitDragonHunter": {
+    "text": "A dragon hunter came to you while you are defending your dungeon with your dragon.\n\"Wow, your dragon looks as good as what I heard. Let me take that dragon.\"",
+    "choices": [
+     {
+      "label": "Hand it over",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eElderDragon}} 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterB"
+      ]
+     },
+     {
+      "label": "Attack",
+      "cond": [
+       "몬스터 3마리 이상"
+      ],
+      "eff": [
+       "무작위 몬스터 3마리 잃음"
+      ],
+      "next": [
+       "eVisitDragonHunterC"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eDragonHunterMark}} 획득"
+      ],
+      "next": [
+       "eVisitDragonHunterD"
+      ]
+     }
+    ]
+   },
+   "eVisitDragonHunterB": {
+    "text": "You called your dragon from the dungeon to give it to the dragon hunter. But the dragon attacked when it saw a stranger, and the it ended up dead during the battle.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterC": {
+    "text": "You ordered your men to attack the dragon hunter. Your men suffered some damage in the battle, but in the end you protected the dragon.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVisitDragonHunterD": {
+    "text": "The humiliated hunter swore under his breath and left.\n \"Tsk, you'll regret this one day.\"",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eVisitDragonHunter.png"
+ },
+ {
+  "key": "ePrisonerDealer",
+  "name": "Slave Merchant",
+  "series": "Slave Merchant",
+  "ch": "",
+  "flags": [
+   "반복"
+  ],
+  "terms": [
+   "감옥 보유"
+  ],
+  "nodes": {
+   "ePrisonerDealer": {
+    "text": "The slave merchant who is your acquaintance came by the dungeon. \"Hey, I brought you some prisoners today! Pretty good, aren't they? Would you like some?\"",
+    "choices": [
+     {
+      "label": "Buy",
+      "cond": [
+       "골드 250 이상"
+      ],
+      "eff": [
+       "골드 −250, 포로 5명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "Buy",
+      "cond": [
+       "골드 500 이상"
+      ],
+      "eff": [
+       "골드 −500, 포로 10명"
+      ],
+      "next": [
+       "ePrisonerDealerB"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePrisonerDealerC"
+      ]
+     }
+    ]
+   },
+   "ePrisonerDealerB": {
+    "text": "The merchant pulled out some of his prisoners and put them in your prison.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePrisonerDealerC": {
+    "text": "He lifted his eyebrows and said, \"Don't want any today, eh? Alright, some other time, then.\" Then he left with a brief nod.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/ePrisonerDealer.png"
+ },
+ {
+  "key": "eSoulFountain",
+  "name": "Spring of Souls",
+  "series": "Spring of Souls",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상"
+  ],
+  "nodes": {
+   "eSoulFountain": {
+    "text": "As you were patrolling around your dungeon, you discover the spring of souls. Legend says you can take something out of it if you put a soul or a prisoner in it.",
+    "choices": [
+     {
+      "label": "Prisoner",
+      "cond": [
+       "포로 10명 이상"
+      ],
+      "eff": [
+       "포로 10명 잃음",
+       "몬스터 {{mon:38}} 획득"
+      ],
+      "next": [
+       "eSoulFountainB"
+      ]
+     },
+     {
+      "label": "Soul",
+      "cond": [
+       "영혼 100 이상"
+      ],
+      "eff": [
+       "영혼 −100",
+       "책 {{book:eSoulSummoner}} 획득"
+      ],
+      "next": [
+       "eSoulFountainC"
+      ]
+     },
+     {
+      "label": "Harvest",
+      "cond": [],
+      "eff": [
+       "영혼 +100"
+      ],
+      "next": [
+       "eSoulFountainD"
+      ]
+     }
+    ]
+   },
+   "eSoulFountainB": {
+    "text": "You have awakened the creature that was asleep in the spring in exchange for the sacrifice. It pledges its allegiance to you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainC": {
+    "text": "A book that has been sealed in the middle of the spring floated up. You took the book.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulFountainD": {
+    "text": "The spring dried up. The spring is no longer useful.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoulFountain.png"
+ },
+ {
+  "key": "eRescueGirl",
+  "name": "Distress Signal",
+  "series": "Distress Signal",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "시설 {{room:eOpertaion}} 보유"
+  ],
+  "nodes": {
+   "eRescueGirl": {
+    "text": "You hear a strange sound inside the Dark Lord's Room. You find a that some faint signals are coming from a signal device that is about to fall apart. It's hard to figure out what the signal is.",
+    "choices": [
+     {
+      "label": "Receive signal",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eOpertaion}} 잃음",
+       "책 {{book:eUnknownCryptogram}} 획득"
+      ],
+      "next": [
+       "eRescueGirlB"
+      ]
+     },
+     {
+      "label": "Disassemble",
+      "cond": [],
+      "eff": [
+       "골드 +500"
+      ],
+      "next": [
+       "eRescueGirlC"
+      ]
+     }
+    ]
+   },
+   "eRescueGirlB": {
+    "text": "The signal is composed of some code that you don't know. But with a bit more effort, you may be able to decipher it.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eRescueGirlC": {
+    "text": "You disassembled the signal device and sold all the scrap metal from it.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eRescueGirl.png"
+ },
+ {
+  "key": "eInviteDeepSea",
+  "name": "Into the Sea",
+  "series": "Into the Sea",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eInviteDeepSea": {
+    "text": "You found a cave deep in inside your dungeon. The entrance to the cave is immersed in water, and it looks deep.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaB"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eInviteDeepSeaC"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaB": {
+    "text": "You followed the water from the cave, but you see nothing.",
+    "choices": [
+     {
+      "label": "Go deeper",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −20%"
+      ],
+      "next": [
+       "eInviteDeepSeaD"
+      ]
+     },
+     {
+      "label": "Escape",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −15%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaC": {
+    "text": "It feels like you shouldn't go any further,  so you leave the cave.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaD": {
+    "text": "You see some light in far distance.",
+    "choices": [
+     {
+      "label": "Go deeper",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −25%"
+      ],
+      "next": [
+       "eInviteDeepSeaF"
+      ]
+     },
+     {
+      "label": "Escape",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −35%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaE": {
+    "text": "Your lungs started craving fresh air, but you managed to escape.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaF": {
+    "text": "A little more to the light... But you're about to lose consciousness.",
+    "choices": [
+     {
+      "label": "Go deeper",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eInviteDeepSeaG"
+      ]
+     },
+     {
+      "label": "Escape",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −60%"
+      ],
+      "next": [
+       "eInviteDeepSeaE"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaG": {
+    "text": "You finally reached where the light is. When you wake up, you find that you're at the Dragon Castle under the sea. Then you hear someone's voice. \n\"I know you went through a lot of trouble coming all the way here. You're the first guest I've had in a long time, so I'll give you a present. Follow me.\"",
+    "choices": [
+     {
+      "label": "Help of Dragon Palace",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:39}} 획득",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaH"
+      ]
+     },
+     {
+      "label": "Treasure",
+      "cond": [],
+      "eff": [
+       "골드 +1500",
+       "마왕 생명력 모두 회복"
+      ],
+      "next": [
+       "eInviteDeepSeaI"
+      ]
+     }
+    ]
+   },
+   "eInviteDeepSeaH": {
+    "text": "The Dragon King introduced you to a warrior, saying that it will help you protect your dungeon. You returned to the dungeon safely with the help of this warrior.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eInviteDeepSeaI": {
+    "text": "You returned to the dungeon with a massive amount of Gold that Dragon King gave you.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eInviteDeepSea.png"
+ },
+ {
+  "key": "eTreeGranches",
+  "name": "Branch of Yggdrasil",
+  "series": "Branch of Yggdrasil",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:143}} 보유"
+  ],
+  "nodes": {
+   "eTreeGranches": {
+    "text": "You found a little green tree branch in the middle of a long-abandoned ruins. You can feel something from the branch.",
+    "choices": [
+     {
+      "label": "Plant it in the dungeon",
+      "cond": [],
+      "eff": [
+       "시설 {{room:eWorldSeedling}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesB"
+      ]
+     },
+     {
+      "label": "Use",
+      "cond": [
+       "몬스터 {{mon:143}} 보유"
+      ],
+      "eff": [
+       "몬스터 {{mon:143}} 잃음",
+       "몬스터 {{mon:42}} 획득"
+      ],
+      "next": [
+       "eTreeGranchesC"
+      ]
+     },
+     {
+      "label": "Eat it",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 20% 회복"
+      ],
+      "next": [
+       "eTreeGranchesD"
+      ]
+     }
+    ]
+   },
+   "eTreeGranchesB": {
+    "text": "You planted this branch in the dungeon hoping it will regain its power one day.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesC": {
+    "text": "You gave the tree to one of your monsters who's able to get the weak energy from the tree branch. Suddenly, the monster had something like an enlightenment, and changed into a stronger form.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eTreeGranchesD": {
+    "text": "You chew up the sapling.\n\"Ugh, it tastes terrible.\"\nYou swallowed it.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eTreeGranches.png"
+ },
+ {
+  "key": "eVolcanoHeart",
+  "name": "Heart of Volcano",
+  "series": "Heart of Volcano",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eVolcanoHeart": {
+    "text": "You found a very hot cave. You went inside despite the scorching heat, and found a big door that has been locked up.",
+    "choices": [
+     {
+      "label": "Open the door",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartB"
+      ]
+     },
+     {
+      "label": "Go back",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eVolcanoHeartC"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartB": {
+    "text": "You opened the door with all the strength you have, and found a large space with a book in the center. Suddenly, something went off and magma started flowing towards you along with earthquake. The magma is flowing fast, and you need to escape immediately.",
+    "choices": [
+     {
+      "label": "Go get the book",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −50%",
+       "책 {{book:eVolcanoSummonor}} 획득"
+      ],
+      "next": [
+       "eVolcanoHeartD"
+      ]
+     },
+     {
+      "label": "Close the door",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −30%"
+      ],
+      "next": [
+       "eVolcanoHeartE"
+      ]
+     }
+    ]
+   },
+   "eVolcanoHeartC": {
+    "text": "You leave the boiling cave behind.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartD": {
+    "text": "You withstood the burning heat and brought the book outside. When you managed to escape through the door, a huge explosion occurred. There may be some damage to the dungeon.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eVolcanoHeartE": {
+    "text": "You quickly shut the door and avoided any more damage.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eVolcanoHeart.png"
+ },
+ {
+  "key": "eSoulGap",
+  "name": "Soul Gap",
+  "series": "Soul Gap",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "난이도 11 이상",
+   "포로 {{name:Voodoo Magician}} 보유"
+  ],
+  "nodes": {
+   "eSoulGap": {
+    "text": "You found that one of the dungeon walls were cracked. As you approached the wall, you realized that Souls, glowing in purple, were leaking out.",
+    "choices": [
+     {
+      "label": "Absorb it",
+      "cond": [],
+      "eff": [
+       "영혼 획득 (×1)"
+      ],
+      "next": [
+       "eSoulGapB"
+      ]
+     },
+     {
+      "label": "Offer sacrifice",
+      "cond": [
+       "포로 {{name:Voodoo Magician}} 보유"
+      ],
+      "eff": [
+       "포로 {{name:Voodoo Magician}} 잃음",
+       "몬스터 {{mon:40}} 획득"
+      ],
+      "next": [
+       "eSoulGapC"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eSoulGapD"
+      ]
+     }
+    ]
+   },
+   "eSoulGapB": {
+    "text": "The altar has been fulfilled with the Soul it absorbed.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapC": {
+    "text": "The sacrificed prisoner turned into something completely different.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSoulGapD": {
+    "text": "It's not a big deal, so you just leave it as is.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSoulGap.png"
+ },
+ {
+  "key": "eDangerDimensionDoor",
+  "name": "Dangerous Portal",
+  "series": "Dangerous Portal",
+  "ch": "",
+  "flags": [],
+  "terms": [],
+  "nodes": {
+   "eDangerDimensionDoor": {
+    "text": "You felt the entire dungeon shaking. Alarmed, you came outside to find an unstable portal. You look closer, and find an altar with strong power inside the portal.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "label": "Leave it alone",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorD"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorB": {
+    "text": "You landed on a deserted icy field. There is no living creature nearby. The portal is the only thing you can see here.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorF"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorC": {
+    "text": "You came into the deep sea where it's too dark to see anything. The only light here is the light from the portal next to the giant reef.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorG"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorD": {
+    "text": "It seems too unstable. You ignore the portal.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDangerDimensionDoorE": {
+    "text": "You landed on the top of the mountain where thunderstorm and lightening are raging. You move towards the large altar there. As you walk closer, you find a book resting on the altar.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "책 {{book:eLightningGlyph}} 획득"
+      ],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     },
+     {
+      "label": "Go back",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDangerDimensionDoorH"
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorF": {
+    "text": "You landed in the middle of a desert. There is nothing here.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorE",
+       "eDangerDimensionDoorC"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorG": {
+    "text": "You came to the land of scorching heat, and you can't even keep your eyes open from all the sweat getting in your eyes. You try to look around, but there is nothing here.",
+    "choices": [
+     {
+      "label": "Enter",
+      "cond": [],
+      "eff": [
+       "마왕 생명력 −10%"
+      ],
+      "next": [
+       "eDangerDimensionDoorB",
+       "eDangerDimensionDoorE"
+      ],
+      "prob": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "eDangerDimensionDoorH": {
+    "text": "You visited a few weird worlds, but were able to come back to the dungeon safely.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDangerDimensionDoor.png"
+ },
+ {
+  "key": "eFireContract1A",
+  "name": "Contract of Fire ~ Chapter 1",
+  "series": "Contract of Fire",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "{{event:eWaterContract1A}}에서 「Make a contract」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「Make a contract」 선택 안 함"
+  ],
+  "nodes": {
+   "eFireContract1A": {
+    "text": "You are surrounded by a huge flame. But the fire feels rather warm, so you're beginning to think that this is a dream when you heard a voice from afar. \n\"Do you want the power of fire?\"",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract1C"
+      ]
+     }
+    ]
+   },
+   "eFireContract1B": {
+    "text": "The fire that surrounded you turned itself into a small sphere and sits on your palm. It almost looks like a small monster.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:151}} 획득",
+       "몬스터 {{mon:156}} 레시피 획득",
+       "몬스터 {{mon:161}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract1C": {
+    "text": "The flames surrounding you grew weaker and your mind began to drift away. You fell back asleep.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFireContract1A.png"
+ },
+ {
+  "key": "eFireContract2A",
+  "name": "Contract of Fire ~ Chapter 2",
+  "series": "Contract of Fire",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:161}} 보유",
+   "시설 {{room:eFireStorm}} 보유"
+  ],
+  "nodes": {
+   "eFireContract2A": {
+    "text": "You can feel the power of fire surrounding the dungeon grow bigger. You feel the intense power, and realize that you can now summon the Lord of Fire. You need a ritual that fills the entire dungeon with the power of fire.",
+    "choices": [
+     {
+      "label": "Summon",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:161}} 잃음",
+       "시설 {{room:eFireStorm}} 잃음"
+      ],
+      "next": [
+       "eFireContract2B"
+      ]
+     },
+     {
+      "label": "Never mind",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFireContract2C"
+      ]
+     }
+    ]
+   },
+   "eFireContract2B": {
+    "text": "The flames of fire storm and the \"Corrupted Grand Fire Elemental\" envelopes the dungeon. You were thinking you can't stand the heat when you noticed the presence of the one with great power of fire standing in front of you.",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:166}} 획득"
+      ],
+      "next": [
+       "eFireContract2D"
+      ]
+     }
+    ]
+   },
+   "eFireContract2C": {
+    "text": "You felt that the power of fire has weakened, and that you can no longer summon the one with the great power of fire.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFireContract2D": {
+    "text": "\"You have summoned me according to all of the ordinances. From now on, I shall protect you as your eternal flame.\"\nThe Lord of Fire became a guardian to protect you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFireContract1A.png"
+ },
+ {
+  "key": "eWaterContract1A",
+  "name": "Contract of Water ~ Chapter 1",
+  "series": "Contract of Water",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「Make a contract」 선택 안 함",
+   "{{event:eNatureContract1A}}에서 「Make a contract」 선택 안 함"
+  ],
+  "nodes": {
+   "eWaterContract1A": {
+    "text": "You found yourself submerged in water. You know that it's a dream, so you're feeling relaxed when a voice calls you.\n\"Do you need the power of water?\"",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract1C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract1B": {
+    "text": "The water surrounding you suddenly shrunk and you feel a small being on your shoulder.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:150}} 획득",
+       "몬스터 {{mon:155}} 레시피 획득",
+       "몬스터 {{mon:160}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract1C": {
+    "text": "The gentle water turns into a swirling vortex and bounces you out as if to spit you out. You wake up, and are disturbed by the weird dream.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWaterContract1A.png"
+ },
+ {
+  "key": "eWaterContract2A",
+  "name": "Contract of Water ~ Chapter 2",
+  "series": "Contract of Water",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:160}} 보유",
+   "시설 {{room:eFrostStorm}} 보유"
+  ],
+  "nodes": {
+   "eWaterContract2A": {
+    "text": "The energy of the water surrounding the dungeon is getting stronger. When you feel that power, you realize that the Lord of Water is waiting for you. You need a ritual that fills the entire dungeon with the power of water.",
+    "choices": [
+     {
+      "label": "Summon",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:160}} 잃음",
+       "시설 {{room:eFrostStorm}} 잃음"
+      ],
+      "next": [
+       "eWaterContract2B"
+      ]
+     },
+     {
+      "label": "Never mind",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eWaterContract2C"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2B": {
+    "text": "The dungeon is full of water. The water swirling around the dungeon is drawn to to center of the dungeon, and there stands the Lord of Water.",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:165}} 획득"
+      ],
+      "next": [
+       "eWaterContract2D"
+      ]
+     }
+    ]
+   },
+   "eWaterContract2C": {
+    "text": "You feel that the Lord of Water is drifting away from you. You won't be able to meet the Lord of Water ever again.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eWaterContract2D": {
+    "text": "\"You who have summoned me, I shall do everything in my power to protect you.\nThe Lord or Water stands by you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eWaterContract1A.png"
+ },
+ {
+  "key": "eNatureContract1A",
+  "name": "Contract of Nature ~ Chapter 1",
+  "series": "Contract of Nature",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "{{event:eFireContract1A}}에서 「Make a contract」 선택 안 함",
+   "{{event:eWaterContract1A}}에서 「Make a contract」 선택 안 함"
+  ],
+  "nodes": {
+   "eNatureContract1A": {
+    "text": "Walking through thick forest in the middle of a wide meadow, you feel relaxed by the warm sunshine and the fresh smell of leaves. You hear a soft voice echoing in the forest.\n\"Do you want the power of nature?\"",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract1C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract1B": {
+    "text": "You find a small monster standing before you.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:149}} 획득",
+       "몬스터 {{mon:154}} 레시피 획득",
+       "몬스터 {{mon:159}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract1C": {
+    "text": "Suddenly the sky gets covered with clouds and a huge storm draws near. The sudden rainstorm startled you, and you woke up from the dream.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureContract1A.png"
+ },
+ {
+  "key": "eNatureContract2A",
+  "name": "Contract of Nature ~ Chapter 2",
+  "series": "Contract of Nature",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:159}} 보유",
+   "시설 {{room:eTreeofLife}} 보유"
+  ],
+  "nodes": {
+   "eNatureContract2A": {
+    "text": "The dungeon is full of the power of nature. You feel the power of the Lord of Nature in the midst of the nature's overflowing power. You can summon the Rule of Nature once you fill the dungeon with the power of nature.",
+    "choices": [
+     {
+      "label": "Summon",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:159}} 잃음",
+       "시설 {{room:eTreeofLife}} 잃음"
+      ],
+      "next": [
+       "eNatureContract2B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eNatureContract2C"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2B": {
+    "text": "Roots and vine leaves are emerging from all corners of the dungeon. Everyone is worried that the dungeon might collapse, but you feel the presence of the one with strong powers of the nature.",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:164}} 획득"
+      ],
+      "next": [
+       "eNatureContract2D"
+      ]
+     }
+    ]
+   },
+   "eNatureContract2C": {
+    "text": "Power of nature overflowing in a dungeon? Nonsense! You can feel the powers of the Lord of Nature drifting away from you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eNatureContract2D": {
+    "text": "\"Your presence brought me into existence. I hereby vow to protect you.\"\nYou can feel the power of nature fill your dungeon.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eNatureContract1A.png"
+ },
+ {
+  "key": "eLightContract1A",
+  "name": "Contract of Light ~ Chapter 1",
+  "series": "Contract of Light",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "{{event:eDarkContract1A}}에서 「Make a contract」 선택 안 함"
+  ],
+  "nodes": {
+   "eLightContract1A": {
+    "text": "A warm light surrounds you. You know this is a dream, but you don't want to wake up. The sweet voice from the light makes you feel good.\n\"I want to give you the power of light.\"",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract1C"
+      ]
+     }
+    ]
+   },
+   "eLightContract1B": {
+    "text": "The moment you felt the warm light disappear, you feel a tickling sensation on your hand.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:152}} 획득",
+       "몬스터 {{mon:157}} 레시피 획득",
+       "몬스터 {{mon:162}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract1C": {
+    "text": "The light disappeared, and you opened your eyes. It was a dream.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLightContract1A.png"
+ },
+ {
+  "key": "eLightContract2A",
+  "name": "Contract of Light ~ Chapter 2",
+  "series": "Contract of Light",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:162}} 보유",
+   "시설 {{room:ePrism}} 보유"
+  ],
+  "nodes": {
+   "eLightContract2A": {
+    "text": "The power of light illuminating the dungeon becomes stronger and stronger. You are beginning to think that you can do anything with the power of light. The Lord of Light is waiting for you to fill your dungeon with the power of light.",
+    "choices": [
+     {
+      "label": "Summon",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:162}} 잃음",
+       "시설 {{room:ePrism}} 잃음"
+      ],
+      "next": [
+       "eLightContract2B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eLightContract2C"
+      ]
+     }
+    ]
+   },
+   "eLightContract2B": {
+    "text": "A blinding light fills your dungeon. You feel someone's presence in the midst of the light.",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:167}} 획득"
+      ],
+      "next": [
+       "eLightContract2D"
+      ]
+     }
+    ]
+   },
+   "eLightContract2C": {
+    "text": "You feel uneasy about your dungeon filled with the power of light, and reduced the power of light. The voice of the Lord of Light drifts away.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eLightContract2D": {
+    "text": "\"I will defend you as the guardian shining light upon your path. The power of light is always upon you.\"\nThe Lord of Light vows loyalty to you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eLightContract1A.png"
+ },
+ {
+  "key": "eDarkContract1A",
+  "name": "Contract of Darkness ~ Chapter 1",
+  "series": "Contract of Darkness",
+  "ch": "Chapter 1",
+  "flags": [],
+  "terms": [
+   "{{event:eLightContract1A}}에서 「Make a contract」 선택 안 함"
+  ],
+  "nodes": {
+   "eDarkContract1A": {
+    "text": "You stand in the midst of darkness where you can't tell whether if your eyes are open or closed. Even the voice sounds dark.\n\"Do you want the power of darkness to protect you?\"",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract1C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract1B": {
+    "text": "In the darkness, you feel the presence of a small being near you. The darkness is gone and there is a small being of darkness beside you.",
+    "choices": [
+     {
+      "label": "Take it",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:148}} 획득",
+       "몬스터 {{mon:153}} 레시피 획득",
+       "몬스터 {{mon:158}} 레시피 획득"
+      ],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract1C": {
+    "text": "Darkness breaks away like a shell, and light creeps through the cracks. It hurts your eyes, and you wake up from your dream.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDarkContract1A.png"
+ },
+ {
+  "key": "eDarkContract2A",
+  "name": "Contract of Darkness ~ Chapter 2",
+  "series": "Contract of Darkness",
+  "ch": "Chapter 2",
+  "flags": [],
+  "terms": [
+   "몬스터 {{mon:158}} 보유",
+   "시설 {{room:eGraveyard}} 보유"
+  ],
+  "nodes": {
+   "eDarkContract2A": {
+    "text": "You hear a voice when you begin to feel like you can control the power of the darkness throughout your dungeon. \"Summon me.\"\nThe Lord of Darkness can come into the world only if you fill the dungeon with the power of darkness.",
+    "choices": [
+     {
+      "label": "Summon",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:158}} 잃음",
+       "시설 {{room:eGraveyard}} 잃음"
+      ],
+      "next": [
+       "eDarkContract2B"
+      ]
+     },
+     {
+      "label": "Refuse",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eDarkContract2C"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2B": {
+    "text": "You can't see anything anymore as the black fog began to fill the dungeon. In the darkness, you can feel the presence of someone darker than darkness itself.",
+    "choices": [
+     {
+      "label": "Make a contract",
+      "cond": [],
+      "eff": [
+       "몬스터 {{mon:163}} 획득"
+      ],
+      "next": [
+       "eDarkContract2D"
+      ]
+     }
+    ]
+   },
+   "eDarkContract2C": {
+    "text": "The power of darkness fades away. The black fog that once covered the dungeon also disappeared. You can no longer feel the presence of the Lord of Darkness.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eDarkContract2D": {
+    "text": "\"I shall protect you until this darkness is gone. The power of darkness will be your strength.\"\nYou can feel the power of darkness protecting you.",
+    "choices": [
+     {
+      "label": "End the event",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eDarkContract1A.png"
+ },
+ {
+  "key": "eOldLibrary",
+  "name": "Library of Antiquity",
+  "series": "Library of Antiquity",
+  "ch": "",
+  "flags": [],
+  "terms": [
+   "얻을 수 있는 책이 남아 있음"
+  ],
+  "nodes": {
+   "eOldLibrary": {
+    "text": "\"Looking around the dungeon, you discover a mysterious door. As you open this mysterious door, you find a large area filled with books.\"",
+    "choices": [
+     {
+      "label": "Take",
+      "cond": [],
+      "eff": [
+       "책 선택 획득 (5)"
+      ],
+      "next": [
+       "eOldLibraryA"
+      ]
+     },
+     {
+      "label": "Read",
+      "cond": [
+       "읽을 수 있는 책이 있음"
+      ],
+      "eff": [
+       "모든 책 완독"
+      ],
+      "next": [
+       "eOldLibraryB"
+      ]
+     },
+     {
+      "label": "Rest",
+      "cond": [],
+      "eff": [
+       "마왕 휴식 (15%)"
+      ],
+      "next": [
+       "eOldLibraryC"
+      ]
+     }
+    ]
+   },
+   "eOldLibraryA": {
+    "text": "\"You leave the library with the books you selected.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryB": {
+    "text": "\"You finally take out and read the books you have. Surprisingly, you managed to read many books in a short time. Satisfied, you leave the library.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eOldLibraryC": {
+    "text": "\"You fall asleep on the pile of books. You do not know how much time has passed, but your awakened body is filled with energy.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eOldLibrary.png"
+ },
+ {
+  "key": "eHiddenDark",
+  "name": "Beyond Darkness ~ Chapter 1",
+  "series": "Beyond Darkness",
+  "ch": "Chapter 1",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 10000 이상"
+  ],
+  "nodes": {
+   "eHiddenDark": {
+    "text": "\"You sense the Abyssal energy, writhing deep inside the dungeon.\"",
+    "choices": [
+     {
+      "label": "Take",
+      "cond": [],
+      "eff": [
+       "영혼 −10000",
+       "시설 {{room:eHazyHellstone}} 획득"
+      ],
+      "next": [
+       "eHiddenDarkA"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eHiddenDarkB"
+      ]
+     }
+    ]
+   },
+   "eHiddenDarkA": {
+    "text": "\"You have found an Abyssal Heart imbued with the power of the Abyss. Its exceedingly powerful Abyssal power attracts more heroes...\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eHiddenDarkB": {
+    "text": "\"You set aside your plan for now, and return to the dungeon as you leave the Abyssal energy behind.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eHiddenDark.png"
+ },
+ {
+  "key": "eBloomDark",
+  "name": "Beyond Darkness ~ Chapter 2",
+  "series": "Beyond Darkness",
+  "ch": "Chapter 2",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 25000 이상",
+   "시설 {{room:eHazyHellstone}} 보유"
+  ],
+  "nodes": {
+   "eBloomDark": {
+    "text": "\"The Abyssal Shard radiates intense energy after gaining sufficient power. If you want, you can bring out the power hidden inside the shard.\"",
+    "choices": [
+     {
+      "label": "Unleash",
+      "cond": [],
+      "eff": [
+       "영혼 −25000",
+       "시설 {{room:eHazyHellstone}} 잃음",
+       "시설 {{room:eHellStone}} 획득"
+      ],
+      "next": [
+       "eBloomDarkA"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eBloomDarkB"
+      ]
+     }
+    ]
+   },
+   "eBloomDarkA": {
+    "text": "\"You have found an Abyssal Heart imbued with the power of the Abyss. Its exceedingly powerful Abyssal power attracts more heroes...\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eBloomDarkB": {
+    "text": "\"You decide to seal the power. The energy radiating from the Abyssal Shard gradually weakens, and soon returns to its ordinary state.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eBloomDark.png"
+ },
+ {
+  "key": "ePassDark",
+  "name": "Beyond Darkness ~ Chapter 3",
+  "series": "Beyond Darkness",
+  "ch": "Chapter 3",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "영혼 50000 이상",
+   "시설 {{room:eHellStone}} 보유"
+  ],
+  "nodes": {
+   "ePassDark": {
+    "text": "\"A vortex of power is born from within the Abyssal Shard. Injecting it with power now will reveal the secrets carved on the Abyssal Shard.\"",
+    "choices": [
+     {
+      "label": "Injecting",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "시설 {{room:eHellGate}} 레시피 획득"
+      ],
+      "next": [
+       "ePassDarkA"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "ePassDarkB"
+      ]
+     }
+    ]
+   },
+   "ePassDarkA": {
+    "text": "\"Ancient knowledge pours out from the Abyssal Shard. You now know what is necessary.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "ePassDarkB": {
+    "text": "\"The Abyssal Shard soon loses its light and is restored to an ordinary crystal. Perhaps you have lost an opportunity forever.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/ePassDark.png"
+ },
+ {
+  "key": "eFallenGoddess1",
+  "name": "Corrupted Goddess ~ Chapter 1",
+  "series": "Corrupted Goddess",
+  "ch": "Chapter 1",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "100일 이상 생존"
+  ],
+  "nodes": {
+   "eFallenGoddess1": {
+    "text": "\"You find a portion in the dungeon's corner, hidden by dark fog. Some object is emitting dark fog as if to hide from the light.\"",
+    "choices": [
+     {
+      "label": "Take",
+      "cond": [],
+      "eff": [
+       "유물 {{relic:eHeartofHell}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess1A"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess1B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess1A": {
+    "text": "\"You have found an Abyssal Heart imbued with the power of the Abyss. But as you pick up the Abyssal Heart, a faint light seeps in to illuminate it. It seems someone is searching for the Heart.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess1B": {
+    "text": "\"You leave behind the energy, to stop the disaster that this exceedingly powerful energy will attract.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess1.png"
+ },
+ {
+  "key": "eFallenGoddess2",
+  "name": "Corrupted Goddess ~ Chapter 2",
+  "series": "Corrupted Goddess",
+  "ch": "Chapter 2",
+  "flags": [
+   "마계"
+  ],
+  "terms": [
+   "유물 {{relic:eHeartofHell}} 보유",
+   "유물 {{relic:eHeartofHell}} 획득 후 100일 경과"
+  ],
+  "nodes": {
+   "eFallenGoddess2": {
+    "text": "\"You walk into the deep reaches of the dungeon, as if charmed by the energy flowing from the Abyssal Heart. After a while, you regain consciousness in a location you do not know how you arrived. There, a sword stood in front of you.\"",
+    "choices": [
+     {
+      "label": "Take",
+      "cond": [],
+      "eff": [
+       "장비 {{equip:57}} 획득"
+      ],
+      "next": [
+       "eFallenGoddess2A"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess2B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess2A": {
+    "text": "\"As you drew the sword, a powerful energy flows out. You can sense the dark desire to devour the light.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess2B": {
+    "text": "\"You believe that you are not yet ready to accept destiny. You decide to leave this sword for a time when it is truly needed.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess2.png"
+ },
+ {
+  "key": "eFallenGoddess3",
+  "name": "Corrupted Goddess ~ Chapter 3",
+  "series": "Corrupted Goddess",
+  "ch": "Chapter 3",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 1 이상인 여신 포로",
+   "타락용사 1명 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess3": {
+    "text": "\"Finally! As you have the goddess in your grasp, you fall into the desire to corrupt this being. But as you cannot touch her directly, you think of another to offer as a sacrifice.\"",
+    "choices": [
+     {
+      "label": "Offer sacrifice",
+      "cond": [],
+      "eff": [
+       "타락용사 1명 잃음"
+      ],
+      "next": [
+       "eFallenGoddess3A"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": [
+       "eFallenGoddess3B"
+      ]
+     }
+    ]
+   },
+   "eFallenGoddess3A": {
+    "text": "\"Corrupted blood flows upon the pure-white flesh. Along with the flesh of something that was once human...You leave behind the goddess covered in blood and flesh, and plan for the future.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess3B": {
+    "text": "\"You leave the captured goddess behind for another day.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess3.png"
+ },
+ {
+  "key": "eFallenGoddess4",
+  "name": "Corrupted Goddess ~ Chapter 4",
+  "series": "Corrupted Goddess",
+  "ch": "Chapter 4",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "정신력 0인 여신 포로",
+   "영혼 50000 이상"
+  ],
+  "nodes": {
+   "eFallenGoddess4": {
+    "text": "\"Lifeless eyes. Wings that no longer shine. You sense that the time has come.\"",
+    "choices": [
+     {
+      "label": "Corrupt",
+      "cond": [],
+      "eff": [
+       "영혼 −50000",
+       "여신 포로를 타락시킴"
+      ],
+      "next": [
+       "eFallenGoddess4A"
+      ]
+     },
+     {
+      "label": "Ignore",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eFallenGoddess4A": {
+    "text": "\"Corrupted energies begin to gather. Corrupted energy seeps into a being that had never allowed a speck of darkness. Soon after, a powerful being who turned its back on the light kneels in front of you, swearing fealty.\"",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eFallenGoddess4.png"
+ },
+ {
+  "key": "eSingTheWar",
+  "name": "Warlord Spirit",
+  "series": "Warlord Spirit",
+  "ch": "",
+  "flags": [
+   "마계",
+   "반복"
+  ],
+  "terms": [
+   "전투 시설 보유"
+  ],
+  "nodes": {
+   "eSingTheWar": {
+    "text": "You are lured by the sound of fighting and encounter a spirit standing before you, impaled with dozens of swords. It asks you where the next battle will take place, insisting that the war is still not over.",
+    "choices": [
+     {
+      "label": "Tell",
+      "cond": [
+       "전쟁 군주의 영혼 사용 가능"
+      ],
+      "eff": [
+       "전쟁 군주의 영혼 적용"
+      ],
+      "next": [
+       "eSingTheWarA"
+      ]
+     },
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   },
+   "eSingTheWarA": {
+    "text": "The spirits goes enters the place you mentioned and falls asleep.",
+    "choices": [
+     {
+      "label": "Leave",
+      "cond": [],
+      "eff": [],
+      "next": []
+     }
+    ]
+   }
+  },
+  "img": "img/events/eSingTheWar.png"
+ }
+]

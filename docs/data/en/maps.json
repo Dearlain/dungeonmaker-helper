@@ -1,0 +1,1379 @@
+[
+ {
+  "key": "eNone",
+  "name": "일반 (3×3)",
+  "desc": "",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "BLR"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TLR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TR"
+   }
+  ],
+  "shrines": [],
+  "enter": [
+   0,
+   1,
+   -1
+  ],
+  "buff": [],
+  "debuff": []
+ },
+ {
+  "key": "eNone5",
+  "name": "일반 (6×5)",
+  "desc": "",
+  "cells": [
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TBLR"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TBLR"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TBLR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "TBLR"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TBLR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "TBLR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "TBLR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TBLR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 5,
+    "y": -2,
+    "road": "TR"
+   },
+   {
+    "x": 5,
+    "y": -1,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "road": "TBR"
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "road": "BR"
+   }
+  ],
+  "shrines": [],
+  "enter": [
+   2,
+   0,
+   -2
+  ],
+  "buff": [],
+  "debuff": []
+ },
+ {
+  "key": "eSpider",
+  "name": "Spiderweb",
+  "desc": "This wild wide spider web gives the intruders unbelievable stickiness.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BLR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "TR"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "R"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TLR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "R"
+   }
+  ],
+  "shrines": [
+   [
+    2,
+    0
+   ]
+  ],
+  "enter": [
+   0,
+   2,
+   -2
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 100 Overweight ",
+   "Heros When a hero enters Dungeon, give 100 Slow ",
+   "Heros increase damage taken by 75%"
+  ],
+  "debuff": [
+   "Heros When a hero enters Dungeon, give 10 Defense ",
+   "Hero receives Quick +1 each time it takes an action"
+  ]
+ },
+ {
+  "key": "eJormungand",
+  "name": "Jormungand",
+  "desc": "After going into a feared snake's mouth, the only thing that's left is being swallowed up.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "BL"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "B"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TR"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [
+   [
+    2,
+    0
+   ]
+  ],
+  "enter": [
+   2
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 10 Panic ",
+   "Hero receives Corruption +15 each time it enters a room",
+   "Give 1 Quick to all monsters when a hero dies",
+   "Give 1 Hatred to all monsters when a hero dies"
+  ],
+  "debuff": [
+   "Hero receives Hatred +15 each time it enters a room"
+  ]
+ },
+ {
+  "key": "eVortex",
+  "name": "Vortex",
+  "desc": "Gives the intruders a strong wind that makes them swirl into the dungeon.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "TR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "B"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "TR"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "T"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "R"
+   }
+  ],
+  "shrines": [
+   [
+    2,
+    0
+   ]
+  ],
+  "enter": [
+   -2,
+   2
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 50 Dull ",
+   "Heros When a hero enters Dungeon, give 50 Haze ",
+   "Quick +100 to all monsters"
+  ],
+  "debuff": [
+   "Heroes' movement speed +25%",
+   "Heroes' DEX +25%"
+  ]
+ },
+ {
+  "key": "eAntHell",
+  "name": "Ant Hell ",
+  "desc": "The more you move, the more you fall. Welcome to the Ant Hell.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TR"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [
+   [
+    3,
+    0
+   ]
+  ],
+  "enter": [
+   0,
+   2,
+   -2
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 100 Vulnerable ",
+   "Quick +50 to all monsters",
+   "Hatred +50 to all monsters",
+   "Hero receives Vulnerable +5 each time it takes an action"
+  ],
+  "debuff": [
+   "Heroes' DEX +25%"
+  ]
+ },
+ {
+  "key": "eInBox",
+  "name": "Box in the box",
+  "desc": "Stacked with solid walls, this dungeon is filled with darkness.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TBR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "TLR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "BLR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    -2
+   ]
+  ],
+  "enter": [
+   0,
+   2,
+   -2
+  ],
+  "buff": [
+   "All Monster DEF +500%",
+   "Absorption +100 to all monsters",
+   "Receive Panic 5 with a low chance when a hero receives damage"
+  ],
+  "debuff": [
+   "Hero ATK + 50%",
+   "Hero Damage Penetration +10% "
+  ]
+ },
+ {
+  "key": "ePause",
+  "name": "Pause",
+  "desc": "In this distortion of time, anyone can lose their consciousness.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "TBR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TBL"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "TR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [
+   [
+    2,
+    0
+   ]
+  ],
+  "enter": [
+   0
+  ],
+  "buff": [
+   "Receive Rigidity 1 with a low chance when a hero receives damage",
+   "Hero receives Rigidity +2 each time it enters a room"
+  ],
+  "debuff": [
+   "Receive Rigidity 1 with a low chance when a monster receives damage",
+   "Hero LIFE +100%",
+   "Damage taken when a hero or a monster is in Rigidity state + 200%"
+  ]
+ },
+ {
+  "key": "eMaze",
+  "name": "Maze",
+  "desc": "Greet angry warriors in this mazy dungeon!",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "BL"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TLR"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BR"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "T"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BLR"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "B"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TBL"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "R"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "BL"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "TR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "B"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "road": "TLR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "enter": [
+   0,
+   2,
+   -2
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 100 Haze ",
+   "Heros When a hero enters Dungeon, give 100 Slow "
+  ],
+  "debuff": [
+   "Hero receives Hatred +5 each time it enters a room",
+   "Hero receives Quick +5 each time it enters a room",
+   "Increase movement speed +5% every time a hero enters a room"
+  ]
+ },
+ {
+  "key": "eExhibitionhall",
+  "name": "Exhibition",
+  "desc": "Let's invite the warriors with splendid treasures!",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "L"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TBR"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "L"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "TBLR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "TBR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "T"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TBR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "B"
+   }
+  ],
+  "shrines": [
+   [
+    4,
+    -2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "enter": [
+   0
+  ],
+  "buff": [
+   "Heros When a hero enters Dungeon, give 100 Corruption "
+  ],
+  "debuff": [
+   "Upon entering the Dark Lord's Room, the hero gets Quick + 100",
+   "Number of heroes entering Dungeon +75%",
+   "Heros When a hero enters Dungeon, give 50 Hatred ",
+   "Upon entering the Dark Lord's Room, the hero gets Hatred + 100",
+   "Each time a hero enters Dark Lord's room, 1% Gold is reduced."
+  ]
+ },
+ {
+  "key": "eAbyss",
+  "name": "Into the Abyss",
+  "desc": "The more you dive into the abyss, the more you get away from the reality.",
+  "cells": [
+   {
+    "x": 0,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "road": "TB"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "road": "TL"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "road": "LR"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "road": "TB"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "road": "BL"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "road": "TR"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "road": "B"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "road": "BL"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": -1,
+    "road": "TB"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "road": "TL"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "road": "BR"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "road": "TL"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "road": "LR"
+   },
+   {
+    "x": 4,
+    "y": -2,
+    "road": "TR"
+   }
+  ],
+  "shrines": [],
+  "enter": [
+   2
+  ],
+  "buff": [
+   "Hero receives Corruption +5 each time it enters a room"
+  ],
+  "debuff": [
+   "Heros When a hero enters Dungeon, give 500 Focus ",
+   "Heros When a hero enters Dungeon, give 10 Immortality ",
+   "Hero receives Immortality +1 each time it enters a room",
+   "Hero receives Phantom +1 each time it enters a room"
+  ]
+ }
+]

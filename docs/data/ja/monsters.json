@@ -1,0 +1,9595 @@
+{
+ "monsters": [
+  {
+   "id": 1,
+   "name": "ミノタウルス少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "圧倒",
+     "desc": "敵に{DMG}のダメージを与え、〔衰弱〕を3与えます。",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_001.png"
+  },
+  {
+   "id": 2,
+   "name": "オーク少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "粉砕",
+     "desc": "敵に{DMG}のダメージを与えます。〔鎧〕に400%のダメージを与えます。",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_002.png"
+  },
+  {
+   "id": 3,
+   "name": "ゴブリン少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    120.0,
+    70.0
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "トリック",
+     "desc": "〔混乱〕または〔気絶〕状態の敵に2倍のダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_003.png"
+  },
+  {
+   "id": 4,
+   "name": "エント少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    150.0,
+    77.5
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    14.0,
+    5.5
+   ],
+   "skills": [
+    {
+     "name": "蔓の罠",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔束縛〕を1与えます。",
+     "dmg": [
+      18.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_004.png"
+  },
+  {
+   "id": 5,
+   "name": "ニンフ少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    135.0,
+    73.75
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "甦る命",
+     "desc": "味方に{HEAL}のHPを回復させ、〔甦り〕を12（レベルごとに+2）与えます。",
+     "dmg": [
+      0.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_005.png"
+  },
+  {
+   "id": 6,
+   "name": "インプ少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    112.5,
+    68.125
+   ],
+   "atk": [
+    25.25,
+    11.3125
+   ],
+   "def": [
+    15.125,
+    5.78125
+   ],
+   "skills": [
+    {
+     "name": "大混乱",
+     "desc": "部屋内の敵全員に〔混乱〕を3与えます。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_006.png"
+  },
+  {
+   "id": 7,
+   "name": "ヘルハウンド少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    127.5,
+    71.875
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "地獄の火爪",
+     "desc": "敵に{DMG}のダメージを与えます。対象が〔火傷〕状態の場合、4回繰り返します。",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_007.png"
+  },
+  {
+   "id": 8,
+   "name": "サラマンダー少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    142.5,
+    75.625
+   ],
+   "atk": [
+    24.0,
+    11.0
+   ],
+   "def": [
+    12.125,
+    5.03125
+   ],
+   "skills": [
+    {
+     "name": "燃える剣",
+     "desc": "敵に{DMG}のダメージを与え、対象の〔火傷〕数値分の追加ダメージを与えます。",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_008.png"
+  },
+  {
+   "id": 9,
+   "name": "ナイトメア少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    14.75,
+    5.6875
+   ],
+   "skills": [
+    {
+     "name": "悪夢の槍",
+     "desc": "敵に{DMG}のダメージを与え、対象が〔恐怖〕状態の時は〔気絶〕を1与えます。",
+     "dmg": [
+      24.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_009.png"
+  },
+  {
+   "id": 10,
+   "name": "スライム少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "治癒の波動",
+     "desc": "攻撃された時、部屋内の味方全員に〔甦り〕を2（レベルごとに+0.25）与えます。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_010.png"
+  },
+  {
+   "id": 11,
+   "name": "リザードマン少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    22.75,
+    10.6875
+   ],
+   "def": [
+    11.75,
+    4.9375
+   ],
+   "skills": [
+    {
+     "name": "浄化の波",
+     "desc": "味方のデバフをすべて取り除きます。"
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_011.png"
+  },
+  {
+   "id": 12,
+   "name": "サキュバス少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    180.0,
+    85.0
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "愛の鞭",
+     "desc": "敵に{DMG}のダメージを与え、〔魅了〕を1与えます。",
+     "dmg": [
+      21.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_012.png"
+  },
+  {
+   "id": 13,
+   "name": "ダークナイト少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    15.5,
+    5.875
+   ],
+   "skills": [
+    {
+     "name": "呪われた剣",
+     "desc": "攻撃するたび、対象のデバフ1つにつき、15%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_013.png",
+   "get": [
+    {
+     "ev": "eDeathKnight",
+     "how": "direct",
+     "path": [
+      "暴く",
+      "さらに暴く",
+      "甦らせる"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −5%",
+      "마왕 생명력 −10%",
+      "마왕 생명력 −20%",
+      "몬스터 {{mon:13}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "不死鳥少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    285.0,
+    111.25
+   ],
+   "atk": [
+    39.0,
+    14.75
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "消えない火",
+     "desc": "死亡時、部屋内の敵全員に{DMG}のダメージを与え、HPが満タンになった状態で復活します。この効果は、各戦闘で1回のみ発動されます。",
+     "dmg": [
+      999.0,
+      99.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_014.png"
+  },
+  {
+   "id": 15,
+   "name": "メドゥーサ少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    255.0,
+    103.75
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "石化の呪い",
+     "desc": "部屋内の敵全員に〔気絶〕 1、〔脆弱〕 3を与えます。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_015.png"
+  },
+  {
+   "id": 16,
+   "name": "イフリート少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    42.75,
+    15.6875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "火の化身",
+     "desc": "攻撃者に{DMG}のダメージを与え、〔火傷〕を6（レベルごとに+0.35）与えます。",
+     "dmg": [
+      7.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_016.png"
+  },
+  {
+   "id": 17,
+   "name": "ナーガ少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    165.0,
+    81.25
+   ],
+   "atk": [
+    32.75,
+    13.1875
+   ],
+   "def": [
+    18.5,
+    6.625
+   ],
+   "skills": [
+    {
+     "name": "剣の舞",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与えます。4回繰り返します。",
+     "dmg": [
+      9.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_017.png"
+  },
+  {
+   "id": 18,
+   "name": "リーパー少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    225.0,
+    96.25
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    23.0,
+    7.75
+   ],
+   "skills": [
+    {
+     "name": "死霊の叫び",
+     "desc": "部屋内の敵全員に〔脆弱〕 3、〔衰弱〕 3、〔恐怖〕 3を与えます。"
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_018.png"
+  },
+  {
+   "id": 19,
+   "name": "グール少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    210.0,
+    92.5
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    19.25,
+    6.8125
+   ],
+   "skills": [
+    {
+     "name": "猛毒爪",
+     "desc": "対象にダメージを与えるたび、〔中毒〕 15（レベルごとに+0.75）を付与します。"
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_019.png"
+  },
+  {
+   "id": 20,
+   "name": "ガーゴイル少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "大魔法地帯",
+     "desc": "部屋内の味方全員に〔シールド〕 2、〔無効〕 2を与えます。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_020.png"
+  },
+  {
+   "id": 21,
+   "name": "ガーゴイル少女",
+   "kind": "몬스터 소녀",
+   "grade": 2,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    21.5,
+    10.375
+   ],
+   "def": [
+    12.5,
+    5.125
+   ],
+   "skills": [
+    {
+     "name": "大魔法地帯",
+     "desc": "部屋内の味方全員に〔シールド〕 2、〔無効〕 2を与えます。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": false,
+   "icon": "img/monsters/Mon_021.png"
+  },
+  {
+   "id": 22,
+   "name": "リッチ少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    41.5,
+    15.375
+   ],
+   "def": [
+    21.5,
+    7.375
+   ],
+   "skills": [
+    {
+     "name": "死体爆発",
+     "desc": "敵に{DMG}のダメージを与え、〔死体爆発〕を10（レベルごとに+1）与えます。",
+     "dmg": [
+      20.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eChaos",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_022.png"
+  },
+  {
+   "id": 23,
+   "name": "ヴァンパイア少女",
+   "kind": "몬스터 소녀",
+   "grade": 3,
+   "hp": [
+    195.0,
+    88.75
+   ],
+   "atk": [
+    31.5,
+    12.875
+   ],
+   "def": [
+    17.75,
+    6.4375
+   ],
+   "skills": [
+    {
+     "name": "吸血のオーラ",
+     "desc": "敵攻撃時、部屋内にいる味方全員に〔吸血〕を6（レベルごとに+0.3）与えます。"
+    }
+   ],
+   "keywords": [
+    "eBlood",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_023.png"
+  },
+  {
+   "id": 24,
+   "name": "テティス",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    540.0,
+    175.0
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "深海の呪い",
+     "desc": "ダンジョンに入場した勇士に〔放心〕を3付与します。また、〔鈍化〕または〔放心〕状態の敵から与えられるダメージが50%減少します。"
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    11,
+    123
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_024.png"
+  },
+  {
+   "id": 25,
+   "name": "アラクネ",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    56.5,
+    19.125
+   ],
+   "def": [
+    41.0,
+    12.25
+   ],
+   "skills": [
+    {
+     "name": "クモ糸",
+     "desc": "部屋に入場した勇士に〔脆弱〕と〔鈍化〕を15付与します。また、〔鈍化〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    131,
+    18
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_025.png"
+  },
+  {
+   "id": 26,
+   "name": "クレオパトラ",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    510.0,
+    167.5
+   ],
+   "atk": [
+    44.0,
+    16.0
+   ],
+   "def": [
+    53.0,
+    15.25
+   ],
+   "skills": [
+    {
+     "name": "致命的な魅力",
+     "desc": "ダンジョンに入場した勇士に〔魅了〕を2付与します。また、〔魅了〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    15,
+    17,
+    109
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_026.png"
+  },
+  {
+   "id": 27,
+   "name": "スパルナ",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    450.0,
+    152.5
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    35.0,
+    10.75
+   ],
+   "skills": [
+    {
+     "name": "火炎の嵐",
+     "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+2）与えます。また、〔火傷〕状態の敵による被ダメージが30%減少します。",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    14,
+    112
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_027.png"
+  },
+  {
+   "id": 28,
+   "name": "フェアリー",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    480.0,
+    160.0
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    47.0,
+    13.75
+   ],
+   "skills": [
+    {
+     "name": "癒しの風",
+     "desc": "ダンジョン内の味方全員に12（レベルごとに+1）の〔甦り〕と2の〔シールド〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    104,
+    4
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_028.png"
+  },
+  {
+   "id": 29,
+   "name": "ホワイトファング",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    495.0,
+    163.75
+   ],
+   "atk": [
+    57.75,
+    19.4375
+   ],
+   "def": [
+    38.0,
+    11.5
+   ],
+   "skills": [
+    {
+     "name": "雪崩れ",
+     "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔鈍化〕を3与えます。〔鈍化〕状態の敵には、さらに〔気絶〕を1付与します。",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    2,
+    119,
+    121
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_029.png"
+  },
+  {
+   "id": 30,
+   "name": "シヴァ",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    525.0,
+    171.25
+   ],
+   "atk": [
+    49.0,
+    17.25
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "凍てつく寒気",
+     "desc": "部屋に入場した勇士に〔気絶〕を2付与します。また、自分を攻撃した敵に〔気絶〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    10,
+    121
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_030.png"
+  },
+  {
+   "id": 31,
+   "name": "セフィロト",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    600.0,
+    190.0
+   ],
+   "atk": [
+    40.25,
+    15.0625
+   ],
+   "def": [
+    48.5,
+    14.125
+   ],
+   "skills": [
+    {
+     "name": "深き根元",
+     "desc": "戦闘中の敵全員に{DMG}のダメージを与え、〔束縛〕を1与えます。また、自分を攻撃した敵に〔束縛〕を1付与します。",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    4,
+    131
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_031.png"
+  },
+  {
+   "id": 32,
+   "name": "バフォメット",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    465.0,
+    156.25
+   ],
+   "atk": [
+    55.25,
+    18.8125
+   ],
+   "def": [
+    44.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "黒い帳",
+     "desc": "ダンジョンに入場した勇士に〔混乱〕を5付与します。また、〔混乱〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    18,
+    130,
+    129
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_032.png"
+  },
+  {
+   "id": 33,
+   "name": "デスナイト",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    555.0,
+    178.75
+   ],
+   "atk": [
+    51.5,
+    17.875
+   ],
+   "def": [
+    39.5,
+    11.875
+   ],
+   "skills": [
+    {
+     "name": "死の刃",
+     "desc": "対象に{DMG}のダメージを与えて自分に付与された〔不死〕1につき15%の追加ダメージを与えます。この攻撃で敵を倒すと、ダンジョン内の魔物全員に〔不死〕を3付与します。",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    13,
+    124
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_033.png"
+  },
+  {
+   "id": 34,
+   "name": "レッドワイバーン",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    435.0,
+    148.75
+   ],
+   "atk": [
+    64.0,
+    21.0
+   ],
+   "def": [
+    36.5,
+    11.125
+   ],
+   "skills": [
+    {
+     "name": "炎の強襲",
+     "desc": "ダンジョンに入場した勇士に〔火傷〕を20（レベルごとに+1）付与します。また、〔火傷〕状態の敵を攻撃すると〔加速〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    8,
+    110
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_034.png"
+  },
+  {
+   "id": 35,
+   "name": "ドライニード",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    585.0,
+    186.25
+   ],
+   "atk": [
+    46.5,
+    16.625
+   ],
+   "def": [
+    42.5,
+    12.625
+   ],
+   "skills": [
+    {
+     "name": "癒しの雨",
+     "desc": "部屋内の魔物全員のHPを最大値まで回復させ、〔吸収〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    5,
+    9
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_035.png"
+  },
+  {
+   "id": 36,
+   "name": "ボーンドラゴン",
+   "kind": "몬스터 소녀",
+   "grade": 5,
+   "hp": [
+    570.0,
+    182.5
+   ],
+   "atk": [
+    45.25,
+    16.3125
+   ],
+   "def": [
+    45.5,
+    13.375
+   ],
+   "skills": [
+    {
+     "name": "腐敗の吐息",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔衰弱〕と〔脆弱〕を5与えます。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    130,
+    22
+   ],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_036.png"
+  },
+  {
+   "id": 37,
+   "name": "イグニス",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    915.0,
+    268.75
+   ],
+   "atk": [
+    217.75,
+    59.4375
+   ],
+   "def": [
+    134.0,
+    35.5
+   ],
+   "skills": [
+    {
+     "name": "火山の憤怒",
+     "desc": "ダンジョン内の味方全員に〔集中〕、〔加速〕、〔憎悪〕を2ずつ付与します。また攻撃者には〔気絶〕 2と〔火傷〕 {VATK}を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_037.png",
+   "get": [
+    {
+     "ev": "eVolcanoHeart",
+     "how": "book",
+     "book": "火山召喚書",
+     "path": [
+      "扉を開く",
+      "本を取りに行く"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −50%",
+      "책 {{book:eVolcanoSummonor}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "クロウ",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    870.0,
+    257.5
+   ],
+   "atk": [
+    236.5,
+    64.125
+   ],
+   "def": [
+    116.0,
+    31.0
+   ],
+   "skills": [
+    {
+     "name": "怒りの霊",
+     "desc": "祭壇の効果で霊を獲得するたびにダンジョン内の魔物全員に〔憎悪〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_038.png",
+   "get": [
+    {
+     "ev": "eSoulFountain",
+     "how": "direct",
+     "path": [
+      "捕虜"
+     ],
+     "cond": [
+      "포로 10명 이상"
+     ],
+     "eff": [
+      "포로 10명 잃음",
+      "몬스터 {{mon:38}} 획득"
+     ]
+    },
+    {
+     "ev": "eSoulFountain",
+     "how": "book",
+     "book": "霊の宿る召喚書",
+     "path": [
+      "霊"
+     ],
+     "cond": [
+      "영혼 100 이상"
+     ],
+     "eff": [
+      "영혼 −100",
+      "책 {{book:eSoulSummoner}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "龍宮巫女",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    765.0,
+    231.25
+   ],
+   "atk": [
+    244.0,
+    66.0
+   ],
+   "def": [
+    117.5,
+    31.375
+   ],
+   "skills": [
+    {
+     "name": "深海の招待",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与えて〔鈍化〕 3、〔放心〕 2、〔過重〕 1を付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_039.png",
+   "get": [
+    {
+     "ev": "eInviteDeepSea",
+     "how": "direct",
+     "path": [
+      "入る",
+      "より深く",
+      "より深く",
+      "より深く",
+      "竜宮の助け"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −15%",
+      "마왕 생명력 −20%",
+      "마왕 생명력 −25%",
+      "마왕 생명력 −30%",
+      "몬스터 {{mon:39}} 획득",
+      "마왕 생명력 모두 회복"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "霊の収穫者",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1290.0,
+    362.5
+   ],
+   "atk": [
+    205.25,
+    56.3125
+   ],
+   "def": [
+    111.5,
+    29.875
+   ],
+   "skills": [
+    {
+     "name": "霊付与",
+     "desc": "祭壇の効果で霊を獲得するたびにダンジョン内のすべての罠に〔憎悪〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_040.png",
+   "get": [
+    {
+     "ev": "eSoulGap",
+     "how": "direct",
+     "path": [
+      "祭物を準備する"
+     ],
+     "cond": [
+      "포로 {{name:降霊術士}} 보유"
+     ],
+     "eff": [
+      "포로 {{name:降霊術士}} 잃음",
+      "몬스터 {{mon:40}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "蒼空の伝令",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1050.0,
+    302.5
+   ],
+   "atk": [
+    214.0,
+    58.5
+   ],
+   "def": [
+    125.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "雷",
+     "desc": "ダンジョン内の敵全員に24（レベルごとに+2）の〔感電〕と2の〔充電〕を付与し、35%の確率で〔気絶〕を追加1付与します。"
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_041.png",
+   "get": [
+    {
+     "ev": "eDangerDimensionDoor",
+     "how": "book",
+     "book": "雷文様召喚書",
+     "path": [
+      "入る",
+      "入る",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "마왕 생명력 −10%",
+      "마왕 생명력 −10%",
+      "책 {{book:eLightningGlyph}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "古代ドルイド",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    202.75,
+    55.6875
+   ],
+   "def": [
+    123.5,
+    32.875
+   ],
+   "skills": [
+    {
+     "name": "古代の妙薬",
+     "desc": "ダンジョン内の魔物全員に最大HPの12% + なくしたHPの100%分〔甦り〕、〔鎧〕、〔激怒〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_042.png",
+   "get": [
+    {
+     "ev": "eTreeGranches",
+     "how": "direct",
+     "path": [
+      "使用する"
+     ],
+     "cond": [
+      "몬스터 {{mon:143}} 보유"
+     ],
+     "eff": [
+      "몬스터 {{mon:143}} 잃음",
+      "몬스터 {{mon:42}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "次元少女",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1110.0,
+    317.5
+   ],
+   "atk": [
+    212.75,
+    58.1875
+   ],
+   "def": [
+    120.5,
+    32.125
+   ],
+   "skills": [
+    {
+     "name": "超次元起動",
+     "desc": "行動するたびに〔回避〕を1獲得します。また、攻撃が外れたり吸収されなくなります。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_043.png",
+   "get": [
+    {
+     "ev": "eRescueGirl",
+     "how": "book",
+     "book": "未解読の暗号文",
+     "path": [
+      "信号受信"
+     ],
+     "cond": [],
+     "eff": [
+      "시설 {{room:eOpertaion}} 잃음",
+      "책 {{book:eUnknownCryptogram}} 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "覚醒テティス",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5600.0,
+    1400.0
+   ],
+   "atk": [
+    336.0,
+    84.0
+   ],
+   "def": [
+    104.0,
+    26.0
+   ],
+   "skills": [
+    {
+     "name": "深海の烙印",
+     "desc": "〔放心〕が、罠のみではなく魔物によるダメージにも適用されます。"
+    },
+    {
+     "name": "深海の呪い",
+     "desc": "ダンジョンに入場した勇士に〔放心〕を3付与します。また、〔鈍化〕または〔放心〕状態の敵から与えられるダメージが50%減少します。"
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eCommander"
+   ],
+   "recipe": [
+    24,
+    39,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_044.png"
+  },
+  {
+   "id": 45,
+   "name": "覚醒アラクネ",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5200.0,
+    120.0
+   ],
+   "atk": [
+    442.0,
+    110.5
+   ],
+   "def": [
+    38.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "無限の蜘蛛の巣",
+     "desc": "ダンジョン内にいる敵がダメージを受けるたびに〔蜘蛛の巣〕を1獲得します。"
+    },
+    {
+     "name": "クモ糸",
+     "desc": "部屋に入場した勇士に〔脆弱〕と〔鈍化〕を15付与します。また、〔鈍化〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "ePredator"
+   ],
+   "recipe": [
+    25,
+    37,
+    38
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_045.png"
+  },
+  {
+   "id": 46,
+   "name": "覚醒クレオパトラ",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5400.0,
+    125.0
+   ],
+   "atk": [
+    327.0,
+    81.75
+   ],
+   "def": [
+    133.0,
+    33.25
+   ],
+   "skills": [
+    {
+     "name": "致命的な誘惑",
+     "desc": "〔魅了〕状態の敵にダメージを与えた魔物は、自分の攻撃力の100%分〔快楽〕を獲得します。"
+    },
+    {
+     "name": "致命的な魅力",
+     "desc": "ダンジョンに入場した勇士に〔魅了〕を2付与します。また、〔魅了〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eAssasin"
+   ],
+   "recipe": [
+    26,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_046.png"
+  },
+  {
+   "id": 47,
+   "name": "覚醒スパルナ",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5000.0,
+    115.0
+   ],
+   "atk": [
+    401.0,
+    100.25
+   ],
+   "def": [
+    99.0,
+    24.75
+   ],
+   "skills": [
+    {
+     "name": "果てしない熱気",
+     "desc": "ダンジョン内にいる敵が行動するたびに〔火傷〕を{VATK}獲得します。"
+    },
+    {
+     "name": "火炎の嵐",
+     "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+2）与えます。また、〔火傷〕状態の敵による被ダメージが30%減少します。",
+     "dmg": [
+      48.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [
+    27,
+    37,
+    41
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_047.png"
+  },
+  {
+   "id": 48,
+   "name": "覚醒フェアリー",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    120.0
+   ],
+   "atk": [
+    387.0,
+    96.75
+   ],
+   "def": [
+    103.0,
+    25.75
+   ],
+   "skills": [
+    {
+     "name": "治癒の妖精",
+     "desc": "魔物全員が行動するたびに{VATK}の〔甦り〕を獲得します。また、〔甦り〕の治癒量が100%増加します。"
+    },
+    {
+     "name": "癒しの風",
+     "desc": "ダンジョン内の味方全員に12（レベルごとに+1）の〔甦り〕と2の〔シールド〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eHealer"
+   ],
+   "recipe": [
+    28,
+    42,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_048.png"
+  },
+  {
+   "id": 49,
+   "name": "覚醒ホワイトファング",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5300.0,
+    122.5
+   ],
+   "atk": [
+    433.0,
+    108.25
+   ],
+   "def": [
+    37.0,
+    9.25
+   ],
+   "skills": [
+    {
+     "name": "氷の霧",
+     "desc": "ダンジョン内の敵が行動するたびに3の〔鈍化〕と1の〔凍傷〕を獲得します。"
+    },
+    {
+     "name": "雪崩れ",
+     "desc": "ダンジョン内敵全員に{DMG}のダメージを与え、〔鈍化〕を3与えます。〔鈍化〕状態の敵には、さらに〔気絶〕を1付与します。",
+     "dmg": [
+      54.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eBrawler"
+   ],
+   "recipe": [
+    29,
+    38,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_049.png"
+  },
+  {
+   "id": 50,
+   "name": "覚醒シヴァ",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5500.0,
+    127.5
+   ],
+   "atk": [
+    369.0,
+    92.25
+   ],
+   "def": [
+    81.0,
+    20.25
+   ],
+   "skills": [
+    {
+     "name": "氷結の呪い",
+     "desc": "ダンジョン内で味方を攻撃した勇士に{B_STUNE}を1付与します。また、〔気絶〕状態の敵には200%の追加ダメージを与えます。この効果はダンジョン全体に適用されます。"
+    },
+    {
+     "name": "凍てつく寒気",
+     "desc": "部屋に入場した勇士に〔気絶〕を2付与します。また、自分を攻撃した敵に〔気絶〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGuardian"
+   ],
+   "recipe": [
+    30,
+    37,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_050.png"
+  },
+  {
+   "id": 51,
+   "name": "覚醒セフィロト",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    140.0
+   ],
+   "atk": [
+    299.0,
+    74.75
+   ],
+   "def": [
+    101.0,
+    25.25
+   ],
+   "skills": [
+    {
+     "name": "束縛の呪い",
+     "desc": "敵に付与される〔硬直〕と〔気絶〕、〔束縛〕の数値が1増加します。また、行動不可状態の敵に与えるダメージが100%増加します。"
+    },
+    {
+     "name": "深き根元",
+     "desc": "戦闘中の敵全員に{DMG}のダメージを与え、〔束縛〕を1与えます。また、自分を攻撃した敵に〔束縛〕を1付与します。",
+     "dmg": [
+      22.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [
+    31,
+    40,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_051.png"
+  },
+  {
+   "id": 52,
+   "name": "覚醒バフォメット",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    117.5
+   ],
+   "atk": [
+    411.0,
+    102.75
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "精神分裂",
+     "desc": "〔混乱〕が〔無効〕を無視します。また、敵がダメージを受けるたびに所持中の〔混乱〕1につき5%の追加ダメージを受けます。この効果はダンジョン全体に適用されます。"
+    },
+    {
+     "name": "黒い帳",
+     "desc": "ダンジョンに入場した勇士に〔混乱〕を5付与します。また、〔混乱〕状態の敵に与えるダメージが100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eDemon"
+   ],
+   "recipe": [
+    32,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_052.png"
+  },
+  {
+   "id": 53,
+   "name": "覚醒デスナイト",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5700.0,
+    132.5
+   ],
+   "atk": [
+    388.0,
+    97.0
+   ],
+   "def": [
+    42.0,
+    10.5
+   ],
+   "skills": [
+    {
+     "name": "不死の突進",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与えます。この攻撃で退治した敵1体につき5の〔不死〕と2の〔不死の怒り〕を魔物全員に付与します。",
+     "dmg": [
+      500.0,
+      5.0
+     ]
+    },
+    {
+     "name": "死の刃",
+     "desc": "対象に{DMG}のダメージを与えて自分に付与された〔不死〕1につき15%の追加ダメージを与えます。この攻撃で敵を倒すと、ダンジョン内の魔物全員に〔不死〕を3付与します。",
+     "dmg": [
+      60.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eVanguard"
+   ],
+   "recipe": [
+    33,
+    37,
+    38
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_053.png"
+  },
+  {
+   "id": 54,
+   "name": "覚醒レッドワイバーン",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4900.0,
+    112.5
+   ],
+   "atk": [
+    481.0,
+    120.25
+   ],
+   "def": [
+    29.0,
+    7.25
+   ],
+   "skills": [
+    {
+     "name": "爆発の烙印",
+     "desc": "ダンジョン内にいる敵がダメージを受けるとき、〔火傷〕数値の10%を消費して消費分の1000%の追加ダメージを受けます。"
+    },
+    {
+     "name": "炎の強襲",
+     "desc": "ダンジョンに入場した勇士に〔火傷〕を20（レベルごとに+1）付与します。また、〔火傷〕状態の敵を攻撃すると〔加速〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [
+    34,
+    37,
+    41
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_054.png"
+  },
+  {
+   "id": 55,
+   "name": "覚醒ドライニード",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5900.0,
+    137.5
+   ],
+   "atk": [
+    340.0,
+    85.0
+   ],
+   "def": [
+    70.0,
+    17.5
+   ],
+   "skills": [
+    {
+     "name": "治癒のオーラ",
+     "desc": "魔物全員が行動するたびになくしたHPの20%を回復します。この時、HPが半分以下であれば〔吸収〕を1獲得します。"
+    },
+    {
+     "name": "癒しの雨",
+     "desc": "部屋内の魔物全員のHPを最大値まで回復させ、〔吸収〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    35,
+    40,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_055.png"
+  },
+  {
+   "id": 56,
+   "name": "覚醒ボーンドラゴン",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    135.0
+   ],
+   "atk": [
+    333.0,
+    83.25
+   ],
+   "def": [
+    87.0,
+    21.75
+   ],
+   "skills": [
+    {
+     "name": "腐敗の霧",
+     "desc": "〔衰弱〕状態の敵の攻撃力が50%減少します。〔脆弱〕状態の敵は所持分の〔脆弱〕1につき被ダメージが3%増加します。"
+    },
+    {
+     "name": "腐敗の吐息",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔衰弱〕と〔脆弱〕を5与えます。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eMagician"
+   ],
+   "recipe": [
+    36,
+    40,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_056.png"
+  },
+  {
+   "id": 57,
+   "name": "覚醒イグニス",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7100.0,
+    192.5
+   ],
+   "atk": [
+    222.0,
+    55.5
+   ],
+   "def": [
+    68.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "燃え上がる怒り",
+     "desc": "魔物全員が自分に付与された〔憎悪〕1につき、〔激怒〕の効果が2%増加します。"
+    },
+    {
+     "name": "火山の憤怒",
+     "desc": "ダンジョン内の味方全員に〔集中〕、〔加速〕、〔憎悪〕を2ずつ付与します。また攻撃者には〔気絶〕 2と〔火傷〕 {VATK}を付与します。"
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eElemental"
+   ],
+   "recipe": [
+    25,
+    37,
+    39
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_057.png"
+  },
+  {
+   "id": 58,
+   "name": "覚醒クロウ",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5800.0,
+    185.0
+   ],
+   "atk": [
+    386.0,
+    96.5
+   ],
+   "def": [
+    34.0,
+    8.5
+   ],
+   "skills": [
+    {
+     "name": "憑りつかれし施設",
+     "desc": "祭壇に霊が貯まった割合分、すべての罠の効果が増加します。"
+    },
+    {
+     "name": "怒りの霊",
+     "desc": "祭壇の効果で霊を獲得するたびにダンジョン内の魔物全員に〔憎悪〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eCommander"
+   ],
+   "recipe": [
+    33,
+    38,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_058.png"
+  },
+  {
+   "id": 59,
+   "name": "覚醒龍宮巫女",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    5100.0,
+    167.5
+   ],
+   "atk": [
+    392.0,
+    98.0
+   ],
+   "def": [
+    98.0,
+    24.5
+   ],
+   "skills": [
+    {
+     "name": "深海の武器",
+     "desc": "ダンジョン内の敵がダメージを受けるたびに〔過重〕を1獲得します。"
+    },
+    {
+     "name": "深海の招待",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与えて〔鈍化〕 3、〔放心〕 2、〔過重〕 1を付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eMagician"
+   ],
+   "recipe": [
+    32,
+    39,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_059.png"
+  },
+  {
+   "id": 60,
+   "name": "覚醒霊の収穫者",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6600.0,
+    255.0
+   ],
+   "atk": [
+    261.0,
+    65.25
+   ],
+   "def": [
+    79.0,
+    19.75
+   ],
+   "skills": [
+    {
+     "name": "霊の武器",
+     "desc": "祭壇に霊が貯まった割合分、魔物全員の攻撃力が増加します。"
+    },
+    {
+     "name": "霊付与",
+     "desc": "祭壇の効果で霊を獲得するたびにダンジョン内のすべての罠に〔憎悪〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [
+    36,
+    38,
+    40
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_060.png"
+  },
+  {
+   "id": 61,
+   "name": "覚醒蒼空の伝令",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    6000.0,
+    215.0
+   ],
+   "atk": [
+    368.0,
+    92.0
+   ],
+   "def": [
+    32.0,
+    8.0
+   ],
+   "skills": [
+    {
+     "name": "生きる電気",
+     "desc": "〔充電〕状態の敵に付与される〔感電〕が、所持中の〔充電〕1につき2%増加します。〔漏電〕状態の敵の被ダメージが所持中の〔漏電〕1につき10%増加します。"
+    },
+    {
+     "name": "雷",
+     "desc": "ダンジョン内の敵全員に24（レベルごとに+2）の〔感電〕と2の〔充電〕を付与し、35%の確率で〔気絶〕を追加1付与します。"
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eCommander"
+   ],
+   "recipe": [
+    35,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_061.png"
+  },
+  {
+   "id": 62,
+   "name": "覚醒古代ドルイド",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    4600.0,
+    240.0
+   ],
+   "atk": [
+    359.0,
+    89.75
+   ],
+   "def": [
+    181.0,
+    45.25
+   ],
+   "skills": [
+    {
+     "name": "原始の妙薬",
+     "desc": "ダンジョン内の魔物全員に10の〔集中〕と5の〔自然の力〕を付与します。"
+    },
+    {
+     "name": "古代の妙薬",
+     "desc": "ダンジョン内の魔物全員に最大HPの12% + なくしたHPの100%分〔甦り〕、〔鎧〕、〔激怒〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [
+    31,
+    38,
+    42
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_062.png"
+  },
+  {
+   "id": 63,
+   "name": "覚醒次元少女",
+   "kind": "몬스터 소녀",
+   "grade": 9,
+   "hp": [
+    7400.0,
+    225.0
+   ],
+   "atk": [
+    167.0,
+    41.75
+   ],
+   "def": [
+    93.0,
+    23.25
+   ],
+   "skills": [
+    {
+     "name": "超精密追跡機",
+     "desc": "〔身隠し〕状態の敵がダメージを受けると、30%の確率で〔身隠し〕が1減少します。また、〔集中〕状態の魔物が攻撃するとき、対象を回避不可能にします。"
+    },
+    {
+     "name": "超次元起動",
+     "desc": "行動するたびに〔回避〕を1獲得します。また、攻撃が外れたり吸収されなくなります。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eGolem"
+   ],
+   "recipe": [
+    24,
+    41,
+    43
+   ],
+   "event": false,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_063.png"
+  },
+  {
+   "id": 64,
+   "name": "ウィスプ少女",
+   "kind": "몬스터 소녀",
+   "grade": 4,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    40.0,
+    15.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "超伝導の精霊",
+     "desc": "被ダメージを受けると、ダンジョン内の敵全員に6（レベルごとに+0.6）の〔感電〕と1の〔充電〕を付与します。被ダメージが60%減少します。"
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_064.png"
+  },
+  {
+   "id": 65,
+   "name": "キリン",
+   "kind": "몬스터 소녀",
+   "grade": 6,
+   "hp": [
+    1000.0,
+    290.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    100.0,
+    27.0
+   ],
+   "skills": [
+    {
+     "name": "雷の審判",
+     "desc": "ダンジョン内の敵全員に10の〔漏電〕を付与し、すぐに〔漏電〕を発動させます。"
+    }
+   ],
+   "keywords": [
+    "eLightning",
+    "eSocerer"
+   ],
+   "recipe": [
+    168,
+    169,
+    64
+   ],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_065.png"
+  },
+  {
+   "id": 101,
+   "name": "スライム",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    10.0,
+    7.5
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "甦り",
+     "desc": "被ダメージ時、自分に〔甦り〕を3（レベルごとに+0.5）与えます。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_101.png"
+  },
+  {
+   "id": 102,
+   "name": "ダークスライム",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "毒性粘液",
+     "desc": "自分を攻撃した敵や自分がダメージを与えた敵に〔中毒〕を4（レベルごとに+0.3）付与します。"
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_102.png"
+  },
+  {
+   "id": 103,
+   "name": "キングスライム",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "超自然的な甦り",
+     "desc": "被ダメージ時、自分に〔甦り〕を8（レベルごとに+0.8）与えます。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eSlime"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_103.png"
+  },
+  {
+   "id": 104,
+   "name": "インプ",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    3.8,
+    2.95
+   ],
+   "skills": [
+    {
+     "name": "狡猾な囁き",
+     "desc": "敵に〔混乱〕を3与えます。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_104.png"
+  },
+  {
+   "id": 105,
+   "name": "ゴブリン",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    95.0,
+    63.75
+   ],
+   "atk": [
+    8.8,
+    6.2
+   ],
+   "def": [
+    3.2,
+    1.8
+   ],
+   "skills": [
+    {
+     "name": "戦利品収集",
+     "desc": "敵を倒すと50%の確率で1ゴールドを獲得します。"
+    }
+   ],
+   "keywords": [
+    "eTrick",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_105.png"
+  },
+  {
+   "id": 106,
+   "name": "スケルトン",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "スケルトン",
+     "desc": "〔中毒〕を無効化します。戦闘開始時、〔不死〕を3獲得します。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_106.png"
+  },
+  {
+   "id": 107,
+   "name": "スケルトンナイト",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "死亡兵法",
+     "desc": "3回攻撃するたび、〔不死〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_107.png"
+  },
+  {
+   "id": 108,
+   "name": "ゾンビ",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "粘り強い生命力",
+     "desc": "被ダメージ時、〔鎧〕を3（レベルごとに+0.5）獲得します。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_108.png"
+  },
+  {
+   "id": 109,
+   "name": "マーミー",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "ミイラの呪い",
+     "desc": "部屋内の敵全員に〔衰弱〕を5与えます。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_109.png"
+  },
+  {
+   "id": 110,
+   "name": "サラマンダー",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "焼けた皮",
+     "desc": "自分に付与される〔火傷〕を〔激怒〕に変えます。また、〔火傷〕状態の敵による被ダメージが50%減少します。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_110.png"
+  },
+  {
+   "id": 111,
+   "name": "リザードマン",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    162.5,
+    80.625
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "剣と盾",
+     "desc": "攻撃するたび、〔鎧〕を3（レベルごとに+0.75）獲得します。"
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_111.png"
+  },
+  {
+   "id": 112,
+   "name": "ハーピー",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    125.0,
+    71.25
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "飛行",
+     "desc": "〔回避〕を3獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_112.png"
+  },
+  {
+   "id": 113,
+   "name": "オーク",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    147.5,
+    76.875
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.5,
+    3.625
+   ],
+   "skills": [
+    {
+     "name": "凶暴化",
+     "desc": "戦闘開始時、〔狂奔〕を50獲得します。"
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_113.png"
+  },
+  {
+   "id": 114,
+   "name": "ハイオーク",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    9.2,
+    4.3
+   ],
+   "skills": [
+    {
+     "name": "戦闘の雄叫び",
+     "desc": "部屋内の味方全員に〔激怒〕を6（レベルごとに+1）与えます。"
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_114.png"
+  },
+  {
+   "id": 115,
+   "name": "ヘルハウンド",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    140.0,
+    75.0
+   ],
+   "atk": [
+    16.0,
+    9.0
+   ],
+   "def": [
+    6.8,
+    3.7
+   ],
+   "skills": [
+    {
+     "name": "地獄の火",
+     "desc": "ダメージを与えると、対象に〔火傷〕を12（レベルごとに+1）与えます。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_115.png"
+  },
+  {
+   "id": 116,
+   "name": "ケルベロス",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "三頭",
+     "desc": "すべての攻撃が追加で2体の敵を攻撃するようになります。攻撃力が33%減少します。"
+    }
+   ],
+   "keywords": [
+    "eDemon",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_116.png"
+  },
+  {
+   "id": 117,
+   "name": "ガーゴイル",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    155.0,
+    78.75
+   ],
+   "atk": [
+    14.8,
+    8.7
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "保護のルーン",
+     "desc": "自分に〔シールド〕 3、〔無効〕 3を付与します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_117.png"
+  },
+  {
+   "id": 118,
+   "name": "ダイヤウルフ",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "飽食",
+     "desc": "敵に{DMG}のダメージを与え、〔脆弱〕を3与えます。",
+     "dmg": [
+      19.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_118.png"
+  },
+  {
+   "id": 119,
+   "name": "ウェアウルフ",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    230.0,
+    97.5
+   ],
+   "atk": [
+    24.4,
+    11.1
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "血の狩り",
+     "desc": "隣接した部屋内の味方全員に〔加速〕 2、〔集中〕 2を与えます。"
+    }
+   ],
+   "keywords": [
+    "eHunter",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_119.png"
+  },
+  {
+   "id": 120,
+   "name": "ゴーレム",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "石の肌",
+     "desc": "〔防御力〕が5（レベルごとに+0.25）増加します。"
+    }
+   ],
+   "keywords": [
+    "eGuardian",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_120.png"
+  },
+  {
+   "id": 121,
+   "name": "アイスゴーレム",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    17.0,
+    6.25
+   ],
+   "skills": [
+    {
+     "name": "氷の鎧",
+     "desc": "〔防御力〕が5（レベルごとに+0.25）増加します。攻撃者に〔鈍化〕を1与えます。"
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_121.png"
+  },
+  {
+   "id": 122,
+   "name": "バット",
+   "kind": "일반 몬스터",
+   "grade": 0,
+   "hp": [
+    80.0,
+    60.0
+   ],
+   "atk": [
+    11.2,
+    7.8
+   ],
+   "def": [
+    4.4,
+    3.1
+   ],
+   "skills": [
+    {
+     "name": "超音波",
+     "desc": "敵に{DMG}のダメージを与え、〔硬直〕を1与えます。",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFly",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_122.png"
+  },
+  {
+   "id": 123,
+   "name": "サハギン",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    110.0,
+    67.5
+   ],
+   "atk": [
+    17.2,
+    9.3
+   ],
+   "def": [
+    7.4,
+    3.85
+   ],
+   "skills": [
+    {
+     "name": "深海の槍",
+     "desc": "敵に{DMG}のダメージを与えます。対象が〔衰弱〕状態の時は、2倍のダメージを与えます。",
+     "dmg": [
+      24.0,
+      4.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_123.png"
+  },
+  {
+   "id": 124,
+   "name": "ナイトメア",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "恐怖の存在",
+     "desc": "部屋に入場した敵に〔恐怖〕を3与えます。"
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_124.png"
+  },
+  {
+   "id": 125,
+   "name": "ミノタウルス",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    8.6,
+    4.15
+   ],
+   "skills": [
+    {
+     "name": "強い力",
+     "desc": "〔激怒〕の効果が2倍適用されます。"
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_125.png"
+  },
+  {
+   "id": 126,
+   "name": "ミノタウルスキング",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    275.0,
+    108.75
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    11.0,
+    4.75
+   ],
+   "skills": [
+    {
+     "name": "圧倒的な力",
+     "desc": "戦闘開始時、〔激怒〕を5（レベルごとに+0.5）獲得します。〔激怒〕の効果が2倍適用されます。"
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_126.png"
+  },
+  {
+   "id": 127,
+   "name": "オーガ",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    19.6,
+    9.9
+   ],
+   "def": [
+    8.0,
+    4.0
+   ],
+   "skills": [
+    {
+     "name": "振り回し攻撃",
+     "desc": "敵に{DMG}のダメージを与えます。3回繰り返します。",
+     "dmg": [
+      16.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_127.png"
+  },
+  {
+   "id": 128,
+   "name": "サイクロプス",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    305.0,
+    116.25
+   ],
+   "atk": [
+    26.8,
+    11.7
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "ショックウェーブ",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔脆弱〕を3与えます。",
+     "dmg": [
+      14.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eRage",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_128.png"
+  },
+  {
+   "id": 129,
+   "name": "リッチ",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    11.6,
+    4.9
+   ],
+   "skills": [
+    {
+     "name": "死体収穫",
+     "desc": "部屋で敵または味方が倒れるたび、〔不死〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_129.png"
+  },
+  {
+   "id": 130,
+   "name": "リーパー",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    14.6,
+    5.65
+   ],
+   "skills": [
+    {
+     "name": "魂の収穫",
+     "desc": "敵に{DMG}のダメージを与えます。この攻撃で敵が倒れると、部屋内の味方全員のHPを{VATK}回復します。",
+     "dmg": [
+      32.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_130.png"
+  },
+  {
+   "id": 131,
+   "name": "エント",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    25.6,
+    11.4
+   ],
+   "def": [
+    15.2,
+    5.8
+   ],
+   "skills": [
+    {
+     "name": "蔓の罠",
+     "desc": "敵に{DMG}のダメージを与え、〔束縛〕を1与えます。",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_131.png"
+  },
+  {
+   "id": 132,
+   "name": "不死鳥",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    29.2,
+    12.3
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "火の吐息",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+1.5）与えます。",
+     "dmg": [
+      24.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_132.png"
+  },
+  {
+   "id": 134,
+   "name": "デュラハン",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    10.4,
+    4.6
+   ],
+   "skills": [
+    {
+     "name": "恐怖の一撃",
+     "desc": "敵に{DMG}のダメージを与え、〔恐怖〕を4与えます。対象に付与された〔恐怖〕1につき5%の追加ダメージを与えます。",
+     "dmg": [
+      16.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_134.png"
+  },
+  {
+   "id": 135,
+   "name": "ミミック",
+   "kind": "일반 몬스터",
+   "grade": 1,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    13.6,
+    8.4
+   ],
+   "def": [
+    6.2,
+    3.55
+   ],
+   "skills": [
+    {
+     "name": "箱隠れ",
+     "desc": "〔防御〕を5獲得し、HPを{HEAL}回復します。",
+     "dmg": [
+      0.0,
+      10.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_135.png"
+  },
+  {
+   "id": 136,
+   "name": "地獄火インプ",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    185.0,
+    86.25
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    12.8,
+    5.2
+   ],
+   "skills": [
+    {
+     "name": "地獄火の串",
+     "desc": "対象に{DMG}のダメージを与え、〔火傷〕を36（レベルごとに+1.5）付与します。",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eDemon"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_136.png"
+  },
+  {
+   "id": 137,
+   "name": "ファイアウルフ",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    245.0,
+    101.25
+   ],
+   "atk": [
+    35.2,
+    13.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "地獄火の吐息",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔火傷〕を18（レベルごとに+0.75）与えます。",
+     "dmg": [
+      19.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_137.png"
+  },
+  {
+   "id": 138,
+   "name": "ラバーゴーレム",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    350.0,
+    127.5
+   ],
+   "atk": [
+    42.4,
+    15.6
+   ],
+   "def": [
+    23.6,
+    7.9
+   ],
+   "skills": [
+    {
+     "name": "溶岩肌",
+     "desc": "被ダメージが40%減少します。また、攻撃者に〔火傷〕を8（レベルごとに+0.4）付与します。"
+    }
+   ],
+   "keywords": [
+    "eFlame",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_138.png"
+  },
+  {
+   "id": 139,
+   "name": "スカルハウンド",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    200.0,
+    90.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "腐敗の爪",
+     "desc": "対象に{DMG}のダメージを与え、〔恐怖〕と〔衰弱〕を4与えます。",
+     "dmg": [
+      12.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eBeast"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_139.png"
+  },
+  {
+   "id": 140,
+   "name": "シャドーメア",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    30.4,
+    12.6
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "恐怖の記憶",
+     "desc": "部屋内の敵全員に〔恐怖〕を10与えます。また、〔恐怖〕状態の敵に与えるダメージが50%増加します。"
+    }
+   ],
+   "keywords": [
+    "eShadow",
+    "eElemental"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_140.png"
+  },
+  {
+   "id": 141,
+   "name": "古代ミイラ",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    410.0,
+    142.5
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    28.4,
+    9.1
+   ],
+   "skills": [
+    {
+     "name": "不死の存在",
+     "desc": "戦闘開始時、〔不死〕を5獲得します。また、〔恐怖〕状態の敵による被ダメージが75%減少します。"
+    }
+   ],
+   "keywords": [
+    "eUndead",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_141.png"
+  },
+  {
+   "id": 142,
+   "name": "狂信者",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    260.0,
+    105.0
+   ],
+   "atk": [
+    28.0,
+    12.0
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "偶像崇拝",
+     "desc": "被ダメージが33%減少し、回復の効果が100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eMystery",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_142.png"
+  },
+  {
+   "id": 143,
+   "name": "ドルイド",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    290.0,
+    112.5
+   ],
+   "atk": [
+    48.4,
+    17.1
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "自然の妙薬",
+     "desc": "部屋内の味方全員に〔甦り〕 36（レベルごとに+1.8）、〔シールド〕 2を与えます。"
+    }
+   ],
+   "keywords": [
+    "eNature",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_143.png"
+  },
+  {
+   "id": 144,
+   "name": "ハニービー",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    215.0,
+    93.75
+   ],
+   "atk": [
+    22.0,
+    10.5
+   ],
+   "def": [
+    16.4,
+    6.1
+   ],
+   "skills": [
+    {
+     "name": "獲物発見",
+     "desc": "部屋内の味方全員に〔集中〕を5与えます。"
+    }
+   ],
+   "keywords": [
+    "eVenom",
+    "eFly"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_144.png"
+  },
+  {
+   "id": 145,
+   "name": "セイレン",
+   "kind": "일반 몬스터",
+   "grade": 2,
+   "hp": [
+    170.0,
+    82.5
+   ],
+   "atk": [
+    20.8,
+    10.2
+   ],
+   "def": [
+    21.2,
+    7.3
+   ],
+   "skills": [
+    {
+     "name": "誘惑の歌",
+     "desc": "部屋内の敵全員に〔魅了〕を3与えます。"
+    }
+   ],
+   "keywords": [
+    "eBless",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_145.png"
+  },
+  {
+   "id": 146,
+   "name": "ウォーターゴーレム",
+   "kind": "일반 몬스터",
+   "grade": 3,
+   "hp": [
+    320.0,
+    120.0
+   ],
+   "atk": [
+    23.2,
+    10.8
+   ],
+   "def": [
+    22.4,
+    7.6
+   ],
+   "skills": [
+    {
+     "name": "水の形",
+     "desc": "攻撃者に〔鈍化〕を2与えます。また、〔鈍化〕状態の敵による被ダメージが60%減少します。"
+    }
+   ],
+   "keywords": [
+    "eIce",
+    "eGolem"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_146.png"
+  },
+  {
+   "id": 147,
+   "name": "シードレイク",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "冷気の吐息",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、3の〔鈍化〕と1の〔気絶〕を与えます。",
+     "dmg": [
+      16.0,
+      1.2
+     ]
+    }
+   ],
+   "keywords": [
+    "eDeepsea",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_147.png"
+  },
+  {
+   "id": 148,
+   "name": "闇の種",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "闇の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔不死〕と〔不死の怒り〕を8付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_148.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "direct",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "自然の種",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "自然の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔吸収〕と〔反動〕を10付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_149.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "direct",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "水の種",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "水の贈り物",
+     "desc": "ダンジョンに入場する敵に〔鈍化〕と〔凍傷〕を6付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_150.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "direct",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "火の種",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "火の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に48（レベルごとに+3）の〔火傷〕と〔生きる爆弾〕 4を付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_151.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "direct",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "光の種",
+   "kind": "일반 몬스터",
+   "grade": 5,
+   "hp": [
+    400.0,
+    140.0
+   ],
+   "atk": [
+    60.0,
+    20.0
+   ],
+   "def": [
+    20.0,
+    7.0
+   ],
+   "skills": [
+    {
+     "name": "光の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に36（レベルごとに+1.5）の〔感電〕と〔充電〕 5を付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_152.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "direct",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "堕落した闇の精霊",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "闇の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔不死〕と〔不死の怒り〕を8付与します。"
+    },
+    {
+     "name": "闇の洗礼",
+     "desc": "ダンジョン内の味方全員に〔不死〕と〔不死の怒り〕を4付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    148,
+    139,
+    140
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_153.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "堕落した自然の精霊",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "自然の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔吸収〕と〔反動〕を10付与します。"
+    },
+    {
+     "name": "自然の洗礼",
+     "desc": "ダンジョン内の味方全員に〔吸収〕と〔反動〕を5付与します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    149,
+    142,
+    143
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_154.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "堕落した水の精霊",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "水の贈り物",
+     "desc": "ダンジョンに入場する敵に〔鈍化〕と〔凍傷〕を6付与します。"
+    },
+    {
+     "name": "水の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔鈍化〕と〔凍傷〕を3付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    150,
+    145,
+    146
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_155.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "堕落した火の精霊",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "火の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に48（レベルごとに+3）の〔火傷〕と〔生きる爆弾〕 4を付与します。"
+    },
+    {
+     "name": "火の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、24（レベルごとに+2）の〔火傷〕と2の〔生きる爆弾〕を付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    151,
+    136,
+    137
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_156.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "堕落した光の精霊",
+   "kind": "일반 몬스터",
+   "grade": 6,
+   "hp": [
+    800.0,
+    240.0
+   ],
+   "atk": [
+    90.0,
+    27.5
+   ],
+   "def": [
+    30.0,
+    9.5
+   ],
+   "skills": [
+    {
+     "name": "光の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に36（レベルごとに+1.5）の〔感電〕と〔充電〕 5を付与します。"
+    },
+    {
+     "name": "光の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、12（レベルごとに+1.2）の〔感電〕と2の〔漏電〕を付与します。",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    152,
+    15,
+    23
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_157.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "堕落した闇の大精霊",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "闇の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔不死〕と〔不死の怒り〕を8付与します。"
+    },
+    {
+     "name": "闇の洗礼",
+     "desc": "ダンジョン内の味方全員に〔不死〕と〔不死の怒り〕を4付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [
+    153,
+    141,
+    36
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_158.png",
+   "get": [
+    {
+     "ev": "eDarkContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:148}} 획득",
+      "몬스터 {{mon:153}} 레시피 획득",
+      "몬스터 {{mon:158}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "name": "堕落した自然の大精霊",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "自然の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔吸収〕と〔反動〕を10付与します。"
+    },
+    {
+     "name": "自然の洗礼",
+     "desc": "ダンジョン内の味方全員に〔吸収〕と〔反動〕を5付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [
+    154,
+    144,
+    28
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_159.png",
+   "get": [
+    {
+     "ev": "eNatureContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:149}} 획득",
+      "몬스터 {{mon:154}} 레시피 획득",
+      "몬스터 {{mon:159}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "堕落した水の大精霊",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "水の贈り物",
+     "desc": "ダンジョンに入場する敵に〔鈍化〕と〔凍傷〕を6付与します。"
+    },
+    {
+     "name": "水の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔鈍化〕と〔凍傷〕を3付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [
+    155,
+    147,
+    24
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_160.png",
+   "get": [
+    {
+     "ev": "eWaterContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:150}} 획득",
+      "몬스터 {{mon:155}} 레시피 획득",
+      "몬스터 {{mon:160}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "堕落した火の大精霊",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "火の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に48（レベルごとに+3）の〔火傷〕と〔生きる爆弾〕 4を付与します。"
+    },
+    {
+     "name": "火の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、24（レベルごとに+2）の〔火傷〕と2の〔生きる爆弾〕を付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [
+    156,
+    138,
+    27
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_161.png",
+   "get": [
+    {
+     "ev": "eFireContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:151}} 획득",
+      "몬스터 {{mon:156}} 레시피 획득",
+      "몬스터 {{mon:161}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "堕落した光の大精霊",
+   "kind": "일반 몬스터",
+   "grade": 7,
+   "hp": [
+    1200.0,
+    340.0
+   ],
+   "atk": [
+    120.0,
+    35.0
+   ],
+   "def": [
+    40.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "光の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に36（レベルごとに+1.5）の〔感電〕と〔充電〕 5を付与します。"
+    },
+    {
+     "name": "光の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、12（レベルごとに+1.2）の〔感電〕と2の〔漏電〕を付与します。",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [
+    157,
+    26,
+    32
+   ],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_162.png",
+   "get": [
+    {
+     "ev": "eLightContract1A",
+     "how": "recipe",
+     "path": [
+      "契約する",
+      "受け取る"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:152}} 획득",
+      "몬스터 {{mon:157}} 레시피 획득",
+      "몬스터 {{mon:162}} 레시피 획득"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "堕落した闇の君主",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "闇の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔不死〕と〔不死の怒り〕を8付与します。"
+    },
+    {
+     "name": "闇の洗礼",
+     "desc": "ダンジョン内の味方全員に〔不死〕と〔不死の怒り〕を4付与します。"
+    },
+    {
+     "name": "闇の権能",
+     "desc": "すべての魔物に付与される〔恐怖〕が〔憎悪〕に変わります。また、敵に付与される〔死体爆発〕が2倍になります。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    },
+    {
+     "name": "不死の存在",
+     "desc": "いかなる効果にかかっても絶対に倒れません。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_163.png",
+   "get": [
+    {
+     "ev": "eDarkContract2A",
+     "how": "direct",
+     "path": [
+      "召喚する",
+      "契約する"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:158}} 잃음",
+      "시설 {{room:eGraveyard}} 잃음",
+      "몬스터 {{mon:163}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "堕落した自然の君主",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "自然の贈り物",
+     "desc": "戦闘開始時、魔物全員に〔吸収〕と〔反動〕を10付与します。"
+    },
+    {
+     "name": "自然の洗礼",
+     "desc": "ダンジョン内の味方全員に〔吸収〕と〔反動〕を5付与します。"
+    },
+    {
+     "name": "自然の権能",
+     "desc": "すべての魔物に付与される〔中毒〕が〔甦り〕に変わります。また、敵に付与される〔中毒〕が2倍になります。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    },
+    {
+     "name": "不死の存在",
+     "desc": "いかなる効果にかかっても絶対に倒れません。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eNature"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_164.png",
+   "get": [
+    {
+     "ev": "eNatureContract2A",
+     "how": "direct",
+     "path": [
+      "召喚する",
+      "契約する"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:159}} 잃음",
+      "시설 {{room:eTreeofLife}} 잃음",
+      "몬스터 {{mon:164}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "堕落した水の君主",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "水の贈り物",
+     "desc": "ダンジョンに入場する敵に〔鈍化〕と〔凍傷〕を6付与します。"
+    },
+    {
+     "name": "水の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、〔鈍化〕と〔凍傷〕を3付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "水の権能",
+     "desc": "すべての魔物に付与される〔鈍化〕が〔憎悪〕に変わります。また、敵に付与される〔鈍化〕が2倍になります。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    },
+    {
+     "name": "不死の存在",
+     "desc": "いかなる効果にかかっても絶対に倒れません。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_165.png",
+   "get": [
+    {
+     "ev": "eWaterContract2A",
+     "how": "direct",
+     "path": [
+      "召喚する",
+      "契約する"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:160}} 잃음",
+      "시설 {{room:eFrostStorm}} 잃음",
+      "몬스터 {{mon:165}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "堕落した火の君主",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "火の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に48（レベルごとに+3）の〔火傷〕と〔生きる爆弾〕 4を付与します。"
+    },
+    {
+     "name": "火の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、24（レベルごとに+2）の〔火傷〕と2の〔生きる爆弾〕を付与します。",
+     "dmg": [
+      60.0,
+      0.8
+     ]
+    },
+    {
+     "name": "火の権能",
+     "desc": "すべての魔物に付与される〔火傷〕が〔激怒〕に変わります。また、敵に付与される〔火傷〕が2倍になります。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    },
+    {
+     "name": "不死の存在",
+     "desc": "いかなる効果にかかっても絶対に倒れません。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_166.png",
+   "get": [
+    {
+     "ev": "eFireContract2A",
+     "how": "direct",
+     "path": [
+      "召喚する",
+      "契約する"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:161}} 잃음",
+      "시설 {{room:eFireStorm}} 잃음",
+      "몬스터 {{mon:166}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "堕落した光の君主",
+   "kind": "일반 몬스터",
+   "grade": 9,
+   "hp": [
+    2000.0,
+    540.0
+   ],
+   "atk": [
+    200.0,
+    55.0
+   ],
+   "def": [
+    60.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "光の贈り物",
+     "desc": "部屋に勇士が入場すると、隣接した部屋内の勇士全員に36（レベルごとに+1.5）の〔感電〕と〔充電〕 5を付与します。"
+    },
+    {
+     "name": "光の洗礼",
+     "desc": "ダンジョン内の敵全員に{DMG}のダメージを与え、12（レベルごとに+1.2）の〔感電〕と2の〔漏電〕を付与します。",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    },
+    {
+     "name": "光の権能",
+     "desc": "すべての魔物に付与される〔感電〕이 〔激怒〕に変わります。また、敵に付与される〔感電〕が2倍になります。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    },
+    {
+     "name": "不死の存在",
+     "desc": "いかなる効果にかかっても絶対に倒れません。"
+    }
+   ],
+   "keywords": [
+    "eElemental",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/Mon_167.png",
+   "get": [
+    {
+     "ev": "eLightContract2A",
+     "how": "direct",
+     "path": [
+      "召喚する",
+      "契約する"
+     ],
+     "cond": [],
+     "eff": [
+      "몬스터 {{mon:162}} 잃음",
+      "시설 {{room:ePrism}} 잃음",
+      "몬스터 {{mon:167}} 획득"
+     ]
+    },
+    {
+     "note": "합성이 아니라 이벤트 보상으로 받기 때문에 바친 대정령보다 레벨이 낮아지는 경우가 많습니다. 정령 군주는 스킬 5개가 모두 고유 스킬이고 절대 죽지 않습니다(침략 전투에는 보낼 수 없음).",
+     "src": "나무위키 (게임 데이터에는 없음)"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "ライトニングドレイク",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    335.0,
+    123.75
+   ],
+   "atk": [
+    32.8,
+    13.2
+   ],
+   "def": [
+    34.4,
+    10.6
+   ],
+   "skills": [
+    {
+     "name": "閃光",
+     "desc": "ダンジョン内の敵全員に60（レベルごとに+1.5）の〔感電〕と3の〔充電〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "ePredator",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_168.png"
+  },
+  {
+   "id": 169,
+   "name": "ライトニングウルフ",
+   "kind": "일반 몬스터",
+   "grade": 4,
+   "hp": [
+    160.0,
+    80.0
+   ],
+   "atk": [
+    56.0,
+    19.0
+   ],
+   "def": [
+    16.0,
+    6.0
+   ],
+   "skills": [
+    {
+     "name": "稲妻の如く",
+     "desc": "〔感電〕状態の敵にダメージを与えるたびに〔迅速〕を2獲得します。行動速度が200%増加します。"
+    }
+   ],
+   "keywords": [
+    "eBeast",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": false,
+   "showDic": true,
+   "icon": "img/monsters/Mon_169.png"
+  },
+  {
+   "id": 20001,
+   "name": "堕落した魔導士",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "堕落した魔導士",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔堕落〕を5付与します。",
+     "dmg": [
+      28.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_001.png"
+  },
+  {
+   "id": 20002,
+   "name": "堕落した聖職者",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    356.0,
+    178.66667
+   ],
+   "atk": [
+    55.5,
+    24.5
+   ],
+   "def": [
+    37.8,
+    15.6
+   ],
+   "skills": [
+    {
+     "name": "堕落した聖職者",
+     "desc": "ダンジョン内の魔物全員に〔不死〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_002.png"
+  },
+  {
+   "id": 20003,
+   "name": "堕落した射手",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    40.0,
+    19.33333
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した射手",
+     "desc": "部屋内の敵全員に{DMG}を与え、与えたダメージの300%分〔中毒〕と〔死体爆発〕を付与します。",
+     "dmg": [
+      36.0,
+      3.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_003.png"
+  },
+  {
+   "id": 20004,
+   "name": "堕落した剣士",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    376.0,
+    185.33333
+   ],
+   "atk": [
+    53.0,
+    23.66667
+   ],
+   "def": [
+    38.8,
+    15.93333
+   ],
+   "skills": [
+    {
+     "name": "堕落した剣士",
+     "desc": "〔火傷〕、〔中毒〕を無効化し、被ダメージが50%減少します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_004.png"
+  },
+  {
+   "id": 20005,
+   "name": "堕落した守備兵",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    364.0,
+    181.33333
+   ],
+   "atk": [
+    54.5,
+    24.16667
+   ],
+   "def": [
+    38.2,
+    15.73333
+   ],
+   "skills": [
+    {
+     "name": "堕落した守備兵",
+     "desc": "ダンジョンに入場した敵に〔放心〕を3付与します。〔放心〕状態の敵に400%の追加ダメージを与えた後に〔堕落〕を5付与し、さらに〔放心〕を1減少させます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_005.png"
+  },
+  {
+   "id": 20006,
+   "name": "堕落したバーサーカー",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "堕落したバーサーカー",
+     "desc": "敵にダメージを与えるか敵にダメージを受けるたびに〔憎悪〕を3、〔堕落〕を1獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_006.png"
+  },
+  {
+   "id": 20007,
+   "name": "堕落した暗殺者",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "堕落した暗殺者",
+     "desc": "敵攻撃時、12（レベルごとに+1）の〔吸血〕と〔激怒〕を獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_007.png"
+  },
+  {
+   "id": 20008,
+   "name": "堕落したくノ一",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    232.0,
+    137.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "堕落したくノ一",
+     "desc": "ダンジョン内で敵が倒れた時、〔憎悪〕を2獲得してなくしたHPを50%回復します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_008.png"
+  },
+  {
+   "id": 20009,
+   "name": "堕落した農夫",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    336.0,
+    172.0
+   ],
+   "atk": [
+    58.0,
+    25.33333
+   ],
+   "def": [
+    36.8,
+    15.26667
+   ],
+   "skills": [
+    {
+     "name": "堕落した農夫",
+     "desc": "〔HP〕、〔攻撃力〕、〔防御力〕が30%増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_009.png"
+  },
+  {
+   "id": 20010,
+   "name": "堕落した冒険家",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    332.0,
+    170.66667
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "堕落した冒険家",
+     "desc": "〔吸収〕が発動するたび、最大HPの50%分〔鎧〕を獲得します。戦闘開始時、〔吸収〕を10獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_010.png"
+  },
+  {
+   "id": 20011,
+   "name": "堕落した村人",
+   "kind": "타락용사",
+   "grade": 1,
+   "hp": [
+    340.0,
+    173.33333
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した村人",
+     "desc": "敵攻撃時、敵に付与された〔鈍化〕1につき1%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_011.png"
+  },
+  {
+   "id": 20012,
+   "name": "堕落した吟遊詩人",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    320.0,
+    166.66667
+   ],
+   "atk": [
+    60.0,
+    26.0
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した吟遊詩人",
+     "desc": "隣接した部屋内の敵全員に〔魅了〕を2、〔堕落〕を3付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_012.png"
+  },
+  {
+   "id": 20013,
+   "name": "堕落した修道士",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    37.5,
+    18.5
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した修道士",
+     "desc": "2回目の攻撃ごとに〔集中〕、〔回避〕、〔憎悪〕を3獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_013.png"
+  },
+  {
+   "id": 20014,
+   "name": "堕落した騎士",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    444.0,
+    208.0
+   ],
+   "atk": [
+    44.5,
+    20.83333
+   ],
+   "def": [
+    42.2,
+    17.06667
+   ],
+   "skills": [
+    {
+     "name": "堕落した騎士",
+     "desc": "敵にダメージを与えるか敵にダメージを受けるたび、〔堕落〕を1、〔呪い〕を3付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_014.png"
+  },
+  {
+   "id": 20015,
+   "name": "堕落した近衛隊",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    352.0,
+    177.33333
+   ],
+   "atk": [
+    56.0,
+    24.66667
+   ],
+   "def": [
+    37.6,
+    15.53333
+   ],
+   "skills": [
+    {
+     "name": "堕落した近衛隊",
+     "desc": "〔堕落〕状態の敵に与えるダメージが120%増加します。また、〔堕落〕状態の敵による被ダメージが60%減少します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_015.png"
+  },
+  {
+   "id": 20016,
+   "name": "堕落した聖騎士",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    348.0,
+    176.0
+   ],
+   "atk": [
+    56.5,
+    24.83333
+   ],
+   "def": [
+    37.4,
+    15.46667
+   ],
+   "skills": [
+    {
+     "name": "堕落した聖騎士",
+     "desc": "敵攻撃時、隣接した部屋の敵全員に〔堕落〕を1付与します。敵を攻撃するとき、〔堕落〕の効果を2倍適用します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_016.png"
+  },
+  {
+   "id": 20017,
+   "name": "堕落した天使",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    500.0,
+    226.66667
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した天使",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。対象の持つ〔集中〕を〔衰弱〕に、〔防御〕を〔脆弱〕に変えます。",
+     "dmg": [
+      36.0,
+      0.75
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_017.png"
+  },
+  {
+   "id": 20018,
+   "name": "堕落したシェフ",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    29.0,
+    12.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落したシェフ",
+     "desc": "隣接した部屋内の味方全員になくしたHP分の〔甦り〕を付与し、〔狂奔〕を5付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_018.png"
+  },
+  {
+   "id": 20019,
+   "name": "堕落した錬金術師",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    460.0,
+    213.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    27.0,
+    12.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した錬金術師",
+     "desc": "すべての罠の攻撃力を15%増加させます。また、戦闘開始時にダンジョンに配置された罠の数分〔憎悪〕を獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_019.png"
+  },
+  {
+   "id": 20020,
+   "name": "堕落したガンナー",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    512.0,
+    230.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落したガンナー",
+     "desc": "通常攻撃時の攻撃回数が1~3回追加されます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_020.png"
+  },
+  {
+   "id": 20021,
+   "name": "堕落した降霊術士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    410.0,
+    196.66667
+   ],
+   "atk": [
+    89.0,
+    35.66667
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した降霊術士",
+     "desc": "ダンジョンに入場する勇士に〔恐怖〕と〔堕落〕を5付与します。また、〔恐怖〕状態の敵に150%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_021.png"
+  },
+  {
+   "id": 20022,
+   "name": "堕落したバルキリー",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "堕落したバルキリー",
+     "desc": "罠を踏んだ敵に〔堕落〕を2付与します。また、敵が戦闘部屋に入場すると〔憎悪〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_022.png"
+  },
+  {
+   "id": 20023,
+   "name": "堕落したドラゴンハンター",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    1000.0,
+    393.33334
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落したドラゴンハンター",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔堕落〕を10付与します。このスキルで敵を倒すと、ダンジョン内の魔物全員に〔迅速〕を2付与します。",
+     "dmg": [
+      60.0,
+      1.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_023.png"
+  },
+  {
+   "id": 20024,
+   "name": "堕落した武闘家",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    77.0,
+    31.66667
+   ],
+   "def": [
+    20.0,
+    9.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した武闘家",
+     "desc": "敵にダメージを与える時、35%の確率で〔硬直〕を1付与します。4回目の攻撃ごとに〔集中〕、〔加速〕、〔回避〕、〔鏡〕を1獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_024.png"
+  },
+  {
+   "id": 20025,
+   "name": "堕落した巫女",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    91.0,
+    36.33333
+   ],
+   "def": [
+    16.0,
+    8.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した巫女",
+     "desc": "敵にダメージを与えるたびに〔呪い〕と〔堕落〕を3付与します。対象に付与された〔呪い〕 1につき、3%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_025.png"
+  },
+  {
+   "id": 20026,
+   "name": "堕落した執行者",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した執行者",
+     "desc": "隣接した罠に〔集中〕 5、〔憎悪〕 1を付与します。また、自分の攻撃が絶対に命中するようになります。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_026.png"
+  },
+  {
+   "id": 20027,
+   "name": "堕落したブードゥー術師",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "呪われし霊",
+     "desc": "通常攻撃が現在の部屋内の敵全員を対象にするようになります。〔無効〕状態の敵にダメージを与えるたびに〔無効〕を3減少させ、同じ数値分の〔呪い〕と〔恐怖〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_027.png"
+  },
+  {
+   "id": 20028,
+   "name": "堕落した庭師",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "黒い毒",
+     "desc": "ダンジョン内の敵全員に200（レベルごとに+10）の〔中毒〕と3の〔胞子〕を付与します。〔中毒〕状態の敵を攻撃すると、対象の〔中毒〕所持分の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_028.png"
+  },
+  {
+   "id": 20029,
+   "name": "堕落した爆発電車",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "爆発する拳",
+     "desc": "敵にダメージを与えるたびに60（レベルごとに+3）の〔火傷〕と1の〔生きる爆弾〕を付与します。自分に付与される〔火傷〕を〔激怒〕に変換します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eFlame"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_029.png"
+  },
+  {
+   "id": 20030,
+   "name": "堕落した稲妻召喚士",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "連鎖稲妻",
+     "desc": "ダンジョン内の敵全員に150（レベルごとに+5）の〔感電〕と3の〔漏電〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eLightning"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_030.png"
+  },
+  {
+   "id": 20031,
+   "name": "堕落した冷気召喚士",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    540.0,
+    240.0
+   ],
+   "atk": [
+    67.0,
+    28.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "黒い氷",
+     "desc": "敵にダメージを与えるたびに〔過重〕を3付与します。対象の持つ〔過重〕1につき5%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_031.png"
+  },
+  {
+   "id": 20032,
+   "name": "堕落したID: ピンキー",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落の手",
+     "desc": "常に〔弾力〕と〔反動〕効果を受けます。ダメージを受けるたび、〔集中〕を5獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_032.png"
+  },
+  {
+   "id": 20033,
+   "name": "堕落したID: 体育少女",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "血染めの剣",
+     "desc": "敵を攻撃する時、吸収無視ダメージを与えます。自分の〔吸血〕効果が2倍に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_033.png"
+  },
+  {
+   "id": 20034,
+   "name": "堕落したID: 女子高校",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "呪い放出",
+     "desc": "ダンジョン内の敵全員にに{DMG}のダメージを与え、〔呪い〕を10与えます。自分に与えられる〔呪い〕が〔集中〕に変わります。",
+     "dmg": [
+      666.0,
+      1.66
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_034.png"
+  },
+  {
+   "id": 20035,
+   "name": "堕落したID: ほしうさぎ",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "深淵の身振り",
+     "desc": "ダメージを受けるたび、隣接する見方全員に〔回避〕と〔狂奔〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_035.png"
+  },
+  {
+   "id": 20036,
+   "name": "堕落したID: lIlllllIII",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    100.0,
+    39.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落の鋏",
+     "desc": "敵を攻撃する時、自分に付与されたデバフの半分を取り除きます。また、同じ数値分の〔激怒〕または〔集中〕を獲得します。常に〔幻影〕効果を受けます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_036.png"
+  },
+  {
+   "id": 20101,
+   "name": "堕落した精鋭魔導士",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭魔導士",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔不死〕を3減少させます。〔不死〕状態の敵には200%の追加ダメージを与えます。",
+     "dmg": [
+      48.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eMagician"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_101.png"
+  },
+  {
+   "id": 20102,
+   "name": "堕落した精鋭聖職者",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭聖職者",
+     "desc": "ダンジョン内の魔物全員に8（レベルごとに+0.8）の〔吸血〕と2の〔血の渴望〕を付与します。〔狂奔〕状態の味方には追加で〔激怒〕を8（レベルごとに+0.8）付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_102.png"
+  },
+  {
+   "id": 20103,
+   "name": "堕落した精鋭射手",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭射手",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与え、〔死体爆発〕を10（レベルごとに+1）付与します。",
+     "dmg": [
+      60.0,
+      1.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_103.png"
+  },
+  {
+   "id": 20104,
+   "name": "堕落した精鋭剣士",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭剣士",
+     "desc": "敵にダメージを受けた時や敵からダメージを与えるたび、12（レベルごとに+1）の〔火傷〕と〔死体爆発〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSwordman"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_104.png"
+  },
+  {
+   "id": 20105,
+   "name": "堕落した精鋭守備兵",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭守備兵",
+     "desc": "敵攻撃時、対象に{VATK}の〔火傷〕を付与します。また自分は同じ数値分の〔激怒〕を獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_105.png"
+  },
+  {
+   "id": 20106,
+   "name": "堕落した精鋭バーサーカー",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭バーサーカー",
+     "desc": "敵にダメージを受けた時や敵からダメージを与えるたび、〔激怒〕を8（レベルごとに+0.4）獲得します。また、〔激怒〕の効果が100%増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_106.png"
+  },
+  {
+   "id": 20107,
+   "name": "堕落した精鋭暗殺者",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭暗殺者",
+     "desc": "戦闘開始時、〔憎悪〕を30獲得します。敵攻撃時、自分に付与された〔憎悪〕1につき1%の確率で2倍のダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_107.png"
+  },
+  {
+   "id": 20108,
+   "name": "堕落した精鋭くノ一",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭くノ一",
+     "desc": "敵にダメージを与えると、対象が持つ〔防御〕や〔集中〕を5分〔堕落〕に変えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_108.png"
+  },
+  {
+   "id": 20109,
+   "name": "堕落した精鋭農夫",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭農夫",
+     "desc": "敵にダメージを与えるたび、〔脆弱〕を3、〔堕落〕を2付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_109.png"
+  },
+  {
+   "id": 20110,
+   "name": "堕落した精鋭冒険家",
+   "kind": "타락용사",
+   "grade": 3,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭冒険家",
+     "desc": "ダンジョン内の勇士全員から〔罠回避〕を取り除き、〔放心〕を3付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eDeepsea"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_110.png"
+  },
+  {
+   "id": 20111,
+   "name": "堕落した精鋭村人",
+   "kind": "타락용사",
+   "grade": 2,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭村人",
+     "desc": "ダンジョンに入場する勇士に〔衰弱〕を4付与します。また、敵にダメージを与えるたびに〔衰弱〕と〔脆弱〕を4付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_111.png"
+  },
+  {
+   "id": 20112,
+   "name": "堕落した精鋭吟遊詩人",
+   "kind": "타락용사",
+   "grade": 4,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭吟遊詩人",
+     "desc": "隣接した部屋内の味方全員に〔快楽〕 12（レベルごとに+1）、〔恍惚〕 1を付与します。敵攻撃時、所持中の〔快楽〕分の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_112.png"
+  },
+  {
+   "id": 20113,
+   "name": "堕落した精鋭修道士",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭修道士",
+     "desc": "自分に付与される〔暗闇〕と〔混乱〕が〔憎悪〕に変わります。また、通常攻撃が2人の敵を追加で攻撃します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_113.png"
+  },
+  {
+   "id": 20114,
+   "name": "堕落した精鋭騎士",
+   "kind": "타락용사",
+   "grade": 5,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭騎士",
+     "desc": "〔不死〕が発動されるたび、自分の最大HPの50%分〔鎧〕を獲得します敵攻撃時、自分に付与された〔鎧〕の25%分追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_114.png"
+  },
+  {
+   "id": 20115,
+   "name": "堕落した精鋭近衛隊",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    532.0,
+    237.33333
+   ],
+   "atk": [
+    61.0,
+    26.33333
+   ],
+   "def": [
+    35.6,
+    14.86667
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭近衛隊",
+     "desc": "2回目の攻撃ごとに〔不死〕を1獲得します。〔不死〕が発動されるたびに〔憎悪〕を3獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGuardian"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_115.png"
+  },
+  {
+   "id": 20116,
+   "name": "堕落した精鋭聖騎士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭聖騎士",
+     "desc": "敵を攻撃すると、敵に付与された〔脆弱〕を〔堕落〕に変えて〔脆弱〕を5付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_116.png"
+  },
+  {
+   "id": 20117,
+   "name": "堕落した精鋭天使",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した精鋭天使",
+     "desc": "10回目の攻撃ごとに魔物全員に〔不死〕と〔不死の怒り〕を1付与します。倒れるとき、勇士全員に〔堕落〕を10付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_117.png"
+  },
+  {
+   "id": 20118,
+   "name": "堕落した料理長",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    810.0,
+    330.0
+   ],
+   "atk": [
+    55.0,
+    24.33333
+   ],
+   "def": [
+    34.0,
+    14.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した料理長",
+     "desc": "部屋内の味方からランダムなデバフを1つ取り除き、〔狂奔〕を10付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBlood"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_118.png"
+  },
+  {
+   "id": 20119,
+   "name": "堕落した元素術士",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    32.0,
+    13.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した元素術士",
+     "desc": "すべての罠が敵に与えるダメージの10%分、〔中毒〕を付与します。罠を踏んだ敵には2%の確率で〔胞子〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_119.png"
+  },
+  {
+   "id": 20120,
+   "name": "堕落したヘビーガンナー",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    69.0,
+    29.0
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落したヘビーガンナー",
+     "desc": "通常攻撃時、部屋内の敵全員を攻撃します。〔集中〕状態の時には隣接した部屋内の敵全員を攻撃します。攻撃力が33%減少します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_120.png"
+  },
+  {
+   "id": 20121,
+   "name": "堕落したネクロマンサー",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    510.0,
+    230.0
+   ],
+   "atk": [
+    94.0,
+    37.33333
+   ],
+   "def": [
+    26.0,
+    11.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落したネクロマンサー",
+     "desc": "敵攻撃時、〔不死〕を消費して500%の追加ダメージを与えます。ダンジョンで誰かが死亡した場合、〔不死〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_121.png"
+  },
+  {
+   "id": 20122,
+   "name": "堕落したセラフィム",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    700.0,
+    293.33334
+   ],
+   "atk": [
+    80.0,
+    32.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落したセラフィム",
+     "desc": "敵退治時、魔物全員に〔憎悪〕 1、〔不死〕 1を付与します。(自分には2倍付与)"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eTrick"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_122.png"
+  },
+  {
+   "id": 20123,
+   "name": "堕落した阿修羅",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    25.0,
+    11.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した阿修羅",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与え、〔硬直〕を3付与します。部屋内の敵に〔硬直〕を1付与します。自分の戦闘能力が25%増加します。",
+     "dmg": [
+      48.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_123.png"
+  },
+  {
+   "id": 20124,
+   "name": "堕落した神託の巫女",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    580.0,
+    253.33333
+   ],
+   "atk": [
+    96.0,
+    38.0
+   ],
+   "def": [
+    21.0,
+    10.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した神託の巫女",
+     "desc": "罠が敵を退治した時、50%の確率で霊1を獲得します。罠にかかった敵に〔呪い〕、〔衰弱〕、〔脆弱〕を2付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_124.png"
+  },
+  {
+   "id": 20125,
+   "name": "堕落した異端審問官",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    640.0,
+    273.33334
+   ],
+   "atk": [
+    72.0,
+    30.0
+   ],
+   "def": [
+    39.0,
+    16.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した異端審判官",
+     "desc": "攻撃が必ず命中します。自分の行動速度が50%減少しますが、攻撃回数が4増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_125.png"
+  },
+  {
+   "id": 20201,
+   "name": "堕落した魔道学者",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    520.0,
+    233.33333
+   ],
+   "atk": [
+    62.5,
+    26.83333
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した魔道学者",
+     "desc": "ダンジョン内の味方全員に30（レベルごとに+2）の〔甦り〕と1の〔不死〕を付与します。戦闘開始時、〔不死〕を10獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_201.png"
+  },
+  {
+   "id": 20202,
+   "name": "堕落した修道院長",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "堕落した修道院長",
+     "desc": "戦闘開始時、〔無効〕を5獲得します。6回目の攻撃ごとに魔物全員に〔無効〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBless"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_202.png"
+  },
+  {
+   "id": 20203,
+   "name": "堕落した海賊",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    496.0,
+    225.33333
+   ],
+   "atk": [
+    65.5,
+    27.83333
+   ],
+   "def": [
+    33.8,
+    14.26667
+   ],
+   "skills": [
+    {
+     "name": "堕落した海賊",
+     "desc": "3回目の攻撃が700%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_203.png"
+  },
+  {
+   "id": 20204,
+   "name": "堕落した騎士隊長",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    508.0,
+    229.33333
+   ],
+   "atk": [
+    64.0,
+    27.33333
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "堕落した騎士隊長",
+     "desc": "敵にダメージを与えると〔脆弱〕を5付与します。また、敵に付与された〔脆弱〕1につき2.5%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_204.png"
+  },
+  {
+   "id": 20205,
+   "name": "堕落した槍騎士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    544.0,
+    241.33333
+   ],
+   "atk": [
+    59.5,
+    25.83333
+   ],
+   "def": [
+    36.2,
+    15.06667
+   ],
+   "skills": [
+    {
+     "name": "堕落した槍騎士",
+     "desc": "敵攻撃時、自分の現在HPの30%分追加ダメージを与えます。また、敵を倒すたびに〔憎悪〕を1獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHunter"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_205.png"
+  },
+  {
+   "id": 20206,
+   "name": "堕落した野蛮戦士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    560.0,
+    246.66667
+   ],
+   "atk": [
+    57.5,
+    25.16667
+   ],
+   "def": [
+    37.0,
+    15.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した野蛮戦士",
+     "desc": "4回目の攻撃ごとに〔激怒〕を36（レベルごとに+3）、〔非情〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_206.png"
+  },
+  {
+   "id": 20207,
+   "name": "堕落した王弑逆者",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    604.0,
+    261.33334
+   ],
+   "atk": [
+    52.0,
+    23.33333
+   ],
+   "def": [
+    39.2,
+    16.06667
+   ],
+   "skills": [
+    {
+     "name": "堕落した王弑逆者",
+     "desc": "今回の戦闘で初めて会った敵を攻撃すると1200%の追加ダメージを与え、〔憎悪〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_207.png"
+  },
+  {
+   "id": 20208,
+   "name": "堕落した放浪武士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    308.0,
+    162.66667
+   ],
+   "atk": [
+    84.0,
+    34.0
+   ],
+   "def": [
+    34.4,
+    14.46667
+   ],
+   "skills": [
+    {
+     "name": "堕落した放浪武士",
+     "desc": "敵攻撃時、20%の確率で500%の追加ダメージを与えます。追加ダメージは自分に付与された〔不死〕1につき5%ずつ増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_208.png"
+  },
+  {
+   "id": 20209,
+   "name": "堕落した鍛冶屋",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    480.0,
+    220.0
+   ],
+   "atk": [
+    67.5,
+    28.5
+   ],
+   "def": [
+    33.0,
+    14.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した鍛冶屋",
+     "desc": "敵にダメージを与えるたびに〔堕落〕を2、〔呪い〕を2付与します。また、〔鎧〕状態の敵に与えるダメージが対象に付与された〔堕落〕 1につき2%増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBerserker"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_209.png"
+  },
+  {
+   "id": 20210,
+   "name": "堕落したエスキモー",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    528.0,
+    236.0
+   ],
+   "atk": [
+    61.5,
+    26.5
+   ],
+   "def": [
+    35.4,
+    14.8
+   ],
+   "skills": [
+    {
+     "name": "堕落したエスキモー",
+     "desc": "自分に付与される〔鈍化〕を〔憎悪〕に変えます。また、〔鈍化〕状態の敵にダメージを与えるたびに〔憎悪〕を2獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eIce"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_210.png"
+  },
+  {
+   "id": 20211,
+   "name": "堕落したメイド",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    612.0,
+    264.0
+   ],
+   "atk": [
+    51.0,
+    23.0
+   ],
+   "def": [
+    39.6,
+    16.2
+   ],
+   "skills": [
+    {
+     "name": "堕落したメイド",
+     "desc": "隣接した部屋内の敵全員に{DMG}のダメージを与えます。ダメージを与えた敵1体につき、1つのランダムなデバフを取り除きます。",
+     "dmg": [
+      36.0,
+      2.0
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_211.png"
+  },
+  {
+   "id": 20212,
+   "name": "堕落した蛇術師",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    552.0,
+    244.0
+   ],
+   "atk": [
+    58.5,
+    25.5
+   ],
+   "def": [
+    36.6,
+    15.2
+   ],
+   "skills": [
+    {
+     "name": "堕落した蛇術師",
+     "desc": "隣接した部屋内の敵全員に〔中毒〕を40（レベルごとに+1）、〔凝固〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVenom"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_212.png"
+  },
+  {
+   "id": 20213,
+   "name": "堕落した舞姫",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    452.0,
+    210.66667
+   ],
+   "atk": [
+    71.0,
+    29.66667
+   ],
+   "def": [
+    31.6,
+    13.53333
+   ],
+   "skills": [
+    {
+     "name": "堕落した舞姫",
+     "desc": "ダメージを受けるたび、〔回避〕を1獲得します。〔回避〕が発動されるたびに〔憎悪〕を1獲得します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eAssasin"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_213.png"
+  },
+  {
+   "id": 20214,
+   "name": "堕落した魔剣士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    488.0,
+    222.66667
+   ],
+   "atk": [
+    66.5,
+    28.16667
+   ],
+   "def": [
+    33.4,
+    14.13333
+   ],
+   "skills": [
+    {
+     "name": "堕落した魔剣士",
+     "desc": "ダンジョンに入場する勇士に〔呪い〕を3付与します。敵攻撃時、対象に付与された〔呪い〕数値分の〔憎悪〕を獲得し、対象に付与された〔呪い〕効果を取り除きます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eGhost"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_214.png"
+  },
+  {
+   "id": 20216,
+   "name": "堕落した高位聖騎士",
+   "kind": "타락용사",
+   "grade": 6,
+   "hp": [
+    620.0,
+    266.66666
+   ],
+   "atk": [
+    50.0,
+    22.66667
+   ],
+   "def": [
+    40.0,
+    16.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した高位聖騎士",
+     "desc": "部屋に勇士が入場すると、なくしたHPの60%分HPを回復して〔激怒〕、〔甦り〕を獲得します。HPが200%増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eVanguard"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_216.png"
+  },
+  {
+   "id": 20217,
+   "name": "堕落した大天使",
+   "kind": "타락용사",
+   "grade": 7,
+   "hp": [
+    600.0,
+    260.0
+   ],
+   "atk": [
+    75.0,
+    31.0
+   ],
+   "def": [
+    30.0,
+    13.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した大天使",
+     "desc": "ダメージを受けると、攻撃力の100%分〔激怒〕を獲得します。また、死亡時は魔物全員に〔憎悪〕を25付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eRage"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_217.png"
+  },
+  {
+   "id": 20218,
+   "name": "堕落した料理王",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    910.0,
+    363.33334
+   ],
+   "atk": [
+    65.0,
+    27.66667
+   ],
+   "def": [
+    44.0,
+    17.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した料理王",
+     "desc": "隣接した部屋内の魔物全員になくしたHPの150%分の〔甦り〕と〔激怒〕を付与し、〔狂奔〕と〔吸収〕を追加で3付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eHealer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_218.png"
+  },
+  {
+   "id": 20219,
+   "name": "堕落した宝石術師",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    660.0,
+    280.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    42.0,
+    17.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した宝石術師",
+     "desc": "敵攻撃時、6（レベルごとに+0.25）の〔火傷〕、〔感電〕、〔中毒〕、〔死体爆発〕を付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eChaos"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_219.png"
+  },
+  {
+   "id": 20220,
+   "name": "堕落した戦術兵器",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    710.0,
+    296.66666
+   ],
+   "atk": [
+    79.0,
+    32.33333
+   ],
+   "def": [
+    50.0,
+    19.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した戦術兵器",
+     "desc": "通常攻撃が現在の部屋内にいる敵全員を対象にします。また、攻撃によるダメージが吸収されません。行動速度が25%減少します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_220.png"
+  },
+  {
+   "id": 20221,
+   "name": "堕落した死の魔女",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    610.0,
+    263.33334
+   ],
+   "atk": [
+    104.0,
+    40.66667
+   ],
+   "def": [
+    36.0,
+    15.0
+   ],
+   "skills": [
+    {
+     "name": "堕落した死の魔女",
+     "desc": "自分に〔不死〕が付与されるとき、〔憎悪〕と〔不死の怒り〕を1獲得します。10回攻撃時、隣接した部屋内の魔物全員に〔不死〕を3付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eUndead"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_221.png"
+  },
+  {
+   "id": 20222,
+   "name": "堕落したアテネ",
+   "kind": "타락용사",
+   "grade": 8,
+   "hp": [
+    800.0,
+    326.66666
+   ],
+   "atk": [
+    90.0,
+    36.0
+   ],
+   "def": [
+    45.0,
+    18.0
+   ],
+   "skills": [
+    {
+     "name": "堕落したアテネ",
+     "desc": "ダンジョンに入場する敵に〔服従〕と〔堕落〕を3付与します。〔服従〕状態の敵を攻撃すると、敵に付与された〔服従〕 1につき15%の追加ダメージを与えます。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_222.png"
+  },
+  {
+   "id": 20223,
+   "name": "堕落した少龍",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    780.0,
+    320.0
+   ],
+   "atk": [
+    92.0,
+    36.66667
+   ],
+   "def": [
+    35.0,
+    14.66667
+   ],
+   "skills": [
+    {
+     "name": "堕落した小龍",
+     "desc": "攻撃者に〔硬直〕を1付与します。また、敵にダメージを与えるか敵からダメージを受けるたびに〔回避〕を1獲得します。自分の戦闘能力が50%増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eBrawler"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_223.png"
+  },
+  {
+   "id": 20224,
+   "name": "堕落した皇女",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    680.0,
+    286.66666
+   ],
+   "atk": [
+    106.0,
+    41.33333
+   ],
+   "def": [
+    31.0,
+    13.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した皇女",
+     "desc": "戦闘開始時、魔物全員に〔無効〕と〔シールド〕を3付与します。10回攻撃するたび、魔物全員に〔無効〕と〔シールド〕を1付与します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eSocerer"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_224.png"
+  },
+  {
+   "id": 20225,
+   "name": "堕落した神の代行者",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    740.0,
+    306.66666
+   ],
+   "atk": [
+    82.0,
+    33.33333
+   ],
+   "def": [
+    49.0,
+    19.33333
+   ],
+   "skills": [
+    {
+     "name": "堕落した神の代行者",
+     "desc": "部屋内の敵全員に{DMG}のダメージを与えます。この攻撃は回避や吸収の対象になりません。この攻撃で敵を倒すと、ダンジョン内の魔物全員に〔憎悪〕を3付与します。",
+     "dmg": [
+      350.0,
+      3.5
+     ]
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "ePredator"
+   ],
+   "recipe": [],
+   "event": false,
+   "equip": true,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_225.png"
+  },
+  {
+   "id": 20301,
+   "name": "堕落した水の女神",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "希望の没落",
+     "desc": "ダンジョンに入場する敵に〔絶望〕を1付与します。自分が所持中の〔堕落〕 1につき、HPと攻撃力が1%増加します。"
+    },
+    {
+     "name": "堕落のエッセンス",
+     "desc": "戦闘開始時、〔堕落〕を100獲得します。行動するたびに〔堕落〕を25獲得します。敵攻撃時、自分が所持中の〔堕落〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の鈍化",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 100%分の〔鈍化〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の吸血",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔吸血〕を敵に付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_301.png"
+  },
+  {
+   "id": 20302,
+   "name": "堕落した火の女神",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "希望の没落",
+     "desc": "ダンジョンに入場する敵に〔絶望〕を1付与します。自分が所持中の〔堕落〕 1につき、HPと攻撃力が1%増加します。"
+    },
+    {
+     "name": "堕落のエッセンス",
+     "desc": "戦闘開始時、〔堕落〕を100獲得します。行動するたびに〔堕落〕を25獲得します。敵攻撃時、自分が所持中の〔堕落〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の怒り",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔激怒〕を獲得します。"
+    },
+    {
+     "name": "深淵の炎",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔火傷〕を敵に付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_302.png"
+  },
+  {
+   "id": 20303,
+   "name": "堕落した自然の女神",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "希望の没落",
+     "desc": "ダンジョンに入場する敵に〔絶望〕を1付与します。自分が所持中の〔堕落〕 1につき、HPと攻撃力が1%増加します。"
+    },
+    {
+     "name": "堕落のエッセンス",
+     "desc": "戦闘開始時、〔堕落〕を100獲得します。行動するたびに〔堕落〕を25獲得します。敵攻撃時、自分が所持中の〔堕落〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の甦り",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔甦り〕を敵に付与します。"
+    },
+    {
+     "name": "深淵のトゲ",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔トゲ〕を敵に付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_303.png"
+  },
+  {
+   "id": 20304,
+   "name": "堕落した闇の女神",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "希望の没落",
+     "desc": "ダンジョンに入場する敵に〔絶望〕を1付与します。自分が所持中の〔堕落〕 1につき、HPと攻撃力が1%増加します。"
+    },
+    {
+     "name": "堕落のエッセンス",
+     "desc": "戦闘開始時、〔堕落〕を100獲得します。行動するたびに〔堕落〕を25獲得します。敵攻撃時、自分が所持中の〔堕落〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の猛毒",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔中毒〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の腐敗",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔死体爆発〕を敵に付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_304.png"
+  },
+  {
+   "id": 20305,
+   "name": "堕落した光の女神",
+   "kind": "타락용사",
+   "grade": 9,
+   "hp": [
+    100000.0,
+    10000.0
+   ],
+   "atk": [
+    10000.0,
+    1000.0
+   ],
+   "def": [
+    5000.0,
+    500.0
+   ],
+   "skills": [
+    {
+     "name": "希望の没落",
+     "desc": "ダンジョンに入場する敵に〔絶望〕を1付与します。自分が所持中の〔堕落〕 1につき、HPと攻撃力が1%増加します。"
+    },
+    {
+     "name": "堕落のエッセンス",
+     "desc": "戦闘開始時、〔堕落〕を100獲得します。行動するたびに〔堕落〕を25獲得します。敵攻撃時、自分が所持中の〔堕落〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の雷",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔感電〕を敵に付与します。"
+    },
+    {
+     "name": "深淵の快楽",
+     "desc": "〔堕落〕状態の敵を攻撃した味方は、敵が所持中の〔堕落〕 1につき〔攻撃力〕 1%分の〔快楽〕を敵に付与します。"
+    },
+    {
+     "name": "高位の存在",
+     "desc": "戦闘能力が2倍に増加し、ほとんどのデバフに対する抵抗力が大幅に増加します。"
+    }
+   ],
+   "keywords": [
+    "eFallen",
+    "eCommander"
+   ],
+   "recipe": [],
+   "event": true,
+   "equip": false,
+   "lock": true,
+   "showDic": true,
+   "icon": "img/monsters/FH_305.png"
+  }
+ ],
+ "keywords": {
+  "eAssasin": {
+   "name": "暗殺者",
+   "cat": "직업",
+   "desc": "暗殺者：通常攻撃時に15%確率でクリティカルダメージを与えます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "499%のクリティカルダメージ"
+    },
+    {
+     "n": 4,
+     "text": "999%のクリティカルダメージ"
+    },
+    {
+     "n": 7,
+     "text": "1999%のクリティカルダメージ"
+    },
+    {
+     "n": 10,
+     "text": "3999%のクリティカルダメージ"
+    }
+   ]
+  },
+  "eBeast": {
+   "name": "野獣",
+   "cat": "직업",
+   "desc": "野獣：通常攻撃速度が増加し、敵にダメージを与えるたびに15%の確率で〔加速〕を獲得します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "攻撃速度 +100%"
+    },
+    {
+     "n": 5,
+     "text": "攻撃速度 +400%"
+    },
+    {
+     "n": 9,
+     "text": "攻撃速度 +800%"
+    }
+   ]
+  },
+  "eBerserker": {
+   "name": "バーサーカー",
+   "cat": "직업",
+   "desc": "バーサーカー：戦闘開始時に〔狂奔〕を獲得します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "狂奔 +150"
+    },
+    {
+     "n": 5,
+     "text": "狂奔 +250"
+    },
+    {
+     "n": 7,
+     "text": "狂奔 +350"
+    },
+    {
+     "n": 10,
+     "text": "狂奔 +500 · 味方の狂奔効果 +100%"
+    }
+   ]
+  },
+  "eBless": {
+   "name": "祝福",
+   "cat": "속성",
+   "desc": "祝福：戦闘開始時に味方全員に〔無効〕を付与します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "無効 +10"
+    },
+    {
+     "n": 4,
+     "text": "無効 +25"
+    },
+    {
+     "n": 6,
+     "text": "無効 +40"
+    }
+   ]
+  },
+  "eBlood": {
+   "name": "血",
+   "cat": "속성",
+   "desc": "血：味方のHP回復量を増加させます。また、味方のHPが低いほど、敵により大きなダメージを与えるようにさせます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "HP回復量 +100% · なくしたHPに応じて与えるダメージ +200%"
+    },
+    {
+     "n": 4,
+     "text": "HP回復量 +200% · なくしたHPに応じて与えるダメージ +400%"
+    },
+    {
+     "n": 6,
+     "text": "HP回復量 +300% · なくしたHPに応じて与えるダメージ +600%"
+    }
+   ]
+  },
+  "eBrawler": {
+   "name": "ファイター",
+   "cat": "직업",
+   "desc": "ファイター：莫大なHPを持ちます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "最大HP +100%"
+    },
+    {
+     "n": 4,
+     "text": "最大HP +300%"
+    },
+    {
+     "n": 6,
+     "text": "最大HP +500%"
+    },
+    {
+     "n": 10,
+     "text": "最大HP +900% · 敵攻撃時、弾力を1獲得"
+    }
+   ]
+  },
+  "eChaos": {
+   "name": "混沌",
+   "cat": "속성",
+   "desc": "混沌：敵が獲得する〔火傷〕、〔感電〕、〔死体爆発〕、〔中毒〕を増加させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "デバフ付与量増加 +33%"
+    },
+    {
+     "n": 5,
+     "text": "デバフ付与量増加 +66%"
+    },
+    {
+     "n": 7,
+     "text": "デバフ付与量増加 +99%"
+    }
+   ]
+  },
+  "eCommander": {
+   "name": "指揮官",
+   "cat": "직업",
+   "desc": "指揮官：味方の攻撃力を増加させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "攻撃力 +25%"
+    },
+    {
+     "n": 5,
+     "text": "攻撃力 +50%"
+    },
+    {
+     "n": 8,
+     "text": "攻撃力 +100%"
+    }
+   ]
+  },
+  "eDeepsea": {
+   "name": "深海",
+   "cat": "속성",
+   "desc": "深海：戦闘開始時に敵全員に〔放心〕を付与し、放心状態の敵の移動速度を低下させます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "放心 +10 · 敵の移動速度 -10%"
+    },
+    {
+     "n": 4,
+     "text": "放心 +20 · 敵の移動速度 -25%"
+    },
+    {
+     "n": 6,
+     "text": "放心 +40 · 敵の移動速度 -40%"
+    },
+    {
+     "n": 8,
+     "text": "放心 +100 · 敵の移動速度 -60%"
+    }
+   ]
+  },
+  "eDemon": {
+   "name": "悪魔",
+   "cat": "직업",
+   "desc": "悪魔：敵にダメージを与えた時、66%の確率で敵のバフを減少させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "ランダムなバフの20%減少 (最低 2)"
+    },
+    {
+     "n": 4,
+     "text": "ランダムなバフの40%減少 (最低 4)"
+    },
+    {
+     "n": 7,
+     "text": "ランダムなバフの60%減少 (最低 6)"
+    }
+   ]
+  },
+  "eElemental": {
+   "name": "精霊",
+   "cat": "직업",
+   "desc": "精霊：通常攻撃以外のスキル攻撃に対する耐性を持ちます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "通常攻撃以外のダメージ量40%減少"
+    },
+    {
+     "n": 6,
+     "text": "通常攻撃以外のダメージ量65%減少"
+    },
+    {
+     "n": 9,
+     "text": "通常攻撃以外のダメージ量90%減少"
+    }
+   ]
+  },
+  "eFallen": {
+   "name": "堕落",
+   "cat": "속성",
+   "desc": "堕落：敵攻撃時に対象に与える〔堕落〕効果を増加させます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "敵の堕落効果 +40%"
+    },
+    {
+     "n": 4,
+     "text": "敵の堕落効果 +80%"
+    },
+    {
+     "n": 7,
+     "text": "敵の堕落効果 +150%"
+    },
+    {
+     "n": 10,
+     "text": "敵の堕落効果 +250%"
+    }
+   ]
+  },
+  "eFlame": {
+   "name": "火炎",
+   "cat": "속성",
+   "desc": "火炎：敵にダメージを与える時に攻撃力に比例する〔火傷〕を付与します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "攻撃力の100%"
+    },
+    {
+     "n": 4,
+     "text": "攻撃力の300%"
+    },
+    {
+     "n": 7,
+     "text": "攻撃力の600%"
+    },
+    {
+     "n": 10,
+     "text": "攻撃力の900% · 2%の確率で生きる爆弾付与"
+    }
+   ]
+  },
+  "eFly": {
+   "name": "飛行",
+   "cat": "속성",
+   "desc": "飛行：戦闘開始時に味方に〔罠回避〕と〔回避〕を付与します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "罠回避 +2 · 回避 +20"
+    },
+    {
+     "n": 4,
+     "text": "罠回避 +4 · 回避 +40"
+    },
+    {
+     "n": 6,
+     "text": "罠回避 +6 · 回避 +60"
+    }
+   ]
+  },
+  "eGhost": {
+   "name": "幽霊",
+   "cat": "직업",
+   "desc": "幽霊：戦闘開始時、敵全員に〔呪い〕を付与します。ダンジョンに入場した敵にも適用されます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "呪い +10"
+    },
+    {
+     "n": 6,
+     "text": "呪い +20"
+    },
+    {
+     "n": 9,
+     "text": "呪い +40"
+    }
+   ]
+  },
+  "eGolem": {
+   "name": "創造物",
+   "cat": "직업",
+   "desc": "創造物：一部のデバフを無効化します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "火傷, 中毒, 死体爆発"
+    },
+    {
+     "n": 4,
+     "text": "火傷, 中毒, 死体爆発 · 気絶, 硬直"
+    },
+    {
+     "n": 6,
+     "text": "火傷, 中毒, 死体爆発 · 気絶, 硬直, 呪い"
+    }
+   ]
+  },
+  "eGuardian": {
+   "name": "守護者",
+   "cat": "직업",
+   "desc": "守護者：味方のすべての被ダメージを減少させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "被ダメージ15%減少"
+    },
+    {
+     "n": 6,
+     "text": "被ダメージ30%減少"
+    },
+    {
+     "n": 8,
+     "text": "被ダメージ45%減少"
+    },
+    {
+     "n": 10,
+     "text": "被ダメージ60%減少"
+    }
+   ]
+  },
+  "eHealer": {
+   "name": "治癒師",
+   "cat": "직업",
+   "desc": "治癒師：味方にスキルを使うたびに、低い確率で味方のデバフを1つ取り除きます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "確率30%"
+    },
+    {
+     "n": 6,
+     "text": "確率60%"
+    },
+    {
+     "n": 9,
+     "text": "確率100%"
+    }
+   ]
+  },
+  "eHunter": {
+   "name": "ハンター",
+   "cat": "직업",
+   "desc": "狩り人が回避不可の攻撃をするようになりますが、攻撃力が調整されます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "攻撃力 60%"
+    },
+    {
+     "n": 5,
+     "text": "攻撃力 150%"
+    },
+    {
+     "n": 8,
+     "text": "攻撃力 300%"
+    }
+   ]
+  },
+  "eIce": {
+   "name": "冷気",
+   "cat": "속성",
+   "desc": "冷気：戦闘中にダメージを受けた敵を低い確率で〔気絶〕状態にさせます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "敵を気絶させる確率 +15%"
+    },
+    {
+     "n": 4,
+     "text": "敵を気絶させる確率 +30%"
+    },
+    {
+     "n": 6,
+     "text": "敵を気絶させる確率 +45%"
+    }
+   ]
+  },
+  "eLightning": {
+   "name": "電撃",
+   "cat": "속성",
+   "desc": "電撃：味方が敵を攻撃する時、味方に自分の攻撃力に比例する〔感電〕を付与させます。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "攻撃力の100%"
+    },
+    {
+     "n": 4,
+     "text": "攻撃力の300%"
+    },
+    {
+     "n": 6,
+     "text": "攻撃力の500%"
+    }
+   ]
+  },
+  "eMagician": {
+   "name": "魔導士",
+   "cat": "직업",
+   "desc": "魔導士：発動型スキルで敵に与えるダメージが大きく増加します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "スキルダメージ量 +700%"
+    },
+    {
+     "n": 6,
+     "text": "スキルダメージ量 +1500%"
+    },
+    {
+     "n": 9,
+     "text": "スキルダメージ量 +3000%"
+    }
+   ]
+  },
+  "eMystery": {
+   "name": "神秘",
+   "cat": "속성",
+   "desc": "神秘：戦闘開始時に味方全員に〔幻影〕を付与します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "幻影 +20"
+    },
+    {
+     "n": 4,
+     "text": "幻影 +50"
+    },
+    {
+     "n": 6,
+     "text": "幻影 +100"
+    }
+   ]
+  },
+  "eNature": {
+   "name": "自然",
+   "cat": "속성",
+   "desc": "自然：低い確率で味方がデバフを無効化できるようにします。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "確率10%"
+    },
+    {
+     "n": 4,
+     "text": "確率20%"
+    },
+    {
+     "n": 6,
+     "text": "確率30%"
+    },
+    {
+     "n": 8,
+     "text": "確率60%"
+    }
+   ]
+  },
+  "ePredator": {
+   "name": "飽食者",
+   "cat": "직업",
+   "desc": "飽食者：敵を退治するたびにHPを最大まで回復し、攻撃力が増加します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "敵を退治するたびに攻撃力 +20%"
+    },
+    {
+     "n": 6,
+     "text": "敵を退治するたびに攻撃力 +50%"
+    },
+    {
+     "n": 9,
+     "text": "敵を退治するたびに攻撃力 +100%"
+    }
+   ]
+  },
+  "eRage": {
+   "name": "憤怒",
+   "cat": "속성",
+   "desc": "憤怒：敵攻撃時に自分の攻撃力に比例し〔激怒〕を生成します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "攻撃力の200%"
+    },
+    {
+     "n": 5,
+     "text": "攻撃力の400%"
+    },
+    {
+     "n": 7,
+     "text": "攻撃力の600%"
+    },
+    {
+     "n": 10,
+     "text": "攻撃力の900% · 味方の激怒効果 +200%"
+    }
+   ]
+  },
+  "eShadow": {
+   "name": "闇",
+   "cat": "속성",
+   "desc": "闇：敵の攻撃が外れる確率を増加させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "敵の攻撃が外れる確率 +22%"
+    },
+    {
+     "n": 6,
+     "text": "敵の攻撃が外れる確率 +44%"
+    },
+    {
+     "n": 9,
+     "text": "敵の攻撃が外れる確率 +66%"
+    }
+   ]
+  },
+  "eSlime": {
+   "name": "樹液",
+   "cat": "직업",
+   "desc": "樹液：なくしたHPに比例し、被ダメージが減少します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "なくしたHPに応じて被ダメージ60%減少"
+    },
+    {
+     "n": 4,
+     "text": "なくしたHPに応じて被ダメージ90%減少"
+    }
+   ]
+  },
+  "eSocerer": {
+   "name": "妖術師",
+   "cat": "직업",
+   "desc": "妖術師：低い確率で発動型スキルを2回使用します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "確率30%"
+    },
+    {
+     "n": 5,
+     "text": "確率60%"
+    },
+    {
+     "n": 7,
+     "text": "確率100% · スキルクールタイム -60%"
+    }
+   ]
+  },
+  "eSwordman": {
+   "name": "剣使い",
+   "cat": "직업",
+   "desc": "剣使い：敵攻撃時、40%の確率で攻撃回数が増加します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "攻撃回数 +2"
+    },
+    {
+     "n": 4,
+     "text": "攻撃回数 +4"
+    },
+    {
+     "n": 6,
+     "text": "攻撃回数 +6"
+    },
+    {
+     "n": 9,
+     "text": "攻撃回数 +9"
+    }
+   ]
+  },
+  "eTrick": {
+   "name": "計略",
+   "cat": "속성",
+   "desc": "計略：罠のダメージ量とデバフの効果を増加させます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "罠の性能 +40%"
+    },
+    {
+     "n": 5,
+     "text": "罠の性能 +80%"
+    },
+    {
+     "n": 7,
+     "text": "罠の性能 +120%"
+    },
+    {
+     "n": 10,
+     "text": "罠の性能 +200%"
+    }
+   ]
+  },
+  "eUndead": {
+   "name": "不死",
+   "cat": "속성",
+   "desc": "不死：ダメージを受けるたびに低い確率で〔不死〕を獲得します。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "確率15%"
+    },
+    {
+     "n": 6,
+     "text": "確率30%"
+    },
+    {
+     "n": 10,
+     "text": "確率60%"
+    }
+   ]
+  },
+  "eVanguard": {
+   "name": "先鋒隊",
+   "cat": "직업",
+   "desc": "先鋒隊：戦闘開始時に〔挑発〕を獲得し、〔挑発〕状態の時は被ダメージが大きく減少します。",
+   "steps": [
+    {
+     "n": 2,
+     "text": "挑発 +20 · 被ダメージ35%減少"
+    },
+    {
+     "n": 4,
+     "text": "挑発 +40 · 被ダメージ50%減少"
+    },
+    {
+     "n": 6,
+     "text": "挑発 +60 · 被ダメージ75%減少"
+    },
+    {
+     "n": 9,
+     "text": "挑発 +1000 · 被ダメージ95%減少"
+    }
+   ]
+  },
+  "eVenom": {
+   "name": "猛毒",
+   "cat": "속성",
+   "desc": "猛毒：敵攻撃時に対象のなくしたHPに応じ、さらに大きなダメージを与えます。",
+   "steps": [
+    {
+     "n": 3,
+     "text": "なくしたHPに応じて与えるダメージ +200%"
+    },
+    {
+     "n": 5,
+     "text": "なくしたHPに応じて与えるダメージ +400%"
+    },
+    {
+     "n": 8,
+     "text": "なくしたHPに応じて与えるダメージ +700%"
+    }
+   ]
+  }
+ },
+ "roomGet": {
+  "ePower": [
+   {
+    "ev": "eBlacksmith",
+    "how": "shrine",
+    "path": [
+     "金敷を使う"
+    ],
+    "cond": [
+     "몬스터 1마리 이상"
+    ],
+    "eff": [
+     "모든 몬스터에게 장비",
+     "{{room:ePower}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
+  "eCorrupt": [
+   {
+    "ev": "eFallenShrine",
+    "how": "shrine",
+    "path": [
+     "祈る"
+    ],
+    "cond": [
+     "골드 500 이상"
+    ],
+    "eff": [
+     "골드 −500",
+     "{{room:eCorrupt}} 시설이 던전 빈칸에 무작위로 설치됨"
+    ]
+   }
+  ],
+  "eInfiniteWatch": [
+   {
+    "ev": "eWatchMaster3",
+    "how": "direct",
+    "path": [
+     "採用する"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eInfiniteWatch}} 획득"
+    ]
+   }
+  ],
+  "eSwampMonster": [
+   {
+    "ev": "eSwampMonster2",
+    "how": "direct",
+    "path": [
+     "施設"
+    ],
+    "cond": [],
+    "eff": [
+     "유물 {{relic:eLittleSwampMonster}} 잃음",
+     "시설 {{room:eSwampMonster}} 획득"
+    ]
+   }
+  ],
+  "eWorldSeedling": [
+   {
+    "ev": "eTreeGranches",
+    "how": "direct",
+    "path": [
+     "ダンジョンに植える"
+    ],
+    "cond": [],
+    "eff": [
+     "시설 {{room:eWorldSeedling}} 획득"
+    ]
+   },
+   {
+    "note": "용사가 이 방을 밟고 지나가지 않은 전투일이 누적 100일이 되면 같은 레벨의 {{room:eWorldTree}}(으)로 자랍니다 (일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
+    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+   }
+  ],
+  "eHazyHellstone": [
+   {
+    "ev": "eHiddenDark",
+    "how": "direct",
+    "path": [
+     "持っていく"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −10000",
+     "시설 {{room:eHazyHellstone}} 획득"
+    ]
+   }
+  ],
+  "eHellStone": [
+   {
+    "ev": "eBloomDark",
+    "how": "direct",
+    "path": [
+     "解放"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −25000",
+     "시설 {{room:eHazyHellstone}} 잃음",
+     "시설 {{room:eHellStone}} 획득"
+    ]
+   }
+  ],
+  "eHellGate": [
+   {
+    "ev": "ePassDark",
+    "how": "recipe",
+    "path": [
+     "注入"
+    ],
+    "cond": [],
+    "eff": [
+     "영혼 −50000",
+     "시설 {{room:eHellGate}} 레시피 획득"
+    ]
+   }
+  ],
+  "eWorldTree": [
+   {
+    "note": "{{room:eWorldSeedling}}을(를) 얻은 뒤 누적 전투 100일이 지나면 같은 레벨의 세계수가 됩니다. 용사가 묘목 방을 밟고 지나간 날은 세지 않습니다(일반·정예·보스 전투만 인정). 플로리아로 할 때는 필수 시설이고, 그 밖에는 보통 고대 드루이드를 고릅니다.",
+    "src": "나무위키 · 디시 던전메이커 갤러리 (게임 데이터에는 없음). 갤러리 글은 '비전투일 포함 100일'이라고 해서 위키와 다릅니다."
+   }
+  ]
+ }
+}
