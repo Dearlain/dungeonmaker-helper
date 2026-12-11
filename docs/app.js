@@ -269,6 +269,30 @@ function rich(text) {
 }
 const plain = (text) => text.replace(/\{\{(room|mon|event|relic|book|equip|name):([^}]+)\}\}/g, (_, kind, v) =>
   kind === "book" ? (BK[v] ? BK[v].name : v) : kind === "equip" ? (EQ[v] ? EQ[v].name : v) : kind === "room" ? (F[v] ? F[v].name : v) : kind === "relic" ? (RL[v] ? RL[v].name : v) : kind === "mon" ? (MO[v] ? MO[v].name : v) : kind === "event" ? (EV[v] ? EV[v].name : v) : v);
+/* 서로 막는 이벤트: 조건 "X에서 「…」 선택 안 함" 끼리 묶는다 (예: 자연·물·불 계약 중 하나만, 빛·어둠 중 하나만) */
+let EXCL_MEMO = null;
+function exclusiveOf(key) {
+  if (!EXCL_MEMO) {
+    EXCL_MEMO = {};
+    const first = (k) => { const e = EV[k]; return e && isSeries(e) ? EVENTS.find((x) => x.series === e.series).key : k; };
+    for (const e of EVENTS) for (const t of e.terms) {
+      const m = /^\{\{event:(\w+)\}\}에서 「([^」]+)」 선택 안 함$/.exec(t);
+      if (!m) continue;
+      const a = first(e.key), b = first(m[1]);
+      const g = EXCL_MEMO[a] || EXCL_MEMO[b] || { keys: [], pick: m[2] };
+      for (const k of [a, b]) { if (!g.keys.includes(k)) g.keys.push(k); EXCL_MEMO[k] = g; }
+    }
+  }
+  const e = EV[key];
+  if (!e) return null;
+  const f = isSeries(e) ? EVENTS.find((x) => x.series === e.series).key : key;
+  return EXCL_MEMO[f] || null;
+}
+function exclusiveHtml(key) {
+  const g = exclusiveOf(key);
+  if (!g) return "";
+  return `<div class="excl">⚠ <b>하나만 고를 수 있어요</b>: ${g.keys.map((k) => `<span class="echip" data-ev="${k}">${esc(EV[k].series)}</span>`).join(" ")}<br><span class="small">이 중 하나에서 「${esc(g.pick)}」를 고르면 나머지는 더 이상 나오지 않아요.</span></div>`;
+}
 /* 획득 방법: 이벤트 › 선택지 › … (선택 결과, 선택 조건, 이벤트 등장 조건) */
 let ROOM_GET = {};
 function howToGet(routes, name) {
@@ -284,6 +308,7 @@ function howToGet(routes, name) {
     if (r.cond.length) h += `<div class="muted small">선택 조건: ${r.cond.map(rich).join(" · ")}</div>`;
     const appear = e ? [...e.flags.filter((f) => f.includes("전용")), ...e.terms] : [];
     if (appear.length) h += `<div class="muted small">이벤트 등장 조건: ${appear.map(rich).join(" · ")}</div>`;
+    h += exclusiveHtml(r.ev);
     return h + "</div>";
   });
   return `<h3>획득 방법</h3>${rows.join("")}`;
@@ -648,6 +673,7 @@ function showEvent(key, scroll, panel) {
   let h = `<div class="head ev-head">${ev.img ? `<img class="ev-img" src="${ev.img}" alt="">` : ""}<div><h2>${esc(ev.name)}</h2><div class="badges">${flagBadges(ev)}</div></div></div>`;
   if (chapters.length > 1) h += `<div class="ev-chapters">${chapters.map((c) => `<button type="button" data-ev="${c.key}" aria-pressed="${c.key === key}">${esc(c.name.replace(/^.* ~ /, ""))}</button>`).join("")}</div>`;
   h += unlockHtml("ev", ev);
+  h += exclusiveHtml(key);
   h += `<h3>등장 조건</h3>` + (ev.terms.length ? `<ul class="ev-terms-list">${ev.terms.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : `<p class="muted">특별한 조건 없음</p>`);
   h += `<h3>진행</h3>${nodeHtml(ev, key, new Set(), 0)}`;
   const el = panel || $("#ev-detail");

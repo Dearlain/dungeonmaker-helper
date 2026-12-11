@@ -352,3 +352,4 @@ footer { padding: 20px; color: var(--muted); font-size: 12px; text-align: center
 .ul-table th:first-child { text-align: left; }
 .ul-go { padding: 1px 10px; min-width: 44px; }
 @media (max-width: 600px) { .ul-table th, .ul-table td { padding: 3px 5px; } .ul-go { min-width: 34px; padding: 1px 4px; } }
+.excl { margin: 8px 0; padding: 8px 10px; border-radius: 8px; border: 1px solid #c9852f; background: rgba(201,133,47,.12); line-height: 1.6; }
