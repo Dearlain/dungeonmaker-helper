@@ -1215,15 +1215,17 @@ function prevChapter(e) {
   return i > 0 ? ch[i - 1] : null;
 }
 const ulMemo = {};
-/* 다른 유물이 자라서 바뀌는 유물: 게임 표에 없고 코드 안에서 처리돼서, 사용자 설명으로 적어 둔다 */
+/* 다른 유물이 자라서 바뀌는 유물: 게임 표에 없고 코드(pageDefence.OnKillUnit/SetNight, GC 상수)에서 처리돼서 직접 적어 둔다 */
 const RELIC_GROW = {
-  eAsceticToken1: () => `${evChip("eAncientMonk")}에서 ${relicChip("eAsceticMark")}을 받은 뒤, 마왕의 권능으로 용사를 마무리(막타)하면 게이지가 쌓여요. 다 차면 첫번째 증표를 얻어요.`,
-  eAsceticToken2: () => `${relicChip("eAsceticToken1")} 다음 단계예요. 마왕의 권능으로 계속 막타를 쳐서 게이지를 다시 채우면 얻어요.`,
-  eAsceticToken3: () => `${relicChip("eAsceticToken2")} 다음 단계예요. 마왕의 권능으로 계속 막타를 쳐서 게이지를 다시 채우면 얻어요.`,
-  eAsceticToken4: () => `${relicChip("eAsceticToken3")} 다음 단계예요. 마왕의 권능으로 계속 막타를 쳐서 게이지를 다시 채우면 얻어요.`,
-  eUpgradeGene: () => `${evChip("eGeneResearch")}에서 ${relicChip("eIncompleteGene")}와 ${equipChip(56)}를 받은 뒤, 분석기를 낀 몬스터나 마왕의 권능으로 용사를 마무리(막타)하면 게이지가 쌓여요. 다 차면 개량된 유전자로 바뀌어요.`,
-  eCompleteGene: () => `${relicChip("eUpgradeGene")} 다음 단계예요. 이 유물이 있으면 ${evChip("eGeneResearch2")}가 열려 지배자·수호자의 유전자를 고를 수 있어요.`,
-  eFallenDragon: () => `${evChip("eMysteryEgg")}에서 알을 가져가 ${relicChip("eDragonEgg")}을 얻고, 부화하기 전(100일이 지나기 전)에 ${evChip("eFallenBlood")}에서 「알」을 골라 ${relicChip("eFallenDragonEgg")}로 바꿔요. 그대로 부화시키면 타락한 드래곤이 나와요.`,
+  eAsceticToken1: () => `${evChip("eAncientMonk")}에서 ${relicChip("eAsceticMark")}을 받은 뒤, <b>마왕이 직접</b> 용사를 처치(막타)할 때마다 1씩 쌓여요. <b>100명</b>을 채우면 첫번째 증표를 얻어요. 낙인은 그대로 남아요.`,
+  eAsceticToken2: () => `${relicChip("eAsceticToken1")}을 얻은 뒤, 마왕이 용사를 <b>250명 더</b> 처치하면 얻어요.`,
+  eAsceticToken3: () => `${relicChip("eAsceticToken2")}을 얻은 뒤, 마왕이 용사를 <b>500명 더</b> 처치하면 얻어요.`,
+  eAsceticToken4: () => `${relicChip("eAsceticToken3")}을 얻은 뒤, 마왕이 용사를 <b>1000명 더</b> 처치하면 얻어요. (낙인부터 모두 합쳐 1850명)`,
+  eUpgradeGene: () => `${evChip("eGeneResearch")}에서 ${relicChip("eIncompleteGene")}와 ${equipChip(56)}를 받아요. 분석기를 낀 몬스터나 마왕이 용사를 <b>1000명</b> 처치(막타)하면 개량된 유전자로 바뀌어요.`,
+  eCompleteGene: () => `${relicChip("eUpgradeGene")}가 된 뒤, 분석기를 낀 몬스터나 마왕이 용사를 <b>3000명 더</b> 처치하면 완성된 유전자로 바뀌어요. 그러면 ${evChip("eGeneResearch2")}이 열려 지배자·수호자의 유전자 중 하나를 골라요.`,
+  eElderDragon: () => `${evChip("eMysteryEgg")}에서 알을 가져가 ${relicChip("eDragonEgg")}을 얻은 날부터 <b>100일</b>이 지나면, 그날 아침 둥지를 지키는 드래곤으로 부화해요.`,
+  eBrokenEgg: () => `${relicChip("eDragonEgg")}을 가진 채로 <b>한 번의 전투에서 마왕이 101번 이상 맞으면</b>, 전투가 끝날 때 알이 깨져서 이 유물로 바뀌어요. (타락한 고대의 알은 깨지지 않아요)`,
+  eFallenDragon: () => `${evChip("eMysteryEgg")}에서 ${relicChip("eDragonEgg")}을 얻고, 부화하기 전(100일이 지나기 전)에 ${evChip("eFallenBlood")}에서 「알」을 골라 ${relicChip("eFallenDragonEgg")}로 바꿔요. 그 뒤 밤마다 얻는 <b>영혼이 모두 합쳐 10000</b>이 되면 타락한 드래곤으로 부화해요. (날짜가 아니라 영혼 양으로 정해져요)`,
 };
 function unlockOf(kind, x) {
   const id = ulId(kind, x);
@@ -1243,7 +1245,8 @@ function unlockOf(kind, x) {
     u.event = !!(ROOM_GET[x.key] && ROOM_GET[x.key].length);
   } else if (kind === "relic") {
     u.lock = x.lock;
-    u.event = !!REFS["relic:" + x.key];
+    // 자라서 바뀌는 유물은 이벤트가 이름만 언급(필요·잃음)할 뿐 주지 않는다
+    u.event = !RELIC_GROW[x.key] && !!REFS["relic:" + x.key];
     if (x.mawang) u.other.push(`${x.mawang} 전용 유물`);
     if (RELIC_GROW[x.key]) u.other.push(RELIC_GROW[x.key]());
   } else if (kind === "eq") {
